@@ -3,7 +3,7 @@ import { HolidayAudio } from './audio.js';
 
 const effects=['tree','snow','lights','frost','fireworks'];
 const modes=[...effects,'random','off'];
-const defaults={mode:'random',sound:false,music:false,volume:45,musicVolume:30};
+const defaults={mode:'snow',sound:false,music:false,volume:45,musicVolume:30};
 const messages={
   cy:['Янги йил','Байрам арчаси','Пиксел қор','Байрам чироқлари','Қировли ҳошия','Янги йил салюти','Тасодифий','Ўчириш','Овоз эффектлари','Байрам мусиқаси','Овоз баландлиги','Аввалги қўшиқ','Кейинги қўшиқ'],
   uz:['Yangi yil','Bayram archasi','Piksel qor','Bayram chiroqlari','Qirovli hoshiya','Yangi yil salyuti','Tasodifiy','O‘chirish','Ovoz effektlari','Bayram musiqasi','Ovoz balandligi','Avvalgi qo‘shiq','Keyingi qo‘shiq'],
@@ -14,7 +14,7 @@ function preferences(key){
   let data;
   try{data=JSON.parse(localStorage.getItem(key));}catch{}
   const level=(name)=>Number.isFinite(data?.[name])?Math.min(100,Math.max(0,data[name])):defaults[name];
-  return {mode:modes.includes(data?.mode)?data.mode:'random',sound:data?.sound===true,music:data?.music===true,volume:level('volume'),musicVolume:level('musicVolume')};
+  return {mode:modes.includes(data?.mode)?data.mode:defaults.mode,sound:data?.sound===true,music:data?.music===true,volume:level('volume'),musicVolume:level('musicVolume')};
 }
 function choose(mode,previous){
   if(mode==='off') return null;
