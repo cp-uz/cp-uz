@@ -31,6 +31,7 @@ const outputFiles = (await listFiles(outputDirectory))
   .filter(
     (file) =>
       file !== serviceWorkerPath &&
+      !file.startsWith(path.join(outputDirectory, 'holiday', 'audio') + path.sep) &&
       !file.endsWith('.map') &&
       (!file.endsWith(`${path.sep}index.html`) || file === rootIndexPath)
   )

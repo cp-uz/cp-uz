@@ -1,6 +1,7 @@
 import type { MouseEvent } from 'react';
 import type { LearningLayoutControls } from './use-learning-layout';
 
+import { createElement } from 'react';
 import { UiIcon } from 'shared/ui/UiIcon';
 import { appRoutes } from 'shared/config';
 import { BrandLogo } from 'shared/ui/BrandLogo';
@@ -91,6 +92,18 @@ export function LearningHeader({ controls }: { controls: LearningLayoutControls 
         ),
         rightArea: (
           <Stack direction="row" spacing={0.75} alignItems="center">
+            {createElement('winter-holiday', {
+              lang: 'uz',
+              'storage-key': 'cpuz:holiday',
+              surface: 'var(--palette-background-paper)',
+              ink: 'var(--palette-text-primary)',
+              muted: 'var(--palette-text-secondary)',
+              border: 'var(--palette-divider)',
+              accent: 'var(--palette-primary-main)',
+              ice: 'var(--palette-info-main)',
+              pine: 'var(--palette-success-main)',
+              gold: 'var(--palette-warning-main)',
+            })}
             <ButtonBase
               onClick={() => setSearchOpen(true)}
               aria-label="Sayt bo‘ylab qidirish"

@@ -23,6 +23,7 @@ function networkWithTimeout(request) {
 
 function isNetworkOnlyPath(pathname) {
   return (
+      pathname.startsWith('/holiday/audio/') ||
     pathname === '/api' ||
     pathname.startsWith('/api/') ||
     pathname === '/admin' ||

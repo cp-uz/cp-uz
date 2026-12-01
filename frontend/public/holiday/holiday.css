@@ -1,0 +1,23 @@
+:host{display:inline-flex;vertical-align:middle;align-items:center;flex:0 0 auto;font:inherit;line-height:1.3}
+*,*::before,*::after{box-sizing:border-box}
+button,input{font:inherit;accent-color:var(--winter-accent)}
+button{cursor:pointer;color:inherit}
+button:focus-visible,input:focus-visible{outline:2px solid var(--winter-accent);outline-offset:2px}
+.trigger{width:32px;height:32px;display:grid;place-items:center;flex:none;padding:0;border:0;border-radius:8px;background:transparent;color:var(--winter-accent);touch-action:manipulation}
+.trigger:hover,.trigger[aria-expanded=true]{background:color-mix(in srgb,var(--winter-accent) 13%,transparent)}
+.trigger svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.65}
+.panel{position:fixed;inset:auto;margin:0;padding:12px;width:min(270px,calc(100vw - 16px));max-height:calc(100dvh - 16px);overflow:auto;border:1px solid var(--winter-border);border-radius:12px;background:var(--winter-surface);color:var(--winter-ink);font:inherit;font-size:14px;line-height:1.35;box-shadow:0 8px 32px #0003}
+.panel:not(:popover-open){display:none}
+.panel h2{font:inherit;font-weight:650;font-size:16px;margin:0 6px 8px}
+fieldset{border:none;padding:0;margin:0;min-width:0}
+.option,.audio-row{display:flex;align-items:center;gap:9px;padding:6px;line-height:1.25;min-height:30px;border-radius:6px;cursor:pointer}
+.option:has(input:checked){background:color-mix(in srgb,var(--winter-accent) 11%,transparent)}
+.option input,.audio-row input{margin:0}.option small{color:var(--winter-muted);margin-inline-start:auto;font-size:11px}
+.audio{border-top:1px solid var(--winter-border);margin-top:8px;padding-top:5px}
+.audio-row{justify-content:space-between}
+input[type=range]{display:block;width:calc(100% - 12px);margin:4px 6px 8px}
+.track{display:flex;align-items:center;gap:4px;margin-top:5px}.track span{flex:1;font-size:12px;text-align:center}
+.track button{background:transparent;border:1px solid var(--winter-border);border-radius:6px;width:32px;height:30px}
+[hidden]{display:none!important}
+@media(pointer:coarse){.option,.audio-row{min-height:37px}}
+@media print{:host{display:none!important}}
