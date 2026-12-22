@@ -1,0 +1,361 @@
+:host {
+  --base: calc(max(50px, max(var(--nexa-form-footer-height, 0px), var(--winter-reserved-bottom, 0px))) + env(safe-area-inset-bottom, 0px));
+
+  position: fixed;
+  inset: 0;
+  display: block;
+  pointer-events: none;
+  overflow: clip;
+}
+
+:host([data-signed-in]) {
+  --base: calc(max(76px, max(var(--nexa-form-footer-height, 0px), var(--winter-reserved-bottom, 0px))) + env(safe-area-inset-bottom, 0px));
+}
+
+.bounds {
+  position: absolute;
+  inset: calc(28px + env(safe-area-inset-top, 0px)) max(6px, env(safe-area-inset-right, 0px))
+    calc(4px + max(max(var(--nexa-form-footer-height, 0px), var(--winter-reserved-bottom, 0px)), env(safe-area-inset-bottom, 0px)))
+    max(6px, env(safe-area-inset-left, 0px));
+}
+
+.mascot {
+  --wool: #fa4456;
+  --knit: #b41d45;
+  --rib: #ff987a;
+
+  position: absolute;
+  left: var(--x, 100%);
+  top: var(--y, 100%);
+  transform: translate(calc(-1 * var(--x, 100%)), calc(-1 * var(--y, 100%)));
+  width: 88px;
+  aspect-ratio: 44 / 52;
+}
+
+:host([data-compact]) .mascot {
+  width: 60px;
+}
+
+.mascot[data-color='1'] {
+  --wool: #2383f7;
+  --knit: #3447ac;
+  --rib: #81e0ff;
+}
+
+.mascot[data-color='2'] {
+  --wool: #10b594;
+  --knit: #06736e;
+  --rib: #8cf9b7;
+}
+
+.mascot[data-color='3'] {
+  --wool: #a366f5;
+  --knit: #692dba;
+  --rib: #ffc1ee;
+}
+
+button {
+  position: absolute;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  pointer-events: auto;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible {
+  outline: 2px solid #1674ff;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 2px white;
+}
+
+.play {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  border-radius: 38%;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.mascot[data-dragging] .play {
+  cursor: grabbing;
+}
+
+.play svg {
+  display: block;
+  overflow: visible;
+  width: 100%;
+  transform-origin: center bottom;
+  filter: drop-shadow(0 3px 3px #12396425);
+  pointer-events: none;
+}
+
+.hide {
+  right: -2px;
+  top: -16px;
+  opacity: 0;
+  pointer-events: none;
+  width: 26px;
+  height: 26px;
+  background: #fff;
+  color: #203952;
+  border-radius: 50%;
+  box-shadow:
+    0 1px 5px #17355738,
+    0 0 0 1px #29496b26;
+  display: grid;
+  place-items: center;
+}
+
+.hide svg {
+  width: 16px;
+  fill: none;
+  stroke: currentcolor;
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+.hide:hover {
+  background: #203952;
+  color: white;
+}
+
+/* A pointer click leaves ordinary focus on the button. Only keyboard focus keeps × visible. */
+.mascot:not([data-dragging]):is([data-controls], :has(:focus-visible)) .hide {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.mascot[data-controls] {
+  pointer-events: auto;
+}
+
+@media (pointer: coarse) {
+  .hide {
+    width: 32px;
+    height: 32px;
+    top: -23px;
+  }
+}
+
+.wink {
+  display: none;
+}
+
+.play:is(:hover, :focus-visible) .wink {
+  display: block;
+}
+
+.play:is(:hover, :focus-visible) .eye {
+  display: none;
+}
+
+.play:is(:hover, :focus-visible)::before {
+  content: '';
+  position: absolute;
+  top: 6%;
+  left: 1%;
+  width: 18px;
+  height: 16px;
+  background: var(--wool);
+  clip-path: polygon(
+    0 15%,
+    15% 15%,
+    15% 0,
+    40% 0,
+    40% 15%,
+    60% 15%,
+    60% 0,
+    85% 0,
+    85% 15%,
+    100% 15%,
+    100% 57%,
+    85% 57%,
+    85% 71%,
+    70% 71%,
+    70% 85%,
+    57% 85%,
+    57% 100%,
+    43% 100%,
+    43% 85%,
+    30% 85%,
+    30% 71%,
+    15% 71%,
+    15% 57%,
+    0 57%
+  );
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  :host(:not([data-reduced])) .play:is(:hover, :focus-visible) .arm {
+    transform-origin: 12px 34px;
+    animation: wave 0.38s ease-in-out 4 alternate;
+  }
+
+  :host(:not([data-reduced])) .play:is(:hover, :focus-visible) .head {
+    transform-origin: 22px 26px;
+    transform: rotate(-6deg);
+  }
+
+  :host(:not([data-reduced])) .play:is(:hover, :focus-visible)::before {
+    animation: float 0.65s ease-out both;
+  }
+}
+
+@keyframes wave {
+  from {
+    transform: rotate(-18deg);
+  }
+
+  to {
+    transform: rotate(30deg);
+  }
+}
+
+@keyframes float {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.5);
+  }
+
+  to {
+    transform: translateY(-6px);
+  }
+}
+
+.flakes,
+.show {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.spark,
+.star,
+.comet,
+.delivery {
+  position: absolute;
+}
+
+.star,
+.spark,
+.comet::before {
+  background: currentcolor;
+  width: 5px;
+  height: 5px;
+  box-shadow: 0 0 5px #fff8;
+}
+
+.star,
+.comet::before {
+  width: 12px;
+  height: 12px;
+  clip-path: polygon(
+    40% 0,
+    60% 0,
+    60% 25%,
+    75% 25%,
+    75% 40%,
+    100% 40%,
+    100% 60%,
+    75% 60%,
+    75% 75%,
+    60% 75%,
+    60% 100%,
+    40% 100%,
+    40% 75%,
+    25% 75%,
+    25% 60%,
+    0 60%,
+    0 40%,
+    25% 40%,
+    25% 25%,
+    40% 25%
+  );
+}
+
+.comet {
+  width: 78px;
+  height: 3px;
+  background: linear-gradient(90deg, #ffbd43, transparent);
+}
+
+.comet::before {
+  content: '';
+  position: absolute;
+  color: #ffbd43;
+  inset: -9px auto auto -9px;
+  width: 21px;
+  height: 21px;
+}
+
+.comet:nth-child(even) {
+  filter: hue-rotate(158deg);
+}
+
+.delivery {
+  width: 120px;
+  bottom: calc(var(--base) + 4px);
+}
+
+.delivery::before {
+  content: '';
+  position: absolute;
+  bottom: 7px;
+  width: 5px;
+  height: 5px;
+  background: #def7ff;
+  box-shadow:
+    -8px -3px #99d9ff,
+    -16px 2px #73bdef,
+    -25px -6px #def7ff;
+  animation: trail 0.55s steps(5) infinite;
+}
+
+@keyframes trail {
+  to {
+    transform: translate(-22px, -8px) scale(0.65);
+    opacity: 0;
+  }
+}
+
+.delivery svg {
+  display: block;
+  width: 100%;
+  filter: drop-shadow(0 3px 2px #0c345033);
+  animation: drive 0.28s steps(2) infinite;
+}
+
+@keyframes drive {
+  50% {
+    transform: translateY(-2px);
+  }
+}
+
+@media (width <= 760px), (height <= 640px) {
+  .mascot {
+    width: 60px;
+  }
+
+  .delivery {
+    width: 96px;
+  }
+}
+
+@media (height <= 420px) {
+  .mascot,
+  :host([data-compact]) .mascot {
+    width: 48px;
+  }
+}
+
+@media print {
+  :host {
+    display: none;
+  }
+}

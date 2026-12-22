@@ -328,94 +328,6 @@ function treeSparks(ctx, { w, h }, c, elapsed) {
 }
 
 // src/shared/components/new-year/newYearWeather.ts
-var snowStamps = [
-  ["...#...", ".#.#.#.", "..###..", "#######", "..###..", ".#.#.#.", "...#..."],
-  ["..#.#..", "#..#..#", ".#.#.#.", "..###..", ".#.#.#.", "#..#..#", "..#.#.."],
-  ["..#..", ".###.", "##.##", ".###.", "..#.."]
-].map(
-  (rows) => rows.flatMap(
-    (row, y) => Array.from(row.matchAll(/#+/g), (match) => ({
-      x: match.index - row.length / 2,
-      y: y - rows.length / 2,
-      width: match[0].length
-    }))
-  )
-);
-var snowflakes = Array.from({ length: 108 }, (_, i) => ({
-  x: (0.18 + i * 0.618034) % 1,
-  y: (0.37 + i * 0.754878) % 1,
-  depth: sample(i * 3 + 6),
-  phase: sample(i * 3 + 7) * 2 * Math.PI
-}));
-function snowbank(ctx, b, c, time) {
-  const width = Math.min(132, b.w * 0.23);
-  const height = Math.min(10, b.h * 0.075);
-  const step = Math.max(2, Math.round(width / 24));
-  for (const side of [0, 1]) {
-    for (let i = 0; i < width; i += step) {
-      const t = i / width;
-      const swell = 0.52 + 0.36 * wave(i * 0.085 + side * 2.4) + 0.12 * wave(time * 0.21 + 3 * t);
-      const depth = Math.round(height * (1 - t) ** 0.8 * swell);
-      if (!depth) continue;
-      const x = side ? b.x + b.w - i - step : b.x + i;
-      ctx.fillStyle = c.ice;
-      ctx.globalAlpha = 0.3;
-      ctx.fillRect(x, b.y + b.h - depth, step, depth);
-      ctx.fillStyle = c.frost;
-      ctx.globalAlpha = 0.58;
-      ctx.fillRect(x, b.y + b.h - depth, step, 1);
-    }
-  }
-}
-function snow(ctx, { bay: b }, c, elapsed) {
-  const small = b.w < 200;
-  const time = elapsed / 1e3;
-  const area = b.w * b.h;
-  const count = small ? Math.max(9, Math.round(Math.min(b.w, b.h) / 5.3)) : Math.min(snowflakes.length, Math.max(29, Math.round(area / 13e3)));
-  const gust = Math.sin(time * 0.31) + 0.39 * Math.sin(time * 0.83 + 0.5);
-  const padding = 10;
-  ctx.save();
-  ctx.beginPath();
-  ctx.rect(b.x, b.y, b.w, b.h);
-  ctx.clip();
-  for (let i = 0; i < count; i++) {
-    const flake = snowflakes[i];
-    const near = i % 5 === 0, middle = i % 5 < 3;
-    const speed = (near ? 39 : middle ? 25 : 14) * (small ? 0.42 : 1) * (1 + flake.depth * 0.38);
-    const travel = time * speed;
-    const y = (flake.y * (b.h + 2 * padding) + travel) % (b.h + 2 * padding) - padding;
-    const drift = (near ? 11 : middle ? 7 : 4) * (small ? 0.44 : 1);
-    const x = ((b.w + 2 * padding) * (1 + flake.x) + travel * 0.12 + drift * (gust + Math.sin(time * 0.72 + flake.phase + y / (small ? 35 : 95)))) % (b.w + 2 * padding) - padding;
-    const px = b.x + x, py = b.y + y;
-    const edge = small ? 1 : 0.68 + 0.32 * Math.min(1, Math.abs(2 * x / b.w - 1) * 1.4);
-    if (near) {
-      const stamp = snowStamps[i / 5 % snowStamps.length];
-      const unit = (small ? 0.72 : 1.05) + flake.depth * (small ? 0.48 : 1.03);
-      const across = unit * (0.62 + 0.38 * Math.abs(Math.cos(time * 0.57 + flake.phase)));
-      const tint = i % 15 === 0 ? c.ice : c.frost;
-      ctx.fillStyle = tint;
-      ctx.globalAlpha = edge * (0.68 + 0.2 * flake.depth);
-      for (const run of stamp)
-        ctx.fillRect(px + run.x * across, py + run.y * unit, run.width * across, unit);
-      dot(ctx, px, py, unit, c.ink, 0.76 * edge);
-    } else if (middle) {
-      const unit = (small ? 1.25 : 1.55) + flake.depth * 0.6;
-      dot(ctx, px, py, unit, c.ice, 0.63 * edge);
-      dot(ctx, px - unit, py + unit, unit * 0.7, c.frost, 0.29 * edge);
-    } else {
-      dot(
-        ctx,
-        px,
-        py,
-        (small ? 0.9 : 1.15) + 0.66 * flake.depth,
-        c.frost,
-        edge * (0.31 + 0.23 * wave(time * 0.64 + flake.phase))
-      );
-    }
-  }
-  snowbank(ctx, b, c, time);
-  ctx.restore();
-}
 var frostRevealMs = 2150;
 var sprays = [
   { angle: 0.22, length: 1, delay: 0 },
@@ -618,7 +530,7 @@ function lights(ctx, { w, h }, c, elapsed) {
 }
 var revealTime = { tree: treeRevealMs, frost: frostRevealMs };
 var accents = { tree: treeLights, frost: frostGlints };
-var paints = { tree, snow, lights, frost, fireworks };
+var paints = { tree, lights, frost, fireworks };
 
 // src/shared/components/new-year/newYearViewport.ts
 function cornerTree({ w, h }, distant = false) {
