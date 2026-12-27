@@ -15,6 +15,7 @@ import Typography from '@mui/material/Typography';
 import { SeasonAwardIcon } from './SeasonAwardIcon';
 import { SeasonParticipantDialog } from './SeasonParticipantDialog';
 import {
+  verificationLabel,
   EVENT_TYPE_LABELS,
   EVENT_STATUS_LABELS,
   RESOURCE_PRESENTATION,
@@ -25,6 +26,7 @@ type SeasonEventDetailProps = {
   event: SeasonEvent;
   route?: SeasonRoute;
   compact?: boolean;
+  showResults?: boolean;
   seasonSlug: string;
 };
 
@@ -48,16 +50,6 @@ function formatMode(mode: string) {
   return labels[mode.toLocaleLowerCase('en')] ?? mode;
 }
 
-function verificationLabel(status: SeasonEvent['verificationStatus']) {
-  const labels: Record<NonNullable<SeasonEvent['verificationStatus']>, string> = {
-    verified: 'Tekshirilgan ma’lumot',
-    pending: 'Tekshiruv kutilmoqda',
-    unverified: 'Hali tekshirilmagan',
-    disputed: 'Manbalarda tafovut bor',
-  };
-  return status ? labels[status] : '';
-}
-
 function MetaItem({ icon, children }: { icon: string; children: React.ReactNode }) {
   return (
     <Stack direction="row" spacing={1.25} alignItems="flex-start">
@@ -74,6 +66,7 @@ export function SeasonEventDetail({
   route,
   seasonSlug,
   compact = false,
+  showResults = true,
 }: SeasonEventDetailProps) {
   const [participantSlug, setParticipantSlug] = useState('');
   const presentation = seasonEventPresentation(event, route);
@@ -152,7 +145,9 @@ export function SeasonEventDetail({
             {[event.venue, event.location].filter(Boolean).join(' · ')}
           </MetaItem>
         )}
-        {event.mode && <MetaItem icon="solar:laptop-linear">{formatMode(event.mode)}</MetaItem>}
+        {event.mode && (event.mode !== 'tba' || event.status !== 'completed') && (
+          <MetaItem icon="solar:laptop-linear">{formatMode(event.mode)}</MetaItem>
+        )}
         {event.organizer && <MetaItem icon="solar:buildings-2-linear">{event.organizer}</MetaItem>}
         {(event.gradeMin || event.gradeMax) && (
           <MetaItem icon="solar:square-academic-cap-linear">
@@ -217,7 +212,7 @@ export function SeasonEventDetail({
         </>
       )}
 
-      {visibleResults.length > 0 && (
+      {showResults && visibleResults.length > 0 && (
         <>
           <Divider sx={{ my: 3 }} />
           <Typography variant="subtitle2">

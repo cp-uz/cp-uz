@@ -2,7 +2,6 @@ import { Seo } from 'shared/ui/Seo';
 import { UiIcon } from 'shared/ui/UiIcon';
 import { appRoutes } from 'shared/config';
 import { useMemo, useState, useEffect } from 'react';
-import { AlgorithmBackdrop } from 'shared/ui/AlgorithmVisual';
 import { useAsyncData, useDebouncedValue } from 'shared/hooks';
 import { useLocalStorageList } from 'modules/engagement/application';
 import { useParams, useNavigate, useSearchParams, Link as RouterLink } from 'react-router';
@@ -74,12 +73,12 @@ export default function CatalogPage() {
     setParams(next, { replace: true });
   };
 
-  const updateCategory = (value: string) => {
+  const categoryPath = (value: string) => {
     const next = new URLSearchParams(params);
     next.delete('category');
     const queryString = next.toString();
     const path = value === 'all' ? appRoutes.algorithms : appRoutes.algorithmCategory(value);
-    navigate(queryString ? `${path}?${queryString}` : path);
+    return queryString ? `${path}?${queryString}` : path;
   };
 
   const clear = () => navigate(appRoutes.algorithms);
@@ -98,55 +97,62 @@ export default function CatalogPage() {
         path={category === 'all' ? appRoutes.algorithms : appRoutes.algorithmCategory(category)}
       />
 
-      <Container maxWidth="xl" sx={{ pt: { xs: 2, md: 4 }, pb: { xs: 4, md: 6 } }}>
-        <Box sx={{ position: 'relative', isolation: 'isolate', py: 2 }}>
-          <AlgorithmBackdrop
-            variant="section"
-            topic={category === 'all' ? 'data-structures' : category}
-          />
-          <Box sx={{ maxWidth: 760 }}>
-            <Typography component="h1" variant="h3">
-              {categoryTitle ?? 'Algoritmlar va mavzular'}
-            </Typography>
-            <Typography sx={{ mt: 1.5, color: 'text.secondary' }}>
-              {articlesLoading
-                ? 'Maqolalarni mavzu, daraja yoki kalit so‘z orqali toping.'
-                : `${allArticles.length} ta maqolani mavzu, daraja yoki kalit so‘z orqali toping.`}{' '}
-              Har bir materialning tekshiruv holati alohida ko‘rsatiladi.
-            </Typography>
-          </Box>
-        </Box>
-
-        <TextField
-          fullWidth
-          value={query}
-          onChange={(event) => update('q', event.target.value)}
-          placeholder="Mavzu, algoritm yoki kalit so‘z bo‘yicha qidirish"
-          aria-label="Maqolalarni qidirish"
-          sx={{ mt: 4, maxWidth: 820 }}
-          slotProps={{
-            input: {
-              startAdornment: (
-                <InputAdornment position="start">
-                  <UiIcon icon="solar:magnifer-linear" width={21} />
-                </InputAdornment>
-              ),
-              endAdornment: query ? (
-                <InputAdornment position="end">
-                  <IconButton
-                    size="small"
-                    onClick={() => update('q', '')}
-                    aria-label="Qidiruvni tozalash"
-                  >
-                    <UiIcon icon="solar:close-circle-linear" width={19} />
-                  </IconButton>
-                </InputAdornment>
-              ) : null,
+      <Container maxWidth="xl" sx={{ py: { xs: 3.5, md: 5 } }}>
+        <Box
+          sx={{
+            display: 'grid',
+            gridTemplateColumns: {
+              xs: 'minmax(0,1fr)',
+              md: 'minmax(300px,1fr) minmax(320px,540px)',
             },
+            gap: 2,
+            alignItems: 'center',
           }}
-        />
-
-        <Divider sx={{ my: { xs: 4, md: 5 } }} />
+        >
+          <Stack direction="row" flexWrap="wrap" alignItems="center" useFlexGap gap={1.5}>
+            <Typography component="h1" variant="h3" sx={{ letterSpacing: '-0.025em' }}>
+              Algoritmlar kutubxonasi
+            </Typography>
+            <Button
+              component={RouterLink}
+              to={appRoutes.roadmap}
+              size="small"
+              startIcon={<UiIcon icon="cp:roadmap" width={18} />}
+              endIcon={<UiIcon icon="solar:arrow-right-linear" width={16} />}
+            >
+              Yo‘l xaritasi
+            </Button>
+          </Stack>
+          <TextField
+            fullWidth
+            size="small"
+            value={query}
+            onChange={(event) => update('q', event.target.value)}
+            placeholder="Maqola yoki kalit so‘zni qidiring"
+            slotProps={{
+              htmlInput: { 'aria-label': 'Maqolalarni qidirish' },
+              input: {
+                startAdornment: (
+                  <InputAdornment position="start">
+                    <UiIcon icon="solar:magnifer-linear" width={21} />
+                  </InputAdornment>
+                ),
+                endAdornment: query ? (
+                  <InputAdornment position="end">
+                    <IconButton
+                      size="small"
+                      onClick={() => update('q', '')}
+                      aria-label="Qidiruvni tozalash"
+                    >
+                      <UiIcon icon="solar:close-circle-linear" width={19} />
+                    </IconButton>
+                  </InputAdornment>
+                ) : null,
+              },
+            }}
+          />
+        </Box>
+        <Divider sx={{ my: { xs: 3, md: 4 } }} />
 
         <Box
           sx={{
@@ -163,7 +169,7 @@ export default function CatalogPage() {
             label="Bo‘lim"
             value={categoriesLoading ? 'all' : category}
             disabled={categoriesLoading}
-            onChange={(event) => updateCategory(event.target.value)}
+            onChange={(event) => navigate(categoryPath(event.target.value))}
           >
             <MenuItem value="all">
               <ListItemIcon>
@@ -201,13 +207,17 @@ export default function CatalogPage() {
             gap: { md: 4, lg: 5 },
             display: 'grid',
             alignItems: 'start',
-            gridTemplateColumns: { xs: '1fr', md: '240px minmax(0, 1fr)' },
+            gridTemplateColumns: {
+              xs: 'minmax(0,1fr)',
+              md: '252px minmax(0, 1fr)',
+              lg: '278px minmax(0,1fr)',
+            },
           }}
         >
           <Box
             component="aside"
             sx={{
-              pr: 3,
+              pr: 2.5,
               borderRight: 1,
               borderColor: 'divider',
               display: { xs: 'none', md: 'block' },
@@ -220,7 +230,7 @@ export default function CatalogPage() {
               <ListItemButton
                 selected={category === 'all'}
                 component={RouterLink}
-                to={appRoutes.algorithms}
+                to={categoryPath('all')}
                 sx={{ px: 1.5, borderRadius: 1 }}
               >
                 <ListItemIcon
@@ -250,7 +260,7 @@ export default function CatalogPage() {
                   key={item.id}
                   selected={category === item.id}
                   component={RouterLink}
-                  to={appRoutes.algorithmCategory(item.id)}
+                  to={categoryPath(item.id)}
                   sx={{ px: 1.5, borderRadius: 1 }}
                 >
                   <ListItemIcon
@@ -295,79 +305,70 @@ export default function CatalogPage() {
                 />
               ))}
             </RadioGroup>
-
-            <Divider sx={{ my: 3 }} />
-            <Typography variant="body2" sx={{ color: 'text.secondary' }}>
-              Qayerdan boshlashni bilmaysizmi?
-            </Typography>
-            <Button
-              component={RouterLink}
-              to={appRoutes.roadmap}
-              size="small"
-              sx={{ mt: 1, px: 0 }}
-            >
-              Yo‘l xaritasini ochish
-            </Button>
           </Box>
 
-          <Box>
+          <Box sx={{ minWidth: 0 }}>
             <Stack
-              direction={{ xs: 'column', sm: 'row' }}
-              spacing={2}
-              alignItems={{ sm: 'center' }}
+              direction="row"
+              useFlexGap
+              flexWrap="wrap"
+              spacing={1}
+              alignItems="center"
               justifyContent="space-between"
+              sx={{ pb: 1.5, borderBottom: 1, borderColor: 'divider' }}
             >
-              <Box>
-                <Typography variant="h5">
-                  {query ? `“${query}” natijalari` : (categoryTitle ?? 'Barcha maqolalar')}
+              <Stack direction="row" alignItems="baseline" useFlexGap flexWrap="wrap" spacing={1.5}>
+                <Typography component="h2" variant="h5">
+                  {categoryTitle ?? 'Barcha maqolalar'}
+                  {!loading && !articleLoadError && !categoryLoadError && (
+                    <Box
+                      component="sup"
+                      aria-live="polite"
+                      aria-label={`${results.length} ta ${hasFilters ? 'natija' : 'maqola'}`}
+                      sx={{
+                        ml: 0.75,
+                        fontSize: '0.62em',
+                        lineHeight: 1,
+                        fontWeight: 700,
+                        verticalAlign: 'super',
+                        color: 'primary.main',
+                        fontVariantNumeric: 'tabular-nums',
+                      }}
+                    >
+                      {results.length}
+                    </Box>
+                  )}
                 </Typography>
-                <Typography
-                  variant="body2"
-                  aria-live="polite"
-                  sx={{ mt: 0.5, color: 'text.secondary' }}
-                >
-                  {loading
-                    ? 'Kutubxona yuklanmoqda…'
-                    : results.length
-                      ? `${visibleResults.length} / ${results.length} ta maqola ko‘rsatilmoqda`
-                      : '0 ta maqola topildi'}
-                </Typography>
-              </Box>
+                {hasFilters && (
+                  <Button
+                    size="small"
+                    color="inherit"
+                    onClick={clear}
+                    sx={{ fontWeight: 500, textDecoration: 'underline' }}
+                  >
+                    Filtrlarni tozalash
+                  </Button>
+                )}
+              </Stack>
               <Stack direction="row" spacing={0.5}>
                 <IconButton
                   color={view === 'grid' ? 'primary' : 'default'}
                   onClick={() => setView('grid')}
                   aria-label="Katakli ko‘rinish"
+                  aria-pressed={view === 'grid'}
                 >
                   <UiIcon icon="solar:widget-2-linear" width={20} />
                 </IconButton>
                 <IconButton
                   color={view === 'list' ? 'primary' : 'default'}
                   onClick={() => setView('list')}
-                  aria-label="Ro‘yxat ko‘rinish"
+                  aria-label="Ro‘yxat ko‘rinishi"
+                  aria-pressed={view === 'list'}
                 >
                   <UiIcon icon="solar:list-linear" width={20} />
                 </IconButton>
               </Stack>
             </Stack>
-
-            {hasFilters && (
-              <Stack
-                direction="row"
-                spacing={1.5}
-                alignItems="center"
-                sx={{ mt: 2.5, flexWrap: 'wrap' }}
-              >
-                <Typography variant="body2" sx={{ color: 'text.secondary' }}>
-                  {[query && `qidiruv: ${query}`, categoryTitle, difficulty !== 'all' && difficulty]
-                    .filter(Boolean)
-                    .join(' · ')}
-                </Typography>
-                <Button size="small" color="primary" onClick={clear}>
-                  Filtrlarni tozalash
-                </Button>
-              </Stack>
-            )}
 
             {loading && (
               <Stack alignItems="center" spacing={1.5} sx={{ py: 9 }}>
@@ -393,11 +394,13 @@ export default function CatalogPage() {
             {!loading && !articleLoadError && !categoryLoadError && results.length > 0 ? (
               <Box
                 sx={{
-                  mt: 3,
-                  gap: 2,
+                  gap: view === 'grid' ? 2 : 0,
+                  mt: view === 'grid' ? 2 : 0,
                   display: 'grid',
                   gridTemplateColumns:
-                    view === 'list' ? '1fr' : { xs: '1fr', sm: 'repeat(2, minmax(0, 1fr))' },
+                    view === 'list'
+                      ? 'minmax(0,1fr)'
+                      : { xs: 'minmax(0,1fr)', sm: 'repeat(2, minmax(0, 1fr))' },
                 }}
               >
                 {visibleResults.map((article) => (
@@ -412,9 +415,8 @@ export default function CatalogPage() {
               </Box>
             ) : !loading && !articleLoadError && !categoryLoadError ? (
               <Box sx={{ py: 10, textAlign: 'center', position: 'relative', isolation: 'isolate' }}>
-                <AlgorithmBackdrop variant="section" topic="search" />
                 <Typography variant="h5" sx={{ mt: 2 }}>
-                  Hech narsa topilmadi
+                  Maqola topilmadi
                 </Typography>
                 <Typography variant="body2" sx={{ mt: 1, color: 'text.secondary' }}>
                   So‘rovni qisqartiring yoki filtrlarni tozalab qayta urinib ko‘ring.
@@ -433,7 +435,8 @@ export default function CatalogPage() {
                   onClick={() => setVisibleCount((current) => current + ARTICLES_PER_BATCH)}
                   endIcon={<UiIcon icon="solar:alt-arrow-down-linear" width={18} />}
                 >
-                  Yana yuklash
+                  Yana {Math.min(ARTICLES_PER_BATCH, results.length - visibleResults.length)} ta
+                  maqola
                 </Button>
               </Stack>
             )}

@@ -1,4 +1,4 @@
-import type { LearningStats, presentRootCategories } from 'modules/learning/domain';
+import type { LearningCategory } from 'modules/learning/domain';
 
 import { UiIcon } from 'shared/ui/UiIcon';
 import { appRoutes } from 'shared/config';
@@ -11,20 +11,24 @@ import Button from '@mui/material/Button';
 import Container from '@mui/material/Container';
 import Typography from '@mui/material/Typography';
 
-export function HomeCategories({
-  rootCategories,
-  stats,
-  statsLoading,
-  statsError,
-}: {
-  rootCategories: ReturnType<typeof presentRootCategories>;
-  stats: LearningStats;
-  statsLoading: boolean;
-  statsError: Error | null;
-}) {
+const examples: Record<string, string> = {
+  algebra: 'Tub sonlar, Evklid algoritmi, modul arifmetikasi',
+  'data-structures': 'DSU, Fenwick daraxti, segment daraxti',
+  'dynamic-programming': 'Ryukzak masalasi, o‘suvchi ketma-ketliklar',
+  'string-processing': 'Xeshlash, prefiks funksiyasi, suffikslar massivi',
+  'linear-algebra': 'Gauss usuli, determinant, matritsa rangi',
+  combinatorics: 'Binomial koeffitsiyentlar, Catalan sonlari',
+  'numerical-methods': 'Ikkilik qidiruv, Newton usuli, integrallash',
+  geometry: 'Kesmalar, qavariq qobiq, ko‘pburchak yuzi',
+  graphs: 'BFS, DFS, eng qisqa yo‘l, maksimal oqim',
+  miscellaneous: 'O‘yinlar, rejalashtirish, oraliq minimumi',
+};
+
+export function HomeCategories({ rootCategories }: { rootCategories: LearningCategory[] }) {
   return (
     <Box
       component="section"
+      aria-labelledby="topics-heading"
       sx={{
         position: 'relative',
         isolation: 'isolate',
@@ -36,36 +40,24 @@ export function HomeCategories({
     >
       <AlgorithmBackdrop variant="section" />
       <Container maxWidth="xl">
-        <Stack
-          direction={{ xs: 'column', sm: 'row' }}
-          spacing={2}
-          alignItems={{ sm: 'flex-end' }}
-          justifyContent="space-between"
-          sx={{ mb: 4 }}
-        >
-          <Box>
-            <Typography component="p" variant="subtitle2" sx={{ color: 'text.secondary' }}>
-              {statsLoading || statsError
-                ? 'Asosiy bo‘limlar'
-                : `${stats.categoryCount} asosiy bo‘lim`}
-            </Typography>
-            <Typography component="h2" variant="h3" sx={{ mt: 1 }}>
-              Mavzular bo‘yicha o‘rganing
-            </Typography>
-            <Typography sx={{ mt: 1, maxWidth: 620, color: 'text.secondary' }}>
-              Poydevor tushunchalaridan graf va sonli algoritmlargacha barcha materiallar yagona
-              mavzular tizimida jamlangan.
-            </Typography>
-          </Box>
+        <Stack direction="row" alignItems="center" justifyContent="space-between" sx={{ mb: 3 }}>
+          <Typography
+            component="h2"
+            id="topics-heading"
+            variant="h3"
+            sx={{ letterSpacing: '-0.025em' }}
+          >
+            Mavzular
+          </Typography>
           <Button
             component={RouterLink}
             to={appRoutes.algorithms}
+            sx={{ px: 0 }}
             endIcon={<UiIcon icon="solar:arrow-right-linear" width={18} />}
           >
             Barcha maqolalar
           </Button>
         </Stack>
-
         <Box
           sx={{
             gap: { xs: 1, sm: 2 },
@@ -117,20 +109,20 @@ export function HomeCategories({
                 <Typography
                   component="h3"
                   variant="subtitle1"
-                  sx={{ fontSize: { xs: 13, sm: 15 }, minHeight: { xs: 42, sm: 48 } }}
+                  sx={{ fontSize: { xs: 13, sm: 15 }, overflowWrap: 'anywhere' }}
                 >
                   {category.title}
                 </Typography>
                 <Typography
                   variant="body2"
-                  sx={(theme) => ({
+                  sx={{
                     mt: 0.75,
                     color: 'text.secondary',
-                    ...theme.mixins.maxLine({ line: 2 }),
-                    display: { xs: 'none', sm: '-webkit-box' },
-                  })}
+                    fontSize: { xs: '0.8125rem', sm: '0.875rem' },
+                    overflowWrap: 'anywhere',
+                  }}
                 >
-                  {category.description}
+                  {examples[category.id] ?? category.description}
                 </Typography>
               </Box>
             </Box>

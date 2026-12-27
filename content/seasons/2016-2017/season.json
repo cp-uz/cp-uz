@@ -1,0 +1,35 @@
+{
+  "slug": "2016-2017",
+  "title": "2016–2017 sport dasturlash mavsumi",
+  "summary": "Informatika bo‘yicha respublika olimpiadasi, IZhO va IOI 2017 natijalari.",
+  "start_date": "2016-09-01",
+  "end_date": "2017-08-31",
+  "publication_status": "published",
+  "verification_status": "verified",
+  "is_featured": false,
+  "order": 0,
+  "routes": [
+    {
+      "code": "main",
+      "title": "IOI yo‘li",
+      "description": "Respublika bosqichi va xalqaro informatika olimpiadasi.",
+      "kind": "official",
+      "color": "blue",
+      "icon": "solar:diploma-linear",
+      "order": 10,
+      "is_visible": true
+    },
+    {
+      "code": "izho",
+      "title": "IZhO yo‘li",
+      "description": "Xalqaro Jautikov olimpiadasining informatika yo‘nalishidagi natijalari.",
+      "kind": "official",
+      "color": "brown",
+      "line_style": "solid",
+      "icon": "solar:cup-star-linear",
+      "order": 30,
+      "is_visible": true
+    }
+  ],
+  "edges": []
+}

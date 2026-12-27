@@ -18,6 +18,9 @@ const BookmarksPage = lazyWithReload(() => import('modules/engagement/pages/book
 const ProfilePage = lazyWithReload(() => import('modules/engagement/pages/profile'));
 const SignInPage = lazyWithReload(() => import('modules/auth/pages/login'));
 const SeasonPage = lazyWithReload(() => import('modules/seasons/pages/season'));
+const IndependentPage = lazyWithReload(() => import('modules/seasons/pages/independent'));
+const PeoplePage = lazyWithReload(() => import('modules/seasons/pages/people'));
+const VersusPage = lazyWithReload(() => import('modules/seasons/pages/versus'));
 const ProblemCatalogPage = lazyWithReload(() => import('modules/problems/pages/catalog'));
 const ProblemPage = lazyWithReload(() => import('modules/problems/pages/detail'));
 
@@ -62,6 +65,10 @@ export const routesSection: RouteObject[] = [
       { path: appRoutes.saved, element: <BookmarksPage /> },
       { path: appRoutes.profile, element: <ProfilePage /> },
       { path: appRoutes.seasons, element: <SeasonPage /> },
+      { path: appRoutes.independent, element: <IndependentPage /> },
+      { path: appRoutePatterns.independentSeason, element: <IndependentPage /> },
+      { path: appRoutes.people, element: <PeoplePage /> },
+      { path: appRoutes.versus, element: <VersusPage /> },
       { path: appRoutePatterns.season, element: <SeasonPage /> },
       { path: appRoutePatterns.seasonEvent, element: <SeasonPage /> },
       { path: '*', element: <NotFoundPage /> },

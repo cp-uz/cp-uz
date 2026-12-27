@@ -1,7 +1,7 @@
 {
   "slug": "2022-2023",
   "title": "2022–2023 sport dasturlash mavsumi",
-  "summary": "IOI 2023 terma jamoasi saralashi hamda O‘zbekiston qatnashgan IZhO 2023, APIO 2023 va IOI 2023 xalqaro finallarining tekshirilgan arxivi.",
+  "summary": "IOI va APIO 2023 saralashlari hamda O‘zbekiston ishtirok etgan IZhO, APIO va IOI xalqaro bosqichlari arxivi.",
   "start_date": "2022-09-01",
   "end_date": "2023-08-31",
   "publication_status": "published",
@@ -23,7 +23,7 @@
     {
       "code": "apio",
       "title": "APIO yo‘li",
-      "description": "O‘zbekiston ishtirok etgan APIO 2023 xalqaro onlayn bosqichi.",
+      "description": "RoboContest’dagi qo‘shimcha saralash va APIO 2023 xalqaro bosqichi.",
       "kind": "official",
       "color": "teal",
       "line_style": "solid",
@@ -52,6 +52,15 @@
       "line_style": "solid",
       "label": "Eng yuqori natijali 4 nafar terma jamoaga",
       "order": 10
+    },
+    {
+      "from_event_code": "APIO23Q",
+      "to_event_code": "APIO23",
+      "route_code": "apio",
+      "type": "feeds_into",
+      "line_style": "dashed",
+      "label": "Qo‘shimcha ishtirokchilar saralashi",
+      "order": 20
     }
   ]
 }

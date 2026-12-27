@@ -22,6 +22,19 @@ class Participant(TimeStampedModel):
     bio = models.TextField(blank=True)
     photo_url = models.CharField(max_length=700, blank=True)
     is_active = models.BooleanField(default=True)
+    in_directory = models.BooleanField(default=False)
+    hidden_from_ranking = models.BooleanField(
+        "Reytingdan yashirish",
+        default=False,
+        help_text=(
+            "«Insonlar» reytingi va Versus juftliklaridan yashiradi. "
+            "Profil va musobaqa natijalari ochiq qoladi."
+        ),
+    )
+    # Last imported setting, so an unchanged catalog preserves a manual admin toggle.
+    catalog_hidden_from_ranking = models.BooleanField(default=False, editable=False)
+    directory_order = models.PositiveSmallIntegerField(default=0)
+    highlight = models.CharField(max_length=240, blank=True)
 
     class Meta:
         ordering = ("full_name",)
@@ -56,6 +69,10 @@ class ParticipantPlatformAccount(TimeStampedModel):
     title = models.CharField(max_length=120, blank=True)
     is_verified = models.BooleanField(default=False)
     is_public = models.BooleanField(default=True)
+    rating = models.IntegerField(null=True, blank=True)
+    max_rating = models.IntegerField(null=True, blank=True)
+    rating_date = models.DateField(null=True, blank=True)
+    max_rating_title = models.CharField(max_length=64, blank=True)
     order = models.PositiveSmallIntegerField(default=0)
 
     class Meta:
@@ -98,6 +115,7 @@ class Team(TimeStampedModel):
     code = models.CharField(max_length=80, blank=True)
     country_code = models.CharField(max_length=3, default="UZB", blank=True)
     school = models.CharField(max_length=240, blank=True)
+    roster = models.TextField(blank=True, help_text="Rasmiy jadvaldagi jamoa tarkibi")
     notes = models.TextField(blank=True)
 
     class Meta:

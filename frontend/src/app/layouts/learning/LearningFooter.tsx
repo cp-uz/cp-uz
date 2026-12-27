@@ -11,7 +11,7 @@ import Divider from '@mui/material/Divider';
 import Container from '@mui/material/Container';
 import Typography from '@mui/material/Typography';
 
-import { footerItems } from './navigation-items';
+import { footerItems, isNavItemSelected } from './navigation-items';
 
 export function LearningFooter() {
   const { pathname } = useLocation();
@@ -38,12 +38,13 @@ export function LearningFooter() {
               O‘rganish
             </Typography>
             {footerItems.map((item) => {
-              const selected = pathname === item.to || pathname.startsWith(`${item.to}/`);
+              const selected = isNavItemSelected(pathname, item.to);
               return (
                 <Button
                   key={item.to}
                   component={RouterLink}
                   to={item.to}
+                  aria-current={selected ? 'page' : undefined}
                   color="inherit"
                   size="small"
                   startIcon={<UiIcon icon={item.icon} width={18} />}
@@ -120,21 +121,32 @@ export function LearningFooter() {
             </Button>
           </Stack>
         </Box>
-        <Divider sx={{ my: 4 }} />
-        <Stack direction={{ xs: 'column', sm: 'row' }} spacing={1} justifyContent="space-between">
-          <Typography variant="caption" sx={{ color: 'text.secondary' }}>
-            © 2026 cp.uz · Matnlar manba ko‘rsatilib va shu litsenziyada ulashiladi:{' '}
+        <Divider sx={{ mt: 3, mb: 2 }} />
+        <Stack
+          direction={{ xs: 'column', sm: 'row' }}
+          spacing={1}
+          justifyContent="space-between"
+          sx={{
+            color: 'text.secondary',
+            // Keep the license clear of the snowman in its default lower-right corner.
+            'body:has(> canvas[data-winter-decoration][data-effect="snow"]) &': {
+              pr: { xs: 7, sm: 10 },
+            },
+          }}
+        >
+          <Typography variant="caption">© {new Date().getFullYear()} cp.uz</Typography>
+          <Typography variant="caption">
+            Matnni ulashganda manbani ko‘rsating va{' '}
             <Link
               href="https://creativecommons.org/licenses/by-sa/4.0/deed.uz"
               target="_blank"
               rel="noreferrer"
               color="inherit"
+              sx={{ whiteSpace: 'nowrap' }}
             >
               CC BY-SA 4.0
-            </Link>
-          </Typography>
-          <Typography variant="caption" sx={{ color: 'text.secondary' }}>
-            Ochiq manba · O‘zbekcha bilim ombori
+            </Link>{' '}
+            litsenziyasini saqlang.
           </Typography>
         </Stack>
       </Container>

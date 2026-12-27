@@ -1,0 +1,24 @@
+{
+  "slug": "2017-2018",
+  "title": "2017–2018 sport dasturlash mavsumi",
+  "summary": "IOI 2018 xalqaro informatika olimpiadasida O‘zbekiston terma jamoasining natijalari.",
+  "start_date": "2017-09-01",
+  "end_date": "2018-08-31",
+  "publication_status": "published",
+  "verification_status": "verified",
+  "is_featured": false,
+  "order": 0,
+  "routes": [
+    {
+      "code": "main",
+      "title": "IOI yo‘li",
+      "description": "IOI 2018 xalqaro informatika olimpiadasida O‘zbekiston terma jamoasining natijalari.",
+      "kind": "official",
+      "color": "blue",
+      "icon": "solar:diploma-linear",
+      "order": 10,
+      "is_visible": true
+    }
+  ],
+  "edges": []
+}

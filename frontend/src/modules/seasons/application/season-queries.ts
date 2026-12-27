@@ -1,6 +1,10 @@
-import { seasonRepository } from '../data-access';
+import { seasonRepository, versusRepository } from '../data-access';
 
 export const seasonQueries = {
+  people: () => seasonRepository.people(),
+  versus: versusRepository.load,
+  saveChoice: versusRepository.save,
+  person: (slug: string) => seasonRepository.person(slug),
   list: () => seasonRepository.list(),
   get: (slug: string) => seasonRepository.get(slug),
   getEvent: (seasonSlug: string, eventSlug: string) =>

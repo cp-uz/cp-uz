@@ -35,6 +35,11 @@ test('public routes have one canonical source of truth', () => {
   assert.equal(appRoutePatterns.algorithmCategory, '/algo/:category');
   assert.equal(appRoutes.task('2025-2026', 'izho-2026', 'game'), '/tasks/2025-2026/izho-2026/game');
   assert.equal(appRoutes.seasonEvent('2025-2026', 'izho-2026'), '/seasons/2025-2026/izho-2026');
+  assert.equal(
+    appRoutes.independentSeason('2023-2024', 'kep-junior-2024'),
+    '/seasons/norasmiy/2023-2024#kep-junior-2024'
+  );
+  assert.equal(appRoutePatterns.independentSeason, '/seasons/norasmiy/:year');
   assert.equal(appRoutePatterns.task, '/tasks/:seasonSlug/:eventSlug/:problemSlug');
 });
 

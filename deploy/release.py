@@ -20,11 +20,14 @@ SMOKE_ENDPOINTS = (
     "/",
     "/api/v1/health/",
     "/api/v1/seasons/current/",
+    "/api/v1/people/",
     "/api/v1/problems/",
     "/api/v1/feedback/",
     "/algo",
     "/tasks",
     "/seasons",
+    "/people",
+    "/people/versus",
     "/saved",
     "/roadmap",
     "/dict",
@@ -125,9 +128,9 @@ class Release:
         services = {}
         for item in details:
             name = item["Config"]["Labels"].get("com.docker.compose.service")
-            if name in {"web", "frontend"}:
+            if name in {"web", "frontend", "ratings"}:
                 services[name] = item
-        if set(services) != {"web", "frontend"}:
+        if not {"web", "frontend"}.issubset(services):
             raise RuntimeError("Incomplete legacy deployment; refusing automatic migration")
         mounts = {item["Destination"]: item.get("Name") for item in services["web"]["Mounts"]}
         if not mounts.get("/app/data") or not mounts.get("/app/media"):
@@ -151,6 +154,7 @@ class Release:
             images[service] = self.run(
                 "docker", "image", "inspect", "--format", "{{.Id}}", tag, capture=True
             )
+        images["ratings"] = images["web"]
         # Starting services always uses content-addressed images; moving a tag
         # cannot silently change this release or its rollback target.
         self.overlay.write_text(
@@ -274,7 +278,7 @@ class Release:
             return
         failures = []
         try:
-            self.compose("stop", "web", "frontend", "redis")
+            self.compose("stop", "ratings", "web", "frontend", "redis")
         except Exception as exc:
             failures.append(str(exc))
         old_ready = not self.stopped_previous
@@ -334,34 +338,27 @@ class Release:
             if self.previous:
                 self.stopped_previous = True
                 self.run("docker", "stop", "--time", "30", *self.previous["containers"])
-                self.compose("stop", "web", "frontend")
+                self.compose("stop", "ratings", "web", "frontend")
                 self.snapshot()
                 self.prepare()
                 self.smoke()
             self.compose("exec", "-T", "web", "python", "manage.py", "configure_telegram_webhook")
             self.smoke(public=True)
-            containers = self.run(
-                "docker",
-                "ps",
-                "-q",
-                "--filter",
-                f"label=com.docker.compose.project={self.project}",
-                "--filter",
-                "label=com.docker.compose.service=web",
-                capture=True,
-            ).split()
-            containers += self.run(
-                "docker",
-                "ps",
-                "-q",
-                "--filter",
-                f"label=com.docker.compose.project={self.project}",
-                "--filter",
-                "label=com.docker.compose.service=frontend",
-                capture=True,
-            ).split()
-            if len(containers) != 2:
-                raise RuntimeError("Candidate web/frontend container inventory is incomplete")
+            containers = []
+            for service in ("web", "frontend", "ratings"):
+                ids = self.run(
+                    "docker",
+                    "ps",
+                    "-q",
+                    "--filter",
+                    f"label=com.docker.compose.project={self.project}",
+                    "--filter",
+                    f"label=com.docker.compose.service={service}",
+                    capture=True,
+                ).split()
+                if len(ids) != 1:
+                    raise RuntimeError(f"Candidate {service} container inventory is incomplete")
+                containers.extend(ids)
             state = {
                 "revision": self.revision,
                 "directory": str(self.directory),

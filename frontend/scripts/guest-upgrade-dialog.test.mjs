@@ -10,6 +10,8 @@ const dialogStubId = '\0guest-upgrade-dialog-test-stub';
 test('guest upgrade dialog exposes optional name fields and username constraints', async () => {
   const server = await createServer({
     root: process.cwd(),
+    // The dialog stub changes Vite's dependency hash. Keep that cache local to this test.
+    cacheDir: 'node_modules/.vite/ssr-guest-dialog',
     appType: 'custom',
     logLevel: 'silent',
     ssr: { noExternal: ['@mui/material'] },

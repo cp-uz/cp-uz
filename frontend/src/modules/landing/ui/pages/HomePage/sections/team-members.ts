@@ -7,32 +7,32 @@ type TeamMember = {
 export const teamMembers: readonly TeamMember[] = [
   {
     name: 'Asadullo Ganiev',
-    role: 'Founder',
+    role: 'Asoschi',
     image: '/assets/team/asadullo-ganiev.webp',
   },
   {
     name: 'Dilshodbek Khujaev',
-    role: 'Content maker & Coordinator',
+    role: 'Muallif va muvofiqlashtiruvchi',
     image: '/assets/team/dilshodbek-khujaev.webp?v=20260904-2',
   },
   {
     name: 'Nazarbek Baltabaev',
-    role: 'Developer',
+    role: 'Dasturchi',
     image: '/assets/team/nazarbek-baltabaev.webp',
   },
   {
     name: 'Davlatbek Mirakilov',
-    role: 'Content maker, Developer',
+    role: 'Muallif va dasturchi',
     image: '/assets/team/davlatbek-mirakilov.webp',
   },
   {
     name: 'Dilyorbek Valijanov',
-    role: 'Developer, Hacker',
+    role: 'Dasturchi va xaker',
     image: '/assets/team/dilyorbek-valijanov.webp?v=20260904-2',
   },
   {
     name: 'Ulugbek Abdimanabov',
-    role: 'Content maker',
+    role: 'Muallif',
     image: '/assets/team/ulugbek-abdimanabov.webp',
   },
 ];

@@ -44,6 +44,13 @@
       "url": "https://t.me/s/Fan_olimpiadalari_M?before=4118",
       "is_official": true,
       "order": 20
+    },
+    {
+      "type": "results",
+      "title": "APIO 2023 · Yakuniy jadval (arxiv)",
+      "url": "https://web.archive.org/web/20230718152703/http://apio2023.org/ranking.html",
+      "is_official": true,
+      "order": 30
     }
   ],
   "sources": [
@@ -64,16 +71,83 @@
       "accessed_on": "2026-09-17",
       "is_primary": true,
       "notes": "Dilshodbek Xo‘jayevning bronza medalini va O‘zbekiston delegatsiyasi qatnashganini tasdiqlaydi."
+    },
+    {
+      "type": "organizer_archive",
+      "title": "APIO 2023 yakuniy reytingi",
+      "url": "https://web.archive.org/web/20230718152703/http://apio2023.org/ranking.html",
+      "publisher": "APIO 2023 tashkiliy qo‘mitasi",
+      "accessed_on": "2026-12-27",
+      "is_primary": true,
+      "notes": "O‘zbekistonning olti ishtirokchisi uchun o‘rin, umumiy ball va medal mezbonning yakuniy jadvalidan olindi."
     }
   ],
   "results": [
     {
       "key": "APIO23:participant:dilshodbek-xojayev",
       "participant": "dilshodbek-xojayev",
+      "rank": 94,
+      "score": 145,
       "medal": "bronze",
       "is_local": true,
-      "result_url": "https://t.me/s/Fan_olimpiadalari_M?before=4118",
+      "result_url": "https://web.archive.org/web/20230718152703/http://apio2023.org/ranking.html",
+      "notes": "Rasmiy jadvaldagi ism: Dilshodbek Khujaev",
       "order": 1
+    },
+    {
+      "key": "APIO23:participant:muhammadayubxon-erkinov",
+      "participant": "muhammadayubxon-erkinov",
+      "rank": 113,
+      "score": 136,
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://web.archive.org/web/20230718152703/http://apio2023.org/ranking.html",
+      "notes": "Rasmiy jadvaldagi ism: Erkinov Muhammadayubkhon?",
+      "order": 2
+    },
+    {
+      "key": "APIO23:participant:asilbek-sunnatov",
+      "participant": "asilbek-sunnatov",
+      "rank": 136,
+      "score": 103,
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://web.archive.org/web/20230718152703/http://apio2023.org/ranking.html",
+      "notes": "Rasmiy jadvaldagi ism: Sunnatov Asilbek G'ofurjon o'g'li",
+      "order": 3
+    },
+    {
+      "key": "APIO23:participant:dilyorbek-valijonov",
+      "participant": "dilyorbek-valijonov",
+      "rank": 138,
+      "score": 100,
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://web.archive.org/web/20230718152703/http://apio2023.org/ranking.html",
+      "notes": "Rasmiy jadvaldagi ism: Dilyorbek Valijonov",
+      "order": 4
+    },
+    {
+      "key": "APIO23:participant:husanboy-mansuraliyev",
+      "participant": "husanboy-mansuraliyev",
+      "rank": 144,
+      "score": 91,
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://web.archive.org/web/20230718152703/http://apio2023.org/ranking.html",
+      "notes": "Rasmiy jadvaldagi ism: Mansuraliyev Husanboy Murotali o'g'li",
+      "order": 5
+    },
+    {
+      "key": "APIO23:participant:javohir-toshtemirov",
+      "participant": "javohir-toshtemirov",
+      "rank": 183,
+      "score": 48,
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://web.archive.org/web/20230718152703/http://apio2023.org/ranking.html",
+      "notes": "Rasmiy jadvaldagi ism: Toshtemirov Javohir To'lqinovich",
+      "order": 6
     }
   ]
 }

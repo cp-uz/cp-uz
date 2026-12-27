@@ -1,0 +1,74 @@
+{
+  "code": "IZHO19",
+  "slug": "izho-2019",
+  "title": "XV Xalqaro Jautikov olimpiadasi — IZhO 2019",
+  "short_title": "IZhO 2019",
+  "summary": "Asadullo Ganiev informatika bo‘yicha bronza medal oldi.",
+  "description": "Asadullo Ganievning bronza medalini TATU e’lon qilgan diplom tasdiqlaydi. Diplomda ball va o‘rin ko‘rsatilmagan.",
+  "type": "international",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "range",
+  "start_date": "2019-01-09",
+  "end_date": "2019-01-15",
+  "timezone": "Asia/Almaty",
+  "location": "Olmaota, Qozog‘iston",
+  "mode": "onsite",
+  "organizer": "Respublika fizika-matematika maktabi",
+  "is_featured": false,
+  "order": 20,
+  "route_memberships": [
+    {
+      "route_code": "izho",
+      "order": 10,
+      "node_style": "final",
+      "label": "IZhO"
+    }
+  ],
+  "resources": [
+    {
+      "type": "results",
+      "title": "Asadullo Ganievning bronza medali diplomi",
+      "url": "https://static.tuit.uz/uploads/1/uAmS_I77KJSTST9CNCCjGjbJ_MDkLdYm.png",
+      "is_official": false,
+      "order": 10
+    }
+  ],
+  "sources": [
+    {
+      "type": "archive",
+      "title": "Asadullo Ganievning bronza medali diplomi",
+      "url": "https://static.tuit.uz/uploads/1/uAmS_I77KJSTST9CNCCjGjbJ_MDkLdYm.png",
+      "publisher": "TATU",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "Olimpiada sanalari",
+      "url": "https://almaty.fizmat.kz/ru/news/xv-yubileynaya-mezhdunarodnaya-zhautykovsk/",
+      "publisher": "Respublika fizika-matematika maktabi",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "Asadullo Ganievning yutuqlari",
+      "url": "https://tuit.uz/ganiyev-asadullo-mahmud-ogli",
+      "publisher": "TATU",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    }
+  ],
+  "results": [
+    {
+      "key": "IZHO19:participant:icpc-asadullo-ganiev",
+      "participant": "icpc-asadullo-ganiev",
+      "medal": "bronze",
+      "is_local": true,
+      "result_url": "https://static.tuit.uz/uploads/1/uAmS_I77KJSTST9CNCCjGjbJ_MDkLdYm.png",
+      "order": 1
+    }
+  ]
+}

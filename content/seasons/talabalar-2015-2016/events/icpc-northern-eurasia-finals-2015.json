@@ -1,0 +1,135 @@
+{
+  "code": "ICPC-NEF",
+  "slug": "icpc-northern-eurasia-finals-2015",
+  "title": "ICPC 2015 — Shimoli-sharqiy Yevropa finali",
+  "short_title": "Shimoli-sharqiy Yevropa finali",
+  "summary": "«Tashkent University of Information Technologies Urgench Branch 2» jamoasi 4 ta masala yechib, 77-o‘rinni egalladi.",
+  "description": "Jadvalda O‘zbekiston vakillari qatnashgan jamoalardan tanlangan natijalar keltirilgan. O‘rinlar xalqaro jadvaldagi tartibda berilgan.",
+  "type": "international",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "day",
+  "start_date": "2015-12-06",
+  "timezone": "Asia/Tashkent",
+  "location": "Toshkent, O‘zbekiston",
+  "mode": "onsite",
+  "organizer": "ICPC Northern Eurasia",
+  "is_featured": false,
+  "order": 30,
+  "route_memberships": [
+    {
+      "route_code": "icpc",
+      "order": 30,
+      "label": "Shimoli-sharqiy Yevropa finali",
+      "node_style": "final"
+    }
+  ],
+  "resources": [
+    {
+      "type": "results",
+      "title": "To‘liq natijalar jadvali",
+      "url": "https://neerc.ifmo.ru/archive/2015/standings.html",
+      "is_official": true,
+      "order": 10
+    },
+    {
+      "type": "tasks",
+      "title": "Final masalalari (PDF)",
+      "url": "https://neerc.ifmo.ru/archive/2015/neerc-2015.pdf",
+      "is_official": true,
+      "order": 20
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "Mintaqaviy final natijalari",
+      "url": "https://neerc.ifmo.ru/archive/2015/standings.html",
+      "publisher": "ICPC Northern Eurasia",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "Musobaqa sanasi va masalalari",
+      "url": "https://neerc.ifmo.ru/archive/2015/neerc-2015.pdf",
+      "publisher": "ICPC Northern Eurasia",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "O‘zbekiston bosqichidagi jamoalar tarkibi",
+      "url": "https://neerc.ifmo.ru/archive/2015/uzbekistan/standings.html",
+      "publisher": "ICPC",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    }
+  ],
+  "results": [
+    {
+      "key": "nef2015:team:1",
+      "team": {
+        "name": "Tashkent University of Information Technologies Urgench Branch 2",
+        "school": "Tashkent University of Information Technologies",
+        "country_code": "UZB",
+        "roster": "Davronov, Jumaboyev, Aminov",
+        "roster_slugs": [
+          "icpc-murodjon-davronov",
+          null,
+          "icpc-shavkat-aminov"
+        ]
+      },
+      "rank": 77,
+      "score": 4,
+      "penalty_seconds": 22140,
+      "problem_results": "+ . . . + +3 + . . . -5 .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2015/standings.html",
+      "order": 1
+    },
+    {
+      "key": "nef2015:team:2",
+      "team": {
+        "name": "Moscow State University - Tashkent 1",
+        "school": "Tashkent University of Information Technologies",
+        "country_code": "UZB",
+        "roster": "Soliev, Bistrigova, Akhmedshin",
+        "roster_slugs": [
+          null,
+          "icpc-anastasiya-bistrigova",
+          null
+        ]
+      },
+      "rank": 83,
+      "score": 4,
+      "penalty_seconds": 25080,
+      "problem_results": "+ . . . + +3 + . . . -21 .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2015/standings.html",
+      "order": 2
+    },
+    {
+      "key": "nef2015:team:3",
+      "team": {
+        "name": "Tashkent University of Information Technologies Urgench Branch 1",
+        "school": "Tashkent University of Information Technologies",
+        "country_code": "UZB",
+        "roster": "Iskandarov, Sultonov, Ibadullayev",
+        "roster_slugs": [
+          "icpc-islom-iskandarov",
+          null,
+          "icpc-qudrat-ibadullayev"
+        ]
+      },
+      "rank": 123,
+      "score": 3,
+      "penalty_seconds": 17220,
+      "problem_results": "+ . . . + -11 +3 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2015/standings.html",
+      "order": 3
+    }
+  ]
+}

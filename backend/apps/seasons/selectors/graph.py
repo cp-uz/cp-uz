@@ -17,9 +17,9 @@ def graph_queryset():
         "participant__aliases",
         Prefetch(
             "team__members",
-            queryset=TeamMember.objects.select_related("participant").prefetch_related(
-                "participant__aliases"
-            ),
+            queryset=TeamMember.objects.filter(participant__is_active=True)
+            .select_related("participant")
+            .prefetch_related("participant__aliases"),
         ),
     )
     event_queryset = (

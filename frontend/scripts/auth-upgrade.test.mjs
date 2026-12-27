@@ -130,6 +130,8 @@ test('lazy auth session orchestration', async (suite) => {
 
   const server = await createServer({
     root: process.cwd(),
+    // SSR tests must not invalidate the dependency cache of a running dev server.
+    cacheDir: 'node_modules/.vite/ssr-auth-upgrade',
     appType: 'custom',
     logLevel: 'silent',
     server: { middlewareMode: true },

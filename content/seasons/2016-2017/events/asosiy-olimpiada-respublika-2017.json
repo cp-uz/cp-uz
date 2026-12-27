@@ -1,0 +1,67 @@
+{
+  "code": "RESP17",
+  "slug": "asosiy-olimpiada-respublika-2017",
+  "title": "Informatika va axborot texnologiyalari — respublika bosqichi 2017",
+  "short_title": "Respublika bosqichi 2017",
+  "summary": "Husayn Hasanov respublika olimpiadasida 3-o‘rinni egalladi.",
+  "description": "Namangan davlat universiteti qoshidagi 2-akademik litsey o‘quvchisi Husayn Hasanov informatika va axborot texnologiyalari bo‘yicha III darajali diplom oldi.",
+  "type": "stage",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "range",
+  "start_date": "2017-05-31",
+  "end_date": "2017-06-03",
+  "timezone": "Asia/Tashkent",
+  "location": "O‘zbekiston",
+  "mode": "onsite",
+  "organizer": "O‘rta maxsus, kasb-hunar ta’limi markazi",
+  "is_featured": false,
+  "order": 150,
+  "route_memberships": [
+    {
+      "route_code": "main",
+      "order": 10,
+      "node_style": "final",
+      "label": "Respublika"
+    }
+  ],
+  "resources": [
+    {
+      "type": "results",
+      "title": "III darajali diplom",
+      "url": "https://cto.asaxiy.uz/storage/awards/republic.jpg",
+      "is_official": false,
+      "order": 10
+    }
+  ],
+  "sources": [
+    {
+      "type": "archive",
+      "title": "III darajali diplom",
+      "url": "https://cto.asaxiy.uz/storage/awards/republic.jpg",
+      "publisher": "O‘rta maxsus, kasb-hunar ta’limi markazi",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "Respublika bosqichi sanalari va o‘rni",
+      "url": "https://cto.asaxiy.uz/storage/awards/img428.jpg",
+      "publisher": "O‘rta maxsus, kasb-hunar ta’limi markazi",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    }
+  ],
+  "results": [
+    {
+      "key": "RESP17:participant:icpc-husayn-hasanov-tuit",
+      "participant": "icpc-husayn-hasanov-tuit",
+      "rank": 3,
+      "award_title": "III darajali diplom",
+      "is_local": true,
+      "result_url": "https://cto.asaxiy.uz/storage/awards/republic.jpg",
+      "order": 1
+    }
+  ]
+}

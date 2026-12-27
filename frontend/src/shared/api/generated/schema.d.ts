@@ -593,6 +593,54 @@ export interface paths {
     patch?: never;
     trace?: never;
   };
+  '/api/v1/people/': {
+    parameters: {
+      query?: never;
+      header?: never;
+      path?: never;
+      cookie?: never;
+    };
+    get: operations['api_v1_people_list'];
+    put?: never;
+    post?: never;
+    delete?: never;
+    options?: never;
+    head?: never;
+    patch?: never;
+    trace?: never;
+  };
+  '/api/v1/people/{participant_slug}/': {
+    parameters: {
+      query?: never;
+      header?: never;
+      path?: never;
+      cookie?: never;
+    };
+    get: operations['api_v1_people_retrieve'];
+    put?: never;
+    post?: never;
+    delete?: never;
+    options?: never;
+    head?: never;
+    patch?: never;
+    trace?: never;
+  };
+  '/api/v1/people/versus/': {
+    parameters: {
+      query?: never;
+      header?: never;
+      path?: never;
+      cookie?: never;
+    };
+    get: operations['api_v1_people_versus_retrieve'];
+    put: operations['api_v1_people_versus_update'];
+    post?: never;
+    delete?: never;
+    options?: never;
+    head?: never;
+    patch?: never;
+    trace?: never;
+  };
   '/api/v1/problems/': {
     parameters: {
       query?: never;
@@ -939,6 +987,12 @@ export interface components {
      * @enum {string}
      */
     ArticleStatusEnum: 'draft' | 'in_review' | 'published' | 'archived';
+    /**
+     * @description * `school` - Maktab o‘quvchilari
+     *     * `university` - Talabalar
+     * @enum {string}
+     */
+    AudienceEnum: 'school' | 'university';
     /** @enum {unknown} */
     BlankEnum: '';
     Bookmark: {
@@ -1509,6 +1563,7 @@ export interface components {
       school?: string;
       readonly season_results: components['schemas']['ParticipantSeasonResult'][];
       slug: string;
+      readonly standing: components['schemas']['Standing'];
     };
     ParticipantPlatformAccount: {
       handle: string;
@@ -1516,9 +1571,14 @@ export interface components {
       readonly id: string;
       is_verified?: boolean;
       /** Format: int64 */
+      max_rating?: number | null;
+      max_rating_title?: string;
+      /** Format: int64 */
       order?: number;
       platform: components['schemas']['ParticipantPlatformAccountPlatformEnum'];
       readonly platform_label: string;
+      /** Format: date */
+      rating_date?: string | null;
       title?: string;
       /** Format: uri */
       url: string;
@@ -1532,6 +1592,7 @@ export interface components {
      */
     ParticipantPlatformAccountPlatformEnum: 'codeforces' | 'atcoder' | 'kepuz' | 'robocontest';
     ParticipantSeasonResult: {
+      readonly audience: string;
       award_title?: string;
       category?: string;
       /** Format: date */
@@ -1553,6 +1614,11 @@ export interface components {
       /** Format: decimal */
       score?: string | null;
       score_label?: string;
+      readonly season_slug: string;
+      /** @default  */
+      readonly team_name: string;
+      /** @default  */
+      readonly university: string;
     };
     PatchedEditProposalRequest: {
       article_slug?: string;
@@ -1895,6 +1961,9 @@ export interface components {
       order?: number;
       readonly participant: components['schemas']['Participant'] | null;
       /** Format: int64 */
+      penalty_seconds?: number | null;
+      problem_results?: string;
+      /** Format: int64 */
       rank?: number | null;
       /** Format: uri */
       result_url?: string;
@@ -1968,6 +2037,7 @@ export interface components {
      */
     SeasonEventTypeEnum: 'stage' | 'selection' | 'training' | 'international' | 'unofficial';
     SeasonGraph: {
+      audience?: components['schemas']['AudienceEnum'];
       readonly edges: components['schemas']['EventEdge'][];
       /** Format: date */
       end_date: string;
@@ -1996,6 +2066,7 @@ export interface components {
       title: string;
     };
     SeasonList: {
+      audience?: components['schemas']['AudienceEnum'];
       /** Format: date */
       end_date: string;
       readonly event_count: number;
@@ -2092,6 +2163,23 @@ export interface components {
      * @enum {string}
      */
     StageEnum: 'technical' | 'language' | 'editorial';
+    Standing: {
+      /** Format: date */
+      cf_date: string | null;
+      cf_handle: string;
+      cf_max_rating: number | null;
+      cf_max_title: string;
+      full_name: string;
+      highlight: string;
+      medals: number;
+      photo_url: string;
+      school: string;
+      school_count: number;
+      slug: string;
+      team_name: string;
+      university: string;
+      university_count: number;
+    };
     StatementPdf: {
       language: string;
       page_count: number | null;
@@ -2134,6 +2222,8 @@ export interface components {
       readonly id: string;
       readonly members: components['schemas']['TeamMember'][];
       name: string;
+      /** @description Rasmiy jadvaldagi jamoa tarkibi */
+      roster?: string;
       school?: string;
     };
     TeamMember: {
@@ -2260,6 +2350,31 @@ export interface components {
       last_name?: string;
       /** @description Required. 150 characters or fewer. Letters, digits and @/./+/-/_ only. */
       username: string;
+    };
+    VersusChoices: {
+      choices: {
+        [key: string]: string;
+      };
+    };
+    VersusPair: {
+      a: string;
+      archived?: boolean;
+      b: string;
+      key: string;
+      number: number;
+      pick: string;
+      why: string;
+    };
+    VersusState: {
+      choices: {
+        [key: string]: string;
+      };
+      pairs: components['schemas']['VersusPair'][];
+    };
+    VersusVoteRequest: {
+      key: string;
+      previous: string | null;
+      selected: string | null;
     };
     /**
      * @description * `private` - Yopiq
@@ -3612,6 +3727,98 @@ export interface operations {
         };
         content: {
           'application/json': components['schemas']['ReadingProgress'][];
+        };
+      };
+    };
+  };
+  api_v1_people_list: {
+    parameters: {
+      query?: never;
+      header?: never;
+      path?: never;
+      cookie?: never;
+    };
+    requestBody?: never;
+    responses: {
+      200: {
+        headers: {
+          [name: string]: unknown;
+        };
+        content: {
+          'application/json': components['schemas']['Standing'][];
+        };
+      };
+    };
+  };
+  api_v1_people_retrieve: {
+    parameters: {
+      query?: never;
+      header?: never;
+      path: {
+        participant_slug: string;
+      };
+      cookie?: never;
+    };
+    requestBody?: never;
+    responses: {
+      200: {
+        headers: {
+          [name: string]: unknown;
+        };
+        content: {
+          'application/json': components['schemas']['ParticipantDetail'];
+        };
+      };
+    };
+  };
+  api_v1_people_versus_retrieve: {
+    parameters: {
+      query?: never;
+      header?: never;
+      path?: never;
+      cookie?: never;
+    };
+    requestBody?: never;
+    responses: {
+      200: {
+        headers: {
+          [name: string]: unknown;
+        };
+        content: {
+          'application/json': components['schemas']['VersusState'];
+        };
+      };
+    };
+  };
+  api_v1_people_versus_update: {
+    parameters: {
+      query?: never;
+      header?: never;
+      path?: never;
+      cookie?: never;
+    };
+    requestBody: {
+      content: {
+        'application/json': components['schemas']['VersusVoteRequest'];
+        'application/x-www-form-urlencoded': components['schemas']['VersusVoteRequest'];
+        'multipart/form-data': components['schemas']['VersusVoteRequest'];
+      };
+    };
+    responses: {
+      200: {
+        headers: {
+          [name: string]: unknown;
+        };
+        content: {
+          'application/json': components['schemas']['VersusChoices'];
+        };
+      };
+      409: {
+        headers: {
+          [name: string]: unknown;
+        };
+        content: {
+          'application/json': components['schemas']['VersusChoices'];
         };
       };
     };

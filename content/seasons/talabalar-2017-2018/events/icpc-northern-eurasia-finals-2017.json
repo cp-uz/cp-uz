@@ -1,0 +1,177 @@
+{
+  "code": "ICPC-NEF",
+  "slug": "icpc-northern-eurasia-finals-2017",
+  "title": "ICPC 2017 — Shimoliy Yevrosiyo finali",
+  "short_title": "Shimoliy Yevrosiyo finali",
+  "summary": "«MSU Tashkent 1» jamoasi 5 ta masala yechib, 53-o‘rinni egalladi.",
+  "description": "Jadvalda O‘zbekiston vakillari qatnashgan jamoalardan tanlangan natijalar keltirilgan. O‘rinlar xalqaro jadvaldagi tartibda berilgan.",
+  "type": "international",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "day",
+  "start_date": "2017-12-03",
+  "timezone": "Asia/Almaty",
+  "location": "Olmaota va Sankt-Peterburg",
+  "mode": "onsite",
+  "organizer": "ICPC Northern Eurasia",
+  "is_featured": false,
+  "order": 30,
+  "route_memberships": [
+    {
+      "route_code": "icpc",
+      "order": 30,
+      "label": "Shimoliy Yevrosiyo finali",
+      "node_style": "final"
+    }
+  ],
+  "resources": [
+    {
+      "type": "results",
+      "title": "To‘liq natijalar jadvali",
+      "url": "https://neerc.ifmo.ru/archive/2017/standings.html",
+      "is_official": true,
+      "order": 10
+    },
+    {
+      "type": "tasks",
+      "title": "Final masalalari (PDF)",
+      "url": "https://neerc.ifmo.ru/archive/2017/neerc-2017-statement.pdf",
+      "is_official": true,
+      "order": 20
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "Mintaqaviy final natijalari",
+      "url": "https://neerc.ifmo.ru/archive/2017/standings.html",
+      "publisher": "ICPC Northern Eurasia",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "Musobaqa sanasi va masalalari",
+      "url": "https://neerc.ifmo.ru/archive/2017/neerc-2017-statement.pdf",
+      "publisher": "ICPC Northern Eurasia",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "O‘zbekiston bosqichidagi jamoalar tarkibi",
+      "url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "publisher": "ICPC",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    }
+  ],
+  "results": [
+    {
+      "key": "nef2017:team:1",
+      "team": {
+        "name": "Innopolis U 1",
+        "school": "Innopolis University",
+        "country_code": "RUS",
+        "roster": "Gaivoronskiy, Karafallakh, Yalalov",
+        "roster_slugs": [
+          null,
+          null,
+          "icpc-ildar-yalalov"
+        ]
+      },
+      "rank": 51,
+      "score": 5,
+      "penalty_seconds": 46740,
+      "problem_results": "+ + +1 . +1 . . . . . . +",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/standings.html",
+      "order": 1
+    },
+    {
+      "key": "nef2017:team:2",
+      "team": {
+        "name": "MSU Tashkent 1",
+        "school": "Moscow State University - Tashkent",
+        "country_code": "UZB",
+        "roster": "Sitdikov Timur, Shin Kirill, Akhmedshin Raif",
+        "roster_slugs": [
+          "icpc-sitdikov-timur",
+          null,
+          null
+        ]
+      },
+      "rank": 53,
+      "score": 5,
+      "penalty_seconds": 47340,
+      "problem_results": "+6 + +2 +1 +1 -3 . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/standings.html",
+      "order": 2
+    },
+    {
+      "key": "nef2017:team:3",
+      "team": {
+        "name": "TUIT Urgench Branch#1",
+        "school": "Urgench Branch of Tashkent University of Information Technologies named after Muhammad al-Khwarizmi",
+        "country_code": "UZB",
+        "roster": "Davronov Murodjon, Ibadullayev Qudrat, Aminov Shavkat",
+        "roster_slugs": [
+          "icpc-murodjon-davronov",
+          "icpc-qudrat-ibadullayev",
+          "icpc-shavkat-aminov"
+        ]
+      },
+      "rank": 116,
+      "score": 3,
+      "penalty_seconds": 22200,
+      "problem_results": "-5 +1 +5 -2 +1 . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/standings.html",
+      "order": 3
+    },
+    {
+      "key": "nef2017:team:5",
+      "team": {
+        "name": "Tashkent Branch of Moscow SU 2",
+        "school": "Tashkent branch of Moscow State University",
+        "country_code": "UZB",
+        "roster": "Kutlimurotova, Pak, Validov",
+        "roster_slugs": [
+          null,
+          "icpc-evgeniy-pak",
+          null
+        ]
+      },
+      "rank": 134,
+      "score": 3,
+      "penalty_seconds": 35460,
+      "problem_results": ". +6 +5 . +2 . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/standings.html",
+      "order": 4
+    },
+    {
+      "key": "nef2017:team:4",
+      "team": {
+        "name": "TUIT Urgench Branch#2",
+        "school": "Urgench Branch of Tashkent University of Information Technologies named after Muhammad al-Khwarizmi",
+        "country_code": "UZB",
+        "roster": "Rahimov Muhammad, Abdullayev Husanboy, Iskandarov Islom",
+        "roster_slugs": [
+          "icpc-muhammad-rahimov",
+          null,
+          "icpc-islom-iskandarov"
+        ]
+      },
+      "rank": 212,
+      "score": 2,
+      "penalty_seconds": 24960,
+      "problem_results": ". +8 -2 . +1 . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/standings.html",
+      "order": 5
+    }
+  ]
+}

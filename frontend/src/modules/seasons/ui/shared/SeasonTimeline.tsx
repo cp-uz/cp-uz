@@ -418,12 +418,6 @@ export function SeasonTimeline({ season, selectedMonth, selectedEventSlug }: Sea
           overflowX: 'auto',
           overscrollBehaviorInline: 'contain',
           WebkitOverflowScrolling: 'touch',
-          scrollbarWidth: 'thin',
-          '&::-webkit-scrollbar': { height: 5 },
-          '&::-webkit-scrollbar-thumb': {
-            bgcolor: 'divider',
-            borderRadius: 4,
-          },
         }}
       >
         <Box sx={{ minWidth: minGraphWidth }}>

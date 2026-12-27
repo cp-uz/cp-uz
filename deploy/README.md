@@ -121,3 +121,13 @@ real Bash boundary backed entirely by fake tools. `smoke-compose.sh` runs real
 production images in a unique disposable CI Compose project, imports twice and
 checks HTTP routes. It needs a non-secret CI `.env` and Docker. It does not call
 Telegram or alter host Nginx, active release state, or production volumes.
+
+## Daily platform ratings
+
+The Compose service `ratings` runs the same image and database as `web`. It checks
+the public accounts in the selected directory three minutes after startup, then at
+04:00 Asia/Tashkent every day. Successful checks are skipped for the rest of the day.
+The job never changes the editorial order. A failed fetch or an empty contest history
+leaves the last known peak intact. Inspect `docker compose logs ratings` in the active
+project. To refresh one source immediately, run
+`docker compose exec -T web python manage.py sync_platform_ratings --platform codeforces --force`.

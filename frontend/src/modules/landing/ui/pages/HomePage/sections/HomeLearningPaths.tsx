@@ -1,139 +1,163 @@
 import type { LearningArticle } from 'modules/learning/domain';
 
+import { useState } from 'react';
 import { UiIcon } from 'shared/ui/UiIcon';
 import { appRoutes } from 'shared/config';
 import { Link as RouterLink } from 'react-router';
-import { AlgorithmIcon } from 'shared/ui/AlgorithmVisual';
-import { roadmapStages, getArticlePath } from 'modules/learning/domain';
+import { roadmapStages, getArticlePath, resolveStageArticles } from 'modules/learning/domain';
 
 import Box from '@mui/material/Box';
 import Stack from '@mui/material/Stack';
 import Button from '@mui/material/Button';
 import Divider from '@mui/material/Divider';
+import MenuItem from '@mui/material/MenuItem';
+import TextField from '@mui/material/TextField';
 import Container from '@mui/material/Container';
 import Typography from '@mui/material/Typography';
+import ListItemButton from '@mui/material/ListItemButton';
+
+const firstStages = roadmapStages.slice(0, 4);
 
 export function HomeLearningPaths({ liveArticles }: { liveArticles: LearningArticle[] }) {
+  const [selected, setSelected] = useState(firstStages[0]);
+  const lessons = resolveStageArticles(selected, liveArticles);
   return (
     <Container
       component="section"
       maxWidth="xl"
-      sx={{
-        py: { xs: 7, md: 9 },
-        contentVisibility: 'auto',
-        containIntrinsicSize: 'auto 760px',
-      }}
+      aria-labelledby="first-lessons-heading"
+      sx={{ py: { xs: 4, md: 7 } }}
     >
+      <Stack
+        direction={{ xs: 'column', sm: 'row' }}
+        alignItems={{ xs: 'flex-start', sm: 'center' }}
+        justifyContent="space-between"
+        sx={{ mb: 3 }}
+      >
+        <Typography
+          component="h2"
+          id="first-lessons-heading"
+          variant="h3"
+          sx={{ letterSpacing: '-0.025em' }}
+        >
+          Dastlabki to‘rt bosqich
+        </Typography>
+        <Button
+          component={RouterLink}
+          to={appRoutes.roadmap}
+          sx={{ px: 0 }}
+          endIcon={<UiIcon icon="solar:arrow-right-linear" width={18} />}
+        >
+          To‘liq yo‘l xaritasi
+        </Button>
+      </Stack>
       <Box
         sx={{
-          gap: { xs: 6, md: 8 },
           display: 'grid',
           alignItems: 'start',
-          gridTemplateColumns: { xs: '1fr', md: 'minmax(300px, 0.8fr) minmax(0, 1.2fr)' },
+          gap: { xs: 2, md: 6, lg: 10 },
+          gridTemplateColumns: {
+            xs: 'minmax(0,1fr)',
+            md: 'minmax(300px, 0.75fr) minmax(0,1.25fr)',
+          },
         }}
       >
-        <Box>
-          <Typography component="p" variant="subtitle2" sx={{ color: 'text.secondary' }}>
-            Tavsiya etilgan ketma-ketlik
-          </Typography>
-          <Typography component="h2" variant="h4" sx={{ mt: 1 }}>
-            Qayerdan boshlash kerak?
-          </Typography>
-          <Typography variant="body2" sx={{ mt: 1, color: 'text.secondary' }}>
-            Poydevordan boshlab mavzularni tartib bilan o‘ting.
-          </Typography>
-          <Stack divider={<Divider flexItem />} sx={{ mt: 3 }}>
-            {roadmapStages.slice(0, 4).map((stage) => (
-              <Stack key={stage.id} direction="row" spacing={2} sx={{ py: 2 }}>
-                <Box sx={{ color: 'primary.main', display: 'flex', flexShrink: 0 }}>
-                  <AlgorithmIcon topic={stage.id} size={34} />
-                </Box>
-                <Typography
-                  component="span"
-                  variant="subtitle2"
-                  sx={{ width: 28, color: 'primary.main' }}
-                >
-                  {String(stage.order).padStart(2, '0')}
+        <TextField
+          label="Bosqich"
+          select
+          value={selected.id}
+          size="small"
+          fullWidth
+          sx={{ display: { md: 'none' } }}
+          onChange={(e) =>
+            setSelected(firstStages.find((item) => item.id === e.target.value) ?? firstStages[0])
+          }
+        >
+          {firstStages.map((stage) => (
+            <MenuItem key={stage.id} value={stage.id}>
+              {stage.order}. {stage.title}
+            </MenuItem>
+          ))}
+        </TextField>
+        <Stack sx={{ display: { xs: 'none', md: 'flex' } }}>
+          {firstStages.map((stage) => (
+            <ListItemButton
+              key={stage.id}
+              selected={stage === selected}
+              aria-pressed={stage === selected}
+              aria-controls="stage-lessons"
+              onClick={() => setSelected(stage)}
+              sx={{
+                py: 2,
+                px: 2.5,
+                gap: 2,
+                borderLeft: 3,
+                borderRadius: 0,
+                borderColor: stage === selected ? 'primary.main' : 'divider',
+                '&.Mui-selected': { bgcolor: 'rgba(var(--palette-primary-mainChannel) / 0.075)' },
+              }}
+            >
+              <Typography variant="subtitle2" color="text.secondary">
+                {String(stage.order).padStart(2, '0')}
+              </Typography>
+              <Box sx={{ flexGrow: 1 }}>
+                <Typography variant="subtitle1">{stage.title}</Typography>
+                <Typography variant="body2" color="text.secondary">
+                  {stage.duration}
                 </Typography>
-                <Box>
-                  <Typography component="h3" variant="subtitle2">
-                    {stage.title}
-                  </Typography>
-                  <Typography variant="caption" sx={{ color: 'text.secondary' }}>
-                    {stage.duration}
-                  </Typography>
-                </Box>
-              </Stack>
-            ))}
-          </Stack>
-          <Button component={RouterLink} to={appRoutes.roadmap} sx={{ mt: 2, px: 0 }}>
-            Yo‘l xaritasini ko‘rish
-          </Button>
-        </Box>
-
-        <Box>
+              </Box>
+              {stage === selected && <UiIcon icon="solar:alt-arrow-right-linear" width={18} />}
+            </ListItemButton>
+          ))}
+        </Stack>
+        <Box id="stage-lessons" aria-live="polite">
           <Stack
             direction="row"
-            alignItems="flex-end"
+            alignItems="baseline"
             justifyContent="space-between"
-            sx={{ mb: 2 }}
+            sx={{ pb: 1.5, borderBottom: 1, borderColor: 'divider' }}
           >
-            <Box>
-              <Typography component="p" variant="subtitle2" sx={{ color: 'text.secondary' }}>
-                Kutubxonadan
-              </Typography>
-              <Typography component="h2" variant="h4" sx={{ mt: 1 }}>
-                O‘qishni boshlash uchun
-              </Typography>
-            </Box>
-            <Button
-              component={RouterLink}
-              to={appRoutes.algorithms}
-              sx={{ display: { xs: 'none', sm: 'inline-flex' } }}
-            >
-              Hammasi
-            </Button>
+            <Typography variant="subtitle2">{selected.order}-bosqich darslari</Typography>
+            <Typography variant="body2" color="text.secondary">
+              {selected.duration}
+            </Typography>
           </Stack>
           <Stack divider={<Divider flexItem />}>
-            {liveArticles.slice(0, 5).map((article) => (
+            {lessons.map((article) => (
               <Box
                 key={article.sourceId ?? article.slug}
                 component={RouterLink}
                 to={getArticlePath(article)}
                 sx={{
-                  py: 2.25,
-                  gap: 2,
+                  py: 1.625,
+                  gap: 1.5,
                   display: 'flex',
+                  alignItems: 'center',
+                  '& > svg': { flexShrink: 0 },
                   color: 'text.primary',
                   textDecoration: 'none',
-                  '&:hover h3': { color: 'primary.main' },
+                  '&:hover h3': { textDecoration: 'underline', textUnderlineOffset: '4px' },
                 }}
               >
-                <Box sx={{ color: 'primary.main', display: 'flex', flexShrink: 0, pt: 0.5 }}>
-                  <AlgorithmIcon topic={article.categoryId} size={32} />
-                </Box>
-                <Box sx={{ minWidth: 0, flexGrow: 1 }}>
-                  <Typography component="h3" variant="subtitle1">
-                    {article.title}
-                  </Typography>
-                  <Typography
-                    variant="body2"
-                    sx={(theme) => ({
-                      mt: 0.5,
-                      color: 'text.secondary',
-                      ...theme.mixins.maxLine({ line: 1 }),
-                    })}
-                  >
-                    {article.summary}
-                  </Typography>
-                </Box>
-                <Typography variant="caption" sx={{ flexShrink: 0, color: 'text.secondary' }}>
+                <Typography variant="subtitle1" component="h3" sx={{ flexGrow: 1 }}>
+                  {article.title}
+                </Typography>
+                <Typography
+                  variant="body2"
+                  color="text.secondary"
+                  sx={{ flexShrink: 0, fontVariantNumeric: 'tabular-nums' }}
+                >
                   {article.readTime} daq.
                 </Typography>
-                <UiIcon icon="solar:alt-arrow-right-linear" width={18} />
+                <UiIcon icon="solar:alt-arrow-right-linear" width={16} />
               </Box>
             ))}
           </Stack>
+          {!lessons.length && (
+            <Typography variant="body2" sx={{ mt: 2 }}>
+              Bu bosqich darslari hozircha mavjud emas.
+            </Typography>
+          )}
         </Box>
       </Box>
     </Container>

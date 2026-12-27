@@ -127,6 +127,18 @@ const staticPages = [
     schema: { '@type': 'CollectionPage', name: 'Sport dasturlash mavsumlari' },
   },
   {
+    route: '/seasons/norasmiy',
+    title: 'Norasmiy musobaqalar',
+    description: 'REVO CUP, KEP Junior Algorithmics va IT Park Cup sovrindorlari va manbalar.',
+    schema: { '@type': 'CollectionPage', name: 'Norasmiy musobaqalar' },
+  },
+  {
+    route: '/people',
+    title: 'Insonlar',
+    description: 'O‘zbekiston sport dasturchilari, olimpiada va ICPC natijalari, Codeforces reytinglari.',
+    schema: { '@type': 'CollectionPage', name: 'Insonlar' },
+  },
+  {
     route: '/roadmap',
     title: 'Sport dasturlash yo‘l xaritasi',
     description:

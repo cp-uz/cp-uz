@@ -34,9 +34,9 @@ export function FeedbackSection() {
       id="feedback"
       aria-labelledby="feedback-heading"
       sx={{
-        py: { xs: 7, md: 9 },
+        py: { xs: 4, md: 7 },
         contentVisibility: 'auto',
-        containIntrinsicSize: 'auto 720px',
+        containIntrinsicSize: 'auto 440px',
       }}
     >
       <Container maxWidth="xl">
@@ -45,20 +45,36 @@ export function FeedbackSection() {
             gap: { xs: 4, md: 8 },
             display: 'grid',
             alignItems: 'start',
-            gridTemplateColumns: { xs: '1fr', md: 'minmax(280px, 0.72fr) minmax(0, 1.28fr)' },
+            gridTemplateColumns: {
+              xs: 'minmax(0,1fr)',
+              md: 'minmax(280px, 0.85fr) minmax(0, 1.15fr)',
+            },
           }}
         >
-          <Box sx={{ maxWidth: 460 }}>
-            <Typography component="span" variant="subtitle2" sx={{ color: 'primary.dark' }}>
-              Aloqa
-            </Typography>
-            <Typography id="feedback-heading" component="h2" variant="h3" sx={{ mt: 1 }}>
-              Fikringizni qoldiring
+          <Box sx={{ maxWidth: 435 }}>
+            <Typography
+              id="feedback-heading"
+              component="h2"
+              variant="h3"
+              sx={{ letterSpacing: '-0.025em' }}
+            >
+              Xato yoki taklif bormi?
             </Typography>
             <Typography sx={{ mt: 1.5, color: 'text.secondary' }}>
-              Xato topdingizmi, yangi material yoki imkoniyat taklif qilmoqchimisiz? Jamoamizga
-              to‘g‘ridan-to‘g‘ri yozing.
+              Maqola nomini yoki havolasini yozing. Qaysi jumla, formula yoki kodni o‘zgartirish
+              kerakligini aytsangiz, xatoni tezroq topamiz.
             </Typography>
+            <Button
+              component="a"
+              href="https://github.com/cp-uz/cp-uz"
+              target="_blank"
+              rel="noopener noreferrer"
+              startIcon={<UiIcon icon="mingcute:github-line" width={19} />}
+              endIcon={<UiIcon icon="solar:arrow-right-up-linear" width={16} />}
+              sx={{ mt: 1.5, px: 0 }}
+            >
+              GitHub orqali tuzatish taklif qilish
+            </Button>
           </Box>
 
           <Box component="form" onSubmit={submit} noValidate>
@@ -92,8 +108,10 @@ export function FeedbackSection() {
                 required
                 fullWidth
                 multiline
-                minRows={5}
+                minRows={4}
                 label="Izoh"
+                placeholder="Masalan, BFS maqolasidagi ikkinchi misolda…"
+                helperText={note.length ? `${note.length} / 3000` : undefined}
                 value={note}
                 onChange={(event) => setNote(event.target.value)}
                 sx={{ gridColumn: '1 / -1' }}
@@ -101,50 +119,80 @@ export function FeedbackSection() {
               />
             </Box>
 
-            <Box sx={{ mt: 2 }}>
-              <input
-                ref={fileInputRef}
-                hidden
-                type="file"
-                disabled={status === 'submitting'}
-                accept={ACCEPTED_ATTACHMENT_TYPES}
-                onChange={selectAttachment}
-              />
-              {attachment ? (
-                <Stack direction="row" spacing={1.5} alignItems="center" sx={{ minHeight: 44 }}>
-                  <UiIcon icon="solar:file-check-linear" width={21} />
-                  <Typography variant="body2" sx={{ minWidth: 0, flexGrow: 1 }} noWrap>
-                    {attachment.name}
-                  </Typography>
+            <Stack
+              direction={{ xs: 'column', sm: 'row' }}
+              justifyContent="space-between"
+              alignItems={{ xs: 'stretch', sm: 'center' }}
+              spacing={2}
+              sx={{ mt: 1.5 }}
+            >
+              <Box sx={{ minWidth: 0 }}>
+                <input
+                  ref={fileInputRef}
+                  hidden
+                  type="file"
+                  disabled={status === 'submitting'}
+                  accept={ACCEPTED_ATTACHMENT_TYPES}
+                  onChange={selectAttachment}
+                />
+                {attachment ? (
+                  <Stack direction="row" spacing={1.5} alignItems="center" sx={{ minHeight: 44 }}>
+                    <UiIcon icon="solar:file-check-linear" width={21} />
+                    <Typography variant="body2" sx={{ minWidth: 0, flexGrow: 1 }} noWrap>
+                      {attachment.name}
+                    </Typography>
+                    <Button
+                      color="inherit"
+                      size="small"
+                      disabled={status === 'submitting'}
+                      onClick={removeAttachment}
+                      sx={{ flexShrink: 0 }}
+                    >
+                      Olib tashlash
+                    </Button>
+                  </Stack>
+                ) : (
                   <Button
                     color="inherit"
-                    size="small"
                     disabled={status === 'submitting'}
-                    onClick={removeAttachment}
+                    onClick={() => fileInputRef.current?.click()}
+                    sx={{ px: 0 }}
+                    startIcon={<UiIcon icon="solar:paperclip-linear" width={20} />}
                   >
-                    Olib tashlash
+                    Fayl biriktirish
                   </Button>
-                </Stack>
-              ) : (
-                <Button
-                  color="inherit"
-                  disabled={status === 'submitting'}
-                  onClick={() => fileInputRef.current?.click()}
-                  startIcon={<UiIcon icon="solar:paperclip-linear" width={20} />}
-                >
-                  Hujjat yoki rasm biriktirish
-                </Button>
-              )}
-              {attachmentError && (
-                <Typography
-                  variant="caption"
-                  sx={{ display: 'block', mt: 0.5, color: 'error.main' }}
-                >
-                  {attachmentError}
-                </Typography>
-              )}
-            </Box>
+                )}
+                {attachmentError && (
+                  <Typography
+                    role="alert"
+                    variant="caption"
+                    sx={{ display: 'block', mt: 0.5, color: 'error.main' }}
+                  >
+                    {attachmentError}{' '}
+                    <Button type="button" size="small" onClick={removeAttachment}>
+                      Faylsiz davom etish
+                    </Button>
+                  </Typography>
+                )}
+              </Box>
 
+              <Button
+                type="submit"
+                size="large"
+                variant="contained"
+                color="primary"
+                disabled={
+                  status === 'submitting' ||
+                  Boolean(attachmentError) ||
+                  !fullName.trim() ||
+                  !note.trim()
+                }
+                endIcon={<UiIcon icon="solar:arrow-right-linear" width={19} />}
+                sx={{ flexShrink: 0 }}
+              >
+                {status === 'submitting' ? 'Yuborilmoqda…' : 'Yuborish'}
+              </Button>
+            </Stack>
             {status === 'success' && (
               <Alert severity="success" sx={{ mt: 2 }}>
                 Rahmat. Murojaatingiz jamoaga yuborildi.
@@ -155,17 +203,6 @@ export function FeedbackSection() {
                 {submitError}
               </Alert>
             )}
-
-            <Button
-              type="submit"
-              size="large"
-              variant="contained"
-              disabled={status === 'submitting' || !fullName.trim() || !note.trim()}
-              endIcon={<UiIcon icon="solar:arrow-right-linear" width={19} />}
-              sx={{ mt: 3 }}
-            >
-              {status === 'submitting' ? 'Yuborilmoqda…' : 'Murojaatni yuborish'}
-            </Button>
           </Box>
         </Box>
       </Container>

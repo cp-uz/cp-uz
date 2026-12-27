@@ -46,18 +46,18 @@ export function rootCategoryTitle(value: string, fallback = '') {
   return ROOT_CATEGORY_PRESENTATION[canonicalCategoryId(value)]?.title || fallback;
 }
 
+export function rootCategoryIcon(value: string) {
+  return ROOT_CATEGORY_PRESENTATION[canonicalCategoryId(value)]?.icon ?? 'cp:miscellaneous';
+}
+
 export function presentRootCategory(category: LearningCategory): LearningCategory {
   const id = canonicalCategoryId(category.id);
-  const presentation = ROOT_CATEGORY_PRESENTATION[id] ?? {
-    title: category.title,
-    icon: 'cp:miscellaneous',
-  };
 
   return {
     ...category,
     id,
-    title: ROOT_CATEGORY_PRESENTATION[id] ? presentation.title : category.title,
-    icon: presentation.icon,
+    title: rootCategoryTitle(id, category.title),
+    icon: rootCategoryIcon(id),
     accent: '#036FDC',
   };
 }

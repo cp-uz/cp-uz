@@ -1,0 +1,144 @@
+{
+  "code": "ICPC-NEF",
+  "slug": "icpc-northern-eurasia-finals-2021",
+  "title": "ICPC 2021 — Shimoliy Yevrosiyo finali",
+  "short_title": "Shimoliy Yevrosiyo finali",
+  "summary": "Temurbek Xo‘jayev qatnashgan Innopolis jamoasi 7 ta masala yechib, 19-o‘rinni egalladi va jahon finaliga yo‘llanma oldi.",
+  "description": "Jadvalda O‘zbekiston vakillari qatnashgan jamoalardan tanlangan natijalar keltirilgan. O‘rinlar xalqaro jadvaldagi tartibda berilgan.",
+  "type": "international",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "day",
+  "start_date": "2022-04-13",
+  "timezone": "Asia/Almaty",
+  "location": "Olmaota, Qozog‘iston",
+  "mode": "onsite",
+  "organizer": "ICPC Northern Eurasia",
+  "is_featured": false,
+  "order": 30,
+  "route_memberships": [
+    {
+      "route_code": "icpc",
+      "order": 30,
+      "label": "Shimoliy Yevrosiyo finali",
+      "node_style": "final"
+    }
+  ],
+  "resources": [
+    {
+      "type": "results",
+      "title": "To‘liq natijalar jadvali",
+      "url": "https://neerc.ifmo.ru/archive/2021/standings.html",
+      "is_official": true,
+      "order": 10
+    },
+    {
+      "type": "tasks",
+      "title": "Final masalalari (PDF)",
+      "url": "https://neerc.ifmo.ru/archive/2021/nerc-2021-statement.pdf",
+      "is_official": true,
+      "order": 20
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "Mintaqaviy final natijalari",
+      "url": "https://neerc.ifmo.ru/archive/2021/standings.html",
+      "publisher": "ICPC Northern Eurasia",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "Musobaqa sanasi va masalalari",
+      "url": "https://neerc.ifmo.ru/archive/2021/nerc-2021-statement.pdf",
+      "publisher": "ICPC Northern Eurasia",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "O‘zbekiston bosqichidagi jamoalar tarkibi",
+      "url": "https://neerc.ifmo.ru/archive/2021/uzbekistan/standings.html",
+      "publisher": "ICPC",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "organizer_archive",
+      "title": "Jahon finaliga yo‘llanma olgan jamoa tarkibi",
+      "url": "https://t.me/universityinnopolis/57",
+      "publisher": "Innopolis University",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    }
+  ],
+  "results": [
+    {
+      "key": "nef2021:team:3",
+      "team": {
+        "name": "Innopolis: U Q",
+        "school": "Innopolis University",
+        "country_code": "RUS",
+        "roster": "Hakimiyon, Hokimiyon, Khujaev",
+        "roster_slugs": [
+          null,
+          null,
+          "temurbek-khujaev"
+        ]
+      },
+      "rank": 19,
+      "score": 7,
+      "penalty_seconds": 53580,
+      "problem_results": "-1 . +1 + +9 + . . + + . +3",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2021/standings.html",
+      "order": 1,
+      "category": "ICPC World Finals 2022 musobaqasiga yo‘llanma"
+    },
+    {
+      "key": "nef2021:team:1",
+      "team": {
+        "name": "MSU Tashkent #1",
+        "school": "Moscow State University - Tashkent",
+        "country_code": "UZB",
+        "roster": "Аширматов Акмал, Тошпулатов Шахзод, Доставалов Игорь",
+        "roster_slugs": [
+          "icpc-akmal-ashirmatov",
+          "icpc-shaxzod-toshpulatov",
+          null
+        ]
+      },
+      "rank": 39,
+      "score": 6,
+      "penalty_seconds": 56460,
+      "problem_results": ". . +4 + -6 +1 . . + + . +1",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2021/standings.html",
+      "order": 2
+    },
+    {
+      "key": "nef2021:team:2",
+      "team": {
+        "name": "pfff",
+        "school": "Tashkent University of Information Technologies",
+        "country_code": "UZB",
+        "roster": "Ulugbek Abdimanabov, Asadullo Ganiyev, Doniyor Orinboyev",
+        "roster_slugs": [
+          "icpc-ulugbek-abdimanabov",
+          "icpc-asadullo-ganiev",
+          null
+        ]
+      },
+      "rank": 109,
+      "score": 3,
+      "penalty_seconds": 25320,
+      "problem_results": ". . +6 + . . . . -1 . . +1",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2021/standings.html",
+      "order": 3
+    }
+  ]
+}

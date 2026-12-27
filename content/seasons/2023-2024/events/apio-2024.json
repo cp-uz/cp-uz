@@ -4,7 +4,7 @@
   "title": "XVIII Osiyo-Tinch okeani informatika olimpiadasi — APIO 2024",
   "short_title": "APIO 2024",
   "summary": "Xitoy mezbonligidagi onlayn APIO; Asilbek Sunnatov bronza medal oldi.",
-  "description": "APIO 2024 18-may kuni Xitoy mezbonligida onlayn o‘tkazildi. O‘zbekiston vakili Asilbek Sunnatov bronza medalni qo‘lga kiritdi.",
+  "description": "APIO 2024 18-may kuni Xitoy mezbonligida onlayn o‘tkazildi. O‘zbekiston vakili Asilbek Sunnatov bronza medalni qo‘lga kiritdi. Jadvalda o‘rin ustuni yo‘q. O‘rin yuqoriroq ball olgan ishtirokchilar soniga bir qo‘shib hisoblandi. Teng ball olganlar bir o‘rinni bo‘lishadi.",
   "type": "international",
   "publication_status": "published",
   "event_status": "completed",
@@ -32,18 +32,18 @@
   ],
   "resources": [
     {
-      "type": "scoreboard",
-      "title": "APIO 2024 rasmiy reytingi",
-      "url": "https://apio2024.org/ranking",
-      "is_official": true,
-      "order": 10
-    },
-    {
       "type": "results",
       "title": "O‘zbekistonning APIO 2024 medali",
       "url": "https://t.me/s/Fan_olimpiadalari_M/4957",
       "is_official": true,
       "order": 20
+    },
+    {
+      "type": "results",
+      "title": "APIO 2024 · Yakuniy jadval (arxiv)",
+      "url": "https://web.archive.org/web/20240531054654/https://apio2024.org/ranking",
+      "is_official": true,
+      "order": 30
     }
   ],
   "sources": [
@@ -58,22 +58,100 @@
     },
     {
       "type": "organizer_archive",
-      "title": "APIO 2024 rasmiy reytingi",
-      "url": "https://apio2024.org/ranking",
-      "publisher": "APIO 2024 tashkiliy qo‘mitasi",
-      "accessed_on": "2026-09-17",
+      "title": "2024 Final Ranking jadvalining arxiv ma’lumotlari",
+      "url": "https://web.archive.org/web/20240531054654id_/https://apio2024.org/assets/index.a6f23298.js",
+      "publisher": "APIO 2024",
+      "accessed_on": "2026-12-27",
       "is_primary": true,
-      "notes": "Fan olimpiadalari markazi ko‘rsatgan rasmiy natijalar havolasi."
+      "notes": "2024 Final Ranking jadvalida 286 ishtirokchi bor. Jadvalda o‘rin ustuni yo‘q. O‘rin yuqoriroq ball olgan ishtirokchilar soniga bir qo‘shib hisoblandi. Teng ball olganlar bir o‘rinni bo‘lishadi."
+    },
+    {
+      "type": "organizer_archive",
+      "title": "APIO 2024 yakuniy reytingi",
+      "url": "https://web.archive.org/web/20240531054654/https://apio2024.org/ranking",
+      "publisher": "APIO 2024 tashkiliy qo‘mitasi",
+      "accessed_on": "2026-12-27",
+      "is_primary": true,
+      "notes": "2024 Final Ranking jadvalida 286 ishtirokchi bor. Jadvalda o‘rin ustuni yo‘q. O‘rin yuqoriroq ball olgan ishtirokchilar soniga bir qo‘shib hisoblandi. Teng ball olganlar bir o‘rinni bo‘lishadi."
     }
   ],
   "results": [
     {
       "key": "APIO24:participant:asilbek-sunnatov",
       "participant": "asilbek-sunnatov",
+      "rank": 82,
+      "score": 145,
       "medal": "bronze",
       "is_local": true,
-      "result_url": "https://apio2024.org/ranking",
+      "result_url": "https://web.archive.org/web/20240531054654/https://apio2024.org/ranking",
+      "notes": "UZB-A027. Shu ballni olganlar soni 16.",
       "order": 1
+    },
+    {
+      "key": "APIO24:participant:ulugbek-raxmatullayev",
+      "participant": "ulugbek-raxmatullayev",
+      "rank": 113,
+      "score": 115,
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://web.archive.org/web/20240531054654/https://apio2024.org/ranking",
+      "notes": "UZB-A003. Shu ballni olganlar soni 35.",
+      "order": 2
+    },
+    {
+      "key": "APIO24:participant:mardon-hazratov",
+      "participant": "mardon-hazratov",
+      "rank": 113,
+      "score": 115,
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://web.archive.org/web/20240531054654/https://apio2024.org/ranking",
+      "notes": "UZB-A026. Shu ballni olganlar soni 35.",
+      "order": 3
+    },
+    {
+      "key": "APIO24:participant:husanboy-mansuraliyev",
+      "participant": "husanboy-mansuraliyev",
+      "rank": 113,
+      "score": 115,
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://web.archive.org/web/20240531054654/https://apio2024.org/ranking",
+      "notes": "UZB-A036. Shu ballni olganlar soni 35.",
+      "order": 4
+    },
+    {
+      "key": "APIO24:participant:sardor-salimov",
+      "participant": "sardor-salimov",
+      "rank": 148,
+      "score": 110,
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://web.archive.org/web/20240531054654/https://apio2024.org/ranking",
+      "notes": "UZB-A029. Shu ballni olganlar soni 62.",
+      "order": 5
+    },
+    {
+      "key": "APIO24:participant:javohir-toshtemirov",
+      "participant": "javohir-toshtemirov",
+      "rank": 148,
+      "score": 110,
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://web.archive.org/web/20240531054654/https://apio2024.org/ranking",
+      "notes": "UZB-A031. Shu ballni olganlar soni 62.",
+      "order": 6
+    },
+    {
+      "key": "APIO24:participant:shohruh-rahmatillayev",
+      "participant": "shohruh-rahmatillayev",
+      "rank": 148,
+      "score": 110,
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://web.archive.org/web/20240531054654/https://apio2024.org/ranking",
+      "notes": "UZB-A032. Shu ballni olganlar soni 62.",
+      "order": 7
     }
   ]
 }

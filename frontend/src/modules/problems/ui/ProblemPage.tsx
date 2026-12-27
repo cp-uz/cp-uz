@@ -385,7 +385,6 @@ export default function ProblemPage() {
               position: 'sticky',
               overflowY: 'auto',
               borderRadius: 2,
-              scrollbarWidth: 'thin',
             }}
           >
             <ProblemNavigation problem={problem} />

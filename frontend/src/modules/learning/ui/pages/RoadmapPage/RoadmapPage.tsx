@@ -1,5 +1,3 @@
-import type { LearningArticle } from '../../../domain';
-
 import { Seo } from 'shared/ui/Seo';
 import { UiIcon } from 'shared/ui/UiIcon';
 import { appRoutes } from 'shared/config';
@@ -7,369 +5,367 @@ import { useAsyncData } from 'shared/hooks';
 import { Link as RouterLink } from 'react-router';
 import { getAuthSession } from 'modules/auth/application';
 import { useLocalStorageList } from 'modules/engagement/application';
-import { AlgorithmIcon, AlgorithmBackdrop } from 'shared/ui/AlgorithmVisual';
 
 import Box from '@mui/material/Box';
+import Link from '@mui/material/Link';
 import Alert from '@mui/material/Alert';
 import Stack from '@mui/material/Stack';
 import Button from '@mui/material/Button';
 import Divider from '@mui/material/Divider';
 import Tooltip from '@mui/material/Tooltip';
+import MenuItem from '@mui/material/MenuItem';
+import TextField from '@mui/material/TextField';
 import Container from '@mui/material/Container';
 import IconButton from '@mui/material/IconButton';
 import Typography from '@mui/material/Typography';
 import LinearProgress from '@mui/material/LinearProgress';
 
-import { roadmapStages, getArticlePath } from '../../../domain';
 import { learningQueries as learningApi } from '../../../application';
-
-function findRoadmapArticle(articleList: LearningArticle[], slug: string) {
-  const normalizeSlug = (value: string) =>
-    value
-      .toLocaleLowerCase('en')
-      .replace(/\.html$/i, '')
-      .replace(/_/g, '-');
-  const target = normalizeSlug(slug);
-
-  return articleList.find((article) => {
-    const publicParts = article.publicPath?.split('/').filter(Boolean) ?? [];
-    const routeParts = article.route?.split('/').filter(Boolean) ?? [];
-    const sourceParts = article.sourceId?.split('--') ?? [];
-    const publicSlug = publicParts[publicParts.length - 1]?.replace(/\.html$/i, '');
-    const routeSlug = routeParts[routeParts.length - 1]?.replace(/\.html$/i, '');
-    const sourceSlug = sourceParts[sourceParts.length - 1];
-
-    return [article.sourceId, article.slug, publicSlug, routeSlug, sourceSlug]
-      .filter((value): value is string => Boolean(value))
-      .some((value) => normalizeSlug(value) === target);
-  });
-}
+import { roadmapStages, getArticlePath, resolveStageArticles } from '../../../domain';
 
 export default function RoadmapPage() {
   const { data: liveArticles, loading, error } = useAsyncData(learningApi.listArticles, [], []);
   const completed = useLocalStorageList('cpuz:completed', []);
-  const resolvedStages = roadmapStages.map((stage) => ({
-    ...stage,
-    resolvedArticles: stage.articleSlugs.flatMap((slug) => {
-      const article = findRoadmapArticle(liveArticles, slug);
-      return article ? [article] : [];
-    }),
-  }));
-  const totalArticles = resolvedStages.reduce(
-    (sum, stage) => sum + stage.resolvedArticles.length,
+  const stages = roadmapStages.map((stage) => {
+    const lessons = resolveStageArticles(stage, liveArticles);
+    const unfinished = lessons.filter(
+      (article) => !completed.has(article.sourceId ?? article.slug)
+    );
+    return { ...stage, lessons, next: unfinished[0], count: lessons.length - unfinished.length };
+  });
+  const total = stages.reduce((sum, stage) => sum + stage.lessons.length, 0);
+  const finished = stages.reduce((sum, stage) => sum + stage.count, 0);
+  const missing = stages.reduce(
+    (sum, stage) => sum + stage.articleSlugs.length - stage.lessons.length,
     0
   );
-  const completedArticleCount = resolvedStages
-    .flatMap((stage) => stage.resolvedArticles)
-    .filter((article) => completed.has(article.sourceId ?? article.slug)).length;
-  const completion = totalArticles
-    ? Math.min(100, Math.round((completedArticleCount / totalArticles) * 100))
-    : 0;
-  const missingArticleSlugs = roadmapStages.flatMap((stage) =>
-    stage.articleSlugs.filter((slug) => !findRoadmapArticle(liveArticles, slug))
-  );
-  const stageTitles = new Map(roadmapStages.map((stage) => [stage.id, stage.title]));
+  const completion = total ? Math.round((finished / total) * 100) : 0;
+  const nextLesson = stages.find((stage) => stage.next)?.next;
 
   return (
     <>
       <Seo
         title="O‘rganish yo‘l xaritasi"
-        description="Sport dasturlashni poydevordan yuqori darajagacha tizimli o‘rganish yo‘l xaritasi."
+        description="Sport dasturlash mavzulari, ularni o‘rganish tartibi va har bir bosqichdagi darslar."
         path={appRoutes.roadmap}
       />
-
-      <Container maxWidth="xl" sx={{ pt: { xs: 2, md: 4 }, pb: { xs: 4, md: 6 } }}>
-        <Box sx={{ position: 'relative', isolation: 'isolate', py: 2 }}>
-          <AlgorithmBackdrop variant="section" topic="roadmap" />
-          <Box sx={{ maxWidth: 760 }}>
-            <Typography component="h1" variant="h3">
-              Poydevordan mahoratgacha
+      <Container maxWidth="xl" sx={{ py: { xs: 3.5, md: 5 } }}>
+        <Stack
+          direction={{ xs: 'column', md: 'row' }}
+          alignItems={{ md: 'center' }}
+          justifyContent="space-between"
+          spacing={2.5}
+        >
+          <Box>
+            <Typography component="h1" variant="h3" sx={{ letterSpacing: '-0.025em' }}>
+              Yo‘l xaritasi
             </Typography>
-            <Typography sx={{ mt: 1.5, color: 'text.secondary' }}>
-              Sport dasturlash mavzularini o‘zaro bog‘langan bosqichlar orqali o‘rganing. Har bir
-              bosqich oldingi bilim ustiga quriladi va keyingi qadamni aniq ko‘rsatadi.
+            <Typography variant="body2" sx={{ mt: 0.75, color: 'text.secondary' }}>
+              O‘qigan darsingizni belgilang. Natija{' '}
+              {getAuthSession() ? 'profilingizda' : 'shu qurilmada'} saqlanadi.
             </Typography>
-            <Stack direction={{ xs: 'column', sm: 'row' }} spacing={1} sx={{ mt: 3.5 }}>
+          </Box>
+          {total > 0 && (
+            <Box sx={{ width: { md: 340 } }}>
+              <Stack direction="row" alignItems="baseline" justifyContent="space-between">
+                <Typography variant="body2" color="text.secondary">
+                  Tugallangan darslar · {finished} / {total}
+                </Typography>
+                <Typography variant="subtitle1">{completion}%</Typography>
+              </Stack>
+              <LinearProgress
+                variant="determinate"
+                value={completion}
+                aria-label="Yo‘l xaritasidagi natija"
+                sx={{ mt: 1, height: 5 }}
+              />
+            </Box>
+          )}
+        </Stack>
+        <Divider sx={{ my: { xs: 2.5, md: 4 } }} />
+        {loading && <LinearProgress aria-label="Yo‘l xaritasi yuklanmoqda" />}
+        {error && (
+          <Alert severity="error">
+            Darslarni yuklab bo‘lmadi. Ulanishni tekshirib, sahifani yangilang.
+          </Alert>
+        )}
+        {!loading && !error && missing > 0 && (
+          <Alert severity="warning" sx={{ mb: 3 }}>
+            {missing} ta dars hozircha mavjud emas.
+          </Alert>
+        )}
+        {!loading && !error && (
+          <Box
+            id="bosqichlar"
+            sx={{
+              display: 'grid',
+              alignItems: 'start',
+              gap: { xs: 3, md: 5, lg: 8 },
+              gridTemplateColumns: {
+                xs: 'minmax(0,1fr)',
+                md: '280px minmax(0,1fr)',
+                lg: '310px minmax(0,1fr)',
+              },
+            }}
+          >
+            <TextField
+              select
+              fullWidth
+              size="small"
+              label="Bosqichga o‘tish"
+              value=""
+              sx={{ display: { md: 'none' } }}
+              slotProps={{ select: { displayEmpty: true }, inputLabel: { shrink: true } }}
+              onChange={(event) => {
+                const section = document.getElementById(event.target.value);
+                section?.focus({ preventScroll: true });
+                section?.scrollIntoView({ block: 'start' });
+              }}
+            >
+              <MenuItem value="" disabled>
+                {stages.length} ta bosqichdan tanlang
+              </MenuItem>
+              {stages.map((stage) => (
+                <MenuItem key={stage.id} value={stage.id} sx={{ whiteSpace: 'normal' }}>
+                  {stage.order}. {stage.title}
+                </MenuItem>
+              ))}
+            </TextField>
+            <Box
+              component="nav"
+              aria-label="Bosqichlar"
+              sx={{
+                display: { xs: 'none', md: 'block' },
+                position: 'sticky',
+                top: 96,
+                maxHeight: 'calc(100vh - 115px)',
+                overflowY: 'auto',
+                pr: 3,
+                borderRight: 1,
+                borderColor: 'divider',
+              }}
+            >
+              <Typography variant="subtitle2" sx={{ mb: 1.5, color: 'text.secondary' }}>
+                {stages.length} ta bosqich
+              </Typography>
+              <Stack spacing={0.25}>
+                {stages.map((stage) => (
+                  <Link
+                    key={stage.id}
+                    href={`#${stage.id}`}
+                    underline="hover"
+                    color="text.primary"
+                    sx={{
+                      display: 'flex',
+                      alignItems: 'baseline',
+                      gap: 1.5,
+                      flexShrink: 0,
+                      py: 1.25,
+                      px: 0.5,
+                      fontSize: '0.875rem',
+                      textUnderlineOffset: '3px',
+                      fontWeight: stage.next && stage.next === nextLesson ? 700 : 400,
+                    }}
+                  >
+                    <Typography
+                      component="span"
+                      variant="body2"
+                      sx={{ fontVariantNumeric: 'tabular-nums', color: 'text.secondary' }}
+                    >
+                      {String(stage.order).padStart(2, '0')}
+                    </Typography>
+                    {stage.title}
+                    {stage.lessons.length > 0 && !stage.next && (
+                      <UiIcon icon="solar:check-circle-bold" width={16} />
+                    )}
+                  </Link>
+                ))}
+              </Stack>
               <Button
-                component="a"
-                href="#bosqichlar"
-                variant="contained"
-                endIcon={<UiIcon icon="solar:arrow-down-linear" width={18} />}
+                component={RouterLink}
+                to={appRoutes.algorithms}
+                sx={{ px: 0, mt: 2 }}
+                endIcon={<UiIcon icon="solar:arrow-right-linear" width={17} />}
               >
-                O‘rganishni boshlash
-              </Button>
-              <Button component={RouterLink} to={appRoutes.algorithms} color="inherit">
                 Mavzular kutubxonasi
               </Button>
-            </Stack>
-          </Box>
-        </Box>
-
-        <Divider sx={{ my: { xs: 4, md: 5 } }} />
-
-        {loading && (
-          <Box role="status" aria-live="polite" sx={{ mb: 4 }}>
-            <Typography variant="body2" sx={{ mb: 1, color: 'text.secondary' }}>
-              Yo‘l xaritasidagi darsliklar yuklanmoqda…
-            </Typography>
-            <LinearProgress aria-label="Yo‘l xaritasi yuklanmoqda" />
-          </Box>
-        )}
-
-        {error && (
-          <Alert severity="error" sx={{ mb: 4 }}>
-            Yo‘l xaritasi darsliklarini serverdan yuklab bo‘lmadi. Ulanishni tekshirib, sahifani
-            qayta oching.
-          </Alert>
-        )}
-
-        {!loading && !error && missingArticleSlugs.length > 0 && (
-          <Alert severity="warning" sx={{ mb: 4 }}>
-            Yo‘l xaritasidagi {missingArticleSlugs.length} ta darslik topilmadi. Kontent eksporti
-            bilan yo‘l xaritasini tekshirish kerak.
-          </Alert>
-        )}
-
-        <Box
-          sx={{
-            gap: { xs: 2.5, md: 7 },
-            display: 'grid',
-            alignItems: 'end',
-            gridTemplateColumns: { xs: '1fr', md: 'minmax(0, 1fr) 360px' },
-          }}
-        >
-          <Box>
-            <Typography variant="h5">O‘qish holatingiz</Typography>
-            <Typography variant="body2" sx={{ mt: 1, color: 'text.secondary' }}>
-              {loading
-                ? 'Darsliklar hisoblanmoqda.'
-                : `${completedArticleCount} / ${totalArticles} ta asosiy darslik yakunlangan.`}{' '}
-              Holat {getAuthSession() ? 'profilingizda' : 'shu qurilmada'} avtomatik saqlanadi.
-            </Typography>
-          </Box>
-          <Box>
-            <Stack direction="row" alignItems="baseline" justifyContent="space-between">
-              <Typography variant="body2" sx={{ color: 'text.secondary' }}>
-                Umumiy natija
-              </Typography>
-              <Typography variant="h5">{completion}%</Typography>
-            </Stack>
-            <LinearProgress
-              variant="determinate"
-              value={completion}
-              aria-label={`Yo‘l xaritasi ${completion}% yakunlangan`}
-              sx={{ mt: 1.25, height: 5 }}
-            />
-          </Box>
-        </Box>
-
-        <Box component="section" id="bosqichlar" sx={{ pt: { xs: 7, md: 9 } }}>
-          <Box sx={{ maxWidth: 680, mb: { xs: 3, md: 4 } }}>
-            <Typography variant="subtitle2" sx={{ color: 'text.secondary' }}>
-              {roadmapStages.length} bosqich
-            </Typography>
-            <Typography variant="h4" sx={{ mt: 1 }}>
-              Tavsiya etilgan ketma-ketlik
-            </Typography>
-            <Typography variant="body2" sx={{ mt: 1, color: 'text.secondary' }}>
-              O‘zlashtirgan mavzularingizni yakunlangan deb belgilang va o‘zingizga qulay sur’atda
-              davom eting.
-            </Typography>
-          </Box>
-
-          <Stack divider={<Divider flexItem />}>
-            {resolvedStages.map((stage) => {
-              const stageArticles = stage.resolvedArticles;
-              const completeCount = stageArticles.filter((article) =>
-                completed.has(article.sourceId ?? article.slug)
-              ).length;
-              const stageDone = stageArticles.length > 0 && completeCount === stageArticles.length;
-              const stageProgress = stageArticles.length
-                ? (completeCount / stageArticles.length) * 100
-                : 0;
-
-              return (
+            </Box>
+            <Stack divider={<Divider flexItem />} spacing={{ xs: 3.5, md: 5 }}>
+              {stages.map((stage) => (
                 <Box
                   component="article"
+                  tabIndex={-1}
+                  id={stage.id}
                   key={stage.id}
-                  sx={{
-                    position: 'relative',
-                    isolation: 'isolate',
-                    py: { xs: 4, md: 5 },
-                    gap: { xs: 2, md: 4 },
-                    display: 'grid',
-                    gridTemplateColumns: { xs: '1fr', md: '64px minmax(0, 1fr)' },
-                  }}
+                  sx={{ minWidth: 0 }}
                 >
-                  <AlgorithmBackdrop variant="card" topic={stage.id} />
                   <Stack
-                    direction={{ xs: 'row', md: 'column' }}
-                    spacing={1}
+                    direction="row"
                     alignItems="center"
-                    sx={{ alignSelf: 'start', color: stageDone ? 'success.main' : 'primary.main' }}
+                    justifyContent="space-between"
+                    spacing={1}
                   >
-                    <AlgorithmIcon topic={stage.id} size={44} />
-                    {stageDone ? (
-                      <Box sx={{ color: 'success.main', display: 'flex' }}>
-                        <UiIcon icon="solar:check-circle-linear" width={28} />
-                      </Box>
-                    ) : (
-                      <Typography variant="h5" sx={{ color: 'primary.main' }}>
-                        {String(stage.order).padStart(2, '0')}
-                      </Typography>
-                    )}
-                  </Stack>
-
-                  <Box>
-                    <Stack
-                      direction={{ xs: 'column', sm: 'row' }}
-                      spacing={2}
-                      alignItems={{ sm: 'flex-start' }}
-                      justifyContent="space-between"
-                    >
-                      <Box sx={{ maxWidth: 680 }}>
-                        <Typography variant="caption" sx={{ color: 'text.secondary' }}>
-                          {stage.eyebrow}
-                        </Typography>
-                        <Typography component="h2" variant="h5" sx={{ mt: 0.5 }}>
-                          {stage.title}
-                        </Typography>
-                        <Typography variant="body2" sx={{ mt: 1, color: 'text.secondary' }}>
-                          {stage.description}
-                        </Typography>
-                        <Typography variant="body2" sx={{ mt: 1.25, color: 'text.primary' }}>
-                          {stage.objective}
-                        </Typography>
-                        {stage.prerequisiteStageIds.length > 0 && (
-                          <Typography variant="caption" sx={{ mt: 1.5, color: 'text.secondary' }}>
-                            Oldin o‘rganing:{' '}
-                            {stage.prerequisiteStageIds
-                              .map((id) => stageTitles.get(id))
-                              .filter(Boolean)
-                              .join(' · ')}
-                          </Typography>
-                        )}
-                      </Box>
-                      <Stack direction="row" spacing={2.5} sx={{ flexShrink: 0 }}>
-                        <Stack direction="row" spacing={0.75} alignItems="center">
-                          <UiIcon icon="solar:calendar-linear" width={17} />
-                          <Typography variant="caption">{stage.duration}</Typography>
-                        </Stack>
-                        <Stack direction="row" spacing={0.75} alignItems="center">
-                          <UiIcon icon="solar:book-2-linear" width={17} />
-                          <Typography variant="caption">{stageArticles.length} mavzu</Typography>
-                        </Stack>
-                      </Stack>
-                    </Stack>
-
-                    <Stack divider={<Divider flexItem />} sx={{ mt: 3 }}>
-                      {stageArticles.map((article) => {
-                        const storageKey = article.sourceId ?? article.slug;
-                        const isCompleted = completed.has(storageKey);
-                        return (
-                          <Stack
-                            key={article.slug}
-                            direction="row"
-                            spacing={1.5}
-                            alignItems="center"
-                            sx={{ py: 1.5 }}
-                          >
-                            {isCompleted ? (
-                              <Tooltip title="Yakunlangan">
-                                <Box sx={{ p: 0.625, color: 'success.main', display: 'flex' }}>
-                                  <UiIcon icon="solar:check-circle-bold" width={21} />
-                                </Box>
-                              </Tooltip>
-                            ) : (
-                              <Tooltip title="Yakunlangan deb belgilash">
-                                <IconButton
-                                  size="small"
-                                  aria-label={`“${article.title}” mavzusini yakunlangan deb belgilash`}
-                                  onClick={() => completed.toggle(storageKey)}
-                                >
-                                  <UiIcon icon="solar:check-circle-linear" width={21} />
-                                </IconButton>
-                              </Tooltip>
-                            )}
-                            <Box
-                              component={RouterLink}
-                              to={getArticlePath(article)}
-                              sx={{
-                                minWidth: 0,
-                                flexGrow: 1,
-                                color: 'text.primary',
-                                textDecoration: 'none',
-                                '&:hover h3': { color: 'primary.main' },
-                              }}
-                            >
-                              <Typography component="h3" variant="subtitle2">
-                                {article.title}
-                              </Typography>
-                              <Typography variant="caption" sx={{ color: 'text.secondary' }}>
-                                {article.difficulty} · {article.readTime} daqiqa
-                              </Typography>
-                            </Box>
-                            <UiIcon icon="solar:alt-arrow-right-linear" width={18} />
-                          </Stack>
-                        );
+                    <Typography
+                      variant="subtitle2"
+                      sx={(theme) => ({
+                        color: 'primary.dark',
+                        ...theme.applyStyles('dark', { color: 'primary.light' }),
                       })}
-                    </Stack>
-
-                    <Stack
-                      direction={{ xs: 'column', sm: 'row' }}
-                      spacing={2}
-                      alignItems={{ sm: 'center' }}
-                      justifyContent="space-between"
-                      sx={{ mt: 2.5 }}
                     >
-                      <Box sx={{ width: { xs: '100%', sm: 280 } }}>
-                        <LinearProgress
-                          variant="determinate"
-                          value={stageProgress}
-                          aria-label={`${stage.title} bosqichi ${Math.round(stageProgress)}% yakunlangan`}
-                          sx={{ height: 4 }}
-                        />
-                        <Typography variant="caption" sx={{ mt: 0.75, color: 'text.secondary' }}>
-                          {completeCount}/{stageArticles.length} yakunlangan
-                        </Typography>
-                      </Box>
-                      {stageArticles[0] && (
-                        <Button
-                          component={RouterLink}
-                          to={getArticlePath(stageArticles[0])}
-                          endIcon={<UiIcon icon="solar:arrow-right-linear" width={17} />}
+                      {stage.order}-bosqich · {stage.duration}
+                    </Typography>
+                    <Typography variant="body2" color="text.secondary">
+                      {stage.count} / {stage.lessons.length} dars
+                    </Typography>
+                  </Stack>
+                  <Typography component="h2" variant="h4" sx={{ mt: 1, letterSpacing: '-0.02em' }}>
+                    {stage.title}
+                  </Typography>
+                  <Typography
+                    variant="body2"
+                    sx={{ mt: 0.75, maxWidth: 720, color: 'text.secondary' }}
+                  >
+                    {stage.description}
+                  </Typography>
+                  {stage.prerequisiteStageIds.length > 0 && (
+                    <Stack direction="row" flexWrap="wrap" useFlexGap spacing={1} sx={{ mt: 1.5 }}>
+                      <Typography variant="body2" color="text.secondary">
+                        Avvalgi bosqichlar
+                      </Typography>
+                      {stage.prerequisiteStageIds.map((id) => (
+                        <Link
+                          key={id}
+                          href={`#${id}`}
+                          variant="body2"
+                          underline="always"
+                          color="text.primary"
                         >
-                          {completeCount ? 'Davom ettirish' : 'Boshlash'}
-                        </Button>
-                      )}
+                          {stages.find((item) => item.id === id)?.title}
+                        </Link>
+                      ))}
                     </Stack>
+                  )}
+                  <Box
+                    component="details"
+                    sx={{
+                      mt: 1.25,
+                      typography: 'body2',
+                      '& summary': { cursor: 'pointer', fontWeight: 600, width: 'fit-content' },
+                      '&[open] summary': { mb: 0.75 },
+                    }}
+                  >
+                    <summary>Bosqich maqsadi</summary>
+                    {stage.objective.replace(/^Maqsad: /, '')}
                   </Box>
+                  <Stack
+                    divider={<Divider flexItem />}
+                    sx={{ mt: 2, borderBlock: '1px solid', borderColor: 'divider' }}
+                  >
+                    {stage.lessons.map((article) => {
+                      const key = article.sourceId ?? article.slug;
+                      const done = completed.has(key);
+                      const label = done ? 'Belgini olib tashlash' : 'Tugallangan deb belgilash';
+                      return (
+                        <Stack
+                          key={key}
+                          direction="row"
+                          alignItems="center"
+                          spacing={1}
+                          sx={{ py: 0.5 }}
+                        >
+                          <Tooltip title={label}>
+                            <IconButton
+                              aria-label={`“${article.title}” — ${label}`}
+                              aria-pressed={done}
+                              color={done ? 'success' : 'default'}
+                              onClick={() => completed.toggle(key)}
+                              sx={{ width: 40, height: 40 }}
+                            >
+                              {done ? (
+                                <UiIcon icon="solar:check-circle-bold" width={22} />
+                              ) : (
+                                <Box
+                                  aria-hidden
+                                  component="span"
+                                  sx={{
+                                    width: 18,
+                                    height: 18,
+                                    border: '1.5px solid',
+                                    borderRadius: '50%',
+                                  }}
+                                />
+                              )}
+                            </IconButton>
+                          </Tooltip>
+                          <Box
+                            component={RouterLink}
+                            to={getArticlePath(article)}
+                            sx={{
+                              display: 'flex',
+                              alignItems: 'center',
+                              gap: 1.75,
+                              minWidth: 0,
+                              flexGrow: 1,
+                              '& > svg': { flexShrink: 0 },
+                              py: 1.25,
+                              textDecoration: 'none',
+                              color: 'text.primary',
+                              '&:hover h3': {
+                                textDecoration: 'underline',
+                                textUnderlineOffset: '3px',
+                              },
+                            }}
+                          >
+                            <Typography
+                              component="h3"
+                              variant="subtitle1"
+                              sx={{ flexGrow: 1, overflowWrap: 'anywhere' }}
+                            >
+                              {article.title}
+                            </Typography>
+                            <Typography
+                              variant="body2"
+                              color="text.secondary"
+                              sx={{ display: { xs: 'none', sm: 'block' }, flexShrink: 0 }}
+                            >
+                              {article.difficulty}
+                            </Typography>
+                            <Typography
+                              variant="body2"
+                              color="text.secondary"
+                              sx={{ minWidth: 56, textAlign: 'right', whiteSpace: 'nowrap' }}
+                            >
+                              {article.readTime} daq.
+                            </Typography>
+                            <UiIcon icon="solar:alt-arrow-right-linear" width={16} />
+                          </Box>
+                        </Stack>
+                      );
+                    })}
+                  </Stack>
+                  {stage.next ? (
+                    <Button
+                      component={RouterLink}
+                      color="primary"
+                      variant={stage.next === nextLesson ? 'contained' : 'text'}
+                      to={getArticlePath(stage.next)}
+                      endIcon={<UiIcon icon="solar:arrow-right-linear" width={18} />}
+                      sx={{ mt: 2.5, minHeight: 42 }}
+                    >
+                      {stage.count ? 'Davom ettirish' : 'Boshlash'}
+                    </Button>
+                  ) : (
+                    stage.lessons.length > 0 && (
+                      <Typography variant="subtitle2" sx={{ mt: 2 }}>
+                        Bosqich tugallandi
+                      </Typography>
+                    )
+                  )}
                 </Box>
-              );
-            })}
-          </Stack>
-        </Box>
-
-        <Divider sx={{ mt: { xs: 4, md: 6 }, mb: 4 }} />
-
-        <Stack
-          component="aside"
-          direction={{ xs: 'column', sm: 'row' }}
-          spacing={2}
-          alignItems={{ sm: 'flex-start' }}
-          sx={{ maxWidth: 820 }}
-        >
-          <Box sx={{ color: 'primary.main', display: 'flex', mt: 0.25 }}>
-            <UiIcon icon="solar:calendar-mark-linear" width={24} />
+              ))}
+            </Stack>
           </Box>
-          <Box>
-            <Typography variant="h6">Tezlik emas, izchillik muhim</Typography>
-            <Typography variant="body2" sx={{ mt: 1, color: 'text.secondary' }}>
-              Kuniga 30 daqiqa ajrating: 20 daqiqani darslikka, 10 daqiqani undagi tashqi mashqqa
-              sarflang. Tushunmagan joyingizga qaytish — ortga ketish emas.
-            </Typography>
-          </Box>
-        </Stack>
+        )}
       </Container>
     </>
   );

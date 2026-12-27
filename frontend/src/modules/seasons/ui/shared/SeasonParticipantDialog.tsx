@@ -1,9 +1,7 @@
 import type { SeasonParticipant } from '../../domain';
 
 import { UiIcon } from 'shared/ui/UiIcon';
-import { appRoutes } from 'shared/config';
 import { useAsyncData } from 'shared/hooks';
-import { Link as RouterLink } from 'react-router';
 
 import Box from '@mui/material/Box';
 import Link from '@mui/material/Link';
@@ -11,7 +9,6 @@ import Stack from '@mui/material/Stack';
 import Alert from '@mui/material/Alert';
 import Avatar from '@mui/material/Avatar';
 import Dialog from '@mui/material/Dialog';
-import Divider from '@mui/material/Divider';
 import Tooltip from '@mui/material/Tooltip';
 import Skeleton from '@mui/material/Skeleton';
 import IconButton from '@mui/material/IconButton';
@@ -19,14 +16,17 @@ import Typography from '@mui/material/Typography';
 import DialogTitle from '@mui/material/DialogTitle';
 import DialogContent from '@mui/material/DialogContent';
 
-import { formatSeasonLabel } from '../../domain';
+import { PeakRating } from './PeakRating';
+import { portraitStyle } from './portrait';
 import { seasonQueries } from '../../application';
-import { SeasonAwardIcon } from './SeasonAwardIcon';
+import { ParticipantHistory } from './ParticipantHistory';
+import { ParticipantHighlights } from './ParticipantHighlights';
 
 type SeasonParticipantDialogProps = {
   open: boolean;
-  seasonSlug: string;
+  seasonSlug?: string;
   participantSlug: string;
+  fallback?: SeasonParticipant;
   onClose: () => void;
 };
 
@@ -34,7 +34,7 @@ const PLATFORM_ASSETS: Record<string, { label: string; src: string }> = {
   codeforces: { label: 'Codeforces', src: '/assets/platforms/codeforces.png' },
   atcoder: { label: 'AtCoder', src: '/assets/platforms/atcoder.png' },
   kepuz: { label: 'KEP.uz', src: '/assets/platforms/kepuz.svg' },
-  robocontest: { label: 'Robocontest', src: '/assets/platforms/robocontest.png' },
+  robocontest: { label: 'RoboContest', src: '/assets/platforms/robocontest.png' },
 };
 
 const COUNTRY_FLAGS: Record<string, { label: string; src: string }> = {
@@ -62,11 +62,24 @@ function ParticipantSkeleton() {
 function ParticipantContent({
   participant,
   seasonSlug,
+  onClose,
 }: {
   participant: SeasonParticipant;
-  seasonSlug: string;
+  seasonSlug?: string;
+  onClose: () => void;
 }) {
-  const secondary = [participant.school, participant.region].filter(Boolean).join(' · ');
+  const standing = participant.standing;
+  const university =
+    standing?.university || participant.results.find((row) => row.university)?.university;
+  const school = participant.school || standing?.school;
+  const education = [
+    {
+      label: 'Maktab',
+      icon: 'solar:notebook-bookmark-linear',
+      name: school && school !== university ? school : undefined,
+    },
+    { label: 'Universitet', icon: 'solar:square-academic-cap-linear', name: university },
+  ].filter((item) => item.name);
   const platformAccounts = participant.platformAccounts.filter(
     (account) => PLATFORM_ASSETS[account.platform]
   );
@@ -74,18 +87,46 @@ function ParticipantContent({
 
   return (
     <>
-      <Stack direction={{ xs: 'column', sm: 'row' }} spacing={2.25} alignItems={{ sm: 'center' }}>
+      <Stack direction="row" spacing={2} alignItems="center" sx={{ pt: 1 }}>
         <Avatar
           src={participant.photoUrl || PARTICIPANT_AVATAR_FALLBACK}
           alt={participant.fullName}
-          sx={{ width: 88, height: 88, bgcolor: 'background.neutral' }}
+          sx={{
+            width: { xs: 62, sm: 82 },
+            height: { xs: 62, sm: 82 },
+            '& img': portraitStyle(participant.photoUrl),
+            bgcolor: 'background.neutral',
+          }}
         />
         <Box sx={{ minWidth: 0 }}>
           <Typography component="h2" variant="h4">
             {participant.fullName}
           </Typography>
-          {secondary && (
-            <Typography sx={{ mt: 0.5, color: 'text.secondary' }}>{secondary}</Typography>
+          {education.map(({ label, icon, name }) => (
+            <Stack
+              key={label}
+              direction="row"
+              sx={{ mt: 0.75, gap: 1, color: 'text.secondary', alignItems: 'flex-start' }}
+            >
+              <Tooltip title={label} arrow>
+                <Box
+                  component="span"
+                  role="img"
+                  aria-label={label}
+                  sx={{ display: 'inline-flex', flexShrink: 0, mt: '2px', color: 'primary.main' }}
+                >
+                  <UiIcon icon={icon} width={18} />
+                </Box>
+              </Tooltip>
+              <Typography variant="body2" sx={{ lineHeight: 1.55, overflowWrap: 'anywhere' }}>
+                {name}
+              </Typography>
+            </Stack>
+          ))}
+          {!university && participant.region && (
+            <Typography variant="body2" sx={{ mt: 0.5, color: 'text.secondary' }}>
+              {participant.region}
+            </Typography>
           )}
           {country && (
             <Tooltip title={country.label} arrow>
@@ -100,6 +141,11 @@ function ParticipantContent({
         </Box>
       </Stack>
 
+      {standing?.highlight && (
+        <Box sx={{ mt: 2.5, borderRadius: 1.5, bgcolor: 'background.neutral', p: 1.5 }}>
+          <ParticipantHighlights highlight={standing.highlight} />
+        </Box>
+      )}
       {participant.bio && (
         <Typography sx={{ mt: 2.5, color: 'text.secondary', whiteSpace: 'pre-line' }}>
           {participant.bio}
@@ -114,7 +160,7 @@ function ParticipantContent({
               mt: 1,
               gap: 1,
               display: 'grid',
-              gridTemplateColumns: 'repeat(2, minmax(0, 1fr))',
+              gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 215px), 1fr))',
             }}
           >
             {platformAccounts.map((account) => {
@@ -177,6 +223,14 @@ function ParticipantContent({
                     <Typography variant="body2" noWrap sx={{ fontWeight: 600 }}>
                       @{account.handle}
                     </Typography>
+                    {account.maxRating != null && (
+                      <PeakRating
+                        platform={platform.label}
+                        value={account.maxRating}
+                        title={account.maxTitle}
+                        date={account.ratingDate}
+                      />
+                    )}
                   </Box>
                   {account.verified ? (
                     <Tooltip title="Tasdiqlangan akkaunt" arrow>
@@ -192,74 +246,27 @@ function ParticipantContent({
         </Box>
       )}
 
-      <Divider sx={{ my: 3 }} />
-      <Typography variant="subtitle2">
-        {formatSeasonLabel(seasonSlug)} mavsumidagi natijalar
-      </Typography>
-      {participant.results.length > 0 ? (
-        <Stack divider={<Divider flexItem />} sx={{ mt: 1 }}>
-          {participant.results.map((result) => (
-            <Box
-              key={result.id}
-              component={RouterLink}
-              to={appRoutes.seasonEvent(seasonSlug, result.eventSlug)}
-              onClick={(event) => event.stopPropagation()}
-              sx={{
-                py: 1.5,
-                gap: { xs: 1, sm: 1.5 },
-                display: 'grid',
-                alignItems: 'center',
-                color: 'text.primary',
-                textDecoration: 'none',
-                gridTemplateColumns: {
-                  xs: 'minmax(0, 1fr) 58px 72px 24px',
-                  sm: 'minmax(0, 1fr) 72px 92px 28px',
-                },
-                '&:hover': { color: 'primary.main' },
-              }}
-            >
-              <Typography variant="subtitle2" sx={{ minWidth: 0 }}>
-                {result.eventShortTitle || result.eventTitle}
-              </Typography>
-              <Stack alignItems="flex-end">
-                <Typography variant="caption" sx={{ color: 'text.secondary' }}>
-                  O‘rin
-                </Typography>
-                <Typography variant="body2" sx={{ fontVariantNumeric: 'tabular-nums' }}>
-                  {result.rank || '—'}
-                </Typography>
-              </Stack>
-              <Stack alignItems="flex-end">
-                <Typography variant="caption" sx={{ color: 'text.secondary' }}>
-                  Ball
-                </Typography>
-                <Typography variant="body2" sx={{ fontVariantNumeric: 'tabular-nums' }}>
-                  {result.score || '—'}
-                </Typography>
-              </Stack>
-              <SeasonAwardIcon award={result.award} size={24} focusable={false} reserveSpace />
-            </Box>
-          ))}
-        </Stack>
-      ) : (
-        <Typography variant="body2" sx={{ mt: 1, color: 'text.secondary' }}>
-          Bu mavsum uchun ochiq natija topilmadi.
-        </Typography>
-      )}
+      <ParticipantHistory
+        key={participant.slug}
+        participant={participant}
+        seasonSlug={seasonSlug}
+        onClose={onClose}
+      />
     </>
   );
 }
 
 export function SeasonParticipantDialog({
   open,
+  fallback,
   seasonSlug,
   participantSlug,
   onClose,
 }: SeasonParticipantDialogProps) {
   const { data, loading, error } = useAsyncData(
-    () => seasonQueries.getParticipant(seasonSlug, participantSlug),
+    () => (fallback ? Promise.resolve(fallback) : seasonQueries.person(participantSlug)),
     null,
-    [seasonSlug, participantSlug]
+    [fallback, participantSlug]
   );
 
   return (
@@ -273,6 +280,7 @@ export function SeasonParticipantDialog({
         paper: {
           sx: {
             m: { xs: 1.25, sm: 2 },
+            maxWidth: 660,
             width: { xs: 'calc(100% - 20px)', sm: 'calc(100% - 32px)' },
           },
         },
@@ -288,11 +296,18 @@ export function SeasonParticipantDialog({
       >
         <UiIcon icon="solar:close-circle-linear" width={22} />
       </IconButton>
-      <DialogContent sx={{ px: { xs: 2, sm: 3 }, pt: 1 }}>
+      <DialogContent
+        sx={{
+          px: { xs: 2, sm: 3 },
+          pt: 0,
+          pb: 1,
+          mb: { xs: 1.5, sm: 2 },
+        }}
+      >
         {loading && <ParticipantSkeleton />}
         {error && <Alert severity="error">Ishtirokchi profilini yuklab bo‘lmadi.</Alert>}
         {!loading && !error && data && (
-          <ParticipantContent participant={data} seasonSlug={seasonSlug} />
+          <ParticipantContent participant={data} seasonSlug={seasonSlug} onClose={onClose} />
         )}
       </DialogContent>
     </Dialog>

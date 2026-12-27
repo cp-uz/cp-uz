@@ -4,6 +4,7 @@ import type { SeasonRepository } from '../../domain';
 import { publicRequest, optionalPublicRequest as requestJson } from 'shared/api/http';
 
 import {
+  normalizeStanding,
   normalizeSeasonEvent,
   normalizeSeasonDetail,
   normalizeSeasonSummary,
@@ -11,6 +12,16 @@ import {
 } from '../mappers';
 
 export const seasonRepository: SeasonRepository = {
+  async people() {
+    return (await publicRequest<ApiSchema<'Standing'>[]>('/api/v1/people/')).map(normalizeStanding);
+  },
+  async person(slug) {
+    return normalizeSeasonParticipant(
+      await publicRequest<ApiSchema<'ParticipantDetail'>>(
+        `/api/v1/people/${encodeURIComponent(slug)}/`
+      )
+    );
+  },
   async list() {
     return (await publicRequest<ApiSchema<'SeasonList'>[]>('/api/v1/seasons/')).map(
       normalizeSeasonSummary

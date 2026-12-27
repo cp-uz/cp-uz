@@ -1,10 +1,10 @@
 import 'app/styles/global.css';
 
 import { ProgressBar } from 'shared/ui/ProgressBar';
-import { useRef, useState, useEffect } from 'react';
 import { matchPath, useLocation } from 'react-router';
 import { themeConfig, ThemeProvider } from 'app/theme';
 import { appRoutes, appRoutePatterns } from 'shared/config';
+import { useRef, useState, useEffect, useLayoutEffect } from 'react';
 import { defaultSettings, SettingsProvider } from 'app/providers/settings';
 import { LoadingScreen, readBootLoadingFactIndex } from 'shared/ui/LoadingScreen';
 
@@ -27,15 +27,16 @@ function BootExperienceOverlay() {
 
 export default function App({ children }: AppProps) {
   const { pathname } = useLocation();
-  const seasonMatch =
-    matchPath(appRoutePatterns.seasonEvent, pathname) ??
-    matchPath(appRoutePatterns.season, pathname);
+  const seasonMatch = matchPath(appRoutePatterns.independentSeason, pathname)
+    ? null
+    : (matchPath(appRoutePatterns.seasonEvent, pathname) ??
+      matchPath(appRoutePatterns.season, pathname));
   // Event details belong to the same timeline, including when closed or reached via Back.
   const scrollKey = seasonMatch?.params.seasonSlug
     ? appRoutes.season(seasonMatch.params.seasonSlug)
     : pathname;
 
-  useEffect(() => {
+  useLayoutEffect(() => {
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, [scrollKey]);
 

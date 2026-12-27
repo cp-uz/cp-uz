@@ -1,0 +1,156 @@
+{
+  "code": "ICPC-NEF",
+  "slug": "icpc-northern-eurasia-finals-2020",
+  "title": "ICPC 2020 — Shimoliy Yevrosiyo finali (onlayn)",
+  "short_title": "Onlayn mintaqaviy final",
+  "summary": "Temurbek Xo‘jayev ishtirokidagi Innopolis jamoasi 20-o‘rinni, «MathX» jamoasi 56-o‘rinni egalladi.",
+  "description": "2020-yil dekabrdagi onlayn bosqich natijalari. Eng yaxshi jamoalar 2021-yil aprelida o‘tkazilgan alohida finalga taklif qilingan.",
+  "type": "international",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "day",
+  "start_date": "2020-12-13",
+  "timezone": "Asia/Tashkent",
+  "location": "Onlayn",
+  "mode": "online",
+  "organizer": "ICPC Northern Eurasia",
+  "is_featured": false,
+  "order": 30,
+  "route_memberships": [
+    {
+      "route_code": "icpc",
+      "order": 30,
+      "label": "Onlayn mintaqaviy final",
+      "node_style": "final"
+    }
+  ],
+  "resources": [
+    {
+      "type": "results",
+      "title": "To‘liq natijalar jadvali",
+      "url": "https://neerc.ifmo.ru/archive/2020/standings-online.html",
+      "is_official": true,
+      "order": 10
+    },
+    {
+      "type": "tasks",
+      "title": "Final masalalari (PDF)",
+      "url": "https://neerc.ifmo.ru/archive/2020/nerc-2020-online-statement.pdf",
+      "is_official": true,
+      "order": 20
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "Mintaqaviy final natijalari",
+      "url": "https://neerc.ifmo.ru/archive/2020/standings-online.html",
+      "publisher": "ICPC Northern Eurasia",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "Musobaqa sanasi va masalalari",
+      "url": "https://neerc.ifmo.ru/archive/2020/nerc-2020-online-statement.pdf",
+      "publisher": "ICPC Northern Eurasia",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "O‘zbekiston bosqichidagi jamoalar tarkibi",
+      "url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "publisher": "ICPC",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    }
+  ],
+  "results": [
+    {
+      "key": "nef2020:team:4",
+      "team": {
+        "name": "Innopolis U V",
+        "school": "Innopolis University",
+        "country_code": "RUS",
+        "roster": "Khujaev, Kochekov, Ismaeel",
+        "roster_slugs": [
+          "temurbek-khujaev",
+          null,
+          null
+        ]
+      },
+      "rank": 20,
+      "score": 8,
+      "penalty_seconds": 59820,
+      "problem_results": "+2 -1 + +3 +1 . +1 . . . + + + . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/standings-online.html",
+      "order": 1
+    },
+    {
+      "key": "nef2020:team:1",
+      "team": {
+        "name": "MathX",
+        "school": "Tashkent University of Information Technologies - Tashkent",
+        "country_code": "UZB",
+        "roster": "Husayn Hasanov, Jamshidxon A'lam og'li Qodirov, Nazarbek Boltabayev",
+        "roster_slugs": [
+          "icpc-husayn-hasanov-tuit",
+          "icpc-jamshidxon-qodirov",
+          "icpc-nazarbek-boltabayev"
+        ]
+      },
+      "rank": 56,
+      "score": 6,
+      "penalty_seconds": 55620,
+      "problem_results": "+4 +5 + . +1 . -8 . . . + . +2 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/standings-online.html",
+      "order": 2
+    },
+    {
+      "key": "nef2020:team:2",
+      "team": {
+        "name": "MSU Tashkent 1 Awesome Team",
+        "school": "Moscow State University - Tashkent",
+        "country_code": "UZB",
+        "roster": "Akmal Ashirmatov, Shaxzod Toshpulatov, Igor Dostavalov",
+        "roster_slugs": [
+          "icpc-akmal-ashirmatov",
+          "icpc-shaxzod-toshpulatov",
+          null
+        ]
+      },
+      "rank": 68,
+      "score": 5,
+      "penalty_seconds": 27240,
+      "problem_results": "+ . + . +2 . . . . . +1 -4 +1 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/standings-online.html",
+      "order": 3
+    },
+    {
+      "key": "nef2020:team:3",
+      "team": {
+        "name": "Inglourious Basterds",
+        "school": "Tashkent University of Information Technologies - Tashkent",
+        "country_code": "UZB",
+        "roster": "Ulugbek Abdimanabov, Asadullo Ganiev, Doniyorbek Urinboyev",
+        "roster_slugs": [
+          "icpc-ulugbek-abdimanabov",
+          "icpc-asadullo-ganiev",
+          null
+        ]
+      },
+      "rank": 94,
+      "score": 5,
+      "penalty_seconds": 40560,
+      "problem_results": "+4 -2 + . +1 -2 . . . . + -1 +3 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/standings-online.html",
+      "order": 4
+    }
+  ]
+}

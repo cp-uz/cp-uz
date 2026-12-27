@@ -1,0 +1,87 @@
+{
+  "code": "ICPC-NWERC",
+  "slug": "icpc-nwerc-2023",
+  "title": "ICPC 2023 — Shimoli-g‘arbiy Yevropa mintaqaviy bosqichi",
+  "short_title": "NWERC",
+  "summary": "Asadullo Ganiev ishtirokidagi jamoa ikkinchi o‘rinni egallab, oltin medal va jahon finaliga yo‘llanma oldi.",
+  "description": "Saarland universiteti nomidan Asadullo Ganiev, Egor Gorbachev va Janine Lohse qatnashdi. Jamoa 12 ta masaladan 11 tasini yechdi va 1520 daqiqa jarima bilan 2-o‘rinni egalladi.",
+  "type": "international",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "day",
+  "start_date": "2023-11-26",
+  "timezone": "Europe/Amsterdam",
+  "location": "Delft, Niderlandiya",
+  "mode": "onsite",
+  "organizer": "NWERC",
+  "is_featured": false,
+  "order": 25,
+  "route_memberships": [
+    {
+      "route_code": "icpc-europe",
+      "order": 25,
+      "label": "NWERC",
+      "node_style": "final"
+    }
+  ],
+  "resources": [
+    {
+      "type": "results",
+      "title": "Natijalar jadvali",
+      "url": "https://2023.nwerc.eu/main/scoreboard.html",
+      "is_official": true,
+      "order": 10
+    },
+    {
+      "type": "participants",
+      "title": "Jamoa tarkibi",
+      "url": "https://www.mpi-inf.mpg.de/news/detail/best-result-for-a-german-university-in-almost-10-years-saarland-university-wins-gold-medal-in-international-programming-competition",
+      "is_official": true,
+      "order": 20
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "Yakuniy natijalar",
+      "url": "https://2023.nwerc.eu/main/scoreboard.html",
+      "publisher": "NWERC",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "Jamoa tarkibi",
+      "url": "https://www.mpi-inf.mpg.de/news/detail/best-result-for-a-german-university-in-almost-10-years-saarland-university-wins-gold-medal-in-international-programming-competition",
+      "publisher": "Max Planck Institute for Informatics",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    }
+  ],
+  "results": [
+    {
+      "key": "icpc-nwerc-2023:team:1",
+      "team": {
+        "name": "<(OvO)>",
+        "school": "Saarland University",
+        "country_code": "DEU",
+        "roster": "Asadullo Ganiev, Egor Gorbachev, Janine Lohse",
+        "roster_slugs": [
+          "icpc-asadullo-ganiev",
+          null,
+          null
+        ]
+      },
+      "rank": 2,
+      "score": 11,
+      "penalty_seconds": 91200,
+      "problem_results": "+ . + + + +1 + + + + + +",
+      "is_local": false,
+      "result_url": "https://2023.nwerc.eu/main/scoreboard.html",
+      "order": 1,
+      "medal": "gold",
+      "category": "ICPC World Finals 2024 musobaqasiga yo‘llanma"
+    }
+  ]
+}

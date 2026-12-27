@@ -10,59 +10,64 @@ export function HomeTeam() {
       component="section"
       aria-labelledby="team-heading"
       sx={{
-        py: { xs: 7, md: 9 },
-        bgcolor: 'background.neutral',
-        contentVisibility: 'auto',
-        containIntrinsicSize: 'auto 1700px',
+        py: { xs: 4, md: 6 },
+        borderBlock: '1px solid',
+        borderColor: 'divider',
+        bgcolor: 'rgba(var(--palette-grey-500Channel) / 0.055)',
       }}
     >
       <Container maxWidth="xl">
-        <Box sx={{ mb: { xs: 4, md: 5 }, maxWidth: 640 }}>
-          <Typography component="span" variant="subtitle2" sx={{ color: 'primary.dark' }}>
-            Platforma ortidagi insonlar
-          </Typography>
-          <Typography id="team-heading" component="h2" variant="h3" sx={{ mt: 1 }}>
-            cp uz; jamoasi
-          </Typography>
-          <Typography sx={{ mt: 1.5, color: 'text.secondary' }}>
-            O‘zbek sport dasturlash hamjamiyatini birga rivojlantirayotgan jamoa.
-          </Typography>
-        </Box>
-
+        <Typography
+          id="team-heading"
+          component="h2"
+          variant="h3"
+          sx={{ mb: { xs: 2.5, md: 4 }, letterSpacing: '-0.025em' }}
+        >
+          cp.uz jamoasi
+        </Typography>
         <Box
           sx={{
-            gap: { xs: 4, sm: 3, md: 3.5 },
             display: 'grid',
+            gap: { xs: 2, sm: 3, lg: 4 },
             gridTemplateColumns: {
-              xs: '1fr',
-              md: 'repeat(3, minmax(0, 1fr))',
+              xs: 'minmax(0,1fr)',
+              sm: 'repeat(2,minmax(0,1fr))',
+              lg: 'repeat(3,minmax(0,1fr))',
             },
           }}
         >
           {teamMembers.map((member) => (
-            <Box component="article" key={member.name}>
+            <Box
+              component="article"
+              key={member.name}
+              sx={{ display: 'flex', alignItems: 'center', gap: { xs: 2, md: 2.5 } }}
+            >
               <Box
                 component="img"
                 src={member.image}
                 alt={`${member.name} portreti`}
-                width={640}
-                height={640}
+                width={112}
+                height={112}
                 loading="lazy"
                 decoding="async"
                 sx={{
-                  width: '100%',
-                  display: 'block',
+                  width: { xs: 68, sm: 80, md: 104 },
+                  height: 'auto',
                   aspectRatio: '1 / 1',
+                  flexShrink: 0,
                   objectFit: 'cover',
-                  bgcolor: 'background.paper',
+                  borderRadius: 1,
+                  bgcolor: 'background.neutral',
                 }}
               />
-              <Typography component="h3" variant="h6" sx={{ mt: 2, fontWeight: 600 }}>
-                {member.name}
-              </Typography>
-              <Typography variant="body2" sx={{ mt: 0.5, color: 'text.secondary' }}>
-                {member.role}
-              </Typography>
+              <Box>
+                <Typography component="h3" variant="subtitle1">
+                  {member.name}
+                </Typography>
+                <Typography variant="body2" sx={{ mt: 0.375, color: 'text.secondary' }}>
+                  {member.role}
+                </Typography>
+              </Box>
             </Box>
           ))}
         </Box>

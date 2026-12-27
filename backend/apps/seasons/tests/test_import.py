@@ -265,6 +265,38 @@ class SeasonImportTests(TestCase):
 
             self.assertFalse(Season.objects.exists())
 
+    def test_student_standings_round_trip_without_inventing_participant_profiles(self):
+        payload = self.seed_payload()
+        season = payload["seasons"][0]
+        season["audience"] = "university"
+        event = season["events"][0]
+        event["results"] = [
+            {
+                "key": "team:alpha",
+                "team": {"name": "Alpha", "school": "University", "roster": "A, B, C"},
+                "rank": 1,
+                "score": 2,
+                "penalty_seconds": 3900,
+                "problem_results": "+ +2 -3 .",
+            }
+        ]
+        with TemporaryDirectory() as directory:
+            path = self.write_seed(directory, payload)
+            for _ in range(2):
+                call_command("import_seasons", path=path, prune=True, stdout=StringIO())
+
+        self.assertEqual(Team.objects.count(), 1)
+        self.assertEqual(Participant.objects.count(), 0)
+        self.assertEqual(ResultEntry.objects.count(), 1)
+        self.assertEqual(self.client.get("/api/v1/seasons/").json()[0]["audience"], "university")
+        graph = self.client.get("/api/v1/seasons/2025-2026/").json()
+        self.assertEqual(graph["audience"], "university")
+        row = graph["events"][0]["results"][0]
+        self.assertEqual(row["team"]["roster"], "A, B, C")
+        self.assertEqual(row["team"]["school"], "University")
+        self.assertEqual(row["penalty_seconds"], 3900)
+        self.assertEqual(row["problem_results"], "+ +2 -3 .")
+
     def test_prune_removes_stale_team_members(self):
         with TemporaryDirectory() as directory:
             payload = self.seed_payload()

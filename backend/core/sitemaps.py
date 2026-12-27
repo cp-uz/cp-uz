@@ -5,6 +5,7 @@ from apps.problems.models import Problem
 from apps.seasons.models import Event, PublicationStatus, Season
 from common.frontend_routes import (
     DICTIONARY_ROOT,
+    PEOPLE_ROOT,
     ROADMAP_ROOT,
     algorithm_path,
     season_path,
@@ -119,6 +120,8 @@ class StaticSitemap(Sitemap):
         "articles": (algorithm_path(), 0.9),
         "problems": (task_path(), 0.85),
         "seasons": (season_path(), 0.75),
+        "independent": (season_path("norasmiy"), 0.65),
+        "people": (f"{PEOPLE_ROOT}/", 0.7),
         "roadmap": (f"{ROADMAP_ROOT}/", 0.7),
         "glossary": (f"{DICTIONARY_ROOT}/", 0.6),
     }

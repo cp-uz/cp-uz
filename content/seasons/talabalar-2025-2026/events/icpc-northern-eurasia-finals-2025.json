@@ -1,0 +1,203 @@
+{
+  "code": "ICPC-NEF",
+  "slug": "icpc-northern-eurasia-finals-2025",
+  "title": "ICPC 2025 — Shimoliy Yevrosiyo finali",
+  "short_title": "Shimoliy Yevrosiyo finali",
+  "summary": "«Don't panic, Sirojiddin!» jamoasi 7 ta masala yechib, 50-o‘rinni egalladi.",
+  "description": "Jadvalda O‘zbekiston vakillari qatnashgan jamoalardan tanlangan natijalar keltirilgan. O‘rinlar xalqaro jadvaldagi tartibda berilgan.",
+  "type": "international",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "day",
+  "start_date": "2025-12-17",
+  "timezone": "Asia/Almaty",
+  "location": "Olmaota, Qozog‘iston",
+  "mode": "onsite",
+  "organizer": "ICPC Northern Eurasia",
+  "is_featured": false,
+  "order": 30,
+  "route_memberships": [
+    {
+      "route_code": "icpc",
+      "order": 30,
+      "label": "Shimoliy Yevrosiyo finali",
+      "node_style": "final"
+    }
+  ],
+  "resources": [
+    {
+      "type": "results",
+      "title": "To‘liq natijalar jadvali",
+      "url": "https://neerc.ifmo.ru/archive/2025/standings.html",
+      "is_official": true,
+      "order": 10
+    },
+    {
+      "type": "tasks",
+      "title": "Final masalalari (PDF)",
+      "url": "https://neerc.ifmo.ru/archive/2025/nef-2025-statement.pdf",
+      "is_official": true,
+      "order": 20
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "Mintaqaviy final natijalari",
+      "url": "https://neerc.ifmo.ru/archive/2025/standings.html",
+      "publisher": "ICPC Northern Eurasia",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "Musobaqa sanasi va masalalari",
+      "url": "https://neerc.ifmo.ru/archive/2025/nef-2025-statement.pdf",
+      "publisher": "ICPC Northern Eurasia",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "O‘zbekiston bosqichidagi jamoalar tarkibi",
+      "url": "https://contest.yandex.ru/contest/84297/standings",
+      "publisher": "ICPC",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    }
+  ],
+  "results": [
+    {
+      "key": "nef2025:team:1",
+      "team": {
+        "name": "Don't panic, Sirojiddin!",
+        "school": "Tashkent U of Information Technologies",
+        "country_code": "UZB",
+        "roster": "Davlatbek Mirokilov, Azizbek Ma'rufjonov, Shohruh Rahmatillayev",
+        "roster_slugs": [
+          "icpc-davlatbek-mirokilov",
+          "icpc-azizbek-marufjonov",
+          "shohruh-rahmatillayev"
+        ]
+      },
+      "rank": 50,
+      "score": 7,
+      "penalty_seconds": 40800,
+      "problem_results": "+ + . + . + +4 + . . . . +",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2025/standings.html",
+      "order": 1,
+      "award_title": "II darajali diplom"
+    },
+    {
+      "key": "nef2025:team:2",
+      "team": {
+        "name": "Unexpected ones",
+        "school": "Tashkent U of Human Sciences",
+        "country_code": "UZB",
+        "roster": "Ismailov, Kurbonov, Sunnatov",
+        "roster_slugs": [
+          null,
+          null,
+          "asilbek-sunnatov"
+        ]
+      },
+      "rank": 69,
+      "score": 6,
+      "penalty_seconds": 17760,
+      "problem_results": "+ + . +2 . +1 -1 + . . . . +",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2025/standings.html",
+      "order": 2,
+      "award_title": "III darajali diplom"
+    },
+    {
+      "key": "nef2025:team:3",
+      "team": {
+        "name": "Awesome Team",
+        "school": "Moscow State U - Tashkent",
+        "country_code": "UZB",
+        "roster": "Rafael Ashrapov, Svyatoslav Kim, Rodion Sofenkov",
+        "roster_slugs": [
+          "icpc-rafael-ashrapov",
+          "icpc-svyatoslav-kim",
+          null
+        ]
+      },
+      "rank": 80,
+      "score": 6,
+      "penalty_seconds": 21960,
+      "problem_results": "+1 + . + . +1 -1 + . . . . +",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2025/standings.html",
+      "order": 3,
+      "award_title": "III darajali diplom"
+    },
+    {
+      "key": "nef2025:team:4",
+      "team": {
+        "name": "Three Dinosaurs",
+        "school": "New Uzbekistan U",
+        "country_code": "UZB",
+        "roster": "Mardon Hazratov, Muhammadayubkhon Erkinov, Husanboy Mansuraliyev",
+        "roster_slugs": [
+          "mardon-hazratov",
+          "muhammadayubxon-erkinov",
+          "husanboy-mansuraliyev"
+        ]
+      },
+      "rank": 84,
+      "score": 6,
+      "penalty_seconds": 22560,
+      "problem_results": "+ + . +1 . +1 -10 + . . . . +",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2025/standings.html",
+      "order": 4,
+      "award_title": "III darajali diplom"
+    },
+    {
+      "key": "nef2025:team:5",
+      "team": {
+        "name": "Asteroids",
+        "school": "New Uzbekistan U",
+        "country_code": "UZB",
+        "roster": "Azamat Rustamov, Javohir Toshtemirov, Ismoilmirzo Inoyatov",
+        "roster_slugs": [
+          null,
+          "javohir-toshtemirov",
+          null
+        ]
+      },
+      "rank": 116,
+      "score": 6,
+      "penalty_seconds": 36600,
+      "problem_results": "+ + . +1 . +2 -3 +1 . . . . +",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2025/standings.html",
+      "order": 5,
+      "award_title": "III darajali diplom"
+    },
+    {
+      "key": "nef2025:team:6",
+      "team": {
+        "name": "ZeroBased",
+        "school": "Amity U in Tashkent",
+        "country_code": "UZB",
+        "roster": "Zarnigor Rakhimova, Suhrobjon Sultonmahmudov, Afzal Qodirov",
+        "roster_slugs": [
+          "zarnigor-raximova",
+          null,
+          null
+        ]
+      },
+      "rank": 255,
+      "score": 3,
+      "penalty_seconds": 33360,
+      "problem_results": ". +2 . . . + . +3 . . . . -2",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2025/standings.html",
+      "order": 6
+    }
+  ]
+}

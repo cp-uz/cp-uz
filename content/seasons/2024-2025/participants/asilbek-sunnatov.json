@@ -1,5 +1,36 @@
 {
   "full_name": "Asilbek Sunnatov",
   "slug": "asilbek-sunnatov",
-  "country_code": "UZB"
+  "country_code": "UZB",
+  "school": "Muhammad al-Xorazmiy nomidagi ixtisoslashtirilgan maktab",
+  "platform_accounts": [
+    {
+      "platform": "codeforces",
+      "handle": "AsilbekSunnatov",
+      "url": "https://codeforces.com/profile/AsilbekSunnatov",
+      "is_verified": true,
+      "order": 0
+    },
+    {
+      "platform": "atcoder",
+      "handle": "The_Samurai",
+      "url": "https://atcoder.jp/users/The_Samurai",
+      "is_verified": true,
+      "order": 1
+    },
+    {
+      "platform": "kepuz",
+      "handle": "The_Samurai",
+      "url": "https://kep.uz/users/user/The_Samurai",
+      "is_verified": true,
+      "order": 2
+    },
+    {
+      "platform": "robocontest",
+      "handle": "asilbek_sunnatov",
+      "url": "https://robocontest.uz/profile/asilbek_sunnatov",
+      "is_verified": true,
+      "order": 3
+    }
+  ]
 }

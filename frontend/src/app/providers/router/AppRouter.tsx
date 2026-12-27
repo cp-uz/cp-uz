@@ -1,6 +1,7 @@
 import type { ComponentType, PropsWithChildren } from 'react';
 
-import { Outlet, RouterProvider, createBrowserRouter } from 'react-router';
+import { RouterProvider } from 'react-router/dom';
+import { Outlet, createBrowserRouter } from 'react-router';
 
 import { routesSection } from './config/routes';
 import { RouteErrorBoundary } from './ui/RouteErrorBoundary';

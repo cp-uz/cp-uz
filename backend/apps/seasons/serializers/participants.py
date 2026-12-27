@@ -22,6 +22,9 @@ class ParticipantPlatformAccountSerializer(serializers.ModelSerializer):
             "url",
             "title",
             "is_verified",
+            "max_rating_title",
+            "max_rating",
+            "rating_date",
             "order",
         )
 
@@ -48,7 +51,28 @@ class ParticipantSerializer(serializers.ModelSerializer):
         return [alias.name for alias in obj.aliases.all()]
 
 
+class StandingSerializer(serializers.Serializer):
+    slug = serializers.SlugField()
+    full_name = serializers.CharField()
+    photo_url = serializers.CharField(allow_blank=True)
+    school = serializers.CharField(allow_blank=True)
+    university = serializers.CharField(allow_blank=True)
+    team_name = serializers.CharField(allow_blank=True)
+    school_count = serializers.IntegerField()
+    university_count = serializers.IntegerField()
+    medals = serializers.IntegerField()
+    cf_handle = serializers.CharField(allow_blank=True)
+    cf_max_rating = serializers.IntegerField(allow_null=True)
+    cf_max_title = serializers.CharField(allow_blank=True)
+    cf_date = serializers.DateField(allow_null=True)
+    highlight = serializers.CharField(allow_blank=True)
+
+
 class ParticipantSeasonResultSerializer(serializers.ModelSerializer):
+    season_slug = serializers.CharField(source="event.season.slug", read_only=True)
+    audience = serializers.CharField(source="event.season.audience", read_only=True)
+    team_name = serializers.CharField(source="team.name", read_only=True, default="")
+    university = serializers.CharField(source="team.school", read_only=True, default="")
     event_slug = serializers.CharField(source="event.slug", read_only=True)
     event_title = serializers.CharField(source="event.title", read_only=True)
     event_short_title = serializers.CharField(source="event.short_title", read_only=True)
@@ -66,6 +90,10 @@ class ParticipantSeasonResultSerializer(serializers.ModelSerializer):
             "event_short_title",
             "event_start_date",
             "event_end_date",
+            "season_slug",
+            "audience",
+            "team_name",
+            "university",
             "rank",
             "score",
             "score_label",
@@ -78,11 +106,16 @@ class ParticipantSeasonResultSerializer(serializers.ModelSerializer):
 
 
 class ParticipantDetailSerializer(ParticipantSerializer):
+    standing = StandingSerializer(read_only=True)
     platform_accounts = ParticipantPlatformAccountSerializer(many=True, read_only=True)
     season_results = ParticipantSeasonResultSerializer(many=True, read_only=True)
 
     class Meta(ParticipantSerializer.Meta):
-        fields = ParticipantSerializer.Meta.fields + ("platform_accounts", "season_results")
+        fields = ParticipantSerializer.Meta.fields + (
+            "platform_accounts",
+            "season_results",
+            "standing",
+        )
 
 
 class TeamMemberSerializer(serializers.ModelSerializer):
@@ -98,7 +131,7 @@ class TeamSerializer(serializers.ModelSerializer):
 
     class Meta:
         model = Team
-        fields = ("id", "name", "code", "country_code", "school", "members")
+        fields = ("id", "name", "code", "country_code", "school", "roster", "members")
 
 
 class ResultEntrySerializer(serializers.ModelSerializer):
@@ -112,6 +145,8 @@ class ResultEntrySerializer(serializers.ModelSerializer):
             "rank",
             "score",
             "score_label",
+            "penalty_seconds",
+            "problem_results",
             "medal",
             "award_title",
             "category",

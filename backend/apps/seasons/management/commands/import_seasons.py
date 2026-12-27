@@ -10,6 +10,7 @@ from django.db import transaction
 from django.utils.text import slugify
 
 from apps.seasons.importing.content import DEFAULT_DATA_PATH, SeasonContentReader
+from apps.seasons.importing.people import import_people
 from apps.seasons.models import (
     Event,
     EventEdge,
@@ -69,6 +70,8 @@ class Command(SeasonContentReader, BaseCommand):
         seasons_data = payload.get("seasons")
 
         self.stats: Counter[str] = Counter()
+        self.rosters: dict[Team, list[str | None]] = {}
+        self.unlinked_teams = []
         try:
             with transaction.atomic():
                 if options["clear"]:
@@ -77,6 +80,14 @@ class Command(SeasonContentReader, BaseCommand):
                     self.stats["cleared"] += deleted
                 for season_data in seasons_data:
                     self.import_season(season_data, prune=options["prune"])
+                if self.rosters or (path / "people.json").is_file():
+                    if self.unlinked_teams:
+                        TeamMember.objects.filter(
+                            team_id__in=self.unlinked_teams,
+                            role=TeamMember.Role.CONTESTANT,
+                            participant__in_directory=True,
+                        ).delete()
+                    import_people(path, self.rosters)
                 if options["dry_run"]:
                     transaction.set_rollback(True)
         except (ValidationError, ValueError, TypeError, KeyError) as exc:
@@ -113,6 +124,7 @@ class Command(SeasonContentReader, BaseCommand):
             {"slug": slug},
             {
                 "title": self.required(data, "title", f"season[{slug}]"),
+                "audience": data.get("audience", Season.Audience.SCHOOL),
                 "summary": data.get("summary", ""),
                 "start_date": self.parsed_date(
                     self.required(data, "start_date", f"season[{slug}]"),
@@ -479,6 +491,8 @@ class Command(SeasonContentReader, BaseCommand):
             account_keys.add((platform, handle))
         if authoritative and prune:
             for account in participant.platform_accounts.all():
+                if participant.in_directory and account.rating_date:
+                    continue
                 if (account.platform, account.handle) not in account_keys:
                     account.delete()
                     self.stats["participant_accounts_deleted"] += 1
@@ -511,11 +525,24 @@ class Command(SeasonContentReader, BaseCommand):
                 "code": data.get("code", ""),
                 "country_code": data.get("country_code", "UZB"),
                 "school": data.get("school", ""),
+                "roster": data.get("roster", ""),
                 "notes": data.get("notes", ""),
             },
             "teams",
         )
         member_keys: set[tuple[str, str]] = set()
+        if "roster_slugs" in data:
+            if "members" in data or len(data["roster_slugs"]) != len(team.roster.split(",")):
+                raise ValueError(f"{name}: roster_slugs tarkibga mos kelmadi.")
+            self.rosters[team] = data["roster_slugs"]
+        elif (
+            prune
+            and team.roster
+            and "members" not in data
+            and event.season.audience == Season.Audience.UNIVERSITY
+        ):
+            # Keep manually maintained roles when the last curated roster link is removed.
+            self.unlinked_teams.append(team.pk)
         for index, member_data in enumerate(data.get("members", [])):
             participant = self.resolve_participant(
                 member_data["participant"], participants, prune=prune
@@ -579,6 +606,8 @@ class Command(SeasonContentReader, BaseCommand):
                     data.get("score"), f"event[{event.code}].results[{index}].score"
                 ),
                 "score_label": data.get("score_label", ""),
+                "penalty_seconds": data.get("penalty_seconds"),
+                "problem_results": data.get("problem_results", ""),
                 "medal": medal,
                 "award_title": data.get("award_title", ""),
                 "category": data.get("category", ""),

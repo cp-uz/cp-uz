@@ -1,0 +1,1012 @@
+{
+  "code": "ICPC-Q",
+  "slug": "icpc-uzbekistan-2021-saralash",
+  "title": "ICPC 2021 — O‘zbekiston va Tojikiston saralashi",
+  "short_title": "Saralash",
+  "summary": "«MSU Tashkent 1 Awesome Team» jamoasi 9 ta masalani yechib, birinchi o‘rinni egalladi.",
+  "description": "ICPC Global jadvalida 66 ta jamoa qayd etilgan. Saralash natijalari O‘zbekiston bosqichiga yo‘llanma olish uchun asos bo‘lgan.",
+  "type": "selection",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "day",
+  "start_date": "2021-12-12",
+  "timezone": "Asia/Tashkent",
+  "location": "O‘zbekiston va Tojikiston",
+  "venue": "",
+  "mode": "online",
+  "platform": "",
+  "organizer": "ICPC Uzbekistan",
+  "eligibility": "Bir universitet nomidan qatnashadigan uch nafar talabadan iborat jamoalar.",
+  "is_featured": false,
+  "order": 10,
+  "route_memberships": [
+    {
+      "route_code": "icpc",
+      "order": 10,
+      "label": "Saralash",
+      "node_style": "default"
+    }
+  ],
+  "resources": [
+    {
+      "type": "scoreboard",
+      "title": "Rasmiy natijalar jadvali",
+      "url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "is_official": true,
+      "order": 10
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "Rasmiy natijalar jadvali",
+      "url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "publisher": "ICPC Global",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    },
+    {
+      "type": "official",
+      "title": "Musobaqa ma’lumotlari",
+      "url": "https://icpc.global/regionals/finder/UTQC-2022",
+      "publisher": "ICPC Global",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    }
+  ],
+  "results": [
+    {
+      "key": "q21:team:45db892a24c918e6",
+      "team": {
+        "name": "MSU Tashkent 1 Awesome Team",
+        "country_code": "UZB",
+        "school": "Tashkent branch of Moscow State University"
+      },
+      "rank": 1,
+      "score": 9,
+      "penalty_seconds": 69840,
+      "award_title": "I darajali diplom",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 1
+    },
+    {
+      "key": "q21:team:ea2fb9a40d858e18",
+      "team": {
+        "name": "Urgench Branch of TUIT #1",
+        "country_code": "UZB",
+        "school": "Urgench branch of Tashkent University of Information Technologies"
+      },
+      "rank": 2,
+      "score": 8,
+      "penalty_seconds": 68520,
+      "award_title": "I darajali diplom",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 2
+    },
+    {
+      "key": "q21:team:2177537d2129e054",
+      "team": {
+        "name": "pfff",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies"
+      },
+      "rank": 3,
+      "score": 8,
+      "penalty_seconds": 69660,
+      "award_title": "I darajali diplom",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 3
+    },
+    {
+      "key": "q21:team:c475ddb16d0cf3e8",
+      "team": {
+        "name": "Urgench Branch of TUIT #2",
+        "country_code": "UZB",
+        "school": "Urgench branch of Tashkent University of Information Technologies"
+      },
+      "rank": 4,
+      "score": 8,
+      "penalty_seconds": 74160,
+      "award_title": "I darajali diplom",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 4
+    },
+    {
+      "key": "q21:team:edf08300388df202",
+      "team": {
+        "name": "Tashkent U of IT: Algo_experts",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies"
+      },
+      "rank": 5,
+      "score": 8,
+      "penalty_seconds": 77700,
+      "award_title": "I darajali diplom",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 5
+    },
+    {
+      "key": "q21:team:030dc1f936c3415a",
+      "team": {
+        "name": "Lorem Ipsum",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies"
+      },
+      "rank": 6,
+      "score": 8,
+      "penalty_seconds": 84660,
+      "award_title": "I darajali diplom",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 6
+    },
+    {
+      "key": "q21:team:b7223212c059b129",
+      "team": {
+        "name": "RUNTIME tERROR",
+        "country_code": "UZB",
+        "school": "Samarkand branch of Tashkent University of Information Technologies"
+      },
+      "rank": 7,
+      "score": 7,
+      "penalty_seconds": 32460,
+      "award_title": "II darajali diplom",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 7
+    },
+    {
+      "key": "q21:team:22bc08d60a84e11c",
+      "team": {
+        "name": "SLD Group",
+        "country_code": "UZB",
+        "school": "Samarkand branch of Tashkent University of Information Technologies"
+      },
+      "rank": 8,
+      "score": 7,
+      "penalty_seconds": 41880,
+      "award_title": "II darajali diplom",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 8
+    },
+    {
+      "key": "q21:team:0a0012d41506ab62",
+      "team": {
+        "name": "oVerfitting",
+        "country_code": "UZB",
+        "school": "Samarkand branch of Tashkent University of Information Technologies"
+      },
+      "rank": 9,
+      "score": 7,
+      "penalty_seconds": 54960,
+      "award_title": "II darajali diplom",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 9
+    },
+    {
+      "key": "q21:team:02520c7d7a62f399",
+      "team": {
+        "name": "LifePC Group",
+        "country_code": "UZB",
+        "school": "Samarkand State University"
+      },
+      "rank": 10,
+      "score": 7,
+      "penalty_seconds": 60840,
+      "award_title": "II darajali diplom",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 10
+    },
+    {
+      "key": "q21:team:49f5b0e488cfa66c",
+      "team": {
+        "name": "Copilot",
+        "country_code": "UZB",
+        "school": "Samarkand branch of Tashkent University of Information Technologies"
+      },
+      "rank": 11,
+      "score": 7,
+      "penalty_seconds": 63120,
+      "award_title": "II darajali diplom",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 11
+    },
+    {
+      "key": "q21:team:72df5ccc470ed59e",
+      "team": {
+        "name": "IT_ladys",
+        "country_code": "UZB",
+        "school": "Samarkand branch of Tashkent University of Information Technologies"
+      },
+      "rank": 12,
+      "score": 7,
+      "penalty_seconds": 71820,
+      "award_title": "II darajali diplom",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 12
+    },
+    {
+      "key": "q21:team:6624962aaf4d57c9",
+      "team": {
+        "name": "Best Team",
+        "country_code": "UZB",
+        "school": "Samarkand branch of Tashkent University of Information Technologies"
+      },
+      "rank": 13,
+      "score": 7,
+      "penalty_seconds": 72780,
+      "award_title": "II darajali diplom",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 13
+    },
+    {
+      "key": "q21:team:a9119306dcbece8f",
+      "team": {
+        "name": "Dream Team",
+        "country_code": "UZB",
+        "school": "Samarkand State University"
+      },
+      "rank": 14,
+      "score": 7,
+      "penalty_seconds": 75840,
+      "award_title": "II darajali diplom",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 14
+    },
+    {
+      "key": "q21:team:8799ff4567e692d8",
+      "team": {
+        "name": "Head_Shot",
+        "country_code": "TJK",
+        "school": "Russian-Tajik Slavonic University"
+      },
+      "rank": 15,
+      "score": 7,
+      "penalty_seconds": 78600,
+      "award_title": "II darajali diplom",
+      "is_local": false,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 15
+    },
+    {
+      "key": "q21:team:d6b40c9a26d972ee",
+      "team": {
+        "name": "thephaza",
+        "country_code": "UZB",
+        "school": "Samarkand branch of Tashkent University of Information Technologies"
+      },
+      "rank": 16,
+      "score": 7,
+      "penalty_seconds": 81000,
+      "award_title": "II darajali diplom",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 16
+    },
+    {
+      "key": "q21:team:a4b6b9d1e53ada03",
+      "team": {
+        "name": "Dasturbek",
+        "country_code": "UZB",
+        "school": "Samarkand State University"
+      },
+      "rank": 17,
+      "score": 7,
+      "penalty_seconds": 83520,
+      "award_title": "II darajali diplom",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 17
+    },
+    {
+      "key": "q21:team:7f325a4eb73279b7",
+      "team": {
+        "name": "MGUD7",
+        "country_code": "TJK",
+        "school": "Dushanbe branch of Lomonosov Moscow State University"
+      },
+      "rank": 18,
+      "score": 6,
+      "penalty_seconds": 27480,
+      "award_title": "III darajali diplom",
+      "is_local": false,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 18
+    },
+    {
+      "key": "q21:team:1e66da5ea891fbde",
+      "team": {
+        "name": "MIITCS_1",
+        "country_code": "UZB",
+        "school": "University of Military Security and Defense of Uzbekistan"
+      },
+      "rank": 19,
+      "score": 6,
+      "penalty_seconds": 51720,
+      "award_title": "III darajali diplom",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 19
+    },
+    {
+      "key": "q21:team:03e8c4cf2b0b98e8",
+      "team": {
+        "name": "MSU Tashkent 4 Silent Birds",
+        "country_code": "UZB",
+        "school": "Tashkent branch of Moscow State University"
+      },
+      "rank": 20,
+      "score": 6,
+      "penalty_seconds": 52080,
+      "award_title": "III darajali diplom",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 20
+    },
+    {
+      "key": "q21:team:95ac5a839c6d0f23",
+      "team": {
+        "name": "Urgench Branch of TUIT #3",
+        "country_code": "UZB",
+        "school": "Urgench branch of Tashkent University of Information Technologies"
+      },
+      "rank": 21,
+      "score": 6,
+      "penalty_seconds": 55080,
+      "award_title": "III darajali diplom",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 21
+    },
+    {
+      "key": "q21:team:60f20577a2abcb12",
+      "team": {
+        "name": "Namangan SU 1",
+        "country_code": "UZB",
+        "school": "Namangan State University"
+      },
+      "rank": 22,
+      "score": 6,
+      "penalty_seconds": 59400,
+      "award_title": "III darajali diplom",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 22
+    },
+    {
+      "key": "q21:team:f8d59362da74ffe8",
+      "team": {
+        "name": "geeksforgeeks",
+        "country_code": "UZB",
+        "school": "National University of Uzbekistan"
+      },
+      "rank": 23,
+      "score": 6,
+      "penalty_seconds": 71040,
+      "award_title": "III darajali diplom",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 23
+    },
+    {
+      "key": "q21:team:eb862e1e4ba88766",
+      "team": {
+        "name": "Namangan SU 2",
+        "country_code": "UZB",
+        "school": "Namangan State University"
+      },
+      "rank": 24,
+      "score": 6,
+      "penalty_seconds": 72720,
+      "award_title": "III darajali diplom",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 24
+    },
+    {
+      "key": "q21:team:beac5ecc982f82ee",
+      "team": {
+        "name": "Falcon",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies"
+      },
+      "rank": 25,
+      "score": 6,
+      "penalty_seconds": 73560,
+      "award_title": "III darajali diplom",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 25
+    },
+    {
+      "key": "q21:team:198f9b5c5f2b6bf9",
+      "team": {
+        "name": "NUU_10",
+        "country_code": "UZB",
+        "school": "National University of Uzbekistan"
+      },
+      "rank": 26,
+      "score": 6,
+      "penalty_seconds": 74400,
+      "award_title": "III darajali diplom",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 26
+    },
+    {
+      "key": "q21:team:410fff5208df789f",
+      "team": {
+        "name": "Heaven",
+        "country_code": "UZB",
+        "school": "Andijan Machine Building Institute"
+      },
+      "rank": 27,
+      "score": 6,
+      "penalty_seconds": 75720,
+      "award_title": "III darajali diplom",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 27
+    },
+    {
+      "key": "q21:team:60b97f9152134ccb",
+      "team": {
+        "name": "SamSU_ITEG_1",
+        "country_code": "UZB",
+        "school": "Samarkand State University"
+      },
+      "rank": 28,
+      "score": 6,
+      "penalty_seconds": 79020,
+      "award_title": "III darajali diplom",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 28
+    },
+    {
+      "key": "q21:team:1ee7f3a66507085b",
+      "team": {
+        "name": "MSU Tashkent #2",
+        "country_code": "UZB",
+        "school": "Tashkent branch of Moscow State University"
+      },
+      "rank": 29,
+      "score": 5,
+      "penalty_seconds": 40800,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 29
+    },
+    {
+      "key": "q21:team:8a9d3a30189ddda3",
+      "team": {
+        "name": "Dream team sr",
+        "country_code": "UZB",
+        "school": "Samarkand State University"
+      },
+      "rank": 30,
+      "score": 5,
+      "penalty_seconds": 50520,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 30
+    },
+    {
+      "key": "q21:team:280746504e76a9f6",
+      "team": {
+        "name": "JBNUUM",
+        "country_code": "UZB",
+        "school": "Jizzakh branch of National University of Uzbekistan"
+      },
+      "rank": 31,
+      "score": 5,
+      "penalty_seconds": 55740,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 31
+    },
+    {
+      "key": "q21:team:1b8446810242ea6d",
+      "team": {
+        "name": "MIICTS_2",
+        "country_code": "UZB",
+        "school": "University of Military Security and Defense of Uzbekistan"
+      },
+      "rank": 32,
+      "score": 5,
+      "penalty_seconds": 59880,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 32
+    },
+    {
+      "key": "q21:team:8f769572a6012cb4",
+      "team": {
+        "name": "MGUD2",
+        "country_code": "TJK",
+        "school": "Dushanbe branch of Lomonosov Moscow State University"
+      },
+      "rank": 33,
+      "score": 5,
+      "penalty_seconds": 60060,
+      "is_local": false,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 33
+    },
+    {
+      "key": "q21:team:40c757b1bc1731fc",
+      "team": {
+        "name": "NERU",
+        "country_code": "TJK",
+        "school": "Russian-Tajik Slavonic University"
+      },
+      "rank": 34,
+      "score": 5,
+      "penalty_seconds": 60120,
+      "is_local": false,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 34
+    },
+    {
+      "key": "q21:team:b1a96dd646bccaa2",
+      "team": {
+        "name": "Alpha",
+        "country_code": "UZB",
+        "school": "Jizzakh branch of National University of Uzbekistan"
+      },
+      "rank": 35,
+      "score": 5,
+      "penalty_seconds": 61500,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 35
+    },
+    {
+      "key": "q21:team:4664827f8e890192",
+      "team": {
+        "name": "Progress",
+        "country_code": "UZB",
+        "school": "Jizzakh branch of National University of Uzbekistan"
+      },
+      "rank": 36,
+      "score": 5,
+      "penalty_seconds": 66780,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 36
+    },
+    {
+      "key": "q21:team:f0c7fce8dc352109",
+      "team": {
+        "name": "Urgench Branch of TUIT #5",
+        "country_code": "UZB",
+        "school": "Urgench branch of Tashkent University of Information Technologies"
+      },
+      "rank": 37,
+      "score": 5,
+      "penalty_seconds": 70740,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 37
+    },
+    {
+      "key": "q21:team:c5b68765b8b7adfc",
+      "team": {
+        "name": "Revengers",
+        "country_code": "UZB",
+        "school": "International Islamic Academy of Uzbekistan"
+      },
+      "rank": 38,
+      "score": 4,
+      "penalty_seconds": 27300,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 38
+    },
+    {
+      "key": "q21:team:4f25c2464a8e11bc",
+      "team": {
+        "name": "Urgench Branch of TUIT #4",
+        "country_code": "UZB",
+        "school": "Urgench branch of Tashkent University of Information Technologies"
+      },
+      "rank": 39,
+      "score": 4,
+      "penalty_seconds": 47280,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 39
+    },
+    {
+      "key": "q21:team:8274193b6f4d7eb6",
+      "team": {
+        "name": "Namangan SU 4",
+        "country_code": "UZB",
+        "school": "Namangan State University"
+      },
+      "rank": 40,
+      "score": 4,
+      "penalty_seconds": 48900,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 40
+    },
+    {
+      "key": "q21:team:49b694ce34f82731",
+      "team": {
+        "name": "Invincible_trinity",
+        "country_code": "UZB",
+        "school": "Samarkand State University"
+      },
+      "rank": 41,
+      "score": 4,
+      "penalty_seconds": 50220,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 41
+    },
+    {
+      "key": "q21:team:d7c9dc3a5857b14d",
+      "team": {
+        "name": "Silk Way",
+        "country_code": "TJK",
+        "school": "Russian-Tajik Slavonic University"
+      },
+      "rank": 42,
+      "score": 4,
+      "penalty_seconds": 51600,
+      "is_local": false,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 42
+    },
+    {
+      "key": "q21:team:e53528e24d382520",
+      "team": {
+        "name": "JBNUU2",
+        "country_code": "UZB",
+        "school": "Jizzakh branch of National University of Uzbekistan"
+      },
+      "rank": 43,
+      "score": 4,
+      "penalty_seconds": 52800,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 43
+    },
+    {
+      "key": "q21:team:929d3e22538c142d",
+      "team": {
+        "name": "Shakarob",
+        "country_code": "TJK",
+        "school": "Russian-Tajik Slavonic University"
+      },
+      "rank": 44,
+      "score": 4,
+      "penalty_seconds": 60420,
+      "is_local": false,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 44
+    },
+    {
+      "key": "q21:team:5fdce3a10336b75a",
+      "team": {
+        "name": "Qurbon",
+        "country_code": "TJK",
+        "school": "Russian-Tajik Slavonic University"
+      },
+      "rank": 45,
+      "score": 4,
+      "penalty_seconds": 64020,
+      "is_local": false,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 45
+    },
+    {
+      "key": "q21:team:6c66c9c1d2fd2185",
+      "team": {
+        "name": "MGUD4",
+        "country_code": "TJK",
+        "school": "Dushanbe branch of Lomonosov Moscow State University"
+      },
+      "rank": 46,
+      "score": 4,
+      "penalty_seconds": 103800,
+      "is_local": false,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 46
+    },
+    {
+      "key": "q21:team:4a91c351cd8c9b20",
+      "team": {
+        "name": "LifePC JR",
+        "country_code": "UZB",
+        "school": "Samarkand State University"
+      },
+      "rank": 47,
+      "score": 3,
+      "penalty_seconds": 18360,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 47
+    },
+    {
+      "key": "q21:team:c21685b692799d16",
+      "team": {
+        "name": "LifePC JR 2",
+        "country_code": "UZB",
+        "school": "Samarkand State University"
+      },
+      "rank": 48,
+      "score": 3,
+      "penalty_seconds": 21240,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 48
+    },
+    {
+      "key": "q21:team:7b3bc2b7560a8c1f",
+      "team": {
+        "name": "Namangan SU 3",
+        "country_code": "UZB",
+        "school": "Namangan State University"
+      },
+      "rank": 49,
+      "score": 3,
+      "penalty_seconds": 22080,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 49
+    },
+    {
+      "key": "q21:team:e4c69703b0dbf2ec",
+      "team": {
+        "name": "MGUD1",
+        "country_code": "TJK",
+        "school": "Dushanbe branch of Lomonosov Moscow State University"
+      },
+      "rank": 50,
+      "score": 3,
+      "penalty_seconds": 22200,
+      "is_local": false,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 50
+    },
+    {
+      "key": "q21:team:2b2097d2e143916e",
+      "team": {
+        "name": "MGUD9",
+        "country_code": "TJK",
+        "school": "Dushanbe branch of Lomonosov Moscow State University"
+      },
+      "rank": 51,
+      "score": 3,
+      "penalty_seconds": 30360,
+      "is_local": false,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 51
+    },
+    {
+      "key": "q21:team:1e628c17f76edf60",
+      "team": {
+        "name": "MGUD3",
+        "country_code": "TJK",
+        "school": "Dushanbe branch of Lomonosov Moscow State University"
+      },
+      "rank": 52,
+      "score": 3,
+      "penalty_seconds": 30480,
+      "is_local": false,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 52
+    },
+    {
+      "key": "q21:team:dc889beb3395358a",
+      "team": {
+        "name": "JBNUU_ATT",
+        "country_code": "UZB",
+        "school": "Jizzakh branch of National University of Uzbekistan"
+      },
+      "rank": 53,
+      "score": 3,
+      "penalty_seconds": 36120,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 53
+    },
+    {
+      "key": "q21:team:ad210e4dcdfcfff8",
+      "team": {
+        "name": "SamSU_coder_girls",
+        "country_code": "UZB",
+        "school": "Samarkand State University"
+      },
+      "rank": 54,
+      "score": 3,
+      "penalty_seconds": 45780,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 54
+    },
+    {
+      "key": "q21:team:708dbaf57aeb2bdd",
+      "team": {
+        "name": "JBNUU Coders2",
+        "country_code": "UZB",
+        "school": "Jizzakh branch of National University of Uzbekistan"
+      },
+      "rank": 55,
+      "score": 3,
+      "penalty_seconds": 53040,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 55
+    },
+    {
+      "key": "q21:team:cfc986f5d4829cb3",
+      "team": {
+        "name": "MGUD5",
+        "country_code": "TJK",
+        "school": "Dushanbe branch of Lomonosov Moscow State University"
+      },
+      "rank": 56,
+      "score": 3,
+      "penalty_seconds": 54060,
+      "is_local": false,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 56
+    },
+    {
+      "key": "q21:team:4195c3c46c5c15a7",
+      "team": {
+        "name": "MGUD8",
+        "country_code": "TJK",
+        "school": "Dushanbe branch of Lomonosov Moscow State University"
+      },
+      "rank": 57,
+      "score": 2,
+      "penalty_seconds": 12240,
+      "is_local": false,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 57
+    },
+    {
+      "key": "q21:team:2380783c09345c09",
+      "team": {
+        "name": "SamSU_ITEG_2",
+        "country_code": "UZB",
+        "school": "Samarkand State University"
+      },
+      "rank": 58,
+      "score": 2,
+      "penalty_seconds": 13140,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 58
+    },
+    {
+      "key": "q21:team:2098fe96d356a074",
+      "team": {
+        "name": "JBNUU_ATT2",
+        "country_code": "UZB",
+        "school": "Jizzakh branch of National University of Uzbekistan"
+      },
+      "rank": 59,
+      "score": 2,
+      "penalty_seconds": 21120,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 59
+    },
+    {
+      "key": "q21:team:bc92403f6b4f4788",
+      "team": {
+        "name": "MGUD6",
+        "country_code": "TJK",
+        "school": "Dushanbe branch of Lomonosov Moscow State University"
+      },
+      "rank": 60,
+      "score": 2,
+      "penalty_seconds": 27960,
+      "is_local": false,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 60
+    },
+    {
+      "key": "q21:team:4a1590b2f7773424",
+      "team": {
+        "name": "JBNUU_ATT3",
+        "country_code": "UZB",
+        "school": "Jizzakh branch of National University of Uzbekistan"
+      },
+      "rank": 61,
+      "score": 2,
+      "penalty_seconds": 43980,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 61
+    },
+    {
+      "key": "q21:team:96179e8d8d38134c",
+      "team": {
+        "name": "JBNUU3",
+        "country_code": "UZB",
+        "school": "Jizzakh branch of National University of Uzbekistan"
+      },
+      "rank": 62,
+      "score": 1,
+      "penalty_seconds": 4080,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 62
+    },
+    {
+      "key": "q21:team:bf98a90f2098287a",
+      "team": {
+        "name": "Cloud TEAM",
+        "country_code": "UZB",
+        "school": "Samarkand branch of Tashkent University of Information Technologies"
+      },
+      "rank": 63,
+      "score": 1,
+      "penalty_seconds": 4380,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 63
+    },
+    {
+      "key": "q21:team:c17dc95703fd1284",
+      "team": {
+        "name": "SamTUIT #7",
+        "country_code": "UZB",
+        "school": "Samarkand branch of Tashkent University of Information Technologies"
+      },
+      "rank": 64,
+      "score": 1,
+      "penalty_seconds": 5520,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 64
+    },
+    {
+      "key": "q21:team:76f220e9666ab56d",
+      "team": {
+        "name": "JBNUU_7",
+        "country_code": "UZB",
+        "school": "Jizzakh branch of National University of Uzbekistan"
+      },
+      "rank": 65,
+      "score": 1,
+      "penalty_seconds": 9720,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 65
+    },
+    {
+      "key": "q21:team:eeba2741b4799f69",
+      "team": {
+        "name": "Hydra Cyber",
+        "country_code": "TJK",
+        "school": "Russian-Tajik Slavonic University"
+      },
+      "rank": 66,
+      "score": 1,
+      "penalty_seconds": 25260,
+      "is_local": false,
+      "result_url": "https://icpc.global/regionals/finder/UTQC-2022/standings",
+      "order": 66
+    }
+  ]
+}

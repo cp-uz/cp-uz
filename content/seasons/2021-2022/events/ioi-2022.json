@@ -1,0 +1,105 @@
+{
+  "code": "IOI22",
+  "slug": "ioi-2022",
+  "title": "Xalqaro informatika olimpiadasi — IOI 2022",
+  "short_title": "IOI 2022",
+  "summary": "O‘zbekiston nomidan 4 nafar o‘quvchi qatnashdi. Dilyorbek Valijonov faxriy yorliq oldi.",
+  "description": "Terma jamoada Dilyorbek Valijonov, Dilshodbek Xo‘jayev, Svyatoslav Kim va Husanboy Mansuraliyev ishtirok etdi.",
+  "type": "international",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "range",
+  "start_date": "2022-08-07",
+  "end_date": "2022-08-15",
+  "timezone": "Asia/Jakarta",
+  "location": "Yogyakarta, Indoneziya",
+  "mode": "onsite",
+  "organizer": "IOI 2022 tashkiliy qo‘mitasi",
+  "is_featured": true,
+  "order": 200,
+  "route_memberships": [
+    {
+      "route_code": "main",
+      "order": 20,
+      "node_style": "final",
+      "label": "IOI"
+    }
+  ],
+  "resources": [
+    {
+      "type": "official_page",
+      "title": "IOI 2022 arxivi",
+      "url": "https://stats.ioinformatics.org/olympiads/2022",
+      "is_official": true,
+      "order": 10
+    },
+    {
+      "type": "results",
+      "title": "O‘zbekiston natijalari",
+      "url": "https://stats.ioinformatics.org/results/UZB",
+      "is_official": true,
+      "order": 20
+    }
+  ],
+  "sources": [
+    {
+      "type": "archive",
+      "title": "IOI 2022 rasmiy arxivi",
+      "url": "https://stats.ioinformatics.org/olympiads/2022",
+      "publisher": "IOI Statistics",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "official_results",
+      "title": "O‘zbekiston terma jamoasi natijalari",
+      "url": "https://stats.ioinformatics.org/results/UZB",
+      "publisher": "IOI Statistics",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    }
+  ],
+  "results": [
+    {
+      "key": "IOI22:participant:dilyorbek-valijonov",
+      "participant": "dilyorbek-valijonov",
+      "rank": 204,
+      "score": 123,
+      "medal": "honourable_mention",
+      "is_local": true,
+      "result_url": "https://stats.ioinformatics.org/results/UZB",
+      "order": 1
+    },
+    {
+      "key": "IOI22:participant:dilshodbek-xojayev",
+      "participant": "dilshodbek-xojayev",
+      "rank": 260,
+      "score": "66.4",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://stats.ioinformatics.org/results/UZB",
+      "order": 2
+    },
+    {
+      "key": "IOI22:participant:icpc-svyatoslav-kim",
+      "participant": "icpc-svyatoslav-kim",
+      "rank": 270,
+      "score": 58,
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://stats.ioinformatics.org/results/UZB",
+      "order": 3
+    },
+    {
+      "key": "IOI22:participant:husanboy-mansuraliyev",
+      "participant": "husanboy-mansuraliyev",
+      "rank": 298,
+      "score": 40,
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://stats.ioinformatics.org/results/UZB",
+      "order": 4
+    }
+  ]
+}

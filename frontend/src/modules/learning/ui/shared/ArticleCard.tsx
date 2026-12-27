@@ -2,18 +2,15 @@ import type { LearningArticle } from '../../domain';
 
 import { UiIcon } from 'shared/ui/UiIcon';
 import { Link as RouterLink } from 'react-router';
-import { AlgorithmIcon, AlgorithmBackdrop } from 'shared/ui/AlgorithmVisual';
 
 import Box from '@mui/material/Box';
-import Chip from '@mui/material/Chip';
 import Stack from '@mui/material/Stack';
-import Button from '@mui/material/Button';
 import Tooltip from '@mui/material/Tooltip';
 import IconButton from '@mui/material/IconButton';
 import Typography from '@mui/material/Typography';
 import LinearProgress from '@mui/material/LinearProgress';
 
-import { getArticlePath } from '../../domain';
+import { getArticlePath, rootCategoryIcon } from '../../domain';
 
 type ArticleCardProps = {
   article: LearningArticle;
@@ -23,145 +20,221 @@ type ArticleCardProps = {
 };
 
 export function ArticleCard({ article, compact, bookmarked, onBookmark }: ArticleCardProps) {
+  const level = { 'Boshlang‘ich': 1, 'O‘rta': 2, Yuqori: 3 }[article.difficulty];
   const editorialStatus = article.editorialStatus ?? 'draft';
-  const statusLabel =
-    editorialStatus === 'published'
-      ? 'Nashr qilingan'
-      : editorialStatus === 'draft'
-        ? 'Tarjima qoralamasi'
-        : 'Tayyor · tekshiruvda';
-  const statusColor =
-    editorialStatus === 'published'
-      ? 'success'
-      : editorialStatus === 'draft'
-        ? 'warning'
-        : 'primary';
-  const difficultyColor =
-    article.difficulty === 'Boshlang‘ich'
-      ? 'info'
-      : article.difficulty === 'O‘rta'
-        ? 'warning'
-        : 'error';
-
+  const statusLabel = editorialStatus === 'draft' ? 'Tarjima qoralamasi' : 'Tekshiruvda';
   return (
     <Box
       component="article"
-      className="cp-motion-card"
       sx={{
+        display: 'grid',
         position: 'relative',
-        isolation: 'isolate',
-        px: { xs: 0, sm: 2 },
-        py: 2.75,
-        gap: 2.5,
-        height: '100%',
-        display: 'flex',
+        minWidth: 0,
+        gridTemplateColumns: compact ? 'minmax(0,1fr) auto' : 'minmax(0,1fr)',
+        gridTemplateRows: compact ? 'auto' : '1fr auto',
+        columnGap: 1.5,
+        alignItems: compact ? 'center' : 'stretch',
+        border: compact ? 0 : 1,
         borderBottom: 1,
         borderColor: 'divider',
-        flexDirection: 'column',
-        transition: (theme) => theme.transitions.create(['background-color', 'transform']),
-        '&:hover': { bgcolor: 'background.neutral' },
-        ...(compact && {
-          display: 'grid',
-          alignItems: 'center',
-          gridTemplateColumns: { xs: '1fr auto', sm: 'minmax(0, 1fr) auto auto' },
-        }),
+        borderRadius: compact ? 0 : '16px',
+        bgcolor: compact ? 'transparent' : 'background.paper',
+        transition: 'border-color 160ms, box-shadow 160ms',
+        ...(compact
+          ? {
+              py: 1.5,
+              '&:hover h3': { textDecoration: 'underline', textUnderlineOffset: '4px' },
+            }
+          : {
+              '&:hover, &:focus-within': {
+                borderColor: 'primary.light',
+                boxShadow: '0 6px 18px rgba(36, 91, 150, 0.08)',
+              },
+              '& a:hover h3, & a:focus-visible h3': { color: 'primary.main' },
+            }),
       }}
     >
-      <AlgorithmBackdrop variant="card" topic={article.categoryId} />
-      <Box sx={{ minWidth: 0, flexGrow: 1 }}>
-        <Stack direction="row" spacing={1.5} alignItems="center" sx={{ mb: 1.5, flexWrap: 'wrap' }}>
+      <Box
+        component={RouterLink}
+        to={getArticlePath(article)}
+        sx={{
+          minWidth: 0,
+          color: 'text.primary',
+          textDecoration: 'none',
+          overflowWrap: 'anywhere',
+          display: compact ? 'grid' : 'flex',
+          flexDirection: 'column',
+          alignItems: compact ? 'center' : 'stretch',
+          gap: compact ? { xs: 0.625, sm: 1 } : 1.5,
+          gridTemplateColumns: { xs: 'minmax(0,1fr)', lg: 'minmax(0,1fr) auto' },
+          p: compact ? 0 : { xs: 2, sm: 2.5 },
+          borderRadius: 'inherit',
+        }}
+      >
+        {!compact && (
           <Stack
             direction="row"
-            spacing={0.625}
             alignItems="center"
-            sx={{ color: 'text.secondary' }}
+            spacing={1.25}
+            sx={{ pr: onBookmark ? 5 : 0, color: 'primary.main' }}
           >
-            <AlgorithmIcon topic={article.categoryId} size={20} />
-            <Typography
-              variant="caption"
-              sx={{ color: 'inherit', fontWeight: 'fontWeightSemiBold' }}
+            <Box
+              sx={{
+                width: 34,
+                height: 34,
+                flexShrink: 0,
+                display: 'grid',
+                placeItems: 'center',
+                bgcolor: 'rgba(var(--palette-primary-mainChannel) / 0.09)',
+                borderRadius: '10px',
+              }}
             >
+              <UiIcon icon={rootCategoryIcon(article.categoryId)} width={21} />
+            </Box>
+            <Typography component="span" variant="subtitle2">
               {article.category}
             </Typography>
           </Stack>
-          <Stack
-            direction="row"
-            spacing={0.625}
-            alignItems="center"
-            sx={{ color: 'text.secondary' }}
-          >
-            <UiIcon icon="solar:clock-circle-linear" width={16} />
-            <Typography variant="caption" sx={{ color: 'inherit' }}>
-              {article.readTime} daqiqa
+        )}
+        <Box>
+          <Typography component="h3" variant={compact ? 'subtitle1' : 'h6'}>
+            {article.title}
+          </Typography>
+          {!compact && (
+            <Typography
+              variant="body2"
+              sx={(theme) => ({
+                mt: 0.75,
+                color: 'text.secondary',
+                ...theme.mixins.maxLine({ line: 2 }),
+              })}
+            >
+              {article.summary}
             </Typography>
-          </Stack>
-        </Stack>
-
-        <Typography
-          component={RouterLink}
-          to={getArticlePath(article)}
-          variant="h6"
+          )}
+        </Box>
+        <Stack
+          direction="row"
+          useFlexGap
+          flexWrap="wrap"
+          alignItems="center"
           sx={{
-            color: 'text.primary',
-            textDecoration: 'none',
-            '&:hover': { color: 'primary.main' },
+            gap: compact ? 0.75 : 2.25,
+            mt: compact ? 0 : 'auto',
+            pt: compact ? 0 : 0.5,
+            color: 'text.secondary',
+            fontSize: '0.8125rem',
+            lineHeight: 1.6,
+            ...(compact && {
+              gap: { xs: 0.75, lg: 1.5 },
+              textAlign: { lg: 'right' },
+              '& > span': { whiteSpace: { lg: 'nowrap' } },
+            }),
           }}
         >
-          {article.title}
-        </Typography>
-
-        {!compact && (
-          <Typography
-            variant="body2"
-            sx={(theme) => ({
-              mt: 1,
-              color: 'text.secondary',
-              ...theme.mixins.maxLine({ line: 2 }),
-            })}
+          {compact && (
+            <>
+              <Box component="span" sx={{ width: { lg: 160 } }}>
+                {article.category}
+              </Box>
+              <Box component="span" aria-hidden sx={{ display: { lg: 'none' } }}>
+                ·
+              </Box>
+            </>
+          )}
+          <Stack
+            component="span"
+            direction="row"
+            alignItems="center"
+            spacing={0.75}
+            sx={{ width: compact ? { lg: 94 } : undefined }}
           >
-            {article.summary}
-          </Typography>
-        )}
-
-        <Stack direction="row" spacing={0.75} alignItems="center" sx={{ mt: 2, flexWrap: 'wrap' }}>
-          <Chip label={statusLabel} size="small" color={statusColor} variant="soft" />
-          <Chip label={article.difficulty} size="small" color={difficultyColor} variant="soft" />
+            {!compact && (
+              <Box
+                component="span"
+                aria-hidden
+                sx={{
+                  display: 'inline-flex',
+                  gap: '2px',
+                  alignItems: 'end',
+                  color: ['success.main', 'warning.main', 'error.main'][level - 1],
+                }}
+              >
+                {[1, 2, 3].map((n) => (
+                  <Box
+                    component="span"
+                    key={n}
+                    sx={{
+                      width: 3,
+                      height: n * 4 + 1,
+                      borderRadius: '2px',
+                      bgcolor: n <= level ? 'currentColor' : 'divider',
+                    }}
+                  />
+                ))}
+              </Box>
+            )}
+            <span>{article.difficulty}</span>
+          </Stack>
+          {compact && (
+            <Box component="span" aria-hidden sx={{ display: { lg: 'none' } }}>
+              ·
+            </Box>
+          )}
+          <Stack
+            component="span"
+            direction="row"
+            alignItems="center"
+            spacing={0.75}
+            sx={{ fontVariantNumeric: 'tabular-nums', width: compact ? { lg: 54 } : undefined }}
+          >
+            {!compact && <UiIcon icon="solar:clock-circle-linear" width={16} />}
+            <span>{article.readTime} daq.</span>
+          </Stack>
+          {editorialStatus !== 'published' && (
+            <Box component="strong" sx={{ width: '100%' }}>
+              {statusLabel}
+            </Box>
+          )}
         </Stack>
       </Box>
-
-      <Stack direction="row" spacing={0.5} alignItems="center" justifyContent="space-between">
-        <Button
-          component={RouterLink}
-          to={getArticlePath(article)}
-          color="primary"
-          size="small"
-          endIcon={<UiIcon icon="solar:alt-arrow-right-linear" width={17} />}
-        >
-          O‘qish
-        </Button>
-        {onBookmark && (
-          <Tooltip title={bookmarked ? 'Saqlanganlardan olib tashlash' : 'Saqlash'}>
-            <IconButton
-              size="small"
-              color={bookmarked ? 'primary' : 'default'}
-              aria-label={bookmarked ? 'Saqlanganlardan olib tashlash' : 'Keyinroq uchun saqlash'}
-              onClick={() => onBookmark(article.sourceId ?? article.slug)}
-            >
-              <UiIcon
-                icon={bookmarked ? 'solar:bookmark-bold' : 'solar:bookmark-linear'}
-                width={19}
-              />
-            </IconButton>
-          </Tooltip>
-        )}
-      </Stack>
-
+      {onBookmark && (
+        <Tooltip title={bookmarked ? 'Saqlanganlardan olib tashlash' : 'Saqlash'}>
+          <IconButton
+            color={bookmarked ? 'primary' : 'default'}
+            aria-pressed={Boolean(bookmarked)}
+            aria-label={`${article.title} — ${bookmarked ? 'Saqlanganlardan olib tashlash' : 'Keyinroq uchun saqlash'}`}
+            sx={{
+              width: 40,
+              height: 40,
+              ...(!compact && {
+                position: 'absolute',
+                top: { xs: 13, sm: 17 },
+                right: { xs: 10, sm: 14 },
+              }),
+            }}
+            onClick={() => onBookmark(article.sourceId ?? article.slug)}
+          >
+            <UiIcon
+              icon={bookmarked ? 'solar:bookmark-bold' : 'solar:bookmark-linear'}
+              width={19}
+            />
+          </IconButton>
+        </Tooltip>
+      )}
       {typeof article.progress === 'number' && article.progress > 0 && article.progress < 100 && (
         <LinearProgress
           variant="determinate"
           value={article.progress}
           aria-label={`${article.progress}% o‘qilgan`}
-          sx={{ gridColumn: '1 / -1', height: 4, borderRadius: 1 }}
+          sx={{
+            gridColumn: '1 / -1',
+            mt: compact ? 1.5 : 0,
+            mx: compact ? 0 : 2.5,
+            mb: compact ? 0 : 1.5,
+            height: 4,
+            borderRadius: 1,
+          }}
         />
       )}
     </Box>

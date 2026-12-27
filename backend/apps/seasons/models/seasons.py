@@ -18,7 +18,12 @@ class SeasonQuerySet(models.QuerySet):
 
 
 class Season(TimeStampedModel):
+    class Audience(models.TextChoices):
+        SCHOOL = "school", "Maktab o‘quvchilari"
+        UNIVERSITY = "university", "Talabalar"
+
     id = models.UUIDField(primary_key=True, default=uuid.uuid4, editable=False)
+    audience = models.CharField(max_length=16, choices=Audience.choices, default=Audience.SCHOOL)
     title = models.CharField(max_length=120)
     slug = models.SlugField(max_length=40, unique=True)
     summary = models.TextField(blank=True)

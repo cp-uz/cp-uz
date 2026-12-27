@@ -1,0 +1,712 @@
+{
+  "code": "ICPC-UZ",
+  "slug": "icpc-uzbekistan-2003",
+  "title": "ICPC Uzbekistan 2003",
+  "short_title": "O‘zbekiston bosqichi",
+  "summary": "«TEAPOTS» jamoasi 3 ta masalani yechib, birinchi o‘rinni egalladi.",
+  "description": "O‘zbekiston bosqichida jamoalarga 11 ta masala va besh soat vaqt berildi. Eng ko‘p masala yechgan jamoa g‘olib bo‘ladi. Yechimlar soni teng bo‘lsa, jarimasi kamroq jamoa yuqoriroq o‘rin oladi.\n\n2-noyabr sanasi ICPC Contest Archive ma’lumotiga asoslangan. Tashkilotchi jadvalida aniq kun ko‘rsatilmagan.",
+  "type": "stage",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "pending",
+  "date_precision": "day",
+  "start_date": "2003-11-02",
+  "timezone": "Asia/Tashkent",
+  "location": "",
+  "venue": "",
+  "mode": "tba",
+  "platform": "",
+  "organizer": "ICPC Uzbekistan",
+  "eligibility": "Bir universitet nomidan qatnashadigan uch nafar talabadan iborat jamoalar.",
+  "is_featured": true,
+  "order": 20,
+  "route_memberships": [
+    {
+      "route_code": "icpc",
+      "order": 20,
+      "label": "O‘zbekiston bosqichi",
+      "node_style": "default"
+    }
+  ],
+  "resources": [
+    {
+      "type": "scoreboard",
+      "title": "Rasmiy natijalar jadvali",
+      "url": "https://neerc.ifmo.ru/archive/2003/uzbekistan/standings.html",
+      "is_official": true,
+      "order": 10
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "Rasmiy natijalar jadvali",
+      "url": "https://neerc.ifmo.ru/archive/2003/uzbekistan/standings.html",
+      "publisher": "NERC",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "Musobaqa va masalalar arxivi",
+      "url": "https://icpc-contest-archive.github.io/contests/contest/uzbekistan-2003.html",
+      "publisher": "ICPC Contest Archive",
+      "accessed_on": "2026-12-27",
+      "is_primary": false
+    },
+    {
+      "type": "organizer_archive",
+      "title": "O‘zbekiston musobaqalari arxivi",
+      "url": "https://uzicpc.uz/results/",
+      "publisher": "ICPC Uzbekistan",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    }
+  ],
+  "results": [
+    {
+      "key": "2003:team:0261b99d5bac23f5",
+      "team": {
+        "name": "TEAPOTS",
+        "country_code": ""
+      },
+      "rank": 1,
+      "score": 3,
+      "penalty_seconds": 40980,
+      "problem_results": ". . +1 . -1 + . + . . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2003/uzbekistan/standings.html",
+      "order": 1
+    },
+    {
+      "key": "2003:team:1682b5aaaffed2c3",
+      "team": {
+        "name": "TUIT#1",
+        "country_code": ""
+      },
+      "rank": 2,
+      "score": 3,
+      "penalty_seconds": 47280,
+      "problem_results": ". . +1 . . + . +1 . . -1",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2003/uzbekistan/standings.html",
+      "order": 2
+    },
+    {
+      "key": "2003:team:e37e7cf08ed94f77",
+      "team": {
+        "name": "TUIT#7",
+        "country_code": ""
+      },
+      "rank": 3,
+      "score": 2,
+      "penalty_seconds": 16500,
+      "problem_results": ". . + . . -4 -1 +1 . . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2003/uzbekistan/standings.html",
+      "order": 3
+    },
+    {
+      "key": "2003:team:f9715922066568fd",
+      "team": {
+        "name": "TUIT#3",
+        "country_code": ""
+      },
+      "rank": 4,
+      "score": 1,
+      "penalty_seconds": 4140,
+      "problem_results": ". . . . . . . + . . -2",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2003/uzbekistan/standings.html",
+      "order": 4
+    },
+    {
+      "key": "2003:team:1a92618acedb542e",
+      "team": {
+        "name": "TUIT#2",
+        "country_code": ""
+      },
+      "rank": 5,
+      "score": 1,
+      "penalty_seconds": 8340,
+      "problem_results": ". . -1 . . . . +2 . . -5",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2003/uzbekistan/standings.html",
+      "order": 5
+    },
+    {
+      "key": "2003:team:b393c89cf172f224",
+      "team": {
+        "name": "TSTU-02",
+        "country_code": ""
+      },
+      "rank": 6,
+      "score": 1,
+      "penalty_seconds": 9540,
+      "problem_results": ". . . . -4 . -1 + . . -9",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2003/uzbekistan/standings.html",
+      "order": 6
+    },
+    {
+      "key": "2003:team:68d4730c87e3da23",
+      "team": {
+        "name": "TUIT#10",
+        "country_code": ""
+      },
+      "rank": 6,
+      "score": 1,
+      "penalty_seconds": 9540,
+      "problem_results": ". . -9 . . . -6 + . . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2003/uzbekistan/standings.html",
+      "order": 7
+    },
+    {
+      "key": "2003:team:bd0363155aba9ff4",
+      "team": {
+        "name": "TSTU-01",
+        "country_code": ""
+      },
+      "rank": 8,
+      "score": 1,
+      "penalty_seconds": 10320,
+      "problem_results": ". . . . . . . + . . -7",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2003/uzbekistan/standings.html",
+      "order": 8
+    },
+    {
+      "key": "2003:team:da5d470fdad225a5",
+      "team": {
+        "name": "TUIT#17",
+        "country_code": ""
+      },
+      "rank": 9,
+      "score": 1,
+      "penalty_seconds": 11520,
+      "problem_results": ". . . . -1 . . + . . -2",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2003/uzbekistan/standings.html",
+      "order": 9
+    },
+    {
+      "key": "2003:team:f5f23aaa2e75307a",
+      "team": {
+        "name": "Bukhsu1",
+        "country_code": ""
+      },
+      "rank": 10,
+      "score": 1,
+      "penalty_seconds": 12420,
+      "problem_results": ". . . . . . -2 + . . -3",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2003/uzbekistan/standings.html",
+      "order": 10
+    },
+    {
+      "key": "2003:team:558ad379959691dc",
+      "team": {
+        "name": "Elephants(NUUZ#1)",
+        "country_code": ""
+      },
+      "rank": 11,
+      "score": 1,
+      "penalty_seconds": 12480,
+      "problem_results": ". . -4 . . . . +3 . . -6",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2003/uzbekistan/standings.html",
+      "order": 11
+    },
+    {
+      "key": "2003:team:b63454a91a0e2974",
+      "team": {
+        "name": "TUIT#16",
+        "country_code": ""
+      },
+      "rank": 12,
+      "score": 1,
+      "penalty_seconds": 15360,
+      "problem_results": ". . . . . . . +1 . . -7",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2003/uzbekistan/standings.html",
+      "order": 12
+    },
+    {
+      "key": "2003:team:b3ca4daaa300f7dc",
+      "team": {
+        "name": "TUIT#5",
+        "country_code": ""
+      },
+      "rank": 13,
+      "score": 1,
+      "penalty_seconds": 15600,
+      "problem_results": ". . -11 . . . -2 +3 . . -10",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2003/uzbekistan/standings.html",
+      "order": 13
+    },
+    {
+      "key": "2003:team:8eccfc1346d09efd",
+      "team": {
+        "name": "Hippopotamus(NUUz#4)",
+        "country_code": ""
+      },
+      "rank": 14,
+      "score": 1,
+      "penalty_seconds": 19620,
+      "problem_results": ". . . . . -3 . . +2 . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2003/uzbekistan/standings.html",
+      "order": 14
+    },
+    {
+      "key": "2003:team:5d7c9bf56e0f0ce5",
+      "team": {
+        "name": "Giraffes(NUUz#3)",
+        "country_code": ""
+      },
+      "rank": 15,
+      "score": 1,
+      "penalty_seconds": 28740,
+      "problem_results": ". -1 . . . . . +9 -1 . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2003/uzbekistan/standings.html",
+      "order": 15
+    },
+    {
+      "key": "2003:team:f49b7629cffa740f",
+      "team": {
+        "name": "Ixlos",
+        "country_code": ""
+      },
+      "rank": 16,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-1 . . -2 . . . . . . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2003/uzbekistan/standings.html",
+      "order": 16
+    },
+    {
+      "key": "2003:team:e83ee4c1b1a74bfd",
+      "team": {
+        "name": "NUU Wolwes",
+        "country_code": ""
+      },
+      "rank": 16,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . . -5 . . -2",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2003/uzbekistan/standings.html",
+      "order": 17
+    },
+    {
+      "key": "2003:team:50b21d2f77cb9509",
+      "team": {
+        "name": "FIMEP",
+        "country_code": ""
+      },
+      "rank": 16,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . . . . . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2003/uzbekistan/standings.html",
+      "order": 18
+    },
+    {
+      "key": "2003:team:6ad981c0ce109f1e",
+      "team": {
+        "name": "BukhSU-2",
+        "country_code": ""
+      },
+      "rank": 16,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . . . . . -2",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2003/uzbekistan/standings.html",
+      "order": 19
+    },
+    {
+      "key": "2003:team:a5c6aa44c262ac84",
+      "team": {
+        "name": "FarPI 2",
+        "country_code": ""
+      },
+      "rank": 16,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . -3 -4 . . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2003/uzbekistan/standings.html",
+      "order": 20
+    },
+    {
+      "key": "2003:team:37235fe2c28e5bd7",
+      "team": {
+        "name": "Camels-2(NUU#2)",
+        "country_code": ""
+      },
+      "rank": 16,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". -3 . . . . -1 . . . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2003/uzbekistan/standings.html",
+      "order": 21
+    },
+    {
+      "key": "2003:team:07a40482b04819d8",
+      "team": {
+        "name": "FarPI-1",
+        "country_code": ""
+      },
+      "rank": 16,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . . -8 . . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2003/uzbekistan/standings.html",
+      "order": 22
+    },
+    {
+      "key": "2003:team:c0279f84f8cb399f",
+      "team": {
+        "name": "TGAI",
+        "country_code": ""
+      },
+      "rank": 16,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . . . . . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2003/uzbekistan/standings.html",
+      "order": 23
+    },
+    {
+      "key": "2003:team:c69c78c7246bf58a",
+      "team": {
+        "name": "TUIT#11",
+        "country_code": ""
+      },
+      "rank": 16,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . . . . . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2003/uzbekistan/standings.html",
+      "order": 24
+    },
+    {
+      "key": "2003:team:4fb32863d006a62e",
+      "team": {
+        "name": "KarSU",
+        "country_code": ""
+      },
+      "rank": 16,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . . -1 . . -2",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2003/uzbekistan/standings.html",
+      "order": 25
+    },
+    {
+      "key": "2003:team:e65ee2416171ea73",
+      "team": {
+        "name": "TITLI #1",
+        "country_code": ""
+      },
+      "rank": 16,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". -1 . . . . . . . . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2003/uzbekistan/standings.html",
+      "order": 26
+    },
+    {
+      "key": "2003:team:5a9136a940744af6",
+      "team": {
+        "name": "TCTI #1",
+        "country_code": ""
+      },
+      "rank": 16,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . -2 . . . . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2003/uzbekistan/standings.html",
+      "order": 27
+    },
+    {
+      "key": "2003:team:32f4f4169e23b874",
+      "team": {
+        "name": "Tigers",
+        "country_code": ""
+      },
+      "rank": 16,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". -13 . . . . . . . . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2003/uzbekistan/standings.html",
+      "order": 28
+    },
+    {
+      "key": "2003:team:cd630068cd72e1c4",
+      "team": {
+        "name": "TUIT#12",
+        "country_code": ""
+      },
+      "rank": 16,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . -2 . . . . . -6",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2003/uzbekistan/standings.html",
+      "order": 29
+    },
+    {
+      "key": "2003:team:2aa10fc7633c12d7",
+      "team": {
+        "name": "TUIT#8",
+        "country_code": ""
+      },
+      "rank": 16,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". -3 . . -2 . . . . . -5",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2003/uzbekistan/standings.html",
+      "order": 30
+    },
+    {
+      "key": "2003:team:e501e15c62d9921a",
+      "team": {
+        "name": "TUIT#6",
+        "country_code": ""
+      },
+      "rank": 16,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". -5 . . . . . . . . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2003/uzbekistan/standings.html",
+      "order": 31
+    },
+    {
+      "key": "2003:team:a1a47bded7f2c84d",
+      "team": {
+        "name": "Al-Khorazmiy",
+        "country_code": ""
+      },
+      "rank": 16,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". -1 . . . -1 . . . . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2003/uzbekistan/standings.html",
+      "order": 32
+    },
+    {
+      "key": "2003:team:3fa54b7251ae2f09",
+      "team": {
+        "name": "TUIT#15",
+        "country_code": ""
+      },
+      "rank": 16,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . . . . . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2003/uzbekistan/standings.html",
+      "order": 33
+    },
+    {
+      "key": "2003:team:59972abf43db3576",
+      "team": {
+        "name": "TUIT#4",
+        "country_code": ""
+      },
+      "rank": 16,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-1 -7 . . . . . -3 . . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2003/uzbekistan/standings.html",
+      "order": 34
+    },
+    {
+      "key": "2003:team:8be909e53cc58410",
+      "team": {
+        "name": "TSUE#2",
+        "country_code": ""
+      },
+      "rank": 16,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . . -2 . . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2003/uzbekistan/standings.html",
+      "order": 35
+    },
+    {
+      "key": "2003:team:15726eae48a64640",
+      "team": {
+        "name": "Al-Khorazmiy 2",
+        "country_code": ""
+      },
+      "rank": 16,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . -6 . . . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2003/uzbekistan/standings.html",
+      "order": 36
+    },
+    {
+      "key": "2003:team:df0221a6f0750281",
+      "team": {
+        "name": "TSTU#03",
+        "country_code": ""
+      },
+      "rank": 16,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . . . . . -4",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2003/uzbekistan/standings.html",
+      "order": 37
+    },
+    {
+      "key": "2003:team:71f7b894e6964a20",
+      "team": {
+        "name": "BTI Ace",
+        "country_code": ""
+      },
+      "rank": 16,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". -12 . . . . . . . . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2003/uzbekistan/standings.html",
+      "order": 38
+    },
+    {
+      "key": "2003:team:207a6154bbb652ff",
+      "team": {
+        "name": "TITLE#2",
+        "country_code": ""
+      },
+      "rank": 16,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . . -6 . . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2003/uzbekistan/standings.html",
+      "order": 39
+    },
+    {
+      "key": "2003:team:e0044d0e7077e139",
+      "team": {
+        "name": "Far PI-3",
+        "country_code": ""
+      },
+      "rank": 16,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". -7 . . . . . -1 . . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2003/uzbekistan/standings.html",
+      "order": 40
+    },
+    {
+      "key": "2003:team:746a9a3eae50d7de",
+      "team": {
+        "name": "TUIT#13",
+        "country_code": ""
+      },
+      "rank": 16,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . . . . . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2003/uzbekistan/standings.html",
+      "order": 41
+    },
+    {
+      "key": "2003:team:4cdd545bbef79177",
+      "team": {
+        "name": "TCTI#2",
+        "country_code": ""
+      },
+      "rank": 16,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . . . . . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2003/uzbekistan/standings.html",
+      "order": 42
+    },
+    {
+      "key": "2003:team:91101e566bcc2925",
+      "team": {
+        "name": "TUIT#18",
+        "country_code": ""
+      },
+      "rank": 16,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-1 -1 . . . . -1 . . . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2003/uzbekistan/standings.html",
+      "order": 43
+    },
+    {
+      "key": "2003:team:4a67e7bb543b041c",
+      "team": {
+        "name": "Atmum",
+        "country_code": ""
+      },
+      "rank": 16,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-1 -14 . . . . -2 . . . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2003/uzbekistan/standings.html",
+      "order": 44
+    },
+    {
+      "key": "2003:team:3ad8939e6369c9b9",
+      "team": {
+        "name": "TSAU",
+        "country_code": ""
+      },
+      "rank": 16,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". -1 . . . . . . . . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2003/uzbekistan/standings.html",
+      "order": 45
+    },
+    {
+      "key": "2003:team:e3ec821456984c6f",
+      "team": {
+        "name": "UWED",
+        "country_code": ""
+      },
+      "rank": 16,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". -1 . . . . . . . . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2003/uzbekistan/standings.html",
+      "order": 46
+    }
+  ]
+}

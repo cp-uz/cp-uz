@@ -29,6 +29,7 @@ export function seasonRouteLogoUrl(routeCode: string, seasonSlug: string) {
 
 export function seasonEventLogoUrl(eventCode: string, seasonSlug: string) {
   const logos: Record<string, string> = {
+    'ICPC-UZ': '/assets/seasons/icpc.svg',
     G1: '/assets/seasons/ioi.png',
     G2: '/assets/seasons/izho.png',
     G3: '/assets/seasons/egoi.png',

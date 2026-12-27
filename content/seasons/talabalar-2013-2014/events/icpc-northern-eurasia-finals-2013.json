@@ -1,0 +1,124 @@
+{
+  "code": "ICPC-NEF",
+  "slug": "icpc-northern-eurasia-finals-2013",
+  "title": "ICPC 2013 — Shimoli-sharqiy Yevropa finali",
+  "short_title": "Shimoli-sharqiy Yevropa finali",
+  "summary": "Timur Sitdikov, Anastasiya Bistrigova va Bekhzod Soliev 21-o‘rinni egallab, jahon finaliga yo‘llanma olishdi.",
+  "description": "Jadvalda O‘zbekiston vakillari qatnashgan jamoalardan tanlangan natijalar keltirilgan. O‘rinlar xalqaro jadvaldagi tartibda berilgan.",
+  "type": "international",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "day",
+  "start_date": "2013-12-01",
+  "timezone": "Asia/Tashkent",
+  "location": "Toshkent, O‘zbekiston",
+  "mode": "onsite",
+  "organizer": "ICPC Northern Eurasia",
+  "is_featured": false,
+  "order": 30,
+  "route_memberships": [
+    {
+      "route_code": "icpc",
+      "order": 30,
+      "label": "Shimoli-sharqiy Yevropa finali",
+      "node_style": "final"
+    }
+  ],
+  "resources": [
+    {
+      "type": "results",
+      "title": "To‘liq natijalar jadvali",
+      "url": "https://neerc.ifmo.ru/archive/2013/standings.html",
+      "is_official": true,
+      "order": 10
+    },
+    {
+      "type": "tasks",
+      "title": "Final masalalari (PDF)",
+      "url": "https://neerc.ifmo.ru/archive/2013/neerc-2013-problems.pdf",
+      "is_official": true,
+      "order": 20
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "Mintaqaviy final natijalari",
+      "url": "https://neerc.ifmo.ru/archive/2013/standings.html",
+      "publisher": "ICPC Northern Eurasia",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "Musobaqa sanasi va masalalari",
+      "url": "https://neerc.ifmo.ru/archive/2013/neerc-2013-problems.pdf",
+      "publisher": "ICPC Northern Eurasia",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "O‘zbekiston bosqichidagi jamoalar tarkibi",
+      "url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "publisher": "ICPC",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "Jahon finali va II darajali diplom",
+      "url": "https://uzicpc.uz/hall-of-fame/",
+      "publisher": "ICPC Uzbekistan",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    }
+  ],
+  "results": [
+    {
+      "key": "nef2013:team:1",
+      "team": {
+        "name": "MSU Tashkent 2",
+        "school": "Moscow State University - Tashkent",
+        "country_code": "UZB",
+        "roster": "Bistrigova, Sitdikov, Soliev",
+        "roster_slugs": [
+          "icpc-anastasiya-bistrigova",
+          "icpc-sitdikov-timur",
+          null
+        ]
+      },
+      "rank": 21,
+      "score": 6,
+      "penalty_seconds": 60480,
+      "problem_results": ". + . . . +1 . + + +4 +1",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/standings.html",
+      "order": 1,
+      "award_title": "II darajali diplom",
+      "category": "ICPC World Finals 2014 musobaqasiga yo‘llanma"
+    },
+    {
+      "key": "nef2013:team:2",
+      "team": {
+        "name": "Tashkent U of IT 14",
+        "school": "Tashkent University of Information Technologies",
+        "country_code": "UZB",
+        "roster": "Ubaydullaev, Hojiyev, Matchanov",
+        "roster_slugs": [
+          null,
+          "icpc-sunatullo-hojiyev",
+          null
+        ]
+      },
+      "rank": 39,
+      "score": 5,
+      "penalty_seconds": 84420,
+      "problem_results": ". +4 . . . + . + + +12 .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/standings.html",
+      "order": 2
+    }
+  ]
+}

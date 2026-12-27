@@ -1,0 +1,105 @@
+{
+  "code": "IOI20",
+  "slug": "ioi-2020",
+  "title": "Xalqaro informatika olimpiadasi — IOI 2020",
+  "short_title": "IOI 2020",
+  "summary": "O‘zbekiston nomidan 4 nafar o‘quvchi qatnashdi.",
+  "description": "Terma jamoada Yan Yevzman, Azimjon Urinov, Dilshodbek Xo‘jayev va Maqsud Baxriddinov ishtirok etdi.",
+  "type": "international",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "range",
+  "start_date": "2020-09-13",
+  "end_date": "2020-09-19",
+  "timezone": "Asia/Singapore",
+  "location": "Singapur · Onlayn",
+  "mode": "online",
+  "organizer": "IOI 2020 tashkiliy qo‘mitasi",
+  "is_featured": true,
+  "order": 200,
+  "route_memberships": [
+    {
+      "route_code": "main",
+      "order": 20,
+      "node_style": "final",
+      "label": "IOI"
+    }
+  ],
+  "resources": [
+    {
+      "type": "official_page",
+      "title": "IOI 2020 arxivi",
+      "url": "https://stats.ioinformatics.org/olympiads/2020",
+      "is_official": true,
+      "order": 10
+    },
+    {
+      "type": "results",
+      "title": "O‘zbekiston natijalari",
+      "url": "https://stats.ioinformatics.org/results/UZB",
+      "is_official": true,
+      "order": 20
+    }
+  ],
+  "sources": [
+    {
+      "type": "archive",
+      "title": "IOI 2020 rasmiy arxivi",
+      "url": "https://stats.ioinformatics.org/olympiads/2020",
+      "publisher": "IOI Statistics",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "official_results",
+      "title": "O‘zbekiston terma jamoasi natijalari",
+      "url": "https://stats.ioinformatics.org/results/UZB",
+      "publisher": "IOI Statistics",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    }
+  ],
+  "results": [
+    {
+      "key": "IOI20:participant:yan-yevzman",
+      "participant": "yan-yevzman",
+      "rank": 290,
+      "score": 80,
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://stats.ioinformatics.org/results/UZB",
+      "order": 1
+    },
+    {
+      "key": "IOI20:participant:azimjon-urinov",
+      "participant": "azimjon-urinov",
+      "rank": 296,
+      "score": 74,
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://stats.ioinformatics.org/results/UZB",
+      "order": 2
+    },
+    {
+      "key": "IOI20:participant:dilshodbek-xojayev",
+      "participant": "dilshodbek-xojayev",
+      "rank": 306,
+      "score": 61,
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://stats.ioinformatics.org/results/UZB",
+      "order": 3
+    },
+    {
+      "key": "IOI20:participant:maqsud-baxriddinov",
+      "participant": "maqsud-baxriddinov",
+      "rank": 338,
+      "score": 10,
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://stats.ioinformatics.org/results/UZB",
+      "order": 4
+    }
+  ]
+}

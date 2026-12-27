@@ -1,0 +1,114 @@
+{
+  "code": "ICPC-NEF",
+  "slug": "icpc-northern-eurasia-finals-2022",
+  "title": "ICPC 2022 — Shimoliy Yevrosiyo finali",
+  "short_title": "Shimoliy Yevrosiyo finali",
+  "summary": "«MSU Tashkent 1 Awesome Team» jamoasi 5 ta masala yechib, 35-o‘rinni egalladi.",
+  "description": "Jadvalda O‘zbekiston vakillari qatnashgan jamoalardan tanlangan natijalar keltirilgan. O‘rinlar xalqaro jadvaldagi tartibda berilgan.",
+  "type": "international",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "day",
+  "start_date": "2022-12-07",
+  "timezone": "Asia/Almaty",
+  "location": "Olmaota, Qozog‘iston",
+  "mode": "onsite",
+  "organizer": "ICPC Northern Eurasia",
+  "is_featured": false,
+  "order": 30,
+  "route_memberships": [
+    {
+      "route_code": "icpc",
+      "order": 30,
+      "label": "Shimoliy Yevrosiyo finali",
+      "node_style": "final"
+    }
+  ],
+  "resources": [
+    {
+      "type": "results",
+      "title": "To‘liq natijalar jadvali",
+      "url": "https://neerc.ifmo.ru/archive/2022/standings.html",
+      "is_official": true,
+      "order": 10
+    },
+    {
+      "type": "tasks",
+      "title": "Final masalalari (PDF)",
+      "url": "https://neerc.ifmo.ru/archive/2022/nef-2022-statement.pdf",
+      "is_official": true,
+      "order": 20
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "Mintaqaviy final natijalari",
+      "url": "https://neerc.ifmo.ru/archive/2022/standings.html",
+      "publisher": "ICPC Northern Eurasia",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "Musobaqa sanasi va masalalari",
+      "url": "https://neerc.ifmo.ru/archive/2022/nef-2022-statement.pdf",
+      "publisher": "ICPC Northern Eurasia",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "O‘zbekiston bosqichidagi jamoalar tarkibi",
+      "url": "https://neerc.ifmo.ru/archive/2022/uzbekistan/standings.html",
+      "publisher": "ICPC",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    }
+  ],
+  "results": [
+    {
+      "key": "nef2022:team:1",
+      "team": {
+        "name": "MSU Tashkent 1 Awesome Team",
+        "school": "Moscow State University - Tashkent",
+        "country_code": "UZB",
+        "roster": "Akmal Ashirmatov, Shaxzod Toshpulatov, Rafael Ashrapov",
+        "roster_slugs": [
+          "icpc-akmal-ashirmatov",
+          "icpc-shaxzod-toshpulatov",
+          "icpc-rafael-ashrapov"
+        ]
+      },
+      "rank": 35,
+      "score": 5,
+      "penalty_seconds": 47460,
+      "problem_results": "+1 +2 . . + + . . . . +3 .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2022/standings.html",
+      "order": 1
+    },
+    {
+      "key": "nef2022:team:2",
+      "team": {
+        "name": "Code of Duty",
+        "school": "Tashkent University of Information Technologies - Tashkent",
+        "country_code": "UZB",
+        "roster": "Mirakilov Davlatbek, Asadullo Ganiev, Jamshidxon Qodirov",
+        "roster_slugs": [
+          "icpc-davlatbek-mirokilov",
+          "icpc-asadullo-ganiev",
+          "icpc-jamshidxon-qodirov"
+        ]
+      },
+      "rank": 187,
+      "score": 2,
+      "penalty_seconds": 4740,
+      "problem_results": ". . . . + +1 . . . . -10 .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2022/standings.html",
+      "order": 2
+    }
+  ]
+}

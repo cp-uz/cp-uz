@@ -12,6 +12,7 @@ from .participants import (
 from .results import ResultEntry
 from .seasons import Route, Season, SeasonQuerySet
 from .sources import EventResource, EventSource
+from .versus import VersusChoice
 
 __all__ = [
     "Event",
@@ -32,4 +33,5 @@ __all__ = [
     "Team",
     "TeamMember",
     "VerificationStatus",
+    "VersusChoice",
 ]

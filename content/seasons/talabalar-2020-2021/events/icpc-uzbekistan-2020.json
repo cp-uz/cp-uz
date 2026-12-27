@@ -1,0 +1,1209 @@
+{
+  "code": "ICPC-UZ",
+  "slug": "icpc-uzbekistan-2020",
+  "title": "ICPC Uzbekistan 2020",
+  "short_title": "O‘zbekiston bosqichi",
+  "summary": "«MathX» jamoasi 11 ta masalani yechib, birinchi o‘rinni egalladi.",
+  "description": "O‘zbekiston bosqichida jamoalarga 13 ta masala va besh soat vaqt berildi. Eng ko‘p masala yechgan jamoa g‘olib bo‘ladi. Yechimlar soni teng bo‘lsa, jarimasi kamroq jamoa yuqoriroq o‘rin oladi. Umumiy jadvalda O‘zbekiston va Tojikiston jamoalari qatnashgan. O‘rinlar asl jadval tartibida berilgan.",
+  "type": "stage",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "day",
+  "start_date": "2020-11-29",
+  "timezone": "Asia/Tashkent",
+  "location": "",
+  "venue": "",
+  "mode": "tba",
+  "platform": "",
+  "organizer": "ICPC Uzbekistan",
+  "eligibility": "Bir universitet nomidan qatnashadigan uch nafar talabadan iborat jamoalar.",
+  "is_featured": true,
+  "order": 20,
+  "route_memberships": [
+    {
+      "route_code": "icpc",
+      "order": 20,
+      "label": "O‘zbekiston bosqichi",
+      "node_style": "default"
+    }
+  ],
+  "resources": [
+    {
+      "type": "scoreboard",
+      "title": "Rasmiy natijalar jadvali",
+      "url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "is_official": true,
+      "order": 10
+    },
+    {
+      "type": "scoreboard",
+      "title": "Yandex Contest · alohida qatnashganlar bilan to‘liq jadval",
+      "url": "https://official.contest.yandex.com/uz2020/contest/23207/standings/?lang=uz",
+      "is_official": true,
+      "order": 80
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "Rasmiy natijalar jadvali",
+      "url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "publisher": "NERC",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    },
+    {
+      "type": "organizer_archive",
+      "title": "O‘zbekiston musobaqalari arxivi",
+      "url": "https://uzicpc.uz/results/",
+      "publisher": "ICPC Uzbekistan",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    },
+    {
+      "type": "official_results",
+      "title": "ICPC Global natijalari",
+      "url": "https://icpc.global/regionals/finder/Uzbekistan-Regional-2021/standings",
+      "publisher": "ICPC Global",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    },
+    {
+      "type": "official_results",
+      "title": "Yandex Contest · umumiy jadval",
+      "url": "https://official.contest.yandex.com/uz2020/contest/23207/standings/?lang=uz",
+      "publisher": "Yandex Contest",
+      "accessed_on": "2026-12-27",
+      "is_primary": true,
+      "notes": "Ildar Yalalov yulduzcha bilan alohida ishtirokchi sifatida keltirilgan. Rasmiy jamoalar o‘rinlari NERC jadvalidan olingan."
+    }
+  ],
+  "results": [
+    {
+      "key": "2020:team:dfc378a20598de5b",
+      "team": {
+        "name": "MathX",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies - Tashkent",
+        "roster": "Husayn Hasanov, Jamshidxon A'lam og'li Qodirov, Nazarbek Boltabayev",
+        "roster_slugs": [
+          "icpc-husayn-hasanov-tuit",
+          "icpc-jamshidxon-qodirov",
+          "icpc-nazarbek-boltabayev"
+        ]
+      },
+      "rank": 1,
+      "score": 11,
+      "penalty_seconds": 72000,
+      "problem_results": "+ + + + + + -8 +3 . +3 +1 +2 +",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 1
+    },
+    {
+      "key": "2020:team:45db892a24c918e6",
+      "team": {
+        "name": "MSU Tashkent 1 Awesome Team",
+        "country_code": "UZB",
+        "school": "Moscow State University - Tashkent",
+        "roster": "Akmal Ashirmatov, Shaxzod Toshpulatov, Igor Dostavalov",
+        "roster_slugs": [
+          "icpc-akmal-ashirmatov",
+          "icpc-shaxzod-toshpulatov",
+          null
+        ]
+      },
+      "rank": 2,
+      "score": 10,
+      "penalty_seconds": 78180,
+      "problem_results": "+ + + +1 + +1 . -16 . +15 +1 +2 +",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 2
+    },
+    {
+      "key": "2020:team:ebf99debfd5b8506",
+      "team": {
+        "name": "Inglourious Basterds",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies - Tashkent",
+        "roster": "Ulugbek Abdimanabov, Asadullo Ganiev, Doniyorbek Urinboyev",
+        "roster_slugs": [
+          "icpc-ulugbek-abdimanabov",
+          "icpc-asadullo-ganiev",
+          null
+        ]
+      },
+      "rank": 3,
+      "score": 10,
+      "penalty_seconds": 80760,
+      "problem_results": "+2 +6 +5 + + + -3 +2 . -2 + +2 +2",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 3
+    },
+    {
+      "key": "2020:team:720c8a13f4119123",
+      "team": {
+        "name": "MSU Tashkent 2",
+        "country_code": "UZB",
+        "school": "Moscow State University - Tashkent",
+        "roster": "Zafarkhon Yusupov, Nariman Kapkaev, Gadjikurban Mammaev"
+      },
+      "rank": 4,
+      "score": 8,
+      "penalty_seconds": 56820,
+      "problem_results": "+ + + + +1 + . . . . + . +",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 4
+    },
+    {
+      "key": "2020:team:0653756c103af8d1",
+      "team": {
+        "name": "Rewali",
+        "country_code": "UZB",
+        "school": "Inha University in Tashkent",
+        "roster": "Fakhriddin Abdurakhimov, Jamshidjon Khakimjonov, Utkir Sobirov"
+      },
+      "rank": 5,
+      "score": 7,
+      "penalty_seconds": 22860,
+      "problem_results": "+ + +1 + + + . -5 . -6 -4 . +1",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 5
+    },
+    {
+      "key": "2020:team:8799ff4567e692d8",
+      "team": {
+        "name": "Head_Shot",
+        "country_code": "TJK",
+        "school": "Russian-Tajik Slavonic University",
+        "roster": "Nozimjon Safarov, Tahmuras Abdurashidov, Sherali Mirzoavliyoev"
+      },
+      "rank": 6,
+      "score": 7,
+      "penalty_seconds": 24660,
+      "problem_results": "+ +1 + +1 + + . -9 -2 . +1 -5 .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 6
+    },
+    {
+      "key": "2020:team:22bc08d60a84e11c",
+      "team": {
+        "name": "SLD Group",
+        "country_code": "UZB",
+        "school": "Samarkand Branch of the Tashkent University of Information Technologies",
+        "roster": "Mansurbek Narzullayev, Shoxzodbek Narzullayev, Saidakbar Narzullayev"
+      },
+      "rank": 7,
+      "score": 7,
+      "penalty_seconds": 33240,
+      "problem_results": "+ +1 + + + + -3 -12 . . +3 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 7
+    },
+    {
+      "key": "2020:team:f123634c35101ce1",
+      "team": {
+        "name": "MyMoon",
+        "country_code": "TJK",
+        "school": "Russian-Tajik Slavonic University",
+        "roster": "Mustafo Faizov, Ibodullo Ibodzoda, Azizullo Ibodzoda"
+      },
+      "rank": 8,
+      "score": 7,
+      "penalty_seconds": 43140,
+      "problem_results": "+1 +1 + + +2 +4 . . . . +1 -5 .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 8
+    },
+    {
+      "key": "2020:team:c84e67a1a4b965f7",
+      "team": {
+        "name": "TNU_Team1",
+        "country_code": "TJK",
+        "school": "Tajik National University",
+        "roster": "Fayzulloev Azimjon, Khusrav Ashurzoda, Muhammadali Nazarov"
+      },
+      "rank": 9,
+      "score": 6,
+      "penalty_seconds": 17580,
+      "problem_results": "+ +1 +1 + +1 + -3 -12 . . . -2 .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 9
+    },
+    {
+      "key": "2020:team:13d7c510190fe2b8",
+      "team": {
+        "name": "MSU Tashkent 4 froggg",
+        "country_code": "UZB",
+        "school": "Moscow SU Tashkent",
+        "roster": "Rustam Abelkharisov, Alexander Shabanov, Sanjar Akhmedov"
+      },
+      "rank": 10,
+      "score": 6,
+      "penalty_seconds": 20520,
+      "problem_results": "+ + + + + +2 . -2 -5 -2 -2 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 10
+    },
+    {
+      "key": "2020:team:8f71ef623ea5de61",
+      "team": {
+        "name": "BukhSU_3",
+        "country_code": "UZB",
+        "school": "Bukhara State University",
+        "roster": "Bobir Samadov, Burhon Baqoev, "
+      },
+      "rank": 11,
+      "score": 6,
+      "penalty_seconds": 27420,
+      "problem_results": "+ + + + + + . . . . -7 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 11
+    },
+    {
+      "key": "2020:team:5bd4249ae8117ab6",
+      "team": {
+        "name": "MSU Tashkent 3 SteelMade",
+        "country_code": "UZB",
+        "school": "Moscow State University - Tashkent",
+        "roster": "Muhammad Ilhomov, Maxim Pochinskiy, Sardorbek Sobirov"
+      },
+      "rank": 12,
+      "score": 6,
+      "penalty_seconds": 28980,
+      "problem_results": "+ + + + + +4 -3 . . . . . -3",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 12
+    },
+    {
+      "key": "2020:team:cc4cea2920586ba5",
+      "team": {
+        "name": "Tuit Urganch Branch #2",
+        "country_code": "UZB",
+        "school": "Urgench Branch of Tashkent University of Information Technologies named after Muhammad al-Khwarizmi",
+        "roster": "Olimboy Shavkatov, Zafarbek Kamuljonov, Zarif Bekturdiev"
+      },
+      "rank": 13,
+      "score": 6,
+      "penalty_seconds": 30240,
+      "problem_results": "+ + +3 + +2 +1 . -3 . . . -3 .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 13
+    },
+    {
+      "key": "2020:team:e6f709e44392f833",
+      "team": {
+        "name": "BukhSU_2",
+        "country_code": "UZB",
+        "school": "Bukhara State University",
+        "roster": "Feruza Xolmurodova, Murod Ergashev, "
+      },
+      "rank": 14,
+      "score": 6,
+      "penalty_seconds": 32880,
+      "problem_results": "+ + + + + + . -4 . . . . -4",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 14
+    },
+    {
+      "key": "2020:team:2d1f468cf758d383",
+      "team": {
+        "name": "Samarkand_SU2",
+        "country_code": "UZB",
+        "school": "Samarkand State University",
+        "roster": "Jasur Allayorov, Obid Sindorov, Asliddin Sayidqulov"
+      },
+      "rank": 15,
+      "score": 6,
+      "penalty_seconds": 36720,
+      "problem_results": "+1 +2 + + +1 + -11 -2 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 15
+    },
+    {
+      "key": "2020:team:61f0acff1735aac4",
+      "team": {
+        "name": "USB",
+        "country_code": "TJK",
+        "school": "Russian-Tajik Slavonic University",
+        "roster": "Rahimov Farrukhruz, Davlatzoda Surush, Sadikov Sherzod"
+      },
+      "rank": 16,
+      "score": 6,
+      "penalty_seconds": 37080,
+      "problem_results": "+1 +2 + +2 +2 +3 -6 . . . . -4 .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 16
+    },
+    {
+      "key": "2020:team:c7ae701f20d5534c",
+      "team": {
+        "name": "NamSU official",
+        "country_code": "UZB",
+        "school": "Namangan State University",
+        "roster": "Muzaffar Umarov, Ahmadxon Azibayev, Nodirbek Karimov"
+      },
+      "rank": 17,
+      "score": 6,
+      "penalty_seconds": 38220,
+      "problem_results": "+ +8 +2 +1 + + . -4 . . -2 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 17
+    },
+    {
+      "key": "2020:team:76ea435834bba45c",
+      "team": {
+        "name": "Prog_SamSU3",
+        "country_code": "UZB",
+        "school": "Samarkand State University",
+        "roster": "Mahbuba Salimova, Anvar Primov, Otabek Esanov"
+      },
+      "rank": 18,
+      "score": 6,
+      "penalty_seconds": 38340,
+      "problem_results": "+ +1 + + +1 +3 . -4 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 18
+    },
+    {
+      "key": "2020:team:f905261abdc42b92",
+      "team": {
+        "name": "BukhSU_1",
+        "country_code": "UZB",
+        "school": "Bukhara State University",
+        "roster": "O'tkir Xo'jayev, Oybek Akramov, Mirjahon Qayimov"
+      },
+      "rank": 19,
+      "score": 6,
+      "penalty_seconds": 39120,
+      "problem_results": "+1 +6 + + + +3 -2 -21 . -2 -14 . -2",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 19
+    },
+    {
+      "key": "2020:team:2732b5484014d6a6",
+      "team": {
+        "name": "SamTUIT#11",
+        "country_code": "UZB",
+        "school": "Samarkand Branch of the Tashkent University of Information Technologies",
+        "roster": "Daler Sultonov, Marat Mardonov, Feruz Oripov"
+      },
+      "rank": 20,
+      "score": 6,
+      "penalty_seconds": 39180,
+      "problem_results": "+ +6 + + +1 + . -4 . . . -3 .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 20
+    },
+    {
+      "key": "2020:team:b1a96dd646bccaa2",
+      "team": {
+        "name": "Alpha",
+        "country_code": "UZB",
+        "school": "Jizzakh Branch of the National University of Uzbekistan",
+        "roster": "Sharof Xudayberdiyev, Asliddin Ayxanov, Akhror Abduganiyev"
+      },
+      "rank": 21,
+      "score": 6,
+      "penalty_seconds": 40500,
+      "problem_results": "+ +3 +1 + +1 +2 . -7 . -2 -3 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 21
+    },
+    {
+      "key": "2020:team:b977b950c1ae31e5",
+      "team": {
+        "name": "Cloud",
+        "country_code": "UZB",
+        "school": "Samarkand Branch of the Tashkent University of Information Technologies",
+        "roster": "Azimjon Yusufov, Maqsud Baxriddinov, Shekhroz Nurliev"
+      },
+      "rank": 22,
+      "score": 6,
+      "penalty_seconds": 41460,
+      "problem_results": "+ +7 + + +1 + . -6 . . . -6 .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 22
+    },
+    {
+      "key": "2020:team:0c0dcd8c8d8c6c0d",
+      "team": {
+        "name": "Geeks",
+        "country_code": "UZB",
+        "school": "* Tashkent University of Information Technologies - Tashkent",
+        "roster": "Jaloliddin Murodullayev, , "
+      },
+      "rank": 23,
+      "score": 6,
+      "penalty_seconds": 42420,
+      "problem_results": "+1 + +4 +1 +2 +1 . -3 . -8 . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 23
+    },
+    {
+      "key": "2020:team:48fc9bc8aa6c6da6",
+      "team": {
+        "name": "MSUD1",
+        "country_code": "TJK",
+        "school": "Branch of Lomonosov Moscow State University in Dushanbe",
+        "roster": "Jovid Makhmudov, Ismatov Khikmatullo, Mirov Musamir"
+      },
+      "rank": 24,
+      "score": 6,
+      "penalty_seconds": 44460,
+      "problem_results": "+ +13 + + +1 +2 . -4 . . -10 . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 24
+    },
+    {
+      "key": "2020:team:0435fe7b32f6f837",
+      "team": {
+        "name": "Silky_Way",
+        "country_code": "TJK",
+        "school": "Russian-Tajik Slavonic University",
+        "roster": "Buzurgmehr Rajabov, Kaharov Anvarjon, Qurbonov Sherzod"
+      },
+      "rank": 25,
+      "score": 6,
+      "penalty_seconds": 44760,
+      "problem_results": "+ + +3 + +1 +5 . -4 . . . . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 25
+    },
+    {
+      "key": "2020:team:83e770203ff5c22e",
+      "team": {
+        "name": "MSU Tashkent 5 NAN",
+        "country_code": "UZB",
+        "school": "Moscow State University - Tashkent",
+        "roster": "Natalya Inichkina, Nikita Sokolov, Anastasia Pikul"
+      },
+      "rank": 26,
+      "score": 6,
+      "penalty_seconds": 47940,
+      "problem_results": "+ +5 + + +3 +1 . -8 -4 . -4 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 26
+    },
+    {
+      "key": "2020:team:1a75d6b6ce98e071",
+      "team": {
+        "name": "SamTUIT #10",
+        "country_code": "UZB",
+        "school": "Samarkand Branch of the Tashkent University of Information Technologies",
+        "roster": "Bekhzod Asadullaev, Maftuna Abdirakhmonova, Alisher Khayrillaev"
+      },
+      "rank": 27,
+      "score": 6,
+      "penalty_seconds": 49500,
+      "problem_results": "+1 +6 +7 + +2 + . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 27
+    },
+    {
+      "key": "2020:team:f7a2839a296ec44f",
+      "team": {
+        "name": "Clouds team",
+        "country_code": "UZB",
+        "school": "Samarkand Branch of the Tashkent University of Information Technologies",
+        "roster": "Shahzod Teshayev, Fakhriddin Makhmadiyorov, Farrukh Kholikulov"
+      },
+      "rank": 28,
+      "score": 6,
+      "penalty_seconds": 52740,
+      "problem_results": "+ +19 +1 + + +2 . -8 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 28
+    },
+    {
+      "key": "2020:team:661f27a7cf54a5f7",
+      "team": {
+        "name": "Samarkand_SU1",
+        "country_code": "UZB",
+        "school": "Samarkand State University",
+        "roster": "Javoxir Haqberdiyev, Farrux Rahmiddinov, Doniyor Qudratov"
+      },
+      "rank": 29,
+      "score": 6,
+      "penalty_seconds": 53520,
+      "problem_results": "+1 + +3 + + + . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 29
+    },
+    {
+      "key": "2020:team:f05d4c69a1165a83",
+      "team": {
+        "name": "Tuit Urganch Branch #3",
+        "country_code": "UZB",
+        "school": "* Urgench Branch of Tashkent University of Information Technologies named after Muhammad al-Khwarizmi",
+        "roster": " , , "
+      },
+      "rank": 30,
+      "score": 6,
+      "penalty_seconds": 59400,
+      "problem_results": "+ +13 + + +1 +1 . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 30
+    },
+    {
+      "key": "2020:team:b0cb85f3912ed3a4",
+      "team": {
+        "name": "JSPI1",
+        "country_code": "UZB",
+        "school": "Jizzakh State Pedagogical Institute",
+        "roster": "Shoxrux Jumanov, Muzaffar Uralov, Bobur Ermonov"
+      },
+      "rank": 31,
+      "score": 6,
+      "penalty_seconds": 61980,
+      "problem_results": "+1 +7 + +1 +1 +4 . -3 . -2 . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 31
+    },
+    {
+      "key": "2020:team:4f7f1f7e6435fcb9",
+      "team": {
+        "name": "ITBS",
+        "country_code": "TJK",
+        "school": "Institute of Tourism, Entrepreneurship and Service",
+        "roster": "Shokirov Shuhrat, Safarov Komil, Jalilov Samad"
+      },
+      "rank": 32,
+      "score": 6,
+      "penalty_seconds": 62160,
+      "problem_results": "+1 +8 +3 + + +8 . -13 . . . . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 32
+    },
+    {
+      "key": "2020:team:22b99db15e3d67ce",
+      "team": {
+        "name": "Union",
+        "country_code": "TJK",
+        "school": "Russian-Tajik Slavonic University",
+        "roster": "Abduvohidov Jasurbek, Mirzokulov Abdukahor, Ganiev Doniyor"
+      },
+      "rank": 33,
+      "score": 6,
+      "penalty_seconds": 86580,
+      "problem_results": "+ +14 +2 + +2 +9 . -18 . . . . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 33
+    },
+    {
+      "key": "2020:team:4458ff4bb225a14a",
+      "team": {
+        "name": "Special faculty MIICTC 3",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies"
+      },
+      "rank": 34,
+      "score": 5,
+      "penalty_seconds": 23160,
+      "problem_results": "+ -10 + + +2 + . -5 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 34
+    },
+    {
+      "key": "2020:team:f76413d40ab07f27",
+      "team": {
+        "name": "ENIAC",
+        "country_code": "TJK",
+        "school": "Russian-Tajik Slavonic University",
+        "roster": "Zaripov Rustam, Pirzoda Muhammadshariph, Safarov Fariz"
+      },
+      "rank": 35,
+      "score": 5,
+      "penalty_seconds": 29820,
+      "problem_results": "+1 + + + + -9 -4 . . . . . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 35
+    },
+    {
+      "key": "2020:team:41fa4b1e3295fcc1",
+      "team": {
+        "name": "Maverickcoders",
+        "country_code": "UZB",
+        "school": "Andijan Machine Building Institute",
+        "roster": "Mukhtoriddin Erkinboyev, Ulugbek Mannobov, Mansurbek Mamurov"
+      },
+      "rank": 36,
+      "score": 5,
+      "penalty_seconds": 30840,
+      "problem_results": "+ + -6 +1 + +4 . -9 . -6 -2 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 36
+    },
+    {
+      "key": "2020:team:43aad64fd2fe2053",
+      "team": {
+        "name": "SnowDen",
+        "country_code": "TJK",
+        "school": "Russian-Tajik Slavonic University",
+        "roster": "Nasimov Isojon, Abdualimov Golibjon, Mahmudi Amirbek"
+      },
+      "rank": 37,
+      "score": 5,
+      "penalty_seconds": 33720,
+      "problem_results": "+ +3 + + + -5 . . . . . . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 37
+    },
+    {
+      "key": "2020:team:aee6fa12e251f42d",
+      "team": {
+        "name": "TNU_Team2",
+        "country_code": "TJK",
+        "school": "Tajik National University",
+        "roster": "Mirzoev Zohidjon, Rakhimov Nekruz, Dusmatzoda Kurbonali"
+      },
+      "rank": 38,
+      "score": 5,
+      "penalty_seconds": 36360,
+      "problem_results": "+ +5 + + +1 . . -5 . -2 . . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 38
+    },
+    {
+      "key": "2020:team:83f40787307ba17f",
+      "team": {
+        "name": "MyEvent",
+        "country_code": "UZB",
+        "school": "Jizzakh Branch of the National University of Uzbekistan",
+        "roster": "Dilmurod Rakhmatov, Sheroz Karimov, Husniddin Abdiyev"
+      },
+      "rank": 39,
+      "score": 5,
+      "penalty_seconds": 48600,
+      "problem_results": "+ + + + -6 +2 . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 39
+    },
+    {
+      "key": "2020:team:de34b89e30cf1e7f",
+      "team": {
+        "name": "TTU3",
+        "country_code": "TJK",
+        "school": "Tajik Technical University named after academic M.S.Osimi",
+        "roster": "Zaripov Zamir, Mirzonorov Shahriyor, Bahodirov Marufjon"
+      },
+      "rank": 40,
+      "score": 5,
+      "penalty_seconds": 52500,
+      "problem_results": "+ . +1 + + +9 . . . . . . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 40
+    },
+    {
+      "key": "2020:team:5d204dad9180a756",
+      "team": {
+        "name": "TUT1",
+        "country_code": "TJK",
+        "school": "Technological University of Tajikistan",
+        "roster": "Sirojov Jafar, Goibov Nazarjon, Azimov Halim"
+      },
+      "rank": 41,
+      "score": 5,
+      "penalty_seconds": 56400,
+      "problem_results": "+ +2 + +3 . + . -11 . . . -16 .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 41
+    },
+    {
+      "key": "2020:team:01a13ff9f0962b2e",
+      "team": {
+        "name": "SpaceCoding",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies - Tashkent",
+        "roster": "Shohijahon Ikromov, Shohnurjon Zokirov, NOT DEFINED"
+      },
+      "rank": 42,
+      "score": 4,
+      "penalty_seconds": 18600,
+      "problem_results": "+ . . + +2 +2 . -2 . -10 . -6 .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 42
+    },
+    {
+      "key": "2020:team:daf68c31187fab8d",
+      "team": {
+        "name": "SamSU04",
+        "country_code": "UZB",
+        "school": "Samarkand State University",
+        "roster": "Jaxongir Burxonov, Bekzod Buvosherov, Mirjaxon Qaxxarov"
+      },
+      "rank": 43,
+      "score": 4,
+      "penalty_seconds": 22140,
+      "problem_results": "+ . + +3 -4 + . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 43
+    },
+    {
+      "key": "2020:team:2ced997e6f1d33d4",
+      "team": {
+        "name": "NUU_UZ_1",
+        "country_code": "UZB",
+        "school": "National University of Uzbekistan",
+        "roster": "Zokir Gofurboyev, Ilhom Jumayev, Asadullo Akramov"
+      },
+      "rank": 44,
+      "score": 4,
+      "penalty_seconds": 22860,
+      "problem_results": "+ -4 + +1 -3 + . -4 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 44
+    },
+    {
+      "key": "2020:team:1b26aa91a891b213",
+      "team": {
+        "name": "NUU_UZ_2",
+        "country_code": "UZB",
+        "school": "National University of Uzbekistan",
+        "roster": "Sardor Xoshimjanov, KhayatBek Nabiyev, Mirkomil Raxmonov"
+      },
+      "rank": 45,
+      "score": 4,
+      "penalty_seconds": 23760,
+      "problem_results": "+ . +1 + -8 + -2 . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 45
+    },
+    {
+      "key": "2020:team:912637ec52a39442",
+      "team": {
+        "name": "Newcoders",
+        "country_code": "UZB",
+        "school": "Andijan Machine Building Institute",
+        "roster": "Dilnoza Xakimova, Shokhrukh Abdumalikov, Umidjon Xakimov"
+      },
+      "rank": 46,
+      "score": 4,
+      "penalty_seconds": 24240,
+      "problem_results": "+ + -3 + +1 . . -2 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 46
+    },
+    {
+      "key": "2020:team:37a711acd794e12f",
+      "team": {
+        "name": "Odamoi_Buzurg",
+        "country_code": "TJK",
+        "school": "Russian-Tajik Slavonic University",
+        "roster": "Sharaf Nazarov, Rakhmatova Oliya, Oripov Firuz"
+      },
+      "rank": 47,
+      "score": 4,
+      "penalty_seconds": 25500,
+      "problem_results": "+ . +4 + +5 -4 . . . . . . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 47
+    },
+    {
+      "key": "2020:team:3869950bffe70d7e",
+      "team": {
+        "name": "Special faculty MIICTC 2",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies"
+      },
+      "rank": 48,
+      "score": 4,
+      "penalty_seconds": 26700,
+      "problem_results": "+ . +1 + . +4 . -3 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 48
+    },
+    {
+      "key": "2020:team:f1568a85cd3ec934",
+      "team": {
+        "name": "TTU2",
+        "country_code": "TJK",
+        "school": "Tajik Technical University named after academic M.S.Osimi",
+        "roster": "Muhammad Abduqayum, Azizmurodov Akramjon, Satorov Mehrubon"
+      },
+      "rank": 49,
+      "score": 4,
+      "penalty_seconds": 28200,
+      "problem_results": "+ -16 +2 + +3 -35 -2 . . . . . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 49
+    },
+    {
+      "key": "2020:team:e402b99d9fbac0b5",
+      "team": {
+        "name": "* uz2020regional-246",
+        "country_code": ""
+      },
+      "rank": 50,
+      "score": 4,
+      "penalty_seconds": 36600,
+      "problem_results": "+ . + + . + . . . . . . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 50
+    },
+    {
+      "key": "2020:team:cd8c414b8c13d9f8",
+      "team": {
+        "name": "MSUD3",
+        "country_code": "TJK",
+        "school": "Branch of Lomonosov Moscow State University in Dushanbe",
+        "roster": "Tolibzoda Shahrom, Sharipov Jamoliddin, Gulov Behzod"
+      },
+      "rank": 51,
+      "score": 4,
+      "penalty_seconds": 45720,
+      "problem_results": "+ . -4 + +2 + . . . . . . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 51
+    },
+    {
+      "key": "2020:team:7c98966d5898541b",
+      "team": {
+        "name": "MSUD4",
+        "country_code": "TJK",
+        "school": "Branch of Lomonosov Moscow State University in Dushanbe",
+        "roster": "Gulov Alimuhammad, Jafarova Shahnoza, Ziyoev Husniddinkhuja"
+      },
+      "rank": 52,
+      "score": 4,
+      "penalty_seconds": 48000,
+      "problem_results": "+ . -3 + +4 +1 . -4 . . . . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 52
+    },
+    {
+      "key": "2020:team:4c966063c40fd160",
+      "team": {
+        "name": "C&P",
+        "country_code": "UZB",
+        "school": "Turin Polytechnic University in Tashkent",
+        "roster": "Oybek Mamatov, Kozimjon Maxmudov, "
+      },
+      "rank": 53,
+      "score": 3,
+      "penalty_seconds": 12360,
+      "problem_results": "+ . -8 + +1 -3 . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 53
+    },
+    {
+      "key": "2020:team:9ebfc2ac135c52fc",
+      "team": {
+        "name": "Namangan SU_5",
+        "country_code": "UZB",
+        "school": "Namangan State University",
+        "roster": "Muhammadqodir Toychiboev, Jurabek Tuktasinov, Fayzullo Xabibullayev"
+      },
+      "rank": 54,
+      "score": 3,
+      "penalty_seconds": 12660,
+      "problem_results": "+ . . + . +1 . -9 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 54
+    },
+    {
+      "key": "2020:team:28eb16e19bd4f6d5",
+      "team": {
+        "name": "Special faculty MIICTC 1",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies"
+      },
+      "rank": 55,
+      "score": 3,
+      "penalty_seconds": 14820,
+      "problem_results": "+ -12 -2 + + . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 55
+    },
+    {
+      "key": "2020:team:fc896ec8c89edf39",
+      "team": {
+        "name": "Namangan SU_3",
+        "country_code": "UZB",
+        "school": "Namangan State University",
+        "roster": "Nursulton Unarboyev, Azizbek Ismoilov, Tohir Isomiddinov"
+      },
+      "rank": 56,
+      "score": 3,
+      "penalty_seconds": 16200,
+      "problem_results": "+1 . -5 + . +6 . -2 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 56
+    },
+    {
+      "key": "2020:team:67bc484430fe87ba",
+      "team": {
+        "name": "Random",
+        "country_code": "UZB",
+        "school": "* Inha University in Tashkent",
+        "roster": " , , "
+      },
+      "rank": 57,
+      "score": 3,
+      "penalty_seconds": 20640,
+      "problem_results": ". . + +1 . + . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 57
+    },
+    {
+      "key": "2020:team:159901315d8d0147",
+      "team": {
+        "name": "Algoholics",
+        "country_code": "UZB",
+        "school": "National University of Uzbekistan",
+        "roster": "Laziz Abdullaev, Laziz Abdullaev, Asadbek Turg'unov"
+      },
+      "rank": 58,
+      "score": 3,
+      "penalty_seconds": 26100,
+      "problem_results": "+ . . + . +2 . . . . . -2 -15",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 58
+    },
+    {
+      "key": "2020:team:a81a0a95f68f2184",
+      "team": {
+        "name": "TTU1",
+        "country_code": "TJK",
+        "school": "Tajik Technical University named after academic M.S.Osimi",
+        "roster": "Nazarov Ramziyor, Kasimov Hamzabek, Saidov Bekzod"
+      },
+      "rank": 59,
+      "score": 3,
+      "penalty_seconds": 28920,
+      "problem_results": "+ . . +4 . +1 . -5 . . . . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 59
+    },
+    {
+      "key": "2020:team:c957ff15183f30ca",
+      "team": {
+        "name": "Namangan SU_2",
+        "country_code": "UZB",
+        "school": "Namangan State University",
+        "roster": "Nozima Majidova, Ruxsora Anvarbekova, Dilshoda Khojayeva"
+      },
+      "rank": 60,
+      "score": 2,
+      "penalty_seconds": 5040,
+      "problem_results": "+1 . . + . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 60
+    },
+    {
+      "key": "2020:team:bcc4f852b3fa6d92",
+      "team": {
+        "name": "Number one",
+        "country_code": "UZB",
+        "school": "* Tashkent University of Information Technologies - Tashkent",
+        "roster": " , , "
+      },
+      "rank": 61,
+      "score": 2,
+      "penalty_seconds": 5280,
+      "problem_results": "+1 . . +2 . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 61
+    },
+    {
+      "key": "2020:team:95f162eb75c7d28e",
+      "team": {
+        "name": "Tuit Urganch Branch #4",
+        "country_code": "UZB",
+        "school": "* Urgench Branch of Tashkent University of Information Technologies named after Muhammad al-Khwarizmi",
+        "roster": " , , "
+      },
+      "rank": 62,
+      "score": 2,
+      "penalty_seconds": 12060,
+      "problem_results": ". . . + +2 . . -2 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 62
+    },
+    {
+      "key": "2020:team:f6ed0e629ffd2c17",
+      "team": {
+        "name": "* :??",
+        "country_code": "",
+        "roster": "Mahbuba Salimova, Anvar Primov, Otabek Esanov"
+      },
+      "rank": 63,
+      "score": 2,
+      "penalty_seconds": 16380,
+      "problem_results": ". . +4 . . + . -2 . . . . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 63
+    },
+    {
+      "key": "2020:team:82bd78feb42c2c93",
+      "team": {
+        "name": "MSUD2",
+        "country_code": "TJK",
+        "school": "Branch of Lomonosov Moscow State University in Dushanbe",
+        "roster": "Odinaev Ikromiddin, Kavrakov Shavkat, Murodov Umarali"
+      },
+      "rank": 64,
+      "score": 2,
+      "penalty_seconds": 25260,
+      "problem_results": "+ . -14 +1 . -4 . . . . . . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 64
+    },
+    {
+      "key": "2020:team:12cdd2684cffcf73",
+      "team": {
+        "name": "Runtime1",
+        "country_code": "UZB",
+        "school": "Inha University in Tashkent",
+        "roster": "Doston Samadov, Aziza Ismailova, Doston Samadov"
+      },
+      "rank": 65,
+      "score": 2,
+      "penalty_seconds": 31260,
+      "problem_results": "+1 . -6 +1 . -3 -3 . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 65
+    },
+    {
+      "key": "2020:team:fd105653c57fa0aa",
+      "team": {
+        "name": "Namangan SU_4",
+        "country_code": "UZB",
+        "school": "Namangan State University",
+        "roster": "Nurillo Mahmudjonov, UMIDJON ABDULLAYEV, Anazbek Mirvaliyev"
+      },
+      "rank": 66,
+      "score": 1,
+      "penalty_seconds": 1200,
+      "problem_results": "-2 . . + . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 66
+    },
+    {
+      "key": "2020:team:f580555a67e6479e",
+      "team": {
+        "name": "TechGirls",
+        "country_code": "TJK",
+        "school": "Russian-Tajik Slavonic University",
+        "roster": "Alizoda Pariso, Juraeva Mehrona, Tomiris Negmatova"
+      },
+      "rank": 67,
+      "score": 1,
+      "penalty_seconds": 4260,
+      "problem_results": "+ -2 . . . . . . . . . . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 67
+    },
+    {
+      "key": "2020:team:0d6987b7918c01e3",
+      "team": {
+        "name": "* uz2020regional-049",
+        "country_code": ""
+      },
+      "rank": 68,
+      "score": 1,
+      "penalty_seconds": 16800,
+      "problem_results": ". . . + . . . . . . . . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 68
+    },
+    {
+      "key": "2020:team:9691ce37cb5b99e8",
+      "team": {
+        "name": "Djizzakh State Pedagogical University",
+        "country_code": "UZB",
+        "school": "Jizzakh State Pedagogical Institute",
+        "roster": "Maruf Irgashev, Shoxrux Irgashev, Maruf Maxmutjonov"
+      },
+      "rank": 69,
+      "score": 1,
+      "penalty_seconds": 17640,
+      "problem_results": "-7 . . +7 -3 . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 69
+    },
+    {
+      "key": "2020:team:f6bf60400d9ce8b0",
+      "team": {
+        "name": "* uz2020regional-223",
+        "country_code": ""
+      },
+      "rank": 70,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . . . . . . . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/uzbekistan/standings.html",
+      "order": 70
+    }
+  ]
+}

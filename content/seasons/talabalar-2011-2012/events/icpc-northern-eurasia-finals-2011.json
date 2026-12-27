@@ -1,0 +1,93 @@
+{
+  "code": "ICPC-NEF",
+  "slug": "icpc-northern-eurasia-finals-2011",
+  "title": "ICPC 2011 — Shimoli-sharqiy Yevropa finali",
+  "short_title": "Shimoli-sharqiy Yevropa finali",
+  "summary": "«MSU Tashkent 1» jamoasi 3 ta masala yechib, 94-o‘rinni egalladi.",
+  "description": "Jadvalda O‘zbekiston vakillari qatnashgan jamoalardan tanlangan natijalar keltirilgan. O‘rinlar xalqaro jadvaldagi tartibda berilgan.",
+  "type": "international",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "day",
+  "start_date": "2011-11-27",
+  "timezone": "Asia/Tashkent",
+  "location": "Toshkent, O‘zbekiston",
+  "mode": "onsite",
+  "organizer": "ICPC Northern Eurasia",
+  "is_featured": false,
+  "order": 30,
+  "route_memberships": [
+    {
+      "route_code": "icpc",
+      "order": 30,
+      "label": "Shimoli-sharqiy Yevropa finali",
+      "node_style": "final"
+    }
+  ],
+  "resources": [
+    {
+      "type": "results",
+      "title": "To‘liq natijalar jadvali",
+      "url": "https://neerc.ifmo.ru/archive/2011/standings.html",
+      "is_official": true,
+      "order": 10
+    },
+    {
+      "type": "tasks",
+      "title": "Final masalalari (PDF)",
+      "url": "https://neerc.ifmo.ru/archive/2011/neerc-2011.pdf",
+      "is_official": true,
+      "order": 20
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "Mintaqaviy final natijalari",
+      "url": "https://neerc.ifmo.ru/archive/2011/standings.html",
+      "publisher": "ICPC Northern Eurasia",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "Musobaqa sanasi va masalalari",
+      "url": "https://neerc.ifmo.ru/archive/2011/neerc-2011.pdf",
+      "publisher": "ICPC Northern Eurasia",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "O‘zbekiston bosqichidagi jamoalar tarkibi",
+      "url": "https://neerc.ifmo.ru/archive/2011/uzbekistan/standings.html",
+      "publisher": "ICPC",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    }
+  ],
+  "results": [
+    {
+      "key": "nef2011:team:1",
+      "team": {
+        "name": "MSU Tashkent 1",
+        "school": "Moscow State University - Tashkent",
+        "country_code": "UZB",
+        "roster": "Chirevko, Mirolimjonov, Sitdikov",
+        "roster_slugs": [
+          null,
+          null,
+          "icpc-sitdikov-timur"
+        ]
+      },
+      "rank": 94,
+      "score": 3,
+      "penalty_seconds": 24060,
+      "problem_results": "+ + . . +1 . -1 . -1 . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2011/standings.html",
+      "order": 1
+    }
+  ]
+}

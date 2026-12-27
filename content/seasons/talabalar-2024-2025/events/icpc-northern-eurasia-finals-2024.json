@@ -1,0 +1,137 @@
+{
+  "code": "ICPC-NEF",
+  "slug": "icpc-northern-eurasia-finals-2024",
+  "title": "ICPC 2024 — Shimoliy Yevrosiyo finali",
+  "short_title": "Shimoliy Yevrosiyo finali",
+  "summary": "«DASH» jamoasi 5 ta masala yechib, 59-o‘rinni egalladi.",
+  "description": "Jadvalda O‘zbekiston vakillari qatnashgan jamoalardan tanlangan natijalar keltirilgan. O‘rinlar xalqaro jadvaldagi tartibda berilgan.",
+  "type": "international",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "day",
+  "start_date": "2024-12-15",
+  "timezone": "Asia/Almaty",
+  "location": "Ostona, Qozog‘iston",
+  "mode": "onsite",
+  "organizer": "ICPC Northern Eurasia",
+  "is_featured": false,
+  "order": 30,
+  "route_memberships": [
+    {
+      "route_code": "icpc",
+      "order": 30,
+      "label": "Shimoliy Yevrosiyo finali",
+      "node_style": "final"
+    }
+  ],
+  "resources": [
+    {
+      "type": "results",
+      "title": "To‘liq natijalar jadvali",
+      "url": "https://neerc.ifmo.ru/archive/2024/standings.html",
+      "is_official": true,
+      "order": 10
+    },
+    {
+      "type": "tasks",
+      "title": "Final masalalari (PDF)",
+      "url": "https://neerc.ifmo.ru/archive/2024/nef-2024-statement.pdf",
+      "is_official": true,
+      "order": 20
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "Mintaqaviy final natijalari",
+      "url": "https://neerc.ifmo.ru/archive/2024/standings.html",
+      "publisher": "ICPC Northern Eurasia",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "Musobaqa sanasi va masalalari",
+      "url": "https://neerc.ifmo.ru/archive/2024/nef-2024-statement.pdf",
+      "publisher": "ICPC Northern Eurasia",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "O‘zbekiston bosqichidagi jamoalar tarkibi",
+      "url": "https://official.contest.yandex.com/contest/71332/standings/?lang=ru",
+      "publisher": "ICPC",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    }
+  ],
+  "results": [
+    {
+      "key": "nef2024:team:1",
+      "team": {
+        "name": "DASH",
+        "school": "Tashkent University of Information Technologies - Tashkent",
+        "country_code": "UZB",
+        "roster": "Davlatbek Mirakilov, Azizbek Ma'rufjonov, Shohruh Rahmatillayev",
+        "roster_slugs": [
+          "icpc-davlatbek-mirokilov",
+          "icpc-azizbek-marufjonov",
+          "shohruh-rahmatillayev"
+        ]
+      },
+      "rank": 59,
+      "score": 5,
+      "penalty_seconds": 27780,
+      "problem_results": "+ . . +2 +1 + . . . + . . -4",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2024/standings.html",
+      "order": 1,
+      "award_title": "III darajali diplom"
+    },
+    {
+      "key": "nef2024:team:2",
+      "team": {
+        "name": "2men1ramen",
+        "school": "Moscow State University - Tashkent",
+        "country_code": "UZB",
+        "roster": "Rafael Ashrapov, Svyatoslav Kim, Sardorbek Abduraimov",
+        "roster_slugs": [
+          "icpc-rafael-ashrapov",
+          "icpc-svyatoslav-kim",
+          null
+        ]
+      },
+      "rank": 60,
+      "score": 5,
+      "penalty_seconds": 28980,
+      "problem_results": "+ . . + +2 + . . . +2 . . -6",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2024/standings.html",
+      "order": 2,
+      "award_title": "III darajali diplom"
+    },
+    {
+      "key": "nef2024:team:3",
+      "team": {
+        "name": "Three Dinosaurs",
+        "school": "New Uzbekistan University",
+        "country_code": "UZB",
+        "roster": "Husanboy Mansuraliyev, Muhammadayubkhon Erkinov, Mardon Hazratov",
+        "roster_slugs": [
+          "husanboy-mansuraliyev",
+          "muhammadayubxon-erkinov",
+          "mardon-hazratov"
+        ]
+      },
+      "rank": 112,
+      "score": 4,
+      "penalty_seconds": 30120,
+      "problem_results": "+1 . . -7 +3 +1 -4 . . +1 . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2024/standings.html",
+      "order": 3
+    }
+  ]
+}

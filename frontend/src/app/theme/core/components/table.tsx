@@ -10,10 +10,9 @@ import { tableCellClasses } from '@mui/material/TableCell';
 const MuiTableContainer: Components<Theme>['MuiTableContainer'] = {
   // ▼▼▼▼▼▼▼▼ 🎨 STYLE ▼▼▼▼▼▼▼▼
   styleOverrides: {
-    root: ({ theme }) => ({
-      ...theme.mixins.scrollbarStyles(theme),
+    root: {
       position: 'relative',
-    }),
+    },
   },
 };
 

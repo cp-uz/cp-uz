@@ -1,0 +1,193 @@
+from __future__ import annotations
+
+import json
+import unittest
+from pathlib import Path
+
+SEASONS = Path(__file__).resolve().parents[1] / "content" / "seasons"
+
+
+def load_event(year: int, slug: str) -> dict:
+    path = SEASONS / f"talabalar-{year}-{year + 1}" / "events" / f"{slug}.json"
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+class IcpcArchiveTests(unittest.TestCase):
+    def test_regional_tables_are_complete_and_keep_source_order(self):
+        # Published rows include ties, guest teams and the 2025 ICPC Global supplement.
+        counts = {
+            2003: 46,
+            2004: 65,
+            2005: 90,
+            2006: 75,
+            2007: 84,
+            2008: 70,
+            2009: 60,
+            2010: 63,
+            2011: 55,
+            2012: 62,
+            2013: 58,
+            2014: 67,
+            2015: 68,
+            2016: 50,
+            2017: 85,
+            2018: 132,
+            2019: 74,
+            2020: 70,
+            2021: 66,
+            2022: 159,
+            2023: 74,
+            2024: 64,
+            2025: 199,
+            2026: 80,
+        }
+        for year, count in counts.items():
+            with self.subTest(year=year):
+                event = load_event(year, f"icpc-uzbekistan-{year}")
+                self.assertEqual(event["start_date"][:4], str(year))
+                self.assertTrue(event["is_featured"])
+                rows = event["results"]
+                self.assertEqual(len(rows), count)
+                self.assertEqual(len({row["key"] for row in rows}), count)
+                self.assertEqual(len({row["team"]["name"] for row in rows}), count)
+                self.assertEqual([row["order"] for row in rows], list(range(1, count + 1)))
+                ranks = [row["rank"] for row in rows]
+                self.assertEqual(ranks, sorted(ranks))
+                self.assertTrue(all(row["result_url"] for row in rows))
+                self.assertTrue(
+                    all(row["is_local"] == (row["team"]["country_code"] == "UZB") for row in rows)
+                )
+
+    def test_selected_world_finalists_keep_their_original_year_and_team(self):
+        for year, country, slug, rank, solved in [
+            (2014, "UZB", "icpc-sitdikov-timur", 37, 3),
+            (2020, "RUS", "icpc-ildar-yalalov", 35, 6),
+            (2024, "DEU", "icpc-asadullo-ganiev", 124, 3),
+            (2025, "QAT", "dilshodbek-xojayev", 116, 5),
+        ]:
+            with self.subTest(year=year):
+                final = load_event(year - 1, f"icpc-world-finals-{year}")
+                self.assertEqual(final["code"], "ICPC-WF")
+                self.assertEqual(final["start_date"][:4], str(2021 if year == 2020 else year))
+                (row,) = final["results"]
+                self.assertIn(slug, row["team"]["roster_slugs"])
+                self.assertEqual(row["team"]["country_code"], country)
+                self.assertEqual((row["rank"], row["score"]), (rank, solved))
+
+    def test_same_person_across_ioi_and_icpc_with_changing_teammates(self):
+        asadullo = "icpc-asadullo-ganiev"
+        for year in range(2015, 2023):
+            path = SEASONS / f"{year - 1}-{year}" / "events" / f"ioi-{year}.json"
+            rows = json.loads(path.read_text(encoding="utf-8"))["results"]
+            ranks = {row["participant"]: row["rank"] for row in rows}
+            self.assertEqual(len(ranks), 2 if year == 2015 else 4)
+            self.assertEqual(ranks.get(asadullo), {2018: 225, 2019: 206}.get(year))
+
+        for slug, rank, solved, teammate in (
+            ("icpc-nwerc-2023", 2, 11, "Egor Gorbachev"),
+            ("icpc-euc-2024", 22, 7, "Egor Gorbachev"),
+            ("icpc-world-finals-2024", 124, 3, "Niklas Mück"),
+        ):
+            with self.subTest(contest=slug):
+                (row,) = load_event(2023, slug)["results"]
+                self.assertEqual((row["rank"], row["score"]), (rank, solved))
+                team = row["team"]
+                self.assertEqual(team["roster_slugs"][0], asadullo)
+                self.assertCountEqual(
+                    team["roster"].split(", "), ["Asadullo Ganiev", "Janine Lohse", teammate]
+                )
+
+    def test_qatar_qualifiers_share_the_baku_roster_and_use_their_own_route(self):
+        final = load_event(2024, "icpc-world-finals-2025")
+        self.assertEqual(final["route_memberships"][0]["route_code"], "icpc-acpc")
+        team = final["results"][0]["team"]
+        self.assertIn("dilshodbek-xojayev", team["roster_slugs"])
+        for slug, rank, solved, minutes, medal in (
+            ("icpc-qcpc-2024", 1, 11, 1380, None),
+            ("icpc-acpc-2024", 10, 8, 595, "bronze"),
+        ):
+            with self.subTest(contest=slug):
+                event = load_event(2024, slug)
+                self.assertEqual(event["route_memberships"][0]["route_code"], "icpc-acpc")
+                (row,) = event["results"]
+                self.assertEqual(row["team"], team)
+                self.assertEqual((row["rank"], row["score"]), (rank, solved))
+                self.assertEqual(row["penalty_seconds"], minutes * 60)
+                self.assertEqual(row.get("medal"), medal)
+
+    def test_northern_eurasia_final_scores_match_attempts(self):
+        for path in SEASONS.glob("talabalar-*/events/icpc-northern-eurasia-finals-*.json"):
+            event = json.loads(path.read_text(encoding="utf-8"))
+            with self.subTest(event=path.stem):
+                ranks = [row["rank"] for row in event["results"]]
+                self.assertEqual(ranks, sorted(ranks))
+                for row in event["results"]:
+                    self.assertEqual(row["problem_results"].count("+"), row["score"])
+
+    def test_innopolis_and_uzbekistan_results_keep_distinct_final_stages(self):
+        def results(year, stage):
+            event = load_event(year, f"icpc-northern-eurasia-finals-{stage}")
+            return {
+                slug: (row["rank"], row["score"])
+                for row in event["results"]
+                for slug in row["team"].get("roster_slugs", [])
+                if slug
+            }
+
+        online = results(2020, "2020")
+        onsite = results(2020, "2020-onsite")
+        self.assertEqual(online["temurbek-khujaev"], (20, 8))
+        self.assertEqual(onsite["temurbek-khujaev"], (33, 3))
+        self.assertEqual(online["icpc-nazarbek-boltabayev"], (56, 6))
+        self.assertNotIn("icpc-nazarbek-boltabayev", onsite)
+        self.assertNotIn("icpc-nazarbek-boltabayev", results(2018, "2018"))
+        self.assertEqual(onsite["icpc-jamshidxon-qodirov"], (49, 0))
+        self.assertEqual(results(2018, "2018")["icpc-murodjon-davronov"], (261, 0))
+        for year in (2018, 2020):
+            winner = load_event(year, f"icpc-uzbekistan-{year}")["results"][0]
+            self.assertIn("icpc-nazarbek-boltabayev", winner["team"]["roster_slugs"])
+        self.assertEqual(results(2018, "2018")["icpc-evgeniy-pak"], (102, 4))
+        self.assertEqual(results(2019, "2019")["icpc-muhammad-rahimov"][0], 181)
+
+    def test_curated_rosters_reference_existing_people_and_keep_their_positions(self):
+        people = json.loads((SEASONS / "people.json").read_text(encoding="utf-8"))
+        self.assertCountEqual(people["order"], people["people"].keys())
+        for path in SEASONS.glob("talabalar-*/events/*.json"):
+            for row in json.loads(path.read_text(encoding="utf-8")).get("results", []):
+                team = row["team"]
+                if "roster_slugs" not in team:
+                    continue
+                with self.subTest(event=path.stem, team=team["name"]):
+                    self.assertEqual(len(team["roster_slugs"]), len(team["roster"].split(",")))
+                    linked = [slug for slug in team["roster_slugs"] if slug]
+                    self.assertEqual(len(linked), len(set(linked)))
+                    self.assertTrue(set(linked) <= people["people"].keys())
+
+    def test_2026_finalists_keep_their_international_ranks(self):
+        rows = load_event(2026, "icpc-uzbekistan-2026")["results"]
+        finalists = load_event(2026, "icpc-northern-eurasia-finals-2026")["results"]
+        self.assertEqual(len(finalists), 26)
+        self.assertEqual(
+            {row["team"]["name"] for row in rows if row.get("category")},
+            {row["team"]["name"] for row in finalists},
+        )
+        self.assertEqual(rows[0]["team"]["name"], "Attack on Contest: THE LAST ATTACK")
+        self.assertEqual((rows[0]["score"], rows[0]["penalty_seconds"]), (8, 1059 * 60))
+        self.assertEqual((finalists[0]["rank"], finalists[0]["score"]), (52, 6))
+
+    def test_missing_scores_and_zero_scores_are_distinct(self):
+        qualifier = load_event(2026, "icpc-uzbekistan-2026-saralash")["results"]
+        self.assertEqual(len(qualifier), 200)
+        missing = [row for row in qualifier if "score" not in row]
+        self.assertEqual(len(missing), 12)
+        for row in missing:
+            self.assertIn("−9999", row["category"])
+            self.assertNotIn("penalty_seconds", row)
+            self.assertNotIn("problem_results", row)
+
+        supplement = load_event(2025, "icpc-uzbekistan-2025")["results"][157:]
+        self.assertEqual(len(supplement), 42)
+        for row in supplement:
+            self.assertIn("icpc.global", row["result_url"])
+            self.assertEqual(row["score"], 0)
+            self.assertNotIn("problem_results", row)

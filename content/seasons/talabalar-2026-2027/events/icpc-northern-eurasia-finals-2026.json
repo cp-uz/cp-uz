@@ -1,0 +1,545 @@
+{
+  "code": "ICPC-NEF",
+  "slug": "icpc-northern-eurasia-finals-2026",
+  "title": "ICPC 2026 — Shimoliy Yevrosiyo finali",
+  "short_title": "Shimoliy Yevrosiyo finali",
+  "summary": "TATUning «Attack on Contest: THE LAST ATTACK» jamoasi 6 ta masalani yechib, umumiy hisobda 52-o‘rinni oldi.",
+  "description": "O‘zbekistondan yo‘llanma olgan 26 jamoaning xalqaro reytingdagi o‘rinlari keltirilgan. 12-dekabrda ro‘yxatdan o‘tish va sinov turi, 13-dekabrda asosiy musobaqa bo‘lib o‘tdi. Bu bosqichdan eng kuchli jamoalar ICPC jahon finaliga chiqadi.",
+  "type": "international",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "day",
+  "start_date": "2026-12-13",
+  "timezone": "Asia/Almaty",
+  "location": "Olmaota, Qozog‘iston",
+  "venue": "Al-Farobiy nomidagi Qozog‘iston milliy universiteti",
+  "mode": "onsite",
+  "platform": "",
+  "organizer": "ICPC Northern Eurasia",
+  "eligibility": "O‘zbekiston bosqichidan yo‘llanma olgan universitet jamoalari.",
+  "is_featured": false,
+  "order": 30,
+  "route_memberships": [
+    {
+      "route_code": "icpc",
+      "order": 30,
+      "label": "Shimoliy Yevrosiyo finali",
+      "node_style": "final"
+    }
+  ],
+  "resources": [
+    {
+      "type": "scoreboard",
+      "title": "Rasmiy natijalar jadvali",
+      "url": "https://neerc.ifmo.ru/archive/2026/standings.html",
+      "is_official": true,
+      "order": 10
+    },
+    {
+      "type": "participants",
+      "title": "Shimoliy Yevrosiyo finaliga yo‘llanma olganlar",
+      "url": "https://uzicpc.uz/news/2026-quarterfinal/",
+      "is_official": true,
+      "order": 20
+    },
+    {
+      "type": "tasks",
+      "title": "Final masalalari (PDF)",
+      "url": "https://neerc.ifmo.ru/archive/2026/nef-2026-statement.pdf",
+      "is_official": true,
+      "order": 30
+    },
+    {
+      "type": "editorial",
+      "title": "Final masalalari tahlili (PDF)",
+      "url": "https://neerc.ifmo.ru/archive/2026/nef-2026-tutorial.pdf",
+      "is_official": true,
+      "order": 40
+    },
+    {
+      "type": "mirror",
+      "title": "Masalalarni Codeforces’da ishlash",
+      "url": "https://codeforces.com/contest/2296",
+      "is_official": true,
+      "order": 50
+    },
+    {
+      "type": "rules",
+      "title": "Musobaqa qoidalari",
+      "url": "https://nerc.icpc.global/information/contest-rules.html",
+      "is_official": true,
+      "order": 60
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "Rasmiy natijalar jadvali",
+      "url": "https://neerc.ifmo.ru/archive/2026/standings.html",
+      "publisher": "NERC",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    },
+    {
+      "type": "organizer",
+      "title": "O‘zbekiston bosqichi va yo‘llanma olgan 26 jamoa",
+      "url": "https://uzicpc.uz/news/2026-quarterfinal/",
+      "publisher": "ICPC Uzbekistan",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    },
+    {
+      "type": "organizer",
+      "title": "Olmaota markazi va final dasturi",
+      "url": "https://nerc.icpc.global/regional/nef-2026.html",
+      "publisher": "NERC",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    }
+  ],
+  "results": [
+    {
+      "key": "nef26:team:0c2393fe568cbe0a",
+      "team": {
+        "name": "Attack on Contest: THE LAST ATTACK",
+        "country_code": "UZB",
+        "school": "TUIT",
+        "roster": "Ma'rufjonov, Mirokilov, Rahmatillayev",
+        "roster_slugs": [
+          "icpc-azizbek-marufjonov",
+          "icpc-davlatbek-mirokilov",
+          "shohruh-rahmatillayev"
+        ]
+      },
+      "rank": 52,
+      "score": 6,
+      "penalty_seconds": 45480,
+      "problem_results": "+ . . + + + +4 +4 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2026/standings.html",
+      "order": 1
+    },
+    {
+      "key": "nef26:team:b2a01d4e1241f9ea",
+      "team": {
+        "name": "One Last Plov",
+        "country_code": "UZB",
+        "school": "MSU Tashkent",
+        "roster": "Ashrapov, Kim, Rezontov",
+        "roster_slugs": [
+          "icpc-rafael-ashrapov",
+          "icpc-svyatoslav-kim",
+          null
+        ]
+      },
+      "rank": 71,
+      "score": 5,
+      "penalty_seconds": 21180,
+      "problem_results": "+ . . + + + +1 -2 -7 . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2026/standings.html",
+      "order": 2
+    },
+    {
+      "key": "nef26:team:6100b3c01cc93f4d",
+      "team": {
+        "name": "Three Dinosaurs",
+        "country_code": "UZB",
+        "school": "NewUU",
+        "roster": "Erkinov, Hazratov, Mansuraliyev",
+        "roster_slugs": [
+          "muhammadayubxon-erkinov",
+          "mardon-hazratov",
+          "husanboy-mansuraliyev"
+        ]
+      },
+      "rank": 91,
+      "score": 5,
+      "penalty_seconds": 38280,
+      "problem_results": "+1 . . + + + +7 . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2026/standings.html",
+      "order": 3
+    },
+    {
+      "key": "nef26:team:7e748b88c60346cd",
+      "team": {
+        "name": "Ovoshi",
+        "country_code": "UZB",
+        "school": "Westminster IU Tashkent",
+        "roster": "Asatullayev, Kamalov, Maksudov",
+        "roster_slugs": [
+          null,
+          "ulugbek-kamalov",
+          null
+        ]
+      },
+      "rank": 151,
+      "score": 4,
+      "penalty_seconds": 36600,
+      "problem_results": "-8 . . + +2 +1 +7 . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2026/standings.html",
+      "order": 4
+    },
+    {
+      "key": "nef26:team:5e875a3474a967aa",
+      "team": {
+        "name": "Ratatouille",
+        "country_code": "UZB",
+        "school": "AIFU",
+        "roster": "Abdullayev, Artilbayev, Suyunov"
+      },
+      "rank": 176,
+      "score": 3,
+      "penalty_seconds": 14580,
+      "problem_results": "-8 . . + +2 + -1 . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2026/standings.html",
+      "order": 5
+    },
+    {
+      "key": "nef26:team:f53d15b5032dc33d",
+      "team": {
+        "name": "Asteroids",
+        "country_code": "UZB",
+        "school": "NewUU",
+        "roster": "Anvarov, Baxriddinov, Inoyatov"
+      },
+      "rank": 177,
+      "score": 3,
+      "penalty_seconds": 15120,
+      "problem_results": "-9 . . + +2 +1 . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2026/standings.html",
+      "order": 6
+    },
+    {
+      "key": "nef26:team:4bc99f7d398cae9b",
+      "team": {
+        "name": "Starborn: Supernova",
+        "country_code": "UZB",
+        "school": "Bukhara SU",
+        "roster": "Amonov, Amonov, Muxtorov"
+      },
+      "rank": 178,
+      "score": 3,
+      "penalty_seconds": 15360,
+      "problem_results": "-1 . . + + + . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2026/standings.html",
+      "order": 7
+    },
+    {
+      "key": "nef26:team:f291848f2272bb75",
+      "team": {
+        "name": "pick any",
+        "country_code": "UZB",
+        "school": "NewUU",
+        "roster": "Baxtiyorov, Rustamov, Yo'ldashev"
+      },
+      "rank": 191,
+      "score": 3,
+      "penalty_seconds": 22380,
+      "problem_results": "-2 . . +2 +3 + . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2026/standings.html",
+      "order": 8
+    },
+    {
+      "key": "nef26:team:7c85b1a3948466b1",
+      "team": {
+        "name": "Unfazed 4.0",
+        "country_code": "UZB",
+        "school": "Westminster IU Tashkent",
+        "roster": "Khamidov, Madvaliev, Sotimkulov"
+      },
+      "rank": 195,
+      "score": 3,
+      "penalty_seconds": 23340,
+      "problem_results": ". . . + + +6 -3 . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2026/standings.html",
+      "order": 9
+    },
+    {
+      "key": "nef26:team:7958ceeaf52eb25c",
+      "team": {
+        "name": "Asl or Asil?",
+        "country_code": "UZB",
+        "school": "NewUU",
+        "roster": "Bekmurodov, Muhammadjonov, Yallaboyev"
+      },
+      "rank": 214,
+      "score": 3,
+      "penalty_seconds": 35640,
+      "problem_results": "-3 . . + +6 +4 . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2026/standings.html",
+      "order": 10
+    },
+    {
+      "key": "nef26:team:38292e2484d26df3",
+      "team": {
+        "name": "New Way",
+        "country_code": "UZB",
+        "school": "CAU",
+        "roster": "Abduqayumov, Doniyorbekov, Jumanazarov"
+      },
+      "rank": 216,
+      "score": 3,
+      "penalty_seconds": 39840,
+      "problem_results": ". . . + +4 +3 . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2026/standings.html",
+      "order": 11
+    },
+    {
+      "key": "nef26:team:9c075bec91482af0",
+      "team": {
+        "name": "SLD group",
+        "country_code": "UZB",
+        "school": "KIUT",
+        "roster": "Abdiyeva, G'aniyeva, Narzullayev"
+      },
+      "rank": 218,
+      "score": 3,
+      "penalty_seconds": 42120,
+      "problem_results": "+ . . +6 . +2 . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2026/standings.html",
+      "order": 12
+    },
+    {
+      "key": "nef26:team:f2f054676dc1eb8d",
+      "team": {
+        "name": "Tomorrow's Problem",
+        "country_code": "UZB",
+        "school": "TUIT",
+        "roster": "Akramova, Avezmurodov, Uteshova"
+      },
+      "rank": 221,
+      "score": 3,
+      "penalty_seconds": 45240,
+      "problem_results": ". . . + + . +21 . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2026/standings.html",
+      "order": 13
+    },
+    {
+      "key": "nef26:team:1a17a0847ab95a73",
+      "team": {
+        "name": "Claude's plan",
+        "country_code": "UZB",
+        "school": "Westminster IU Tashkent",
+        "roster": "Ismatullayev, Shin, Zayniddinov"
+      },
+      "rank": 225,
+      "score": 2,
+      "penalty_seconds": 4440,
+      "problem_results": ". . . + + -5 . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2026/standings.html",
+      "order": 14
+    },
+    {
+      "key": "nef26:team:655c6b9ce87f9cf1",
+      "team": {
+        "name": "The Economists",
+        "country_code": "UZB",
+        "school": "TSUE",
+        "roster": "Abdusattorov, Boymuhamedov, Xudayqulov"
+      },
+      "rank": 228,
+      "score": 2,
+      "penalty_seconds": 6000,
+      "problem_results": "-23 . . + + . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2026/standings.html",
+      "order": 15
+    },
+    {
+      "key": "nef26:team:e497135e5c9481c3",
+      "team": {
+        "name": "Whatever",
+        "country_code": "UZB",
+        "school": "NewUU",
+        "roster": "Khusanov, Muhibbillayev, Shokirov"
+      },
+      "rank": 236,
+      "score": 2,
+      "penalty_seconds": 9600,
+      "problem_results": ". . . + +1 -8 . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2026/standings.html",
+      "order": 16
+    },
+    {
+      "key": "nef26:team:535f975e41745817",
+      "team": {
+        "name": "Falcons",
+        "country_code": "UZB",
+        "school": "Webster U Tashkent",
+        "roster": "Esonov, Khoshimjonov, Otamurodov"
+      },
+      "rank": 239,
+      "score": 2,
+      "penalty_seconds": 11460,
+      "problem_results": "-1 . . + + . . . -1 . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2026/standings.html",
+      "order": 17
+    },
+    {
+      "key": "nef26:team:f01a389aa3bb81cb",
+      "team": {
+        "name": "NUUz2",
+        "country_code": "UZB",
+        "school": "NUUz",
+        "roster": "Boynazarov, Farmonov, Oʻrinboyeva"
+      },
+      "rank": 264,
+      "score": 2,
+      "penalty_seconds": 29700,
+      "problem_results": ". . . + +9 . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2026/standings.html",
+      "order": 18
+    },
+    {
+      "key": "nef26:team:a3de8833721929de",
+      "team": {
+        "name": "SamAlgo",
+        "country_code": "UZB",
+        "school": "SamSU",
+        "roster": "Adxamov, Asrorova, Oripov"
+      },
+      "rank": 271,
+      "score": 1,
+      "penalty_seconds": 1320,
+      "problem_results": ". . . + . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2026/standings.html",
+      "order": 19
+    },
+    {
+      "key": "nef26:team:0eeee9cb9746af13",
+      "team": {
+        "name": "UZO(1)",
+        "country_code": "UZB",
+        "school": "IIAU",
+        "roster": "Hamidov, Lutfullayev, Otabayev"
+      },
+      "rank": 289,
+      "score": 1,
+      "penalty_seconds": 2580,
+      "problem_results": ". . . + -1 -6 . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2026/standings.html",
+      "order": 20
+    },
+    {
+      "key": "nef26:team:370278090ae6bff4",
+      "team": {
+        "name": "Uno Dos Tres",
+        "country_code": "UZB",
+        "school": "Inha U Tashkent",
+        "roster": "Muxtarxonov, Sharipov, Sharipov"
+      },
+      "rank": 292,
+      "score": 1,
+      "penalty_seconds": 3000,
+      "problem_results": "-1 . . + -2 -2 . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2026/standings.html",
+      "order": 21
+    },
+    {
+      "key": "nef26:team:21a38fc6d2e758d2",
+      "team": {
+        "name": "RealCoders",
+        "country_code": "UZB",
+        "school": "SamSU",
+        "roster": "Baymatov, Farruxov, Jo’raqulov"
+      },
+      "rank": 307,
+      "score": 1,
+      "penalty_seconds": 5220,
+      "problem_results": ". . . + -1 . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2026/standings.html",
+      "order": 22
+    },
+    {
+      "key": "nef26:team:d2c986e1719a6d7d",
+      "team": {
+        "name": "JXM",
+        "country_code": "UZB",
+        "school": "SamSU",
+        "roster": "Elmurodov, Esonboyev, Xayitmurodov"
+      },
+      "rank": 310,
+      "score": 1,
+      "penalty_seconds": 6300,
+      "problem_results": ". . . +2 -3 -1 . . -1 . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2026/standings.html",
+      "order": 23
+    },
+    {
+      "key": "nef26:team:f729abbf12272419",
+      "team": {
+        "name": "Cyber",
+        "country_code": "UZB",
+        "school": "Cyber U",
+        "roster": "Abduvokhidov, Azimjonov, Ergashev"
+      },
+      "rank": 314,
+      "score": 1,
+      "penalty_seconds": 7740,
+      "problem_results": ". . . +3 -12 . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2026/standings.html",
+      "order": 24
+    },
+    {
+      "key": "nef26:team:02312c4a09006677",
+      "team": {
+        "name": "BAZOOKA",
+        "country_code": "UZB",
+        "school": "SamSU",
+        "roster": "Otaboyev, Qarshiboyev, Quvondiqov"
+      },
+      "rank": 320,
+      "score": 1,
+      "penalty_seconds": 12720,
+      "problem_results": "-1 . . +1 -1 . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2026/standings.html",
+      "order": 25
+    },
+    {
+      "key": "nef26:team:365941be3b41a533",
+      "team": {
+        "name": "Why Not = !y",
+        "country_code": "UZB",
+        "school": "Amity U Tashkent",
+        "roster": "Abdurashidova, Kobiljonova, Rakhimova",
+        "roster_slugs": [
+          null,
+          null,
+          "zarnigor-raximova"
+        ]
+      },
+      "rank": 322,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2026/standings.html",
+      "order": 26
+    }
+  ],
+  "date_label": "13-dekabr, 2026 · 12:00–17:00 (Olmaota vaqti)"
+}

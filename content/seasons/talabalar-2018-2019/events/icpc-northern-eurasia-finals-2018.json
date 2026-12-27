@@ -1,0 +1,177 @@
+{
+  "code": "ICPC-NEF",
+  "slug": "icpc-northern-eurasia-finals-2018",
+  "title": "ICPC 2018 — Shimoliy Yevrosiyo finali",
+  "short_title": "Shimoliy Yevrosiyo finali",
+  "summary": "Temurbek Xo‘jayev qatnashgan Innopolis jamoasi 46-o‘rinni, MDU Toshkent filialining birinchi jamoasi 102-o‘rinni egalladi.",
+  "description": "Jadvalda O‘zbekiston vakillari qatnashgan jamoalardan tanlangan natijalar keltirilgan. O‘rinlar xalqaro jadvaldagi tartibda berilgan.",
+  "type": "international",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "day",
+  "start_date": "2018-12-02",
+  "timezone": "Asia/Almaty",
+  "location": "Olmaota, Qozog‘iston",
+  "mode": "onsite",
+  "organizer": "ICPC Northern Eurasia",
+  "is_featured": false,
+  "order": 30,
+  "route_memberships": [
+    {
+      "route_code": "icpc",
+      "order": 30,
+      "label": "Shimoliy Yevrosiyo finali",
+      "node_style": "final"
+    }
+  ],
+  "resources": [
+    {
+      "type": "results",
+      "title": "To‘liq natijalar jadvali",
+      "url": "https://neerc.ifmo.ru/archive/2018/standings.html",
+      "is_official": true,
+      "order": 10
+    },
+    {
+      "type": "tasks",
+      "title": "Final masalalari (PDF)",
+      "url": "https://neerc.ifmo.ru/archive/2018/neerc-2018-statement.pdf",
+      "is_official": true,
+      "order": 20
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "Mintaqaviy final natijalari",
+      "url": "https://neerc.ifmo.ru/archive/2018/standings.html",
+      "publisher": "ICPC Northern Eurasia",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "Musobaqa sanasi va masalalari",
+      "url": "https://neerc.ifmo.ru/archive/2018/neerc-2018-statement.pdf",
+      "publisher": "ICPC Northern Eurasia",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "O‘zbekiston bosqichidagi jamoalar tarkibi",
+      "url": "https://neerc.ifmo.ru/archive/2018/uzbekistan/standings.html",
+      "publisher": "ICPC",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    }
+  ],
+  "results": [
+    {
+      "key": "nef2018:team:4",
+      "team": {
+        "name": "Innopolis U 2",
+        "school": "Innopolis University",
+        "country_code": "RUS",
+        "roster": "Khujaev, Khakimiyon, Kochekov",
+        "roster_slugs": [
+          "temurbek-khujaev",
+          null,
+          null
+        ]
+      },
+      "rank": 46,
+      "score": 6,
+      "penalty_seconds": 50220,
+      "problem_results": "+5 . + . +1 +1 +4 . . . . + -8",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2018/standings.html",
+      "order": 1
+    },
+    {
+      "key": "nef2018:team:5",
+      "team": {
+        "name": "Tashkent br of MSU 1",
+        "school": "Tashkent branch of Moscow State University",
+        "country_code": "UZB",
+        "roster": "Akhmedshin, Pak, Shin",
+        "roster_slugs": [
+          null,
+          "icpc-evgeniy-pak",
+          null
+        ]
+      },
+      "rank": 102,
+      "score": 4,
+      "penalty_seconds": 22920,
+      "problem_results": "-6 . . . +1 + +2 . . . . + -7",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2018/standings.html",
+      "order": 2
+    },
+    {
+      "key": "nef2018:team:1",
+      "team": {
+        "name": "Awesome Team",
+        "school": "MSU Tashkent 3",
+        "country_code": "UZB",
+        "roster": "Ashirmatov, Sultanov, Abelkharisov",
+        "roster_slugs": [
+          "icpc-akmal-ashirmatov",
+          null,
+          null
+        ]
+      },
+      "rank": 141,
+      "score": 4,
+      "penalty_seconds": 41040,
+      "problem_results": "-1 . . . + +4 + . . . . +3 .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2018/standings.html",
+      "order": 3
+    },
+    {
+      "key": "nef2018:team:3",
+      "team": {
+        "name": "Tashkent U of IT 2",
+        "school": "Tashkent University of Information Technologies",
+        "country_code": "UZB",
+        "roster": "Mamadaliyev, Nematullayev, Abdimanabov",
+        "roster_slugs": [
+          null,
+          null,
+          "icpc-ulugbek-abdimanabov"
+        ]
+      },
+      "rank": 176,
+      "score": 3,
+      "penalty_seconds": 18960,
+      "problem_results": ". . . . +1 -8 +1 . . . . + .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2018/standings.html",
+      "order": 4
+    },
+    {
+      "key": "nef2018:team:2",
+      "team": {
+        "name": "TUIT Urgench Branch #1",
+        "school": "Urgench branch of Tashkent University of Information Technologies",
+        "country_code": "UZB",
+        "roster": "Davronov, Sabirov, Boltabayev",
+        "roster_slugs": [
+          "icpc-murodjon-davronov",
+          null,
+          null
+        ]
+      },
+      "rank": 261,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2018/standings.html",
+      "order": 5
+    }
+  ]
+}

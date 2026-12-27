@@ -6,6 +6,9 @@ const rootPaths = {
   algorithms: '/algo',
   tasks: '/tasks',
   seasons: '/seasons',
+  independent: '/seasons/norasmiy',
+  people: '/people',
+  versus: '/people/versus',
   saved: '/saved',
   roadmap: '/roadmap',
   article: '/article',
@@ -21,6 +24,8 @@ export const appRoutes = {
     `${rootPaths.tasks}/${seasonSlug}/${eventSlug}`,
   task: (seasonSlug: string, eventSlug: string, problemSlug: string) =>
     `${rootPaths.tasks}/${seasonSlug}/${eventSlug}/${problemSlug}`,
+  independentSeason: (year: string, contest?: string) =>
+    `${rootPaths.independent}/${year}${contest ? `#${contest}` : ''}`,
   season: (seasonSlug: string) => `${rootPaths.seasons}/${seasonSlug}`,
   seasonEvent: (seasonSlug: string, eventSlug: string) =>
     `${rootPaths.seasons}/${seasonSlug}/${eventSlug}`,
@@ -31,6 +36,7 @@ export const appRoutePatterns = {
   algorithm: `${rootPaths.algorithms}/:category/:slug`,
   taskEvent: `${rootPaths.tasks}/:seasonSlug/:eventSlug`,
   task: `${rootPaths.tasks}/:seasonSlug/:eventSlug/:problemSlug`,
+  independentSeason: `${rootPaths.independent}/:year`,
   season: `${rootPaths.seasons}/:seasonSlug`,
   seasonEvent: `${rootPaths.seasons}/:seasonSlug/:eventSlug`,
   article: `${rootPaths.article}/:slug`,

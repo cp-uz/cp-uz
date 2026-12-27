@@ -15,7 +15,6 @@ import { HomeTeam } from './sections/HomeTeam';
 import { HomeCategories } from './sections/HomeCategories';
 import { DeferredViewport } from './sections/DeferredViewport';
 import { HomeLearningPaths } from './sections/HomeLearningPaths';
-import { ContributionBanner } from './sections/ContributionBanner';
 
 const SeasonPreview = lazy(() =>
   import('modules/seasons/preview').then((module) => ({
@@ -45,11 +44,11 @@ export default function HomePage() {
     [],
     []
   );
-  const { data: liveArticles, error: articleLoadError } = useAsyncData(
-    learningApi.listArticles,
-    [],
-    []
-  );
+  const {
+    data: liveArticles,
+    loading: articlesLoading,
+    error: articleLoadError,
+  } = useAsyncData(learningApi.listArticles, [], []);
   const rootCategories = presentRootCategories(liveCategories);
 
   return (
@@ -76,7 +75,7 @@ export default function HomePage() {
               inLanguage: 'uz-Latn',
               publisher: { '@id': 'https://cp.uz/#organization' },
               description:
-                'Algoritmlar, olimpiada masalalari, mavsumlar va O‘zbekiston ishtirokchilarining rasmiy natijalari jamlangan o‘zbekcha bilim ombori. cp.uz musobaqa o‘tkazmaydi, yechim qabul qilmaydi va ishtirokchilar reytingini yuritmaydi.',
+                'Algoritmlar, olimpiada masalalari, mavsumlar va O‘zbekiston ishtirokchilarining rasmiy natijalari jamlangan o‘zbekcha bilim ombori.',
               keywords: [
                 'sport dasturlash',
                 'algoritmlar',
@@ -108,28 +107,24 @@ export default function HomePage() {
         </Container>
       )}
 
-      <DeferredViewport minHeight={760}>
+      <HomeCategories rootCategories={rootCategories} />
+      <DeferredViewport minHeight={540}>
+        {() =>
+          articlesLoading ? (
+            <Box sx={{ minHeight: 540 }} />
+          ) : (
+            <HomeLearningPaths liveArticles={liveArticles} />
+          )
+        }
+      </DeferredViewport>
+      <DeferredViewport minHeight={360}>
         {() => (
-          <Suspense fallback={<Box sx={{ minHeight: 760 }} />}>
+          <Suspense fallback={<Box sx={{ minHeight: 360 }} />}>
             <SeasonPreview />
           </Suspense>
         )}
       </DeferredViewport>
-      <DeferredViewport minHeight={2600}>
-        {() => (
-          <>
-            <HomeCategories
-              rootCategories={rootCategories}
-              stats={stats}
-              statsLoading={statsLoading}
-              statsError={statsError}
-            />
-            <HomeLearningPaths liveArticles={liveArticles} />
-            <ContributionBanner articleCount={stats.articleCount} />
-          </>
-        )}
-      </DeferredViewport>
-      <DeferredViewport minHeight={2100}>
+      <DeferredViewport minHeight={950}>
         {() => (
           <>
             <HomeTeam />

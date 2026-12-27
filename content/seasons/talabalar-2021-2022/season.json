@@ -1,0 +1,33 @@
+{
+  "slug": "talabalar-2021-2022",
+  "audience": "university",
+  "title": "2021–2022 talabalar mavsumi",
+  "summary": "ICPC saralashi va O‘zbekiston bosqichida universitet jamoalarining natijalari.",
+  "start_date": "2021-09-01",
+  "end_date": "2022-08-31",
+  "publication_status": "published",
+  "verification_status": "verified",
+  "is_featured": false,
+  "order": 18,
+  "routes": [
+    {
+      "code": "icpc",
+      "title": "ICPC",
+      "description": "Universitet jamoalari o‘rtasidagi xalqaro dasturlash musobaqasi",
+      "kind": "official",
+      "color": "blue",
+      "icon": "solar:cup-star-linear",
+      "order": 10
+    }
+  ],
+  "edges": [
+    {
+      "from_event_code": "ICPC-Q",
+      "to_event_code": "ICPC-UZ",
+      "route_code": "icpc",
+      "relation_type": "qualifies_to",
+      "line_style": "solid",
+      "order": 10
+    }
+  ]
+}

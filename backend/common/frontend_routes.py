@@ -3,6 +3,7 @@ TASKS_ROOT = "/tasks"
 SEASONS_ROOT = "/seasons"
 DICTIONARY_ROOT = "/dict"
 ROADMAP_ROOT = "/roadmap"
+PEOPLE_ROOT = "/people"
 
 
 def _path(root: str, *segments: str) -> str:

@@ -14,6 +14,7 @@ class SeasonListSerializer(serializers.ModelSerializer):
         model = Season
         fields = (
             "id",
+            "audience",
             "title",
             "slug",
             "summary",
@@ -36,6 +37,7 @@ class SeasonGraphSerializer(serializers.ModelSerializer):
         model = Season
         fields = (
             "id",
+            "audience",
             "title",
             "slug",
             "summary",

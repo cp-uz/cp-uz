@@ -1,0 +1,58 @@
+{
+  "code": "IZHO17",
+  "slug": "izho-2017",
+  "title": "XIII Xalqaro Jautikov olimpiadasi — IZhO 2017",
+  "short_title": "IZhO 2017",
+  "summary": "Husayn Hasanov O‘zbekiston nomidan ishtirok etdi.",
+  "description": "Husayn Hasanovning ishtirokchi sertifikatida olimpiada sanalari keltirilgan. Ball va o‘rin ko‘rsatilmagan.",
+  "type": "international",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "range",
+  "start_date": "2017-01-12",
+  "end_date": "2017-01-18",
+  "timezone": "Asia/Almaty",
+  "location": "Olmaota, Qozog‘iston",
+  "mode": "onsite",
+  "organizer": "Respublika fizika-matematika maktabi",
+  "is_featured": false,
+  "order": 20,
+  "route_memberships": [
+    {
+      "route_code": "izho",
+      "order": 10,
+      "node_style": "final",
+      "label": "IZhO"
+    }
+  ],
+  "resources": [
+    {
+      "type": "results",
+      "title": "Husayn Hasanovning ishtirokchi sertifikati",
+      "url": "https://cto.asaxiy.uz/storage/awards/IZHO.jpg",
+      "is_official": false,
+      "order": 10
+    }
+  ],
+  "sources": [
+    {
+      "type": "archive",
+      "title": "Husayn Hasanovning ishtirokchi sertifikati",
+      "url": "https://cto.asaxiy.uz/storage/awards/IZHO.jpg",
+      "publisher": "IZhO",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    }
+  ],
+  "results": [
+    {
+      "key": "IZHO17:participant:icpc-husayn-hasanov-tuit",
+      "participant": "icpc-husayn-hasanov-tuit",
+      "award_title": "Ishtirokchi sertifikati",
+      "is_local": true,
+      "result_url": "https://cto.asaxiy.uz/storage/awards/IZHO.jpg",
+      "order": 1
+    }
+  ]
+}

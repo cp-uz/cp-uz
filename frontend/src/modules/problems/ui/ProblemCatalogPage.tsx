@@ -167,17 +167,12 @@ export default function ProblemCatalogPage() {
           <Stack
             direction={{ xs: 'column', sm: 'row' }}
             spacing={{ xs: 2, sm: 3 }}
-            alignItems={{ xs: 'stretch', sm: 'flex-end' }}
+            alignItems={{ xs: 'stretch', sm: 'center' }}
             justifyContent="space-between"
           >
-            <Box>
-              <Typography component="h1" variant="h3">
-                Masalalar
-              </Typography>
-              <Typography sx={{ mt: 1, color: 'text.secondary' }}>
-                Olimpiada masalalari mavsum va bosqich bo‘yicha tartiblangan.
-              </Typography>
-            </Box>
+            <Typography component="h1" variant="h3">
+              Masalalar
+            </Typography>
 
             {!loading && !error && seasons.length > 0 && (
               <FormControl size="small" sx={{ width: { xs: 1, sm: 190 }, flexShrink: 0 }}>

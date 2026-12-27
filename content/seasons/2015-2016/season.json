@@ -1,0 +1,24 @@
+{
+  "slug": "2015-2016",
+  "title": "2015–2016 sport dasturlash mavsumi",
+  "summary": "IOI 2016 xalqaro informatika olimpiadasida O‘zbekiston terma jamoasining natijalari.",
+  "start_date": "2015-09-01",
+  "end_date": "2016-08-31",
+  "publication_status": "published",
+  "verification_status": "verified",
+  "is_featured": false,
+  "order": 0,
+  "routes": [
+    {
+      "code": "main",
+      "title": "IOI yo‘li",
+      "description": "IOI 2016 xalqaro informatika olimpiadasida O‘zbekiston terma jamoasining natijalari.",
+      "kind": "official",
+      "color": "blue",
+      "icon": "solar:diploma-linear",
+      "order": 10,
+      "is_visible": true
+    }
+  ],
+  "edges": []
+}

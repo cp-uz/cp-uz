@@ -1,4 +1,4 @@
-const UZBEK_MONTHS = [
+export const UZBEK_MONTHS = [
   'yanvar',
   'fevral',
   'mart',

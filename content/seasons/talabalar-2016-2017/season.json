@@ -1,0 +1,24 @@
+{
+  "slug": "talabalar-2016-2017",
+  "audience": "university",
+  "title": "2016–2017 talabalar mavsumi",
+  "summary": "ICPC O‘zbekiston bosqichida universitet jamoalarining natijalari, yechilgan masalalar va jarima vaqtlari.",
+  "start_date": "2016-09-01",
+  "end_date": "2017-08-31",
+  "publication_status": "published",
+  "verification_status": "verified",
+  "is_featured": false,
+  "order": 13,
+  "routes": [
+    {
+      "code": "icpc",
+      "title": "ICPC",
+      "description": "Universitet jamoalari o‘rtasidagi xalqaro dasturlash musobaqasi",
+      "kind": "official",
+      "color": "blue",
+      "icon": "solar:cup-star-linear",
+      "order": 10
+    }
+  ],
+  "edges": []
+}

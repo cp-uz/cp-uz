@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import re
 import uuid
 
 from django.core.exceptions import ValidationError
@@ -37,6 +38,8 @@ class ResultEntry(TimeStampedModel):
     rank = models.PositiveIntegerField(null=True, blank=True)
     score = models.DecimalField(max_digits=12, decimal_places=3, null=True, blank=True)
     score_label = models.CharField(max_length=100, blank=True)
+    penalty_seconds = models.PositiveIntegerField(null=True, blank=True)
+    problem_results = models.CharField(max_length=240, blank=True)
     medal = models.CharField(max_length=30, choices=Medal.choices, default=Medal.NONE)
     award_title = models.CharField(max_length=160, blank=True)
     category = models.CharField(max_length=160, blank=True)
@@ -67,6 +70,14 @@ class ResultEntry(TimeStampedModel):
 
     def clean(self):
         errors: dict[str, str] = {}
+        if self.problem_results:
+            marks = self.problem_results.split(" ")
+            if len(marks) > 26 or any(
+                not re.fullmatch(r"\+[0-9]*|-[0-9]+|\.", mark) for mark in marks
+            ):
+                errors["problem_results"] = "Masala natijalari formati noto‘g‘ri."
+            elif self.score != sum(mark.startswith("+") for mark in marks):
+                errors["score"] = "Yechilgan masalalar soni jadvalga mos emas."
         if bool(self.participant_id) == bool(self.team_id):
             errors["participant"] = "Natija uchun ishtirokchi yoki jamoaning aynan bittasi kerak."
         if (

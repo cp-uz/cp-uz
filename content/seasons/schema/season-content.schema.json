@@ -23,6 +23,7 @@
       "type": "object",
       "required": ["slug", "title", "start_date", "end_date", "routes", "events"],
       "properties": {
+        "audience": {"enum": ["school", "university"]},
         "slug": {"type": "string", "minLength": 1},
         "title": {"type": "string", "minLength": 1},
         "summary": {"type": "string"},
@@ -209,6 +210,11 @@
         "code": {"type": "string"},
         "country_code": {"type": "string", "maxLength": 3},
         "school": {"type": "string"},
+        "roster": {"type": "string"},
+        "roster_slugs": {
+          "type": "array",
+          "items": {"type": ["string", "null"], "pattern": "^[a-z0-9_-]+$"}
+        },
         "notes": {"type": "string"},
         "members": {"type": "array", "items": {"$ref": "#/$defs/teamMember"}}
       },
@@ -227,6 +233,12 @@
         "rank": {"type": ["integer", "null"], "minimum": 1},
         "score": {"type": ["number", "string", "null"]},
         "score_label": {"type": "string"},
+        "penalty_seconds": {"type": ["integer", "null"], "minimum": 0},
+        "problem_results": {
+          "type": "string",
+          "maxLength": 240,
+          "pattern": "^([+][0-9]*|-[0-9]+|[.])( ([+][0-9]*|-[0-9]+|[.])){0,25}$"
+        },
         "medal": {"enum": ["none", "gold", "silver", "bronze", "honourable_mention", "honorable_mention", "other"]},
         "award_title": {"type": "string"},
         "category": {"type": "string"},

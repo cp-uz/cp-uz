@@ -6,9 +6,17 @@
   "platform_accounts": [
     {
       "platform": "codeforces",
+      "handle": "heaven2808h",
+      "url": "https://codeforces.com/profile/heaven2808h",
+      "is_verified": true
+    },
+    {
+      "platform": "codeforces",
       "handle": "Ulugbek2008",
       "url": "https://codeforces.com/profile/Ulugbek2008",
-      "is_verified": true
+      "is_verified": true,
+      "is_public": false,
+      "order": 10
     },
     {
       "platform": "kepuz",

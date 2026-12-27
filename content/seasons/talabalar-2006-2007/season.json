@@ -1,0 +1,24 @@
+{
+  "slug": "talabalar-2006-2007",
+  "audience": "university",
+  "title": "2006–2007 talabalar mavsumi",
+  "summary": "ICPC O‘zbekiston bosqichida universitet jamoalarining natijalari, yechilgan masalalar va jarima vaqtlari.",
+  "start_date": "2006-09-01",
+  "end_date": "2007-08-31",
+  "publication_status": "published",
+  "verification_status": "verified",
+  "is_featured": false,
+  "order": 3,
+  "routes": [
+    {
+      "code": "icpc",
+      "title": "ICPC",
+      "description": "Universitet jamoalari o‘rtasidagi xalqaro dasturlash musobaqasi",
+      "kind": "official",
+      "color": "blue",
+      "icon": "solar:cup-star-linear",
+      "order": 10
+    }
+  ],
+  "edges": []
+}

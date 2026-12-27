@@ -1,0 +1,3273 @@
+{
+  "code": "ICPC-UZ",
+  "slug": "icpc-uzbekistan-2025",
+  "title": "ICPC Uzbekistan 2025",
+  "short_title": "O‘zbekiston bosqichi",
+  "summary": "«Unexpected ones» jamoasi 11 ta masalani yechib, birinchi o‘rinni egalladi.",
+  "description": "Respublika bosqichida jamoalarga 13 ta masala berildi. «Unexpected ones» birinchi, «Don’t panic, Sirojiddin!» ikkinchi, «Three Dinosaurs» uchinchi o‘rinni egalladi.\n\nYandex Contest’da 157 ta natija bor. ICPC Global 198 ta natija, jumladan, Yandex’da nomi yo‘q 42 ta nol natijani beradi. Ular jadval oxirida alohida belgilangan. Yandex’dagi 129-o‘rin ICPC Global’da yo‘q.",
+  "type": "stage",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "day",
+  "start_date": "2025-11-02",
+  "timezone": "Asia/Tashkent",
+  "location": "Toshkent",
+  "venue": "School 21",
+  "mode": "onsite",
+  "platform": "Yandex Contest",
+  "organizer": "Raqamli texnologiyalar vazirligi, IT Park va ITPU",
+  "eligibility": "Bir universitet nomidan qatnashadigan uch nafar talabadan iborat jamoalar.",
+  "is_featured": true,
+  "order": 20,
+  "route_memberships": [
+    {
+      "route_code": "icpc",
+      "order": 20,
+      "label": "O‘zbekiston bosqichi",
+      "node_style": "default"
+    }
+  ],
+  "resources": [
+    {
+      "type": "scoreboard",
+      "title": "Rasmiy natijalar jadvali",
+      "url": "https://contest.yandex.ru/contest/84297/standings",
+      "is_official": true,
+      "order": 10
+    },
+    {
+      "type": "editorial",
+      "title": "13 ta masala tahlili (PDF, inglizcha)",
+      "url": "https://neerc.ifmo.ru/archive/2025/uzbekistan/uzb-tutorial-en.pdf",
+      "is_official": true,
+      "order": 20
+    },
+    {
+      "type": "photos",
+      "title": "Musobaqa suratlari",
+      "url": "https://news.icpc.global/galleryNERC/?album=RC+2025-2026&event=Uzbekistan",
+      "is_official": true,
+      "order": 30
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "Rasmiy natijalar jadvali",
+      "url": "https://contest.yandex.ru/contest/84297/standings",
+      "publisher": "Yandex Contest",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    },
+    {
+      "type": "official_announcement",
+      "title": "Musobaqa va sovrindorlar",
+      "url": "https://itpark-uzb.de/en/posts/tashkent-hosted-the-regional-stage-of-icpc-uzbekistan-2025-w",
+      "publisher": "IT Park Uzbekistan",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    },
+    {
+      "type": "organizer_archive",
+      "title": "O‘zbekiston musobaqalari arxivi",
+      "url": "https://uzicpc.uz/results/",
+      "publisher": "ICPC Uzbekistan",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    },
+    {
+      "type": "official_results",
+      "title": "ICPC Global natijalari",
+      "url": "https://icpc.global/regionals/finder/Uzbekistan-Regional-2026/standings",
+      "publisher": "ICPC Global",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    },
+    {
+      "type": "official",
+      "title": "ICPC formati va bosqichlari",
+      "url": "https://uzicpc.uz/about/",
+      "publisher": "ICPC Uzbekistan",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    }
+  ],
+  "results": [
+    {
+      "key": "2025:team:8c77f2454d30d09d",
+      "team": {
+        "name": "Unexpected ones",
+        "country_code": "UZB",
+        "school": "Tashkent U of Human Sciences",
+        "roster": "Asilbek Sunnatov, Bekzod Kurbonov",
+        "roster_slugs": [
+          "asilbek-sunnatov",
+          null
+        ]
+      },
+      "rank": 1,
+      "score": 11,
+      "penalty_seconds": 69900,
+      "problem_results": "+ + . . +2 +3 +1 + +2 + +1 +1 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings",
+      "order": 1
+    },
+    {
+      "key": "2025:team:b30eef874ea0949c",
+      "team": {
+        "name": "Don't panic, Sirojiddin!",
+        "country_code": "UZB",
+        "school": "Tashkent U of Information Technologies",
+        "roster": "Davlatbek Mirokilov, Azizbek Ma'rufjonov, Shohruh Rahmatillayev",
+        "roster_slugs": [
+          "icpc-davlatbek-mirokilov",
+          "icpc-azizbek-marufjonov",
+          "shohruh-rahmatillayev"
+        ]
+      },
+      "rank": 2,
+      "score": 11,
+      "penalty_seconds": 75180,
+      "problem_results": "+ + . . +1 + +3 + + + +1 +1 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings",
+      "order": 2
+    },
+    {
+      "key": "2025:team:6100b3c01cc93f4d",
+      "team": {
+        "name": "Three Dinosaurs",
+        "country_code": "UZB",
+        "school": "New Uzbekistan U",
+        "roster": "Mardon Hazratov, Muhammadayubkhon Erkinov, Husanboy Mansuraliyev",
+        "roster_slugs": [
+          "mardon-hazratov",
+          "muhammadayubxon-erkinov",
+          "husanboy-mansuraliyev"
+        ]
+      },
+      "rank": 3,
+      "score": 10,
+      "penalty_seconds": 62280,
+      "problem_results": "+ + . . -2 +1 + +1 + + + + +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings",
+      "order": 3
+    },
+    {
+      "key": "2025:team:aca332bd7ad9481b",
+      "team": {
+        "name": "How men can be straight",
+        "country_code": "UZB",
+        "school": "Moscow State U - Tashkent",
+        "roster": "Rafael Ashrapov, Svyatoslav Kim, Rodion Sofenkov",
+        "roster_slugs": [
+          "icpc-rafael-ashrapov",
+          "icpc-svyatoslav-kim",
+          null
+        ]
+      },
+      "rank": 4,
+      "score": 8,
+      "penalty_seconds": 45960,
+      "problem_results": "+ + . . -2 -4 +2 . + + +7 + +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings",
+      "order": 4
+    },
+    {
+      "key": "2025:team:f53d15b5032dc33d",
+      "team": {
+        "name": "Asteroids",
+        "country_code": "UZB",
+        "school": "New Uzbekistan U",
+        "roster": "Azamat Rustamov, Javohir Toshtemirov, Ismoilmirzo Inoyatov",
+        "roster_slugs": [
+          null,
+          "javohir-toshtemirov",
+          null
+        ]
+      },
+      "rank": 5,
+      "score": 8,
+      "penalty_seconds": 49260,
+      "problem_results": "+ + . . -3 +4 +3 . +1 + . +1 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings",
+      "order": 5
+    },
+    {
+      "key": "2025:team:f2f054676dc1eb8d",
+      "team": {
+        "name": "Tomorrow's Problem",
+        "country_code": "UZB",
+        "school": "Tashkent U of Information Technologies",
+        "roster": "Muhammadmirzo Tursunov, Nurbaxsh Avezmurodov, Raxima Uteshova"
+      },
+      "rank": 6,
+      "score": 7,
+      "penalty_seconds": 27240,
+      "problem_results": "+ + -1 . . -1 +2 . +1 + . + +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings",
+      "order": 6
+    },
+    {
+      "key": "2025:team:5491a69e950fd691",
+      "team": {
+        "name": "Unfazed 3.0",
+        "country_code": "UZB",
+        "school": "Westminster International U in Tashkent",
+        "roster": "Anvar Madvaliev, Komiljon Khamidov, Izzat Sotimkulov"
+      },
+      "rank": 7,
+      "score": 7,
+      "penalty_seconds": 68040,
+      "problem_results": "+ + . . . . +3 . + +8 . +3 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings",
+      "order": 7
+    },
+    {
+      "key": "2025:team:604838feab6b556c",
+      "team": {
+        "name": "Starborn",
+        "country_code": "UZB",
+        "school": "Bukhara State U",
+        "roster": "Javohirbek Muxtorov, Ahmadjon Amonov, Aminjon Amonov"
+      },
+      "rank": 8,
+      "score": 6,
+      "penalty_seconds": 25320,
+      "problem_results": "+1 + . . . . +1 . -12 +2 . + +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings",
+      "order": 8
+    },
+    {
+      "key": "2025:team:3fe23c1b4844c5c9",
+      "team": {
+        "name": "WUT",
+        "country_code": "UZB",
+        "school": "Webster U in Tashkent",
+        "roster": "Nurmuhammad Otamurodov, Begzod Khoshimjonov, Jasur Esonov"
+      },
+      "rank": 9,
+      "score": 6,
+      "penalty_seconds": 50040,
+      "problem_results": "+ + . . . . + . +1 +3 . . +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings",
+      "order": 9
+    },
+    {
+      "key": "2025:team:ff03c9bbb3cf8539",
+      "team": {
+        "name": "Accountants",
+        "country_code": "UZB",
+        "school": "Tashkent State U of Economics",
+        "roster": "Tohirbek Tulanov, Khumoyun Abdurasulov, Komronbek Boymuhamedov"
+      },
+      "rank": 10,
+      "score": 6,
+      "penalty_seconds": 61200,
+      "problem_results": "+ + . . . . +4 . +7 +5 . -4 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings",
+      "order": 10
+    },
+    {
+      "key": "2025:team:d075c820eb6c67e7",
+      "team": {
+        "name": "#sus",
+        "country_code": "UZB",
+        "school": "New Uzbekistan U",
+        "roster": "Shahriyor Yo'ldashev, Jasurbek Ruziboev, Ulugbek Baxtiyorov"
+      },
+      "rank": 11,
+      "score": 6,
+      "penalty_seconds": 65880,
+      "problem_results": "+ + . . . . -8 . +20 +2 . +4 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings",
+      "order": 11
+    },
+    {
+      "key": "2025:team:14074d40b56383f8",
+      "team": {
+        "name": "FemseZuCo",
+        "country_code": "UZB",
+        "school": "New Uzbekistan U",
+        "roster": "Aslbek Bekmurodov, Dilyorbek Muhammadjonov, Asilbek Yallaboyev"
+      },
+      "rank": 12,
+      "score": 5,
+      "penalty_seconds": 20520,
+      "problem_results": "+ + . . . . +2 . -3 +1 . -8 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings",
+      "order": 12
+    },
+    {
+      "key": "2025:team:49f5d8bc69d6a114",
+      "team": {
+        "name": "Synaptics",
+        "country_code": "UZB",
+        "school": "International Islamic Academy of Uzbekistan",
+        "roster": "Shaxrillo Nusratov, Sarvarbek Vakhobov, Javlonbek Xoliqulov"
+      },
+      "rank": 13,
+      "score": 5,
+      "penalty_seconds": 25140,
+      "problem_results": "+ + . . . . + . . +1 . -5 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings",
+      "order": 13
+    },
+    {
+      "key": "2025:team:d0a9ac09af323747",
+      "team": {
+        "name": "WIUTBEK",
+        "country_code": "UZB",
+        "school": "Westminster International U in Tashkent",
+        "roster": "Bekhruz Ruziboev, Sohibjon Hayitboyev, Behzod Maksudov"
+      },
+      "rank": 14,
+      "score": 5,
+      "penalty_seconds": 27180,
+      "problem_results": "+ +3 . . . . +1 . -13 + . . +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings",
+      "order": 14
+    },
+    {
+      "key": "2025:team:e824fb6a9176b289",
+      "team": {
+        "name": "Integrity in Innovative Al-Khwizard Uplift",
+        "country_code": "UZB",
+        "school": "International Islamic Academy of Uzbekistan",
+        "roster": "Ubaydullo Hamidov, Otabek Otabayev, Ziyodulla Lutfullayev"
+      },
+      "rank": 15,
+      "score": 5,
+      "penalty_seconds": 35520,
+      "problem_results": "+ + . . . . +4 . . + . . +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings",
+      "order": 15
+    },
+    {
+      "key": "2025:team:7477bd835e41ac35",
+      "team": {
+        "name": "Binary Legends",
+        "country_code": "UZB",
+        "school": "Tashkent U of Information Technologies",
+        "roster": "Ozodbek Dalaboyev, Ma'murjon Mirzapo'latov, Shahnozabonu Sherqoziyeva"
+      },
+      "rank": 16,
+      "score": 5,
+      "penalty_seconds": 36600,
+      "problem_results": "+ +4 -1 . . . + . . +8 . -10 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings",
+      "order": 16
+    },
+    {
+      "key": "2025:team:e7a8aa2df7e5d0b2",
+      "team": {
+        "name": "Anonymous",
+        "country_code": "UZB",
+        "school": "Military Institute of Information-Communication Technologies and Signals",
+        "roster": "Akobir Oromov, Baxtiyorov Mehroj, Maxsudbek Pardayev"
+      },
+      "rank": 17,
+      "score": 5,
+      "penalty_seconds": 37680,
+      "problem_results": "+ + . . . . . . . +13 -1 +1 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings",
+      "order": 17
+    },
+    {
+      "key": "2025:team:82a33dfad3e786ec",
+      "team": {
+        "name": "Tourists",
+        "country_code": "UZB",
+        "school": "Inha U in Tashkent",
+        "roster": "Kamran Pulatov, Muhammad Rizokhon Rakhimjonov, Shamsiddin Oqilov"
+      },
+      "rank": 18,
+      "score": 5,
+      "penalty_seconds": 45540,
+      "problem_results": "+ + . . . . . . +2 . -1 + +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings",
+      "order": 18
+    },
+    {
+      "key": "2025:team:f1d900598a08c421",
+      "team": {
+        "name": "Interstellar",
+        "country_code": "UZB",
+        "school": "Fergana State Technical U",
+        "roster": "Ahmadjon Abduhoshimjonov, Fayozbek Olimov, Omadbek Qurbonov"
+      },
+      "rank": 19,
+      "score": 4,
+      "penalty_seconds": 5640,
+      "problem_results": "+ + . . . . -1 . . + . -13 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings",
+      "order": 19
+    },
+    {
+      "key": "2025:team:80a649e6de7d22ff",
+      "team": {
+        "name": "ZeroBased",
+        "country_code": "UZB",
+        "school": "Amity U in Tashkent",
+        "roster": "Zarnigor Rakhimova, Suhrobjon Sultonmahmudov, Afzal Qodirov",
+        "roster_slugs": [
+          "zarnigor-raximova",
+          null,
+          null
+        ]
+      },
+      "rank": 20,
+      "score": 4,
+      "penalty_seconds": 8280,
+      "problem_results": "+ + . . . . -3 . -1 + . . +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings",
+      "order": 20
+    },
+    {
+      "key": "2025:team:69ae11fa2f6fe04e",
+      "team": {
+        "name": "0xDEAD",
+        "country_code": "UZB",
+        "school": "Urgench State U",
+        "roster": "Ruzimboy Bekjanov, Bakhrom Reyimberganov, Sirojiddin Nuraddinov"
+      },
+      "rank": 21,
+      "score": 4,
+      "penalty_seconds": 8640,
+      "problem_results": "+ +1 . . . . -21 . . + . -5 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings",
+      "order": 21
+    },
+    {
+      "key": "2025:team:cb82f5c1f4f70f68",
+      "team": {
+        "name": "No way",
+        "country_code": "UZB",
+        "school": "Central Asian U",
+        "roster": "Muhammadsodiq Doniyorbekov, Ravshan Jumanazarov, Abdulbosit Mukhitdinov"
+      },
+      "rank": 22,
+      "score": 4,
+      "penalty_seconds": 13620,
+      "problem_results": "+ + . . . . . . . +2 . -3 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings",
+      "order": 22
+    },
+    {
+      "key": "2025:team:b1d7e338fdbc445b",
+      "team": {
+        "name": "ChiLL & Code",
+        "country_code": "UZB",
+        "school": "Tashkent U of Information Technologies",
+        "roster": "Javohir Jumayev, Asliddin G'oyibnazarov, Quvonchbek Umurzoqov",
+        "roster_slugs": [
+          null,
+          null,
+          null
+        ]
+      },
+      "rank": 23,
+      "score": 4,
+      "penalty_seconds": 13680,
+      "problem_results": "+ +1 -1 . . . -7 . . + . . +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings",
+      "order": 23
+    },
+    {
+      "key": "2025:team:f446672874326749",
+      "team": {
+        "name": "KAMANDA",
+        "country_code": "UZB",
+        "school": "Moscow State U - Tashkent",
+        "roster": "Murodjon Xasanov, Vladimir Djamalov, Alexandr Svidoviy"
+      },
+      "rank": 24,
+      "score": 4,
+      "penalty_seconds": 13860,
+      "problem_results": "+ + . . -4 . . . . +1 . -5 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings",
+      "order": 24
+    },
+    {
+      "key": "2025:team:63b55d1d323bcc50",
+      "team": {
+        "name": "NamSU #1",
+        "country_code": "UZB",
+        "school": "Namangan State U",
+        "roster": "Jahongir Muhammadiev, Umidillo Toirxanov, BEKZODAXON SULTONMURODOVA"
+      },
+      "rank": 25,
+      "score": 4,
+      "penalty_seconds": 15660,
+      "problem_results": "+ + . . . . -3 . . + . -12 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings",
+      "order": 25
+    },
+    {
+      "key": "2025:team:2d15a764161213ba",
+      "team": {
+        "name": "Cappucitors Letters Eaters",
+        "country_code": "UZB",
+        "school": "American U of Technology in Tashkent",
+        "roster": "Almaz Umbetov, Georgiy Shatskiy, Viktoriya Kim"
+      },
+      "rank": 26,
+      "score": 4,
+      "penalty_seconds": 17760,
+      "problem_results": "+ + . . . . -4 . -3 + . -3 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings",
+      "order": 26
+    },
+    {
+      "key": "2025:team:159634d87741ac57",
+      "team": {
+        "name": "Pupsiks",
+        "country_code": "UZB",
+        "school": "American U of Technology in Tashkent",
+        "roster": "Ayub Nabi, Azimjon Nazarov, Javoxir Iskandarov"
+      },
+      "rank": 27,
+      "score": 4,
+      "penalty_seconds": 22680,
+      "problem_results": "+ +1 . . . . . . . + . -4 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings",
+      "order": 27
+    },
+    {
+      "key": "2025:team:10a0d424f76e3813",
+      "team": {
+        "name": "Infinitives",
+        "country_code": "UZB",
+        "school": "Tashkent U of Information Technologies",
+        "roster": "Akmal Abduraimov, Asadbek Sotiboldiyev, Akbar Jorayev"
+      },
+      "rank": 28,
+      "score": 4,
+      "penalty_seconds": 24000,
+      "problem_results": "+ +2 . . . . . . -1 +2 . -3 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings",
+      "order": 28
+    },
+    {
+      "key": "2025:team:2e92671de56bb259",
+      "team": {
+        "name": "О(мама не горюй)",
+        "country_code": "UZB",
+        "school": "Central Asian U",
+        "roster": "Boburmirzo Uchqunov, Usmon Karimov, Mubina Ibrohimova"
+      },
+      "rank": 29,
+      "score": 4,
+      "penalty_seconds": 25260,
+      "problem_results": "+ +2 . . . . . . . -7 . +2 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings",
+      "order": 29
+    },
+    {
+      "key": "2025:team:a3de8833721929de",
+      "team": {
+        "name": "SamAlgo",
+        "country_code": "UZB",
+        "school": "Samarkand Branch of the Tashkent U of Information Technologies",
+        "roster": "Azamat Ilxomov, Og'abek Adxamov, Nozima Asrorova"
+      },
+      "rank": 30,
+      "score": 4,
+      "penalty_seconds": 25920,
+      "problem_results": "+ + . . . . +6 . . -10 . . +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings",
+      "order": 30
+    },
+    {
+      "key": "2025:team:2a9b3478ed18cec6",
+      "team": {
+        "name": "AggressiveTortoises",
+        "country_code": "UZB",
+        "school": "Westminster International U in Tashkent",
+        "roster": "Amir Kuldashev, Javohir Hasanov, Saidbek Jurabaev"
+      },
+      "rank": 31,
+      "score": 4,
+      "penalty_seconds": 27360,
+      "problem_results": "+ +3 . . . . . . . +7 . -2 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings",
+      "order": 31
+    },
+    {
+      "key": "2025:team:b0f90396cf29ea43",
+      "team": {
+        "name": "Ko'zoynaklilar",
+        "country_code": "UZB",
+        "school": "New Uzbekistan U",
+        "roster": "Abdulhafiz Yoqubjonov, Ximmatilloxon Musayev, Nodirbek Rejabaliyev"
+      },
+      "rank": 32,
+      "score": 4,
+      "penalty_seconds": 27660,
+      "problem_results": "+ +4 . . . . -6 . -10 +7 . -4 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings",
+      "order": 32
+    },
+    {
+      "key": "2025:team:da206b02df9e5513",
+      "team": {
+        "name": "NMTU 1",
+        "country_code": "UZB",
+        "school": "Nukus State Technical U",
+        "roster": "Jamshid Isoqov, Muqimjon Mamadaliyev, Sardor Matniyazov"
+      },
+      "rank": 33,
+      "score": 4,
+      "penalty_seconds": 29160,
+      "problem_results": "+ +2 . . . . . . . +4 . . +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings",
+      "order": 33
+    },
+    {
+      "key": "2025:team:c1ba60ce13586503",
+      "team": {
+        "name": "Java",
+        "country_code": "UZB",
+        "school": "PDP U",
+        "roster": "Hikmatullo Anvarbekov, Abdurahmon Mirmahsudov, Laziz Djuraev"
+      },
+      "rank": 34,
+      "score": 4,
+      "penalty_seconds": 30000,
+      "problem_results": "+ +2 . . . . . . . +2 . -4 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings",
+      "order": 34
+    },
+    {
+      "key": "2025:team:ac848864d4cd16d4",
+      "team": {
+        "name": "NUUz1",
+        "country_code": "UZB",
+        "school": "National U of Uzbekistan",
+        "roster": "Ruxsora Oʻrinboyeva, Abbos Ergashev, Bexruz Boynazarov"
+      },
+      "rank": 35,
+      "score": 4,
+      "penalty_seconds": 33720,
+      "problem_results": "+ + . . . . . . -1 +11 . -9 +3",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings",
+      "order": 35
+    },
+    {
+      "key": "2025:team:d684c21f94b97bcc",
+      "team": {
+        "name": "NekoByte",
+        "country_code": "UZB",
+        "school": "Japan Digital U",
+        "roster": "Muhammadali Otajonov, Soliha Ismoilova, Abdulazizxoʻja Azimxoʻjayev"
+      },
+      "rank": 36,
+      "score": 4,
+      "penalty_seconds": 34380,
+      "problem_results": "+ +1 . . . . -22 . -2 +6 . . +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings",
+      "order": 36
+    },
+    {
+      "key": "2025:team:fc4abb972fae992b",
+      "team": {
+        "name": "BinaryBrothers",
+        "country_code": "UZB",
+        "school": "Tashkent U of Information Technologies",
+        "roster": "Azimjon Faxretdinov, Sardor Marufov, Zohidullokhon Bashirkhonov"
+      },
+      "rank": 37,
+      "score": 4,
+      "penalty_seconds": 34740,
+      "problem_results": "+1 +4 . . . . . . -6 +6 . . +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings",
+      "order": 37
+    },
+    {
+      "key": "2025:team:f19eb6e21698d85a",
+      "team": {
+        "name": "UDEA Scripters",
+        "country_code": "UZB",
+        "school": "U of Digital Economics and Agrotechnologies",
+        "roster": "Yo'ldoshek Xo'jayev, Anvar Zubaydullayev, Ibrohim Murodjonov"
+      },
+      "rank": 38,
+      "score": 4,
+      "penalty_seconds": 36840,
+      "problem_results": "+ +1 . . . . . . . +8 . . +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings",
+      "order": 38
+    },
+    {
+      "key": "2025:team:9a729ffbed12ef37",
+      "team": {
+        "name": "UrSU_1",
+        "country_code": "UZB",
+        "school": "Urgench State U",
+        "roster": "Diyorbek Ismoilov, Feruza Ahmadjonova, Saidbek Jumaniyozov"
+      },
+      "rank": 39,
+      "score": 4,
+      "penalty_seconds": 52920,
+      "problem_results": "+1 +10 . . . . . . -1 +4 . . +2",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings",
+      "order": 39
+    },
+    {
+      "key": "2025:team:5367e705a4ed1077",
+      "team": {
+        "name": "AUT_AXI",
+        "country_code": "UZB",
+        "school": "AJOU U in Tashkent",
+        "roster": "Abdulloh Soxobataliyev, Xusanboy Yusupov, Ibrohim Qorayev"
+      },
+      "rank": 40,
+      "score": 4,
+      "penalty_seconds": 61020,
+      "problem_results": "+ +10 . . . . . . . +12 . -12 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings",
+      "order": 40
+    },
+    {
+      "key": "2025:team:38627b07ee5a3270",
+      "team": {
+        "name": "NamSU #2",
+        "country_code": "UZB",
+        "school": "Namangan State U",
+        "roster": "Abduolim Ahmadjonov, Diyorbek Mamataliyev, Sarvar Valijonov"
+      },
+      "rank": 41,
+      "score": 3,
+      "penalty_seconds": 2460,
+      "problem_results": "+ + . . . . -5 . . . . -6 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings",
+      "order": 41
+    },
+    {
+      "key": "2025:team:fa7576ce0e48ec4d",
+      "team": {
+        "name": "Super_Coder",
+        "country_code": "UZB",
+        "school": "Bukhara State U",
+        "roster": "Gulnoza Badriddinova, Raufbek Raupov, Qumriniso Nasilloyeva"
+      },
+      "rank": 42,
+      "score": 3,
+      "penalty_seconds": 2580,
+      "problem_results": "+ + . . . . . . . . . -2 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings",
+      "order": 42
+    },
+    {
+      "key": "2025:team:b465f2ebff161253",
+      "team": {
+        "name": "TechSpirit",
+        "country_code": "UZB",
+        "school": "Amity U in Tashkent",
+        "roster": "Norbek Homidov, Ozodbek Rajabboyev, Sunnatillo Tuychiyev"
+      },
+      "rank": 43,
+      "score": 3,
+      "penalty_seconds": 2820,
+      "problem_results": "+ + . . . . . . . . . -1 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings",
+      "order": 43
+    },
+    {
+      "key": "2025:team:d87226ecae575c19",
+      "team": {
+        "name": "AUT",
+        "country_code": "UZB",
+        "school": "American U of Technology in Tashkent",
+        "roster": "Abdulaziz Xolmamatov, Zilola Tojiboyeva, Saloxiddin Tojiboyev"
+      },
+      "rank": 43,
+      "score": 3,
+      "penalty_seconds": 2820,
+      "problem_results": "+ + . . . . . . . . -4 -2 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings",
+      "order": 44
+    },
+    {
+      "key": "2025:team:3f1c9960ab25dd32",
+      "team": {
+        "name": "Last Moment",
+        "country_code": "UZB",
+        "school": "New Uzbekistan U",
+        "roster": "Sayidolimxon Usmanxonov, Musokhon Ismoilov, Jo'rabek Isoqov"
+      },
+      "rank": 45,
+      "score": 3,
+      "penalty_seconds": 4440,
+      "problem_results": "+ + . -1 . . -9 . -1 -7 . . +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings",
+      "order": 45
+    },
+    {
+      "key": "2025:team:ae3a74dcdd6bb474",
+      "team": {
+        "name": "JJS",
+        "country_code": "UZB",
+        "school": "Samarkand Branch of the Tashkent U of Information Technologies",
+        "roster": "Sayfullo Turayev, Jaxongir Qarshiboyev, Jasur Xayitmurodov"
+      },
+      "rank": 46,
+      "score": 3,
+      "penalty_seconds": 4620,
+      "problem_results": "+ + . . . . -7 . -4 -3 -2 -2 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings",
+      "order": 46
+    },
+    {
+      "key": "2025:team:52d1deeb234f90b9",
+      "team": {
+        "name": "GaiminGladiators",
+        "country_code": "UZB",
+        "school": "Urgench State U",
+        "roster": "Alibek Rahimberganov, Azizbek Xudoyberganov, Zulfiya Rahimberganova"
+      },
+      "rank": 47,
+      "score": 3,
+      "penalty_seconds": 5160,
+      "problem_results": "+ + . . . . . . -1 -3 . . +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings",
+      "order": 47
+    },
+    {
+      "key": "2025:team:0b0be7262a782ac0",
+      "team": {
+        "name": "SKIDUC",
+        "country_code": "UZB",
+        "school": "Moscow State U - Tashkent",
+        "roster": "Rustam Utkirov, Vadim Rezepkin, Ahad Askarov"
+      },
+      "rank": 48,
+      "score": 3,
+      "penalty_seconds": 5280,
+      "problem_results": "+ + . . . . . . . . . . +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings",
+      "order": 48
+    },
+    {
+      "key": "2025:team:b1e645a8c213eada",
+      "team": {
+        "name": "Epsilon",
+        "country_code": "UZB",
+        "school": "New Uzbekistan U",
+        "roster": "Lochin Shukurov, Ozodbek Azimurodov, Quyashbek Allanazarov"
+      },
+      "rank": 49,
+      "score": 3,
+      "penalty_seconds": 7740,
+      "problem_results": "+ +1 . . . . . . -1 . . -2 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings",
+      "order": 49
+    },
+    {
+      "key": "2025:team:ca16fc011df27af4",
+      "team": {
+        "name": "NoIdea",
+        "country_code": "UZB",
+        "school": "National U of Uzbekistan",
+        "roster": "Azizbek Murodov, Fazliddin Dehqonov, Alijon Toshbulov"
+      },
+      "rank": 50,
+      "score": 3,
+      "penalty_seconds": 7800,
+      "problem_results": "+ +1 . . . . . . . . . -8 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings",
+      "order": 50
+    },
+    {
+      "key": "2025:team:f5c029faac2d9cb0",
+      "team": {
+        "name": "BukhSU",
+        "country_code": "UZB",
+        "school": "Bukhara State U",
+        "roster": "Avazbek Samadov, Husniddin Obidov, Azizbek Saidmurodov"
+      },
+      "rank": 51,
+      "score": 3,
+      "penalty_seconds": 8100,
+      "problem_results": "+ +3 . . . . . . -4 . . -3 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=2",
+      "order": 51
+    },
+    {
+      "key": "2025:team:b3cf0b046d8f7abc",
+      "team": {
+        "name": "Niceway",
+        "country_code": "UZB",
+        "school": "Samarkand Branch of the Tashkent U of Information Technologies",
+        "roster": "Aminjon Rustamov, Aziz Umerov, Timur Ibodov"
+      },
+      "rank": 52,
+      "score": 3,
+      "penalty_seconds": 8220,
+      "problem_results": "+ + . . . . . . -2 -10 . -1 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=2",
+      "order": 52
+    },
+    {
+      "key": "2025:team:2d9bcf7f98f17612",
+      "team": {
+        "name": "Dasturchilar o'rdasi",
+        "country_code": "UZB",
+        "school": "Samarkand Branch of the Tashkent U of Information Technologies",
+        "roster": "Axror Hasanov, Alisher Abdimuminov, Lochin Tovmurodov"
+      },
+      "rank": 53,
+      "score": 3,
+      "penalty_seconds": 8340,
+      "problem_results": "+ + . . . . . . . . . . +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=2",
+      "order": 53
+    },
+    {
+      "key": "2025:team:587c95f9da102736",
+      "team": {
+        "name": "Byte Builders",
+        "country_code": "UZB",
+        "school": "Tashkent U of Information Technologies",
+        "roster": "Maqsudbek Muxtorov, Islombek Yoqubov, Kamronbek Habibullayev"
+      },
+      "rank": 54,
+      "score": 3,
+      "penalty_seconds": 9120,
+      "problem_results": "+ +1 . . . . . . . . . -3 +1",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=2",
+      "order": 54
+    },
+    {
+      "key": "2025:team:00dd36d429416037",
+      "team": {
+        "name": "Velvet venom",
+        "country_code": "UZB",
+        "school": "Tashkent U of Information Technologies",
+        "roster": "Laziza G'ofurova, Sarvinoz Raxmonberdiyeva, Farzonaxon Xusanboyeva"
+      },
+      "rank": 55,
+      "score": 3,
+      "penalty_seconds": 9300,
+      "problem_results": "+ + . . . . . . . -2 . . +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=2",
+      "order": 55
+    },
+    {
+      "key": "2025:team:de63dda9aeed2e46",
+      "team": {
+        "name": "Bitbusters",
+        "country_code": "UZB",
+        "school": "Tashkent U of Information Technologies",
+        "roster": "Abdulaziz Gafforaliev, Bazarbayeva Rayxon, Suhrob Baxriddinov"
+      },
+      "rank": 56,
+      "score": 3,
+      "penalty_seconds": 10500,
+      "problem_results": "+ +3 -5 . . . . . . . . -5 +2",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=2",
+      "order": 56
+    },
+    {
+      "key": "2025:team:d6817747498df41d",
+      "team": {
+        "name": "CyberX",
+        "country_code": "UZB",
+        "school": "Tashkent U of Information Technologies",
+        "roster": "Razzoqov O'tkir, Qudratillo Abdurahmonov, Baxtiyor Vaqqosov"
+      },
+      "rank": 57,
+      "score": 3,
+      "penalty_seconds": 11880,
+      "problem_results": "+ +4 -1 . . . . . . -2 . -17 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=2",
+      "order": 57
+    },
+    {
+      "key": "2025:team:908bbba1790cd83e",
+      "team": {
+        "name": "Maybee",
+        "country_code": "UZB",
+        "school": "Westminster International U in Tashkent",
+        "roster": "Jasmina Mukhtarova, Naima Abdullayeva, Mohira Kadamboyeva"
+      },
+      "rank": 58,
+      "score": 3,
+      "penalty_seconds": 12000,
+      "problem_results": "+ -2 . . . . . . . + . -3 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=2",
+      "order": 58
+    },
+    {
+      "key": "2025:team:aa7532c670b8d899",
+      "team": {
+        "name": "While(True)Win()",
+        "country_code": "UZB",
+        "school": "Jizzakh branch of National U of Uzbekistan",
+        "roster": "Mohira Meliyeva, Samariddin To'ychiyev, Komronbek Turdiboyev"
+      },
+      "rank": 59,
+      "score": 3,
+      "penalty_seconds": 12060,
+      "problem_results": "+ +1 . . . . . . -5 . -1 -9 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=2",
+      "order": 59
+    },
+    {
+      "key": "2025:team:a9119306dcbece8f",
+      "team": {
+        "name": "Dream Team",
+        "country_code": "UZB",
+        "school": "Samarkand State U",
+        "roster": "Mamayusuf Tursoatov, Obloqulov Shoyim, Davlat Farruxov"
+      },
+      "rank": 60,
+      "score": 3,
+      "penalty_seconds": 12240,
+      "problem_results": "+ + . . . . . . . -10 . . +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=2",
+      "order": 60
+    },
+    {
+      "key": "2025:team:22438e13b42e03de",
+      "team": {
+        "name": "SSCG42",
+        "country_code": "UZB",
+        "school": "Urgench State U",
+        "roster": "Yusufbek Aminbayev, saidkomil sitmamatov, Javohir Madiyorov"
+      },
+      "rank": 61,
+      "score": 3,
+      "penalty_seconds": 12600,
+      "problem_results": "+ + . . . . . . -4 . . . +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=2",
+      "order": 61
+    },
+    {
+      "key": "2025:team:ee8abe7c1ed2b571",
+      "team": {
+        "name": "TSUE_AAA",
+        "country_code": "UZB",
+        "school": "Tashkent State U of Economics",
+        "roster": "Akhrorbek Bahodirov, Asadbek Sattorov, Alisher Numonov"
+      },
+      "rank": 62,
+      "score": 3,
+      "penalty_seconds": 12960,
+      "problem_results": "+ +1 . . . . . . -5 -6 . . +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=2",
+      "order": 62
+    },
+    {
+      "key": "2025:team:1c90a8b6d0a290a8",
+      "team": {
+        "name": "SAM_KI",
+        "country_code": "UZB",
+        "school": "Samarkand Branch of the Tashkent U of Information Technologies",
+        "roster": "Javohir Mirzamurodov, Najmiddin Mavlonov, Faxriddin Burxonov"
+      },
+      "rank": 62,
+      "score": 3,
+      "penalty_seconds": 12960,
+      "problem_results": "+ + . . . . . . . . . . +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=2",
+      "order": 63
+    },
+    {
+      "key": "2025:team:53ae09c95c9b9b09",
+      "team": {
+        "name": "AI X",
+        "country_code": "UZB",
+        "school": "Samarkand Branch of the Tashkent U of Information Technologies",
+        "roster": "Damir Sultonov, Muhammad Olimov, Bahrom Bahronov"
+      },
+      "rank": 64,
+      "score": 3,
+      "penalty_seconds": 13080,
+      "problem_results": "+ +2 . . . . -5 . . -5 . -1 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=2",
+      "order": 64
+    },
+    {
+      "key": "2025:team:40f8d6d22b99ea33",
+      "team": {
+        "name": "713",
+        "country_code": "UZB",
+        "school": "Tashkent U of Information Technologies",
+        "roster": "Ziyodulla Xasanov, Shahboz Hamroqulov, Dilshod Ubaydullayev"
+      },
+      "rank": 65,
+      "score": 3,
+      "penalty_seconds": 13620,
+      "problem_results": "+1 +2 . . . . . -2 . . -5 -2 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=2",
+      "order": 65
+    },
+    {
+      "key": "2025:team:7334ef006b5c260f",
+      "team": {
+        "name": "dodepseek",
+        "country_code": "UZB",
+        "school": "Inha U in Tashkent",
+        "roster": "Uyg'un Tursunov, Sarvar Bazarov, Amir Yuldashev"
+      },
+      "rank": 65,
+      "score": 3,
+      "penalty_seconds": 13620,
+      "problem_results": "+1 +2 . . . . . . . -2 . -9 +2",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=2",
+      "order": 66
+    },
+    {
+      "key": "2025:team:c3ed5f269e1d1d8c",
+      "team": {
+        "name": "Blue screen",
+        "country_code": "UZB",
+        "school": "Moscow State U - Tashkent",
+        "roster": "Adina Akhmedshina, Bekhzod Boboev, Oscar Ionov"
+      },
+      "rank": 67,
+      "score": 3,
+      "penalty_seconds": 14400,
+      "problem_results": "+ + . . . . . . -1 . . -3 +2",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=2",
+      "order": 67
+    },
+    {
+      "key": "2025:team:f1125ec406a5644d",
+      "team": {
+        "name": "ASTII2",
+        "country_code": "UZB",
+        "school": "Andijan State Technical Institute",
+        "roster": "Muhammadyusuf Umarov, Nurmuhammad Mamirov, Mirzakomiljon Alimov"
+      },
+      "rank": 68,
+      "score": 3,
+      "penalty_seconds": 14640,
+      "problem_results": "+ + . . -5 . . . . -2 . -2 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=2",
+      "order": 68
+    },
+    {
+      "key": "2025:team:a333a55003d02a77",
+      "team": {
+        "name": "CodeFather",
+        "country_code": "UZB",
+        "school": "Samarkand Branch of the Tashkent U of Information Technologies",
+        "roster": "Muhammadali Abduxamidov, Muhammad Quvondiqov, Ozodbek Oripov"
+      },
+      "rank": 69,
+      "score": 3,
+      "penalty_seconds": 15360,
+      "problem_results": "+ +2 . . . -2 -2 . . -3 . . +1",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=2",
+      "order": 69
+    },
+    {
+      "key": "2025:team:e063626438d1aef5",
+      "team": {
+        "name": "CoreDump",
+        "country_code": "UZB",
+        "school": "Jizzakh branch of National U of Uzbekistan",
+        "roster": "Eshdavlatov Tolibjon, Diyorjon Raxmonqulov, Giyosiddin Muhammadiyev"
+      },
+      "rank": 70,
+      "score": 3,
+      "penalty_seconds": 15540,
+      "problem_results": "+ +3 . . . . . . . -3 . -4 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=2",
+      "order": 70
+    },
+    {
+      "key": "2025:team:f87767525df7ef34",
+      "team": {
+        "name": "Codezilla",
+        "country_code": "UZB",
+        "school": "Samarkand Branch of the Tashkent U of Information Technologies",
+        "roster": "Sardor Abdukarimov, Xumoyun Elmurodov, Sherxon Karimov"
+      },
+      "rank": 71,
+      "score": 3,
+      "penalty_seconds": 15780,
+      "problem_results": "+ +3 . . . . . . . . . -2 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=2",
+      "order": 71
+    },
+    {
+      "key": "2025:team:155d1cf609cedded",
+      "team": {
+        "name": "436",
+        "country_code": "UZB",
+        "school": "Inha U in Tashkent",
+        "roster": "Elbek Mamadiyorov, Farrux Hamroboyev, Azizbek Jabborov"
+      },
+      "rank": 72,
+      "score": 3,
+      "penalty_seconds": 15960,
+      "problem_results": "+4 + . . . . . . -10 . . . +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=2",
+      "order": 72
+    },
+    {
+      "key": "2025:team:52465d569d82dbd7",
+      "team": {
+        "name": "BAN",
+        "country_code": "UZB",
+        "school": "Moscow State U - Tashkent",
+        "roster": "Avazbek Ochilov, Nadejda Kim, Bibi Maryam Aytmuratova"
+      },
+      "rank": 73,
+      "score": 3,
+      "penalty_seconds": 16380,
+      "problem_results": "+ +1 . . -4 . -3 . -1 . . -6 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=2",
+      "order": 73
+    },
+    {
+      "key": "2025:team:04ac0bb07869ebd6",
+      "team": {
+        "name": "matheers",
+        "country_code": "UZB",
+        "school": "Tashkent U of Information Technologies",
+        "roster": "Sardor Abduhoshimov, Samandar Hamrayev, Ibrohim Xasanov"
+      },
+      "rank": 74,
+      "score": 3,
+      "penalty_seconds": 16440,
+      "problem_results": "+ +1 -1 . . . . . . -9 . -3 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=2",
+      "order": 74
+    },
+    {
+      "key": "2025:team:8896d88b217926a2",
+      "team": {
+        "name": "SMART GIRLS",
+        "country_code": "UZB",
+        "school": "Bukhara State U",
+        "roster": "Sevinch Qahramonova, Ozoda Hamroyeva, Madina Tuxtayeva"
+      },
+      "rank": 75,
+      "score": 3,
+      "penalty_seconds": 16920,
+      "problem_results": "+ +2 . . . . . . . -3 -1 -7 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=2",
+      "order": 75
+    },
+    {
+      "key": "2025:team:de4ce865eeebf2f2",
+      "team": {
+        "name": "NamSU #3",
+        "country_code": "UZB",
+        "school": "Namangan State U",
+        "roster": "Dilobar Hamidova, Abdulla Inomboyev, Gavxaroy Shamsitdinova"
+      },
+      "rank": 76,
+      "score": 3,
+      "penalty_seconds": 17100,
+      "problem_results": "+ +6 . . . -2 . . -7 -2 -1 . +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=2",
+      "order": 76
+    },
+    {
+      "key": "2025:team:2e426a907cd125f6",
+      "team": {
+        "name": "Birlik",
+        "country_code": "UZB",
+        "school": "Fergana State Technical U",
+        "roster": "Xurshidbek Abdubannobov, Bekzodbek Abduvaliyev, Abboskhoja Akbarxojayev"
+      },
+      "rank": 77,
+      "score": 3,
+      "penalty_seconds": 17160,
+      "problem_results": "+ +1 . . . . . . -2 -1 . -1 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=2",
+      "order": 77
+    },
+    {
+      "key": "2025:team:7f7b01e51e9cdffc",
+      "team": {
+        "name": "404_NOT_FOUND",
+        "country_code": "UZB",
+        "school": "Turan International U",
+        "roster": "Diyorbek Abobakirov, Ozodbek Ravshanov, Shohjahon Alijonov"
+      },
+      "rank": 78,
+      "score": 3,
+      "penalty_seconds": 18540,
+      "problem_results": "+ +1 . . . . . . . -2 . -3 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=2",
+      "order": 78
+    },
+    {
+      "key": "2025:team:694b27afc1c2782b",
+      "team": {
+        "name": "Real Coders",
+        "country_code": "UZB",
+        "school": "Samarkand State U",
+        "roster": "Baymatov Bobur, Jasmina Tarmasheva, Iqbolshoh Ilhomjonov"
+      },
+      "rank": 79,
+      "score": 3,
+      "penalty_seconds": 18660,
+      "problem_results": "+ +4 . . . . . . . -4 . . +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=2",
+      "order": 79
+    },
+    {
+      "key": "2025:team:98949c0391f7e531",
+      "team": {
+        "name": "Primaty",
+        "country_code": "UZB",
+        "school": "Moscow State U - Tashkent",
+        "roster": "Nodir Usmonov, Nurzat Seydirakhimov, Rajabboy Rajabboyev"
+      },
+      "rank": 80,
+      "score": 3,
+      "penalty_seconds": 19680,
+      "problem_results": "+ + . . . . . . -2 . -1 . +1",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=2",
+      "order": 80
+    },
+    {
+      "key": "2025:team:cf991ec34f4a2e94",
+      "team": {
+        "name": "IIAU.UZ-KI4",
+        "country_code": "UZB",
+        "school": "International Islamic Academy of Uzbekistan",
+        "roster": "Muhammadjon Quziboyev, Mo'minov Qurbonali, Nizomjon Urolov"
+      },
+      "rank": 81,
+      "score": 3,
+      "penalty_seconds": 20520,
+      "problem_results": "+ +1 . . . -3 . . . -3 . . +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=2",
+      "order": 81
+    },
+    {
+      "key": "2025:team:beccf0c91f56d418",
+      "team": {
+        "name": "IRIS",
+        "country_code": "UZB",
+        "school": "* Jizzakh branch of National U of Uzbekistan",
+        "roster": "Ibrohim Rustamov, Zuxra Alaxonova, Diyor Aliqulov"
+      },
+      "rank": 82,
+      "score": 3,
+      "penalty_seconds": 21600,
+      "problem_results": "+ +2 . . . . . . . -8 . . +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=2",
+      "order": 82
+    },
+    {
+      "key": "2025:team:b4f2b0a715dbde22",
+      "team": {
+        "name": "QuantumCoders",
+        "country_code": "UZB",
+        "school": "Bukhara State U",
+        "roster": "Nasrullo Nutfullayev, Azizbek Husanov, Avazbek Sharopov"
+      },
+      "rank": 83,
+      "score": 3,
+      "penalty_seconds": 22140,
+      "problem_results": "+ +4 . . . . . . . . . -2 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=2",
+      "order": 83
+    },
+    {
+      "key": "2025:team:e629fa6598d73276",
+      "team": {
+        "name": "15",
+        "country_code": "UZB",
+        "school": "Inha U in Tashkent",
+        "roster": "Fozila Sherzodova, Shohruh Sharipov, Shaxina Shamsidinova"
+      },
+      "rank": 84,
+      "score": 3,
+      "penalty_seconds": 23040,
+      "problem_results": "+ +1 . . . . . . . . . -3 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=2",
+      "order": 84
+    },
+    {
+      "key": "2025:team:682632d68927250c",
+      "team": {
+        "name": "Einstein Team",
+        "country_code": "UZB",
+        "school": "Inha U",
+        "roster": "Muzaffar Kulbaev, Amirxon Sadullayev, Javlonbek Shobo'tayev"
+      },
+      "rank": 85,
+      "score": 3,
+      "penalty_seconds": 23460,
+      "problem_results": "+ +4 . . . . . . . . . . +3",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=2",
+      "order": 85
+    },
+    {
+      "key": "2025:team:4cc7a4b341d8ce33",
+      "team": {
+        "name": "keystone",
+        "country_code": "UZB",
+        "school": "Inha U in Tashkent",
+        "roster": "Sherdor Khudoyberdiev, Javohirbek Xatamov, Bahromiddin Komiljonov"
+      },
+      "rank": 86,
+      "score": 3,
+      "penalty_seconds": 24240,
+      "problem_results": "+ -7 . . . . . . . +2 . . +1",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=2",
+      "order": 86
+    },
+    {
+      "key": "2025:team:587a0accb2884f91",
+      "team": {
+        "name": "GCG",
+        "country_code": "UZB",
+        "school": "Samarkand Branch of the Tashkent U of Information Technologies",
+        "roster": "Nozima najmiddinovna, Ezoza Abdiyeva, Zarina Hamroqulova"
+      },
+      "rank": 87,
+      "score": 3,
+      "penalty_seconds": 24480,
+      "problem_results": "+ + . . . . . . . . . -1 +2",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=2",
+      "order": 87
+    },
+    {
+      "key": "2025:team:770bb5325a663dcf",
+      "team": {
+        "name": "The Byte",
+        "country_code": "UZB",
+        "school": "Urgench State U",
+        "roster": "Sherzod Rajabov, Matnazar Matnazarov, Elmurod Norimmatov"
+      },
+      "rank": 88,
+      "score": 3,
+      "penalty_seconds": 24540,
+      "problem_results": "+ +6 . . . . . . . . -3 . +1",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=2",
+      "order": 88
+    },
+    {
+      "key": "2025:team:01d970411feca54d",
+      "team": {
+        "name": "Cadets",
+        "country_code": "UZB",
+        "school": "Military Institute of Information-Communication Technologies and Signals",
+        "roster": "Hamdambek Qo'chqarov, Shoxrux Yusupov, Valijon Ibroximov"
+      },
+      "rank": 89,
+      "score": 3,
+      "penalty_seconds": 24900,
+      "problem_results": "+ +4 . . . . . . -1 -4 . . +2",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=2",
+      "order": 89
+    },
+    {
+      "key": "2025:team:ef97d7d497ad9114",
+      "team": {
+        "name": "ASTI1",
+        "country_code": "UZB",
+        "school": "Andijan State Technical Institute",
+        "roster": "G'ulomov Muhammad Azizullo, Mirfayz Mansurov, Beksulton Usmonov"
+      },
+      "rank": 90,
+      "score": 3,
+      "penalty_seconds": 24960,
+      "problem_results": "+ +6 . -1 . . . . -6 . . . +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=2",
+      "order": 90
+    },
+    {
+      "key": "2025:team:597ba28553bda163",
+      "team": {
+        "name": "StellarTrine",
+        "country_code": "UZB",
+        "school": "Jizzakh branch of National U of Uzbekistan",
+        "roster": "Madina Yuldosheva, Mahliyo Bebitova, Rayxona Aliyeva"
+      },
+      "rank": 91,
+      "score": 3,
+      "penalty_seconds": 25800,
+      "problem_results": "+ +1 . . . . . . -1 -1 . . +2",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=2",
+      "order": 91
+    },
+    {
+      "key": "2025:team:b8f49610b430b9b4",
+      "team": {
+        "name": "Winners1",
+        "country_code": "UZB",
+        "school": "Fergana State Technical U",
+        "roster": "Muhammadqodir Abdullajonov, Dilshod Primberdiyev, Nodirbek Orifjonov"
+      },
+      "rank": 92,
+      "score": 3,
+      "penalty_seconds": 26640,
+      "problem_results": "+ +12 . . . . . . . . . -12 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=2",
+      "order": 92
+    },
+    {
+      "key": "2025:team:8f03c7b37e9482d4",
+      "team": {
+        "name": "TUIT777",
+        "country_code": "UZB",
+        "school": "Tashkent U of Information Technologies",
+        "roster": "Behruz Musurmonov, Ramazon Mamatov, Shaxzod Xoliqulov"
+      },
+      "rank": 92,
+      "score": 3,
+      "penalty_seconds": 26640,
+      "problem_results": "+ +6 -3 . . . . . . . . . +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=2",
+      "order": 93
+    },
+    {
+      "key": "2025:team:d89d4c7599c5dc91",
+      "team": {
+        "name": "She++",
+        "country_code": "UZB",
+        "school": "International Islamic Academy of Uzbekistan",
+        "roster": "Sevinch Alijonova, Nargizaxon Rustamxonova, Sevinch Jovliyeva"
+      },
+      "rank": 94,
+      "score": 3,
+      "penalty_seconds": 26700,
+      "problem_results": "+ +2 . . . . . . -1 -1 . . +1",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=2",
+      "order": 94
+    },
+    {
+      "key": "2025:team:1ab03d277faa1849",
+      "team": {
+        "name": "Last Hope",
+        "country_code": "UZB",
+        "school": "Turan International U",
+        "roster": "Gulshoda Abdukaxxorova, Ahrorbek Yunusov, Sardor Obidjonov"
+      },
+      "rank": 95,
+      "score": 3,
+      "penalty_seconds": 27480,
+      "problem_results": "+ +6 . . . . . . -1 . . . +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=2",
+      "order": 95
+    },
+    {
+      "key": "2025:team:872e4e50ce9990d8",
+      "team": {
+        "name": "HelloWorld",
+        "country_code": "UZB",
+        "school": "IT-Park U",
+        "roster": "Yorkinjon Rustamov, Abdulaziz Muratov, Mirjahon Bobonazarov"
+      },
+      "rank": 96,
+      "score": 3,
+      "penalty_seconds": 27780,
+      "problem_results": "+ +2 . . . . . . . . . . +3",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=2",
+      "order": 96
+    },
+    {
+      "key": "2025:team:c9d81fea52457ad8",
+      "team": {
+        "name": "CyberBugs",
+        "country_code": "UZB",
+        "school": "Inha U in Tashkent",
+        "roster": "Muhammadjon Fayzullayev, Lochinbek Rahmatov, Azizbek Faxriddinov"
+      },
+      "rank": 97,
+      "score": 3,
+      "penalty_seconds": 29280,
+      "problem_results": "+1 +4 . . . . . . . . . . +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=2",
+      "order": 97
+    },
+    {
+      "key": "2025:team:e24fbd8800ea1d70",
+      "team": {
+        "name": "SAI",
+        "country_code": "UZB",
+        "school": "U of Digital Economics and Agrotechnologies",
+        "roster": "Ilyosbek Qurbannazarov, Asilbek Soyibov, Sarkobek Abilkosimov"
+      },
+      "rank": 98,
+      "score": 3,
+      "penalty_seconds": 29820,
+      "problem_results": "+ -2 . . . . . . . +13 . -2 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=2",
+      "order": 98
+    },
+    {
+      "key": "2025:team:70b781e33a99f78f",
+      "team": {
+        "name": "DeepCoders",
+        "country_code": "UZB",
+        "school": "Samarkand State U",
+        "roster": "Allamurod Xakimov, Asadbek Khamidov, Nurbek Soliyev"
+      },
+      "rank": 99,
+      "score": 3,
+      "penalty_seconds": 36960,
+      "problem_results": "+ +14 -1 . . . . . . . . . +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=2",
+      "order": 99
+    },
+    {
+      "key": "2025:team:d13c39b17cb9dc7e",
+      "team": {
+        "name": "MRX Team",
+        "country_code": "UZB",
+        "school": "Inha U",
+        "roster": "Husan Buriyev, Sardor Zufarov, Azizbek Reimov"
+      },
+      "rank": 100,
+      "score": 3,
+      "penalty_seconds": 39600,
+      "problem_results": "+12 +2 . . . . . . . . . . +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=2",
+      "order": 100
+    },
+    {
+      "key": "2025:team:5069e3cf68b58973",
+      "team": {
+        "name": "NUUz3",
+        "country_code": "UZB",
+        "school": "National U of Uzbekistan",
+        "roster": "Abdurakhmon Khayitov, Ahror Sulaymonov, Samandar Mamadiyorov"
+      },
+      "rank": 101,
+      "score": 3,
+      "penalty_seconds": 45720,
+      "problem_results": "+4 +13 -4 . . . . . . . -1 . +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=3",
+      "order": 101
+    },
+    {
+      "key": "2025:team:224ea01e4a299102",
+      "team": {
+        "name": "Aura",
+        "country_code": "UZB",
+        "school": "American U of Technology in Tashkent",
+        "roster": "shaxrizoda shernazarova, Adham Abdiyev, Xayotxon Xurramova"
+      },
+      "rank": 102,
+      "score": 3,
+      "penalty_seconds": 61740,
+      "problem_results": "+5 +10 -1 . -5 . . . -3 . . . +1",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=3",
+      "order": 102
+    },
+    {
+      "key": "2025:team:350ff133d36f4d43",
+      "team": {
+        "name": "IT Club",
+        "country_code": "UZB",
+        "school": "Military Institute of Information-Communication Technologies and Signals",
+        "roster": "Nodir Ro'ziyev, Ansorjon Egamberdiyev, Farhod Temirov"
+      },
+      "rank": 103,
+      "score": 2,
+      "penalty_seconds": 2100,
+      "problem_results": "+ -2 . . . . . . . . . -2 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=3",
+      "order": 103
+    },
+    {
+      "key": "2025:team:4d2cb57894491778",
+      "team": {
+        "name": "JAR",
+        "country_code": "UZB",
+        "school": "International Islamic Academy of Uzbekistan",
+        "roster": "Azizbek Boqiyev, Javokhir Ganiboev, Rayimbek Usmonov"
+      },
+      "rank": 103,
+      "score": 2,
+      "penalty_seconds": 2100,
+      "problem_results": "+ -4 . . . . . . -1 . . . +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=3",
+      "order": 104
+    },
+    {
+      "key": "2025:team:ac94c0d0faeaa47c",
+      "team": {
+        "name": "Estudiantes",
+        "country_code": "UZB",
+        "school": "National U of Uzbekistan",
+        "roster": "Samariddin Paritdinov, Husniya Muybillayeva, Fatxulla Qahhorov"
+      },
+      "rank": 105,
+      "score": 2,
+      "penalty_seconds": 2580,
+      "problem_results": "+ -10 . . . . . . -2 . . -5 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=3",
+      "order": 105
+    },
+    {
+      "key": "2025:team:d4a6da31f8756b76",
+      "team": {
+        "name": "Binaryhood",
+        "country_code": "UZB",
+        "school": "Inha U in Tashkent",
+        "roster": "Davron Abduxakimov, Mirvohid Azimov, Moxirboy Muzaffarov"
+      },
+      "rank": 106,
+      "score": 2,
+      "penalty_seconds": 2640,
+      "problem_results": "+ -3 . . . . . . . . -1 -1 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=3",
+      "order": 106
+    },
+    {
+      "key": "2025:team:0d518e281ff265af",
+      "team": {
+        "name": "Expertius",
+        "country_code": "UZB",
+        "school": "Gulistan State U",
+        "roster": "Alisher Kimsanboyev, Sherali Sayfiyev, Foziljon Yoqubjonov"
+      },
+      "rank": 107,
+      "score": 2,
+      "penalty_seconds": 3240,
+      "problem_results": "+ -17 . . . . . . . . . . +1",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=3",
+      "order": 107
+    },
+    {
+      "key": "2025:team:603601c68ba9e42c",
+      "team": {
+        "name": "Neon Trio",
+        "country_code": "UZB",
+        "school": "Japan Digital U",
+        "roster": "Muzaffar Adashov, Nurbek Amrulloyev, Shahriyor Maqsudaliyev"
+      },
+      "rank": 107,
+      "score": 2,
+      "penalty_seconds": 3240,
+      "problem_results": "+ -3 . . . . . . . . . . +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=3",
+      "order": 108
+    },
+    {
+      "key": "2025:team:099f7f37300ee037",
+      "team": {
+        "name": "NMTU 4",
+        "country_code": "UZB",
+        "school": "Nukus State Technical U",
+        "roster": "Begzat Karimbaev, Baxram Bekimbetov, Miyirbek Jumabaev"
+      },
+      "rank": 109,
+      "score": 2,
+      "penalty_seconds": 3660,
+      "problem_results": "+ -2 . . . . . . -2 . . . +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=3",
+      "order": 109
+    },
+    {
+      "key": "2025:team:08d44fd63300b4a6",
+      "team": {
+        "name": "LifePC",
+        "country_code": "UZB",
+        "school": "Samarkand State U",
+        "roster": "Chingiz Nazarov, Abdulxay Karimov, Arzigul Geldiyeva"
+      },
+      "rank": 110,
+      "score": 2,
+      "penalty_seconds": 3960,
+      "problem_results": "+ -19 . . . . . . -1 . . -5 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=3",
+      "order": 110
+    },
+    {
+      "key": "2025:team:88b6e4e5c6d67590",
+      "team": {
+        "name": "UrSU_2",
+        "country_code": "UZB",
+        "school": "Urgench State U",
+        "roster": "Ogabek Ismailov, Barchinoy Qo'ziboyeva, Og'abek Marimov"
+      },
+      "rank": 110,
+      "score": 2,
+      "penalty_seconds": 3960,
+      "problem_results": "+1 -2 . . . . . . . . . . +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=3",
+      "order": 111
+    },
+    {
+      "key": "2025:team:660652710a6d0acc",
+      "team": {
+        "name": "Ctrl+G",
+        "country_code": "UZB",
+        "school": "International Islamic Academy of Uzbekistan",
+        "roster": "Sevinch Aliyorova, Marjona Safarova, Sanobar Ibroximova"
+      },
+      "rank": 112,
+      "score": 2,
+      "penalty_seconds": 4260,
+      "problem_results": "+ . . . . . . . -1 . . . +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=3",
+      "order": 112
+    },
+    {
+      "key": "2025:team:98a66e9745c9cb5e",
+      "team": {
+        "name": "Trial",
+        "country_code": "UZB",
+        "school": "Tashkent U of Information Technologies",
+        "roster": "Aʼzamxoʻja Abdushukurov, Behruz Xurramov, Sardor Toshqulov"
+      },
+      "rank": 113,
+      "score": 2,
+      "penalty_seconds": 5460,
+      "problem_results": "+1 -5 . . . . . . . . -1 -9 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=3",
+      "order": 113
+    },
+    {
+      "key": "2025:team:2a7e03679a7e75f4",
+      "team": {
+        "name": "Goonmasters",
+        "country_code": "UZB",
+        "school": "Westminster International U in Tashkent",
+        "roster": "Andrey Ten, Timur Tolipov, Amir Abdullaev"
+      },
+      "rank": 114,
+      "score": 2,
+      "penalty_seconds": 5520,
+      "problem_results": "+ -9 . . . . . . . . . -6 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=3",
+      "order": 114
+    },
+    {
+      "key": "2025:team:4087c0fc3b913adb",
+      "team": {
+        "name": "Code Crafters",
+        "country_code": "UZB",
+        "school": "Samarkand State U",
+        "roster": "Sanatbek Quvondiqov, Jonibek Nosirxonov, Khumoyun Sattoraliev"
+      },
+      "rank": 115,
+      "score": 2,
+      "penalty_seconds": 5700,
+      "problem_results": "+ -9 . . . . . . . . . . +2",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=3",
+      "order": 115
+    },
+    {
+      "key": "2025:team:5c4a946d24cc8b73",
+      "team": {
+        "name": "WIUT 1",
+        "country_code": "UZB",
+        "school": "Westminster International U in Tashkent",
+        "roster": "Mohinur Gulmurodova, Fariza Yusupova, Gavhar Muldashova"
+      },
+      "rank": 116,
+      "score": 2,
+      "penalty_seconds": 6540,
+      "problem_results": "+ -3 . . . . . . . . . . +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=3",
+      "order": 116
+    },
+    {
+      "key": "2025:team:a68325d7e8f66e46",
+      "team": {
+        "name": "Osaka Family",
+        "country_code": "UZB",
+        "school": "Japan Digital U",
+        "roster": "Bekhruzbek Gulomov, Shoyadbek Sadirov, Komronbek Boyirov"
+      },
+      "rank": 117,
+      "score": 2,
+      "penalty_seconds": 6660,
+      "problem_results": "+ -9 . . . . . . . -6 . . +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=3",
+      "order": 117
+    },
+    {
+      "key": "2025:team:96f06d362c061584",
+      "team": {
+        "name": "NMTU 3",
+        "country_code": "UZB",
+        "school": "Nukus State Technical U",
+        "roster": "Nurdawlet Toreev, Arman Nurmaganbetov, Nurbol Shakirbaev"
+      },
+      "rank": 117,
+      "score": 2,
+      "penalty_seconds": 6660,
+      "problem_results": "+2 -1 . . . . . . . . . . +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=3",
+      "order": 118
+    },
+    {
+      "key": "2025:team:1752604b17d00efb",
+      "team": {
+        "name": "Solomon",
+        "country_code": "UZB",
+        "school": "Tashkent State U of Economics",
+        "roster": "Shohruh Sulaymonov, Kamoliddin Khursandov, Umar Maxmudov"
+      },
+      "rank": 119,
+      "score": 2,
+      "penalty_seconds": 6900,
+      "problem_results": "+ -10 . . . . . . . . . . +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=3",
+      "order": 119
+    },
+    {
+      "key": "2025:team:80b643de8cacf49a",
+      "team": {
+        "name": "Oltin tong",
+        "country_code": "UZB",
+        "school": "Samarkand State U",
+        "roster": "Anvarbek Sunnatov, Turayev Samandar, Humoyun Abduhalimov"
+      },
+      "rank": 120,
+      "score": 2,
+      "penalty_seconds": 7740,
+      "problem_results": "+ -3 . . . . . . -1 . . . +1",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=3",
+      "order": 120
+    },
+    {
+      "key": "2025:team:74c252494550504a",
+      "team": {
+        "name": "if(zero)",
+        "country_code": "UZB",
+        "school": "IT-Park U",
+        "roster": "Sobir Soibjonov, Xursandbek Dusimov, Bekjigit Nishanaliyev"
+      },
+      "rank": 121,
+      "score": 2,
+      "penalty_seconds": 8040,
+      "problem_results": "+ + . . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=3",
+      "order": 121
+    },
+    {
+      "key": "2025:team:de02795c68c95a5a",
+      "team": {
+        "name": "Best Trio",
+        "country_code": "UZB",
+        "school": "Tashkent U of Information Technologies",
+        "roster": "AbdulBasir Dadaboev, Shuxratjon O'rinov, Salimjon Xodjatov"
+      },
+      "rank": 122,
+      "score": 2,
+      "penalty_seconds": 8280,
+      "problem_results": "+ -12 . . . . . . . . . -4 +3",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=3",
+      "order": 122
+    },
+    {
+      "key": "2025:team:14aaf287d48c2694",
+      "team": {
+        "name": "NMTU 2",
+        "country_code": "UZB",
+        "school": "Nukus State Technical U",
+        "roster": "Sanjarbek Muratov, Konisbaev Ruslan, Nuriddin Ametov"
+      },
+      "rank": 122,
+      "score": 2,
+      "penalty_seconds": 8280,
+      "problem_results": "+ -6 . . . . . . -4 . -1 . +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=3",
+      "order": 123
+    },
+    {
+      "key": "2025:team:d0067cad9a63e081",
+      "team": {
+        "name": "Infinity",
+        "country_code": "UZB",
+        "school": "Tashkent U of Information Technologies",
+        "roster": "Dilmurod Alimuradov, Javohir Jalolov, Abdulloh Ibrohimov"
+      },
+      "rank": 124,
+      "score": 2,
+      "penalty_seconds": 8520,
+      "problem_results": "+ -3 . . . . . . -1 . -8 . +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=3",
+      "order": 124
+    },
+    {
+      "key": "2025:team:fc75da32a579bbdd",
+      "team": {
+        "name": "Beavers",
+        "country_code": "UZB",
+        "school": "American U of Technology in Tashkent",
+        "roster": "Timur Xaydarov, Feruz Nasrullayev, Abbosbek Abdumuminov"
+      },
+      "rank": 125,
+      "score": 2,
+      "penalty_seconds": 8580,
+      "problem_results": "+2 -3 . . . . . . . . . . +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=3",
+      "order": 125
+    },
+    {
+      "key": "2025:team:25a21f8ab3d8723d",
+      "team": {
+        "name": "NandGen",
+        "country_code": "UZB",
+        "school": "IT-Park U",
+        "roster": "Andrey Varnavskiy, Azizkhuja Islomkhujaev, Gennadiy Shegai"
+      },
+      "rank": 126,
+      "score": 2,
+      "penalty_seconds": 8700,
+      "problem_results": "+1 -6 . . . . -1 . . . . -3 +1",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=3",
+      "order": 126
+    },
+    {
+      "key": "2025:team:9d1f054bf3d60294",
+      "team": {
+        "name": "Ajou001",
+        "country_code": "UZB",
+        "school": "AJOU U in Tashkent",
+        "roster": "Abdulaziz Panjiev, Saidov Nodir, Davronbek Toshpulatov"
+      },
+      "rank": 127,
+      "score": 2,
+      "penalty_seconds": 9420,
+      "problem_results": "+ -2 . . . . . . . . . . +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=3",
+      "order": 127
+    },
+    {
+      "key": "2025:team:de490662c2ea55d1",
+      "team": {
+        "name": "Master Coders (RTTM)",
+        "country_code": "UZB",
+        "school": "Samarkand State U",
+        "roster": "Ruslan Mamasalayev, Zafar Erkinov, Mirkomil Toshmatov"
+      },
+      "rank": 127,
+      "score": 2,
+      "penalty_seconds": 9420,
+      "problem_results": "+ -3 . . . . . . -12 -1 . . +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=3",
+      "order": 128
+    },
+    {
+      "key": "2025:team:a0cff5be924e2696",
+      "team": {
+        "name": "uzbrc2025-team214",
+        "country_code": ""
+      },
+      "rank": 129,
+      "score": 2,
+      "penalty_seconds": 10380,
+      "problem_results": "+2 -4 . . . . . . . . -1 . +",
+      "is_local": false,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=3",
+      "order": 129
+    },
+    {
+      "key": "2025:team:24d6ad06a3e0a85d",
+      "team": {
+        "name": "All Optimal",
+        "country_code": "UZB",
+        "school": "Jizzakh branch of National U of Uzbekistan",
+        "roster": "Charos Do'stbekova, Nodir Nizomov, Zufar Hakimov"
+      },
+      "rank": 130,
+      "score": 2,
+      "penalty_seconds": 11040,
+      "problem_results": "+ . . . . . . . -1 . . . +2",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=3",
+      "order": 130
+    },
+    {
+      "key": "2025:team:213bde98d8e53f77",
+      "team": {
+        "name": "IIAUDev",
+        "country_code": "UZB",
+        "school": "International Islamic Academy of Uzbekistan",
+        "roster": "Shohrux Yuldoshov, Shirin To'rabekova, Abdulvosit Alimjonov"
+      },
+      "rank": 131,
+      "score": 2,
+      "penalty_seconds": 11160,
+      "problem_results": "+1 -5 . . . . . . . . . . +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=3",
+      "order": 131
+    },
+    {
+      "key": "2025:team:19304f7c6f651e00",
+      "team": {
+        "name": "JSPU_mordor",
+        "country_code": "UZB",
+        "school": "Jizzakh State Pedagogical U",
+        "roster": "Kamola Bakhtiyorova, Sanjar Turdimurodov, Shaxriniso Zoidova"
+      },
+      "rank": 132,
+      "score": 2,
+      "penalty_seconds": 11280,
+      "problem_results": "+ -1 . . . . . . -6 . . . +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=3",
+      "order": 132
+    },
+    {
+      "key": "2025:team:8b11321ebc8b7705",
+      "team": {
+        "name": "Axborot",
+        "country_code": "UZB",
+        "school": "Gulistan State U",
+        "roster": "Samariddin Rahmonov, Abdurahmon Sherboyev, Sarvar Sangilov"
+      },
+      "rank": 133,
+      "score": 2,
+      "penalty_seconds": 11340,
+      "problem_results": "+2 -3 . . . . . . . -1 . . +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=3",
+      "order": 133
+    },
+    {
+      "key": "2025:team:f01a389aa3bb81cb",
+      "team": {
+        "name": "NUUz2",
+        "country_code": "UZB",
+        "school": "National U of Uzbekistan",
+        "roster": "Nodirbek Nasrullayev, Otabek Jo'rayev, Azizbek nuraliyev"
+      },
+      "rank": 134,
+      "score": 2,
+      "penalty_seconds": 11700,
+      "problem_results": "+ -3 . . . . . . -3 . . -1 +2",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=3",
+      "order": 134
+    },
+    {
+      "key": "2025:team:d87f6280b524d6ab",
+      "team": {
+        "name": "Ajou002",
+        "country_code": "UZB",
+        "school": "AJOU U in Tashkent",
+        "roster": "Javohir Ummatov, Zafarali Zufaraliyev, Abdulazizbek Azizov"
+      },
+      "rank": 135,
+      "score": 2,
+      "penalty_seconds": 11820,
+      "problem_results": "+ . . . . . . . . . . . +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=3",
+      "order": 135
+    },
+    {
+      "key": "2025:team:71abf06571cadf80",
+      "team": {
+        "name": "CodeVerse",
+        "country_code": "UZB",
+        "school": "Jizzakh branch of National U of Uzbekistan",
+        "roster": "Fotimaxon Temirxonova, Yo'lchibek Soliyev, Javohir Abdurashidov"
+      },
+      "rank": 135,
+      "score": 2,
+      "penalty_seconds": 11820,
+      "problem_results": "+ . . . . . . . . . . . +1",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=3",
+      "order": 136
+    },
+    {
+      "key": "2025:team:09c5a26aa34a80ee",
+      "team": {
+        "name": "Algorithmen",
+        "country_code": "UZB",
+        "school": "AJOU U in Tashkent",
+        "roster": "Nurmuhammad Boratov, Nasimjon Oxunjonov, Muhammadyusuf Akramov"
+      },
+      "rank": 137,
+      "score": 2,
+      "penalty_seconds": 12720,
+      "problem_results": "+3 . . . . . . . . . . . +1",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=3",
+      "order": 137
+    },
+    {
+      "key": "2025:team:2009fd3a004678ea",
+      "team": {
+        "name": "JSPU_program",
+        "country_code": "UZB",
+        "school": "Jizzakh State Pedagogical U",
+        "roster": "Behro'z Mamasharibov, Humoyun Qodirov, Rayxona Murodqosimova"
+      },
+      "rank": 138,
+      "score": 2,
+      "penalty_seconds": 13560,
+      "problem_results": "+ -7 -1 . . . . . -9 -1 -2 . +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=3",
+      "order": 138
+    },
+    {
+      "key": "2025:team:7ec8aa5a08624a1f",
+      "team": {
+        "name": "Nexus",
+        "country_code": "UZB",
+        "school": "Amity U in Tashkent",
+        "roster": "Nurulloh Amirmamatov, Amirjon Abdunabiyev, Lazizjon Azizjonov"
+      },
+      "rank": 139,
+      "score": 2,
+      "penalty_seconds": 14460,
+      "problem_results": "+ -2 . . . . . . . . . . +1",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=3",
+      "order": 139
+    },
+    {
+      "key": "2025:team:692e5c21fb7579d7",
+      "team": {
+        "name": "Ajou003",
+        "country_code": "UZB",
+        "school": "* AJOU U in Tashkent",
+        "roster": "Abdujalil Tuygunov, Robiyaxon Muzaffarova, A. M."
+      },
+      "rank": 140,
+      "score": 2,
+      "penalty_seconds": 17160,
+      "problem_results": "+ -4 . . . . . . -2 -3 -1 . +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=3",
+      "order": 140
+    },
+    {
+      "key": "2025:team:f57b0cd751cd89d3",
+      "team": {
+        "name": "Dread",
+        "country_code": "UZB",
+        "school": "Tashkent U of Information Technologies",
+        "roster": "Firdavs Baliyev, Asadbek Mamatkarimov, Ogabek Mullaboyev"
+      },
+      "rank": 141,
+      "score": 2,
+      "penalty_seconds": 17820,
+      "problem_results": "+7 -5 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 +",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=3",
+      "order": 141
+    },
+    {
+      "key": "2025:team:6cb0028fe6ebf4d6",
+      "team": {
+        "name": "Kimchi-devs",
+        "country_code": "UZB",
+        "school": "AJOU U in Tashkent",
+        "roster": "Danaev Alisher, Azimjon Akimjonov, Artur Lee"
+      },
+      "rank": 142,
+      "score": 2,
+      "penalty_seconds": 18780,
+      "problem_results": "+2 -1 . . . . . . . . . . +1",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=3",
+      "order": 142
+    },
+    {
+      "key": "2025:team:82588f8ed0ada373",
+      "team": {
+        "name": "SYNORIX",
+        "country_code": "UZB",
+        "school": "Samarkand State U",
+        "roster": "Sindor Ostonov, Elnazar Sharopov, Quvonchbek Turobov"
+      },
+      "rank": 143,
+      "score": 2,
+      "penalty_seconds": 24240,
+      "problem_results": "+ +5 . . . . -2 . -2 . . . -2",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=3",
+      "order": 143
+    },
+    {
+      "key": "2025:team:529bc3b07127ecb7",
+      "team": {
+        "name": "Spark",
+        "country_code": "UZB",
+        "school": "National U of Uzbekistan",
+        "roster": "Dilnura Komilova, Malika Ziyodulloyeva, Sabrina Sayfitdinova"
+      },
+      "rank": 144,
+      "score": 1,
+      "penalty_seconds": 660,
+      "problem_results": "+ -3 . . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=3",
+      "order": 144
+    },
+    {
+      "key": "2025:team:b8833d87bf5d7e8e",
+      "team": {
+        "name": "ByteForce",
+        "country_code": "UZB",
+        "school": "Tashkent State U of Economics",
+        "roster": "Diyorbek G'anijonov, Muzaffar Orzuboyev, Sanjarbek Abdurazzoqov"
+      },
+      "rank": 144,
+      "score": 1,
+      "penalty_seconds": 660,
+      "problem_results": "+ -1 . . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=3",
+      "order": 145
+    },
+    {
+      "key": "2025:team:ef0c855940954822",
+      "team": {
+        "name": "BitStorm",
+        "country_code": "UZB",
+        "school": "Tashkent U of Information Technologies",
+        "roster": "Sitora Kazakova, Munira Jumanazarova, Jasurbek Nasriddinov"
+      },
+      "rank": 146,
+      "score": 1,
+      "penalty_seconds": 900,
+      "problem_results": "+ -4 -1 . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=3",
+      "order": 146
+    },
+    {
+      "key": "2025:team:8816c52bc5877a2b",
+      "team": {
+        "name": "Wizard",
+        "country_code": "UZB",
+        "school": "IT-Park U",
+        "roster": "Dilyara Xolikova, Beksulton Makhmudov, Nafisa Mamadaliyeva"
+      },
+      "rank": 146,
+      "score": 1,
+      "penalty_seconds": 900,
+      "problem_results": "+ -5 . . . . . . . . -1 -1 .",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=3",
+      "order": 147
+    },
+    {
+      "key": "2025:team:3582d91acb1d5e8b",
+      "team": {
+        "name": "Tornado",
+        "country_code": "UZB",
+        "school": "Tashkent U of Information Technologies",
+        "roster": "Shohislombek Sodiqov, Azimbek Xusnutdinov, Abdusalim Abdug'aniyev"
+      },
+      "rank": 148,
+      "score": 1,
+      "penalty_seconds": 7920,
+      "problem_results": "+4 . . . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=3",
+      "order": 148
+    },
+    {
+      "key": "2025:team:2fad1d9a943edd3f",
+      "team": {
+        "name": "Dev Ladies",
+        "country_code": "UZB",
+        "school": "IT-Park U",
+        "roster": "Arjumandbonu Sarvarovna, Hamidaxon Ibodullayeva, Farangiz Tulkunova"
+      },
+      "rank": 149,
+      "score": 1,
+      "penalty_seconds": 8640,
+      "problem_results": "+4 -1 . . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=3",
+      "order": 149
+    },
+    {
+      "key": "2025:team:e94394affd1f672f",
+      "team": {
+        "name": "moondevs",
+        "country_code": "UZB",
+        "school": "IT-Park U",
+        "roster": "Xasan Ma'murov, Shodiyor Tuychivoev, Rasulbek Karimshikov"
+      },
+      "rank": 150,
+      "score": 1,
+      "penalty_seconds": 15420,
+      "problem_results": "+7 . . . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=3",
+      "order": 150
+    },
+    {
+      "key": "2025:team:5b015212d75e1149",
+      "team": {
+        "name": "MindLoop",
+        "country_code": "UZB",
+        "school": "IT-Park U",
+        "roster": "Ziyodulla Xudoyberdiyev, Хумоюн Хамдамов, Ibrohim Mirzamukhamedov"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-21 . . . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=4",
+      "order": 151
+    },
+    {
+      "key": "2025:team:6f8e0173bf6e9dec",
+      "team": {
+        "name": "Belix",
+        "country_code": "UZB",
+        "school": "IT-Park U",
+        "roster": "Zafarjon Abdullaev, Oybek Fazlitdinov, Aslbek Abzalov"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-7 -1 . . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=4",
+      "order": 152
+    },
+    {
+      "key": "2025:team:d272d03388fceb81",
+      "team": {
+        "name": "Edgerunners",
+        "country_code": "UZB",
+        "school": "IT-Park U",
+        "roster": "Edgar Klepaylo, Kamronbek Xakimov, Alibek Maxmudjonov"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-4 . . . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=4",
+      "order": 153
+    },
+    {
+      "key": "2025:team:1cc9b8fb32d3c8b7",
+      "team": {
+        "name": "CodeNova",
+        "country_code": "UZB",
+        "school": "National U of Uzbekistan",
+        "roster": "Bobirjon Mannonov, Doniyor Toshniyozov, Durdona Yusupova"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-2 -1 . . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=4",
+      "order": 154
+    },
+    {
+      "key": "2025:team:918eca6591e5cbb5",
+      "team": {
+        "name": "While(1)",
+        "country_code": "UZB",
+        "school": "International Islamic Academy of Uzbekistan",
+        "roster": "Guliza Ayitqulova, Muxlisa Tuxtabayeva Muxlisa, Nigina Toshkulova"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-8 . . . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=4",
+      "order": 155
+    },
+    {
+      "key": "2025:team:2c1b50b88db4be8a",
+      "team": {
+        "name": "Binary_Warriors",
+        "country_code": "UZB",
+        "school": "Amity U in Tashkent",
+        "roster": "Bakhtiyor Marakhimov, Muhammad Ruzimov, Zohirjon Shokiriy"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-5 . . . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=4",
+      "order": 156
+    },
+    {
+      "key": "2025:team:1d01d16d8f37cc8d",
+      "team": {
+        "name": "Wizards",
+        "country_code": "UZB",
+        "school": "IT-Park U",
+        "roster": "Zubayr Zokirjonov, Daler Khusainov, Abduvoris Abdullayev"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-9 . . . . . . . . . . . -1",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/84297/standings?p=4",
+      "order": 157
+    },
+    {
+      "key": "2025:team:afd13da949c97da1",
+      "team": {
+        "name": "CypherX",
+        "country_code": "UZB",
+        "school": "American University of Technology in Tashkent"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "category": "ICPC Global qo‘shimcha ro‘yxati",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/Uzbekistan-Regional-2026/standings",
+      "order": 158
+    },
+    {
+      "key": "2025:team:eee86834349fdb75",
+      "team": {
+        "name": "AlgoPrime",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "category": "ICPC Global qo‘shimcha ro‘yxati",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/Uzbekistan-Regional-2026/standings",
+      "order": 159
+    },
+    {
+      "key": "2025:team:eba3a193e51ec80b",
+      "team": {
+        "name": "TSUE_3",
+        "country_code": "UZB",
+        "school": "Tashkent State University of Economics"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "category": "ICPC Global qo‘shimcha ro‘yxati",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/Uzbekistan-Regional-2026/standings",
+      "order": 160
+    },
+    {
+      "key": "2025:team:bd074471bd454ce0",
+      "team": {
+        "name": "TSUE_1",
+        "country_code": "UZB",
+        "school": "Tashkent State University of Economics"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "category": "ICPC Global qo‘shimcha ro‘yxati",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/Uzbekistan-Regional-2026/standings",
+      "order": 161
+    },
+    {
+      "key": "2025:team:acfccdf719e69371",
+      "team": {
+        "name": "Programmers",
+        "country_code": "UZB",
+        "school": "Tashkent State University of Economics"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "category": "ICPC Global qo‘shimcha ro‘yxati",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/Uzbekistan-Regional-2026/standings",
+      "order": 162
+    },
+    {
+      "key": "2025:team:2a0bf9ec5555007d",
+      "team": {
+        "name": "Paradox",
+        "country_code": "UZB",
+        "school": "Tashkent State University of Economics"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "category": "ICPC Global qo‘shimcha ro‘yxati",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/Uzbekistan-Regional-2026/standings",
+      "order": 163
+    },
+    {
+      "key": "2025:team:d50681fd15f73286",
+      "team": {
+        "name": "Coder2",
+        "country_code": "UZB",
+        "school": "Tashkent State University of Economics"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "category": "ICPC Global qo‘shimcha ro‘yxati",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/Uzbekistan-Regional-2026/standings",
+      "order": 164
+    },
+    {
+      "key": "2025:team:12cabe5bbbcb887c",
+      "team": {
+        "name": "CodeXplorers",
+        "country_code": "UZB",
+        "school": "Tashkent State University of Economics"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "category": "ICPC Global qo‘shimcha ro‘yxati",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/Uzbekistan-Regional-2026/standings",
+      "order": 165
+    },
+    {
+      "key": "2025:team:60527d2433e78ddb",
+      "team": {
+        "name": "CodeBox",
+        "country_code": "UZB",
+        "school": "Tashkent State University of Economics"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "category": "ICPC Global qo‘shimcha ro‘yxati",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/Uzbekistan-Regional-2026/standings",
+      "order": 166
+    },
+    {
+      "key": "2025:team:858b5a9a4de31cf3",
+      "team": {
+        "name": "TIU_Developers",
+        "country_code": "UZB",
+        "school": "Tashkent International University"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "category": "ICPC Global qo‘shimcha ro‘yxati",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/Uzbekistan-Regional-2026/standings",
+      "order": 167
+    },
+    {
+      "key": "2025:team:fa0fc57b573c8763",
+      "team": {
+        "name": "TIU coders",
+        "country_code": "UZB",
+        "school": "Tashkent International University"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "category": "ICPC Global qo‘shimcha ro‘yxati",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/Uzbekistan-Regional-2026/standings",
+      "order": 168
+    },
+    {
+      "key": "2025:team:274c339590633ee5",
+      "team": {
+        "name": "KatDPI",
+        "country_code": "UZB",
+        "school": "Kattakurgan branch of Samarkand State University"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "category": "ICPC Global qo‘shimcha ro‘yxati",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/Uzbekistan-Regional-2026/standings",
+      "order": 169
+    },
+    {
+      "key": "2025:team:6fcb38ddc858fc85",
+      "team": {
+        "name": "Deadline",
+        "country_code": "UZB",
+        "school": "Samarkand State University"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "category": "ICPC Global qo‘shimcha ro‘yxati",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/Uzbekistan-Regional-2026/standings",
+      "order": 170
+    },
+    {
+      "key": "2025:team:40b601a10ca536c1",
+      "team": {
+        "name": "SMS",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "category": "ICPC Global qo‘shimcha ro‘yxati",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/Uzbekistan-Regional-2026/standings",
+      "order": 171
+    },
+    {
+      "key": "2025:team:4c0ad2840d0a843f",
+      "team": {
+        "name": "Runtime Exception",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "category": "ICPC Global qo‘shimcha ro‘yxati",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/Uzbekistan-Regional-2026/standings",
+      "order": 172
+    },
+    {
+      "key": "2025:team:76b41059a0f13be2",
+      "team": {
+        "name": "Spark2",
+        "country_code": "UZB",
+        "school": "National University of Uzbekistan"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "category": "ICPC Global qo‘shimcha ro‘yxati",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/Uzbekistan-Regional-2026/standings",
+      "order": 173
+    },
+    {
+      "key": "2025:team:f83525b2513eae9f",
+      "team": {
+        "name": "medlennaya xodba",
+        "country_code": "UZB",
+        "school": "Tashkent branch of Moscow State University"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "category": "ICPC Global qo‘shimcha ro‘yxati",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/Uzbekistan-Regional-2026/standings",
+      "order": 174
+    },
+    {
+      "key": "2025:team:630c752585e70694",
+      "team": {
+        "name": "KIUT Leaders",
+        "country_code": "UZB",
+        "school": "Kimyo International University in Tashkent"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "category": "ICPC Global qo‘shimcha ro‘yxati",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/Uzbekistan-Regional-2026/standings",
+      "order": 175
+    },
+    {
+      "key": "2025:team:175f1b5bf44ebdbe",
+      "team": {
+        "name": "Jizzakh Mathematicians",
+        "country_code": "UZB",
+        "school": "Jizzakh State Pedagogical University"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "category": "ICPC Global qo‘shimcha ro‘yxati",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/Uzbekistan-Regional-2026/standings",
+      "order": 176
+    },
+    {
+      "key": "2025:team:213c5ca8c5692135",
+      "team": {
+        "name": "PDP Smart Team",
+        "country_code": "UZB",
+        "school": "Inha University"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "category": "ICPC Global qo‘shimcha ro‘yxati",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/Uzbekistan-Regional-2026/standings",
+      "order": 177
+    },
+    {
+      "key": "2025:team:1d81c8d7fff36017",
+      "team": {
+        "name": "ALBION",
+        "country_code": "UZB",
+        "school": "Inha University in Tashkent"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "category": "ICPC Global qo‘shimcha ro‘yxati",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/Uzbekistan-Regional-2026/standings",
+      "order": 178
+    },
+    {
+      "key": "2025:team:c90d6298bbb4c18e",
+      "team": {
+        "name": "Otters",
+        "country_code": "UZB",
+        "school": "IT Park University"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "category": "ICPC Global qo‘shimcha ro‘yxati",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/Uzbekistan-Regional-2026/standings",
+      "order": 179
+    },
+    {
+      "key": "2025:team:983da6aa108b8f13",
+      "team": {
+        "name": "MRD",
+        "country_code": "UZB",
+        "school": "IT Park University"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "category": "ICPC Global qo‘shimcha ro‘yxati",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/Uzbekistan-Regional-2026/standings",
+      "order": 180
+    },
+    {
+      "key": "2025:team:9ae085872d08b3b2",
+      "team": {
+        "name": "DRM",
+        "country_code": "UZB",
+        "school": "IT Park University"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "category": "ICPC Global qo‘shimcha ro‘yxati",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/Uzbekistan-Regional-2026/standings",
+      "order": 181
+    },
+    {
+      "key": "2025:team:63f8ec3391e5bcfe",
+      "team": {
+        "name": "Young coders",
+        "country_code": "UZB",
+        "school": "Fergana State Technical University"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "category": "ICPC Global qo‘shimcha ro‘yxati",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/Uzbekistan-Regional-2026/standings",
+      "order": 182
+    },
+    {
+      "key": "2025:team:63e8dda8d7cce428",
+      "team": {
+        "name": "Valley",
+        "country_code": "UZB",
+        "school": "Fergana State Technical University"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "category": "ICPC Global qo‘shimcha ro‘yxati",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/Uzbekistan-Regional-2026/standings",
+      "order": 183
+    },
+    {
+      "key": "2025:team:8e8818564ebbcc07",
+      "team": {
+        "name": "The decoder",
+        "country_code": "UZB",
+        "school": "Fergana State Technical University"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "category": "ICPC Global qo‘shimcha ro‘yxati",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/Uzbekistan-Regional-2026/standings",
+      "order": 184
+    },
+    {
+      "key": "2025:team:50fe28141d7a9dbe",
+      "team": {
+        "name": "Tesseract",
+        "country_code": "UZB",
+        "school": "Fergana State Technical University"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "category": "ICPC Global qo‘shimcha ro‘yxati",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/Uzbekistan-Regional-2026/standings",
+      "order": 185
+    },
+    {
+      "key": "2025:team:4dbff4bb889505ae",
+      "team": {
+        "name": "Raptor",
+        "country_code": "UZB",
+        "school": "Fergana State Technical University"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "category": "ICPC Global qo‘shimcha ro‘yxati",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/Uzbekistan-Regional-2026/standings",
+      "order": 186
+    },
+    {
+      "key": "2025:team:2373c9ad63fdfd89",
+      "team": {
+        "name": "ProCoders",
+        "country_code": "UZB",
+        "school": "Fergana State Technical University"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "category": "ICPC Global qo‘shimcha ro‘yxati",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/Uzbekistan-Regional-2026/standings",
+      "order": 187
+    },
+    {
+      "key": "2025:team:743d781adc55be21",
+      "team": {
+        "name": "Pioneer",
+        "country_code": "UZB",
+        "school": "Fergana State Technical University"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "category": "ICPC Global qo‘shimcha ro‘yxati",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/Uzbekistan-Regional-2026/standings",
+      "order": 188
+    },
+    {
+      "key": "2025:team:6d69ec369a51007c",
+      "team": {
+        "name": "Mr_TOP",
+        "country_code": "UZB",
+        "school": "Fergana State Technical University"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "category": "ICPC Global qo‘shimcha ro‘yxati",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/Uzbekistan-Regional-2026/standings",
+      "order": 189
+    },
+    {
+      "key": "2025:team:1beb016171ec4ec8",
+      "team": {
+        "name": "HackRoot",
+        "country_code": "UZB",
+        "school": "Fergana State Technical University"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "category": "ICPC Global qo‘shimcha ro‘yxati",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/Uzbekistan-Regional-2026/standings",
+      "order": 190
+    },
+    {
+      "key": "2025:team:19f1d6f4e1979bd2",
+      "team": {
+        "name": "FocusTech",
+        "country_code": "UZB",
+        "school": "Fergana State Technical University"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "category": "ICPC Global qo‘shimcha ro‘yxati",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/Uzbekistan-Regional-2026/standings",
+      "order": 191
+    },
+    {
+      "key": "2025:team:0dd4b56a1e09c53d",
+      "team": {
+        "name": "CodeWars",
+        "country_code": "UZB",
+        "school": "Fergana State Technical University"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "category": "ICPC Global qo‘shimcha ro‘yxati",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/Uzbekistan-Regional-2026/standings",
+      "order": 192
+    },
+    {
+      "key": "2025:team:0d995cdd26334365",
+      "team": {
+        "name": "CodeStorm",
+        "country_code": "UZB",
+        "school": "Fergana State Technical University"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "category": "ICPC Global qo‘shimcha ro‘yxati",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/Uzbekistan-Regional-2026/standings",
+      "order": 193
+    },
+    {
+      "key": "2025:team:187fdf7bd8ef2c3b",
+      "team": {
+        "name": "CodeOrbit",
+        "country_code": "UZB",
+        "school": "Fergana State Technical University"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "category": "ICPC Global qo‘shimcha ro‘yxati",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/Uzbekistan-Regional-2026/standings",
+      "order": 194
+    },
+    {
+      "key": "2025:team:340f463033e0fd5d",
+      "team": {
+        "name": "Code",
+        "country_code": "UZB",
+        "school": "Fergana State Technical University"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "category": "ICPC Global qo‘shimcha ro‘yxati",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/Uzbekistan-Regional-2026/standings",
+      "order": 195
+    },
+    {
+      "key": "2025:team:57b6cc185792642e",
+      "team": {
+        "name": "Best Coders",
+        "country_code": "UZB",
+        "school": "Fergana State Technical University"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "category": "ICPC Global qo‘shimcha ro‘yxati",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/Uzbekistan-Regional-2026/standings",
+      "order": 196
+    },
+    {
+      "key": "2025:team:3db9e0c1338b0354",
+      "team": {
+        "name": "Sirius",
+        "country_code": "UZB",
+        "school": "Bukhara State University"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "category": "ICPC Global qo‘shimcha ro‘yxati",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/Uzbekistan-Regional-2026/standings",
+      "order": 197
+    },
+    {
+      "key": "2025:team:7572e44117a876b8",
+      "team": {
+        "name": "Universe",
+        "country_code": "UZB",
+        "school": "Andijan State University"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "category": "ICPC Global qo‘shimcha ro‘yxati",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/Uzbekistan-Regional-2026/standings",
+      "order": 198
+    },
+    {
+      "key": "2025:team:7a9b1b11ade91fc4",
+      "team": {
+        "name": "ASTI3",
+        "country_code": "UZB",
+        "school": "Andijan State Technical Institute"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "category": "ICPC Global qo‘shimcha ro‘yxati",
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/Uzbekistan-Regional-2026/standings",
+      "order": 199
+    }
+  ],
+  "date_label": "2-noyabr, 2025 · 14:30–19:30 (Toshkent vaqti)"
+}

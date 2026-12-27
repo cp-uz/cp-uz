@@ -1,0 +1,105 @@
+{
+  "code": "IOI21",
+  "slug": "ioi-2021",
+  "title": "Xalqaro informatika olimpiadasi — IOI 2021",
+  "short_title": "IOI 2021",
+  "summary": "O‘zbekiston nomidan 4 nafar o‘quvchi qatnashdi.",
+  "description": "Terma jamoada Dilshodbek Xo‘jayev, Azimjon Urinov, Asliddin Ismoilov va Magsut Yangabayev ishtirok etdi.",
+  "type": "international",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "range",
+  "start_date": "2021-06-19",
+  "end_date": "2021-06-25",
+  "timezone": "Asia/Singapore",
+  "location": "Singapur · Onlayn",
+  "mode": "online",
+  "organizer": "IOI 2021 tashkiliy qo‘mitasi",
+  "is_featured": true,
+  "order": 200,
+  "route_memberships": [
+    {
+      "route_code": "main",
+      "order": 20,
+      "node_style": "final",
+      "label": "IOI"
+    }
+  ],
+  "resources": [
+    {
+      "type": "official_page",
+      "title": "IOI 2021 arxivi",
+      "url": "https://stats.ioinformatics.org/olympiads/2021",
+      "is_official": true,
+      "order": 10
+    },
+    {
+      "type": "results",
+      "title": "O‘zbekiston natijalari",
+      "url": "https://stats.ioinformatics.org/results/UZB",
+      "is_official": true,
+      "order": 20
+    }
+  ],
+  "sources": [
+    {
+      "type": "archive",
+      "title": "IOI 2021 rasmiy arxivi",
+      "url": "https://stats.ioinformatics.org/olympiads/2021",
+      "publisher": "IOI Statistics",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "official_results",
+      "title": "O‘zbekiston terma jamoasi natijalari",
+      "url": "https://stats.ioinformatics.org/results/UZB",
+      "publisher": "IOI Statistics",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    }
+  ],
+  "results": [
+    {
+      "key": "IOI21:participant:dilshodbek-xojayev",
+      "participant": "dilshodbek-xojayev",
+      "rank": 200,
+      "score": 187,
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://stats.ioinformatics.org/results/UZB",
+      "order": 1
+    },
+    {
+      "key": "IOI21:participant:azimjon-urinov",
+      "participant": "azimjon-urinov",
+      "rank": 227,
+      "score": 174,
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://stats.ioinformatics.org/results/UZB",
+      "order": 2
+    },
+    {
+      "key": "IOI21:participant:asliddin-ismoilov",
+      "participant": "asliddin-ismoilov",
+      "rank": 302,
+      "score": 128,
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://stats.ioinformatics.org/results/UZB",
+      "order": 3
+    },
+    {
+      "key": "IOI21:participant:magsut-yangabayev",
+      "participant": "magsut-yangabayev",
+      "rank": 348,
+      "score": 54,
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://stats.ioinformatics.org/results/UZB",
+      "order": 4
+    }
+  ]
+}

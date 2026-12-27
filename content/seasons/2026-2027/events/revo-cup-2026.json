@@ -3,11 +3,11 @@
   "slug": "revo-cup-2026",
   "title": "REVO CUP 2026 — sport dasturlash musobaqasi",
   "short_title": "REVO CUP",
-  "summary": "28–29-noyabrda onlayn saralash, 12-dekabrda Urganchda final.",
-  "description": "Musobaqa individual ACM (ICPC) formatida. Onlayn saralash turlari 28 va 29-noyabr kunlari 19:05–22:05 da o‘tkaziladi. Har bir turda 15 tadan masala beriladi. 120 nafar finalist 12-dekabr kuni Al-Xorazmiy universitetida 13:30–16:30 da 12 ta masalani yechadi. Barcha vaqtlar Toshkent vaqti bilan ko‘rsatilgan.",
+  "summary": "12-dekabr kuni Urganchda o‘tgan finalda Jahongirshoh Avazxonov g‘olib bo‘ldi.",
+  "description": "Jahongirshoh Avazxonov va Yury Pisarchyk 11 tadan masala yechdi. Kamroq jarima vaqti bilan Jahongirshoh birinchi o‘rinni oldi. Asilbek Sunnatov 10 ta masala bilan uchinchi o‘rinni egalladi. Birinchi uch o‘rin uchun mos ravishda 30, 20 va 10 million so‘m ajratildi.",
   "type": "unofficial",
   "publication_status": "published",
-  "event_status": "scheduled",
+  "event_status": "completed",
   "verification_status": "verified",
   "date_precision": "day",
   "start_date": "2026-12-12",
@@ -31,6 +31,13 @@
   ],
   "resources": [
     {
+      "type": "results",
+      "title": "REVO CUP 2026 final natijalari",
+      "url": "https://kep.uz/contests/507/standings",
+      "is_official": true,
+      "order": 1
+    },
+    {
       "type": "schedule",
       "title": "REVO CUP 2026 jadvali va final dasturi",
       "url": "https://revolution.uz/uz/revo-cup-2026#jadval",
@@ -53,6 +60,15 @@
     }
   ],
   "sources": [
+    {
+      "type": "organizer",
+      "title": "REVO CUP 2026 g‘oliblari",
+      "url": "https://revolution.uz/blog/revo-cup-2026-a-competitive-stage-for-top-programmers",
+      "publisher": "REVO Global",
+      "accessed_on": "2026-12-27",
+      "is_primary": true,
+      "notes": "Tashkilotchi finalchilar va mukofotlarni e’lon qildi."
+    },
     {
       "type": "organizer",
       "title": "REVO CUP 2026 rasmiy sahifasi",

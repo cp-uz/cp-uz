@@ -12,7 +12,6 @@ import Alert from '@mui/material/Alert';
 import Stack from '@mui/material/Stack';
 import Button from '@mui/material/Button';
 import Drawer from '@mui/material/Drawer';
-import Divider from '@mui/material/Divider';
 import Skeleton from '@mui/material/Skeleton';
 import Container from '@mui/material/Container';
 import { useTheme } from '@mui/material/styles';
@@ -22,6 +21,7 @@ import useMediaQuery from '@mui/material/useMediaQuery';
 
 import { seasonQueries } from '../../../application';
 import { seasonEventMonthKey } from '../../../domain';
+import { StudentSeason } from '../../shared/StudentSeason';
 import { SeasonSelector } from '../../shared/SeasonSelector';
 import { SeasonEventDetail } from '../../shared/SeasonEventDetail';
 import { SeasonTimeline, SeasonMonthRail, seasonMonthGroups } from '../../shared/SeasonTimeline';
@@ -29,13 +29,15 @@ import { SeasonTimeline, SeasonMonthRail, seasonMonthGroups } from '../../shared
 function PageSkeleton() {
   return (
     <Container maxWidth="xl" sx={{ py: { xs: 2, md: 4 } }}>
-      <Skeleton width={150} />
-      <Skeleton width="min(520px, 80vw)" height={64} />
-      <Skeleton width="min(680px, 90vw)" />
+      <Stack direction="row" justifyContent="space-between">
+        <Skeleton width={190} height={42} />
+        <Skeleton variant="rounded" width={144} height={40} />
+      </Stack>
+      <Skeleton width="min(360px, 90vw)" height={48} sx={{ mt: 1.75 }} />
       <Box
         sx={{
           gap: 3,
-          mt: 6,
+          mt: 3,
           display: 'grid',
           gridTemplateColumns: { xs: '1fr', md: '88px minmax(0, 1fr) 330px' },
         }}
@@ -64,29 +66,34 @@ export default function SeasonPage() {
     [seasonSlug]
   );
   const { data: seasons } = useAsyncData(seasonQueries.list, [], []);
+  const university = season?.audience === 'university';
+  // Team standings and their sources are already part of the season graph.
+  const detailSlug = season?.audience === 'school' ? eventSlug : undefined;
   const { data: fetchedEvent, loading: eventLoading } = useAsyncData(
-    () => (eventSlug ? seasonQueries.getEvent(seasonSlug, eventSlug) : Promise.resolve(null)),
+    () => (detailSlug ? seasonQueries.getEvent(seasonSlug, detailSlug) : Promise.resolve(null)),
     null,
-    [seasonSlug, eventSlug]
+    [seasonSlug, detailSlug]
   );
 
   const graphEvent = useMemo(
     () => season?.events.find((event) => event.slug === eventSlug),
     [eventSlug, season]
   );
-  const monthGroups = season ? seasonMonthGroups(season) : [];
+  const monthGroups = season && !university ? seasonMonthGroups(season) : [];
   const navigableMonthGroups = monthGroups.filter((group) => group.key !== 'tba');
   const hashMonth = hash.startsWith('#season-month-')
     ? hash.slice('#season-month-'.length)
     : undefined;
   const defaultMonthGroup =
     navigableMonthGroups.find((group) => group.anchorKey === hashMonth) ?? navigableMonthGroups[0];
-  const defaultEvent = defaultMonthGroup?.events[0];
+  const defaultEvent = university
+    ? (season.events.find((event) => event.featured) ?? season.events[0])
+    : defaultMonthGroup?.events[0];
   const matchingFetchedEvent = fetchedEvent?.slug === eventSlug ? fetchedEvent : undefined;
   const selectedEvent: SeasonEvent | undefined = eventSlug
     ? (matchingFetchedEvent ?? graphEvent)
     : defaultEvent;
-  const invalidEvent = Boolean(eventSlug && !eventLoading && !selectedEvent);
+  const invalidEvent = Boolean(eventSlug && (university || !eventLoading) && !selectedEvent);
   const selectedRoute = season?.routes.find((route) =>
     selectedEvent?.routeMemberships.some((membership) => membership.routeCode === route.code)
   );
@@ -128,136 +135,82 @@ export default function SeasonPage() {
       />
 
       <Container maxWidth="xl" sx={{ pt: { xs: 2, md: 4 }, pb: { xs: 4, md: 6 } }}>
-        <Stack
-          direction={{ xs: 'column', md: 'row' }}
-          spacing={3}
-          justifyContent="space-between"
-          alignItems={{ md: 'flex-end' }}
-        >
-          <Box sx={{ maxWidth: 760 }}>
-            <Typography
-              component="h1"
-              variant="h3"
-            >
-              {season.title}
-            </Typography>
-            {season.summary && (
-              <Typography sx={{ mt: 1.5, color: 'text.secondary', fontWeight: 400 }}>
-                {season.summary}
-              </Typography>
-            )}
-          </Box>
-
-          <SeasonSelector
-            label="Mavsum"
-            seasons={seasons}
-            value={season.slug}
-            variant="standard"
-            ariaLabel="Olimpiada mavsumini tanlash"
-            onChange={(slug) => navigate(appRoutes.season(slug))}
-          />
-        </Stack>
-
-        <Stack
-          direction={{ xs: 'column', sm: 'row' }}
-          spacing={{ xs: 1.25, sm: 3 }}
-          sx={{ mt: 3, color: 'text.secondary' }}
-        >
-          <Stack direction="row" spacing={1} alignItems="center">
-            <UiIcon icon="solar:graph-up-linear" width={18} />
-            <Typography variant="body2">
-              {season.eventCount || season.events.length} ta voqea
-            </Typography>
-          </Stack>
-          {season.verificationStatus && (
-            <Stack direction="row" spacing={1} alignItems="center">
-              <UiIcon
-                icon={
-                  season.verificationStatus === 'verified'
-                    ? 'solar:verified-check-linear'
-                    : 'solar:shield-warning-linear'
-                }
-                width={18}
-              />
-              <Typography variant="body2">
-                {season.verificationStatus === 'verified'
-                  ? 'Manbalar tekshirilgan'
-                  : season.verificationStatus === 'disputed'
-                    ? 'Manbalarda tafovut bor'
-                    : season.verificationStatus === 'unverified'
-                      ? 'Hali tekshirilmagan'
-                      : 'Tekshiruv kutilmoqda'}
-              </Typography>
-            </Stack>
-          )}
-        </Stack>
+        <SeasonSelector
+          seasons={seasons}
+          value={season}
+          count={season.eventCount || season.events.length}
+        />
 
         {invalidEvent && (
-          <Alert severity="warning" sx={{ mt: 3 }}>
-            Bu mavsumda “{eventSlug}” nomli musobaqa topilmadi. Grafikdagi mavjud tugunlardan birini
-            tanlang.
+          <Alert severity="warning" sx={{ mb: 3 }}>
+            Bu mavsumda “{eventSlug}” nomli musobaqa topilmadi. Boshqa bosqichni tanlang.
           </Alert>
         )}
 
-        <Divider sx={{ mt: 4, mb: { xs: 3, md: 5 } }} />
-
-        <Box
-          sx={{
-            gap: { md: 2.5, lg: 3.5 },
-            display: 'grid',
-            alignItems: 'start',
-            gridTemplateColumns: {
-              xs: 'minmax(0, 1fr)',
-              md: '76px minmax(0, 1fr) minmax(290px, 330px)',
-            },
-          }}
-        >
-          <Box sx={{ display: { xs: 'none', md: 'block' } }}>
-            <SeasonMonthRail groups={monthGroups} selectedMonth={selectedMonth} />
-          </Box>
-
-          <Box sx={{ minWidth: 0 }}>
-            <SeasonTimeline
-              season={season}
-              selectedMonth={selectedMonth}
-              selectedEventSlug={selectedEvent?.slug}
-            />
-          </Box>
-
+        {university ? (
+          <StudentSeason
+            key={selectedEvent?.id}
+            season={season}
+            event={selectedEvent ?? defaultEvent}
+          />
+        ) : (
           <Box
-            component="aside"
-            aria-label="Tanlangan musobaqa tafsilotlari"
             sx={{
-              top: 92,
-              p: 2.5,
-              maxHeight: 'calc(100vh - 116px)',
-              display: { xs: 'none', md: 'block' },
-              position: 'sticky',
-              overflowY: 'auto',
-              bgcolor: 'background.neutral',
-              borderRadius: 1.5,
-              scrollbarWidth: 'thin',
+              gap: { md: 2.5, lg: 3.5 },
+              display: 'grid',
+              alignItems: 'start',
+              gridTemplateColumns: {
+                xs: 'minmax(0, 1fr)',
+                md: '76px minmax(0, 1fr) minmax(290px, 330px)',
+              },
             }}
           >
-            {selectedEvent ? (
-              <SeasonEventDetail
-                event={selectedEvent}
-                route={selectedRoute}
-                seasonSlug={season.slug}
-                compact
+            <Box sx={{ display: { xs: 'none', md: 'block' } }}>
+              <SeasonMonthRail groups={monthGroups} selectedMonth={selectedMonth} />
+            </Box>
+
+            <Box sx={{ minWidth: 0 }}>
+              <SeasonTimeline
+                season={season}
+                selectedMonth={selectedMonth}
+                selectedEventSlug={selectedEvent?.slug}
               />
-            ) : (
-              <Typography variant="body2" sx={{ color: 'text.secondary' }}>
-                Batafsil ma’lumot uchun grafikdagi tugunni tanlang.
-              </Typography>
-            )}
+            </Box>
+
+            <Box
+              component="aside"
+              aria-label="Tanlangan musobaqa tafsilotlari"
+              sx={{
+                top: 92,
+                p: 2.5,
+                maxHeight: 'calc(100vh - 116px)',
+                display: { xs: 'none', md: 'block' },
+                position: 'sticky',
+                overflowY: 'auto',
+                bgcolor: 'background.neutral',
+                borderRadius: 1.5,
+              }}
+            >
+              {selectedEvent ? (
+                <SeasonEventDetail
+                  event={selectedEvent}
+                  route={selectedRoute}
+                  seasonSlug={season.slug}
+                  compact
+                />
+              ) : (
+                <Typography variant="body2" sx={{ color: 'text.secondary' }}>
+                  Batafsil ma’lumot uchun grafikdagi tugunni tanlang.
+                </Typography>
+              )}
+            </Box>
           </Box>
-        </Box>
+        )}
       </Container>
 
       <Drawer
         anchor="bottom"
-        open={mobile && Boolean(eventSlug && selectedEvent)}
+        open={!university && mobile && Boolean(eventSlug && selectedEvent)}
         onClose={() => navigate(appRoutes.season(season.slug))}
         slotProps={{
           paper: {

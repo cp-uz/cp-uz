@@ -1,0 +1,102 @@
+{
+  "code": "ICPC-WF",
+  "slug": "icpc-world-finals-2024",
+  "title": "ICPC World Finals 2024 · Ostona",
+  "short_title": "Jahon finali",
+  "summary": "Asadullo Ganiev Saarland universiteti safida 48-jahon finalida qatnashdi va faxriy yorliq oldi.",
+  "description": "Saarland universiteti nomidan Asadullo Ganiev, Janine Lohse va Niklas Mück qatnashdi. Jamoa 12 ta masaladan 3 tasini yechdi va 742 daqiqa jarima bilan 124-o‘rinni egalladi.",
+  "type": "international",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "day",
+  "start_date": "2024-09-19",
+  "timezone": "Asia/Almaty",
+  "location": "Ostona, Qozog‘iston",
+  "mode": "onsite",
+  "organizer": "ICPC",
+  "is_featured": false,
+  "order": 40,
+  "route_memberships": [
+    {
+      "route_code": "icpc-europe",
+      "order": 40,
+      "label": "Jahon finali",
+      "node_style": "final"
+    }
+  ],
+  "resources": [
+    {
+      "type": "results",
+      "title": "Natijalar jadvali",
+      "url": "https://cphof.org/standings/icpc/2024",
+      "is_official": false,
+      "order": 10
+    },
+    {
+      "type": "participants",
+      "title": "Jamoa tarkibi",
+      "url": "https://www.youtube.com/watch?v=kh1S7F6Hnds",
+      "is_official": false,
+      "order": 20
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "Yakuniy natijalar",
+      "url": "https://cphof.org/standings/icpc/2024",
+      "publisher": "Competitive Programming Hall of Fame",
+      "accessed_on": "2026-12-28",
+      "is_primary": false
+    },
+    {
+      "type": "archive",
+      "title": "Jamoa tarkibi",
+      "url": "https://www.youtube.com/watch?v=kh1S7F6Hnds",
+      "publisher": "ICPC News",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "Asadullo Ganievning jahon finali va NWERC natijalari",
+      "url": "https://uzicpc.uz/hall-of-fame/",
+      "publisher": "ICPC Uzbekistan",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "Masalalar kesimidagi natijalar",
+      "url": "https://icpc.kimden.online/wf/2024/",
+      "publisher": "ICPC Live Archive",
+      "accessed_on": "2026-12-28",
+      "is_primary": false
+    }
+  ],
+  "results": [
+    {
+      "key": "icpc-world-finals-2024:team:1",
+      "team": {
+        "name": "<(OvO)>",
+        "school": "Saarland University",
+        "country_code": "DEU",
+        "roster": "Asadullo Ganiev, Janine Lohse, Niklas Mück",
+        "roster_slugs": [
+          "icpc-asadullo-ganiev",
+          null,
+          null
+        ]
+      },
+      "rank": 124,
+      "score": 3,
+      "penalty_seconds": 44520,
+      "problem_results": ". + +3 . . +5 . . -4 . . .",
+      "is_local": false,
+      "result_url": "https://cphof.org/standings/icpc/2024",
+      "order": 1,
+      "medal": "honourable_mention"
+    }
+  ]
+}

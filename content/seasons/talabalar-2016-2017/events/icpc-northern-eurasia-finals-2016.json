@@ -1,0 +1,141 @@
+{
+  "code": "ICPC-NEF",
+  "slug": "icpc-northern-eurasia-finals-2016",
+  "title": "ICPC 2016 — Shimoliy Yevrosiyo finali",
+  "short_title": "Shimoliy Yevrosiyo finali",
+  "summary": "MDU Toshkent filialining birinchi jamoasi 2 ta masala yechib, 150-o‘rinni egalladi.",
+  "description": "Jadvalda O‘zbekiston vakillari qatnashgan jamoalardan tanlangan natijalar keltirilgan. O‘rinlar xalqaro jadvaldagi tartibda berilgan.",
+  "type": "international",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "day",
+  "start_date": "2016-12-04",
+  "timezone": "Asia/Almaty",
+  "location": "Sankt-Peterburg, Barnaul, Tbilisi va Olmaota",
+  "mode": "onsite",
+  "organizer": "ICPC Northern Eurasia",
+  "is_featured": false,
+  "order": 30,
+  "route_memberships": [
+    {
+      "route_code": "icpc",
+      "order": 30,
+      "label": "Shimoliy Yevrosiyo finali",
+      "node_style": "final"
+    }
+  ],
+  "resources": [
+    {
+      "type": "results",
+      "title": "To‘liq natijalar jadvali",
+      "url": "https://neerc.ifmo.ru/archive/2016/standings.html",
+      "is_official": true,
+      "order": 10
+    },
+    {
+      "type": "tasks",
+      "title": "Final masalalari (PDF)",
+      "url": "https://neerc.ifmo.ru/archive/2016/neerc-2016-statement.pdf",
+      "is_official": true,
+      "order": 20
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "Mintaqaviy final natijalari",
+      "url": "https://neerc.ifmo.ru/archive/2016/standings.html",
+      "publisher": "ICPC Northern Eurasia",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "Musobaqa sanasi va masalalari",
+      "url": "https://neerc.ifmo.ru/archive/2016/neerc-2016-statement.pdf",
+      "publisher": "ICPC Northern Eurasia",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "O‘zbekiston bosqichidagi jamoalar tarkibi",
+      "url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "publisher": "ICPC",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    }
+  ],
+  "results": [
+    {
+      "key": "nef2016:team:1",
+      "team": {
+        "name": "Moscow State University - Tashkent 1",
+        "school": "Tashkent branch of Moscow State University",
+        "country_code": "UZB",
+        "roster": "Akhmedshin, Kosimov, Shin"
+      },
+      "rank": 150,
+      "score": 2,
+      "penalty_seconds": 35820,
+      "problem_results": "+ . . . . . . +10 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/standings.html",
+      "order": 1
+    },
+    {
+      "key": "nef2016:team:2",
+      "team": {
+        "name": "Moscow State University - Tashkent 2",
+        "school": "Tashkent branch of Moscow State University",
+        "country_code": "UZB",
+        "roster": "Karaev, Komilova, Pak",
+        "roster_slugs": [
+          null,
+          null,
+          "icpc-evgeniy-pak"
+        ]
+      },
+      "rank": 180,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-6 . . . . . . -2 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/standings.html",
+      "order": 2
+    },
+    {
+      "key": "nef2016:team:3",
+      "team": {
+        "name": "Moscow State University - Tashkent 3",
+        "school": "Tashkent branch of Moscow State University",
+        "country_code": "UZB",
+        "roster": "Kudratullayev, Makhsudov, Suyunbekova"
+      },
+      "rank": 180,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . . -8 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/standings.html",
+      "order": 3
+    },
+    {
+      "key": "nef2016:team:4",
+      "team": {
+        "name": "Westminster International University in Tashkent",
+        "school": "Westminster International University in Tashkent",
+        "country_code": "UZB",
+        "roster": "Ikramov, Saidkhodjaev, Umidov"
+      },
+      "rank": 180,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-4 . . . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/standings.html",
+      "order": 4
+    }
+  ]
+}

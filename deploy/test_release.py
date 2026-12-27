@@ -38,7 +38,7 @@ class FakeTools:
         elif args[:3] == ["docker", "image", "inspect"]:
             output = "sha256:" + args[-1].split(":")[0]
         elif args[:2] == ["docker", "ps"]:
-            output = "new-web" if args[-1].endswith("=web") else "new-frontend"
+            output = "new-" + args[-1].split("=")[-1]
         elif args[:2] == ["docker", "run"] and args[-1] == "database":
             self.candidate_database = self.old_database
         elif args[:2] == ["docker", "stop"]:

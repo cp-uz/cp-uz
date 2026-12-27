@@ -1,0 +1,1158 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Insonlar · __COUNT__ ta juftlik · cp.uz</title>
+    <link rel="icon" href="data:," />
+    <style>
+      @font-face {
+        font-family: Public;
+        src: url(__FONT__) format('woff2');
+        font-weight: 100 900;
+        font-display: swap;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      :root {
+        --ink: #192637;
+        --faded: #52687e;
+        --blue: #0069d8;
+        --line: #dde5ee;
+        --tint: #f2f6fc;
+        --light: #ebf4ff;
+      }
+      body {
+        font:
+          15px/1.5 Public,
+          Arial,
+          sans-serif;
+        background: #f8fafc;
+        color: var(--ink);
+        margin: 0;
+      }
+      header {
+        background: white;
+        border-bottom: 1px solid var(--line);
+      }
+      nav,
+      main {
+        width: min(970px, 93%);
+        margin: auto;
+      }
+      nav,
+      .row,
+      .flat,
+      .action,
+      .identity,
+      .controls,
+      .navlinks,
+      .place,
+      .suggestion,
+      .pairrow {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      nav {
+        min-height: 66px;
+      }
+      button,
+      input {
+        font: inherit;
+        color: inherit;
+        border: 0;
+        background: none;
+      }
+      button,
+      a {
+        touch-action: manipulation;
+        cursor: pointer;
+      }
+      a {
+        text-decoration: none;
+        color: var(--blue);
+      }
+      button {
+        font-weight: 600;
+        padding: 0;
+      }
+      button:disabled {
+        opacity: 0.4;
+        cursor: default;
+      }
+      :focus-visible {
+        outline: 3px solid #148bff;
+        outline-offset: 3px;
+      }
+      button:hover:not(:disabled),
+      a:hover {
+        color: var(--blue);
+      }
+      strong,
+      b,
+      h1,
+      h2,
+      h3 {
+        font-weight: 700;
+      }
+      h1,
+      h2,
+      h3,
+      p {
+        margin: 0;
+      }
+      svg {
+        width: 19px;
+        height: 19px;
+        flex: none;
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 1.8;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .logo {
+        font-size: 23px;
+        font-weight: 850;
+        letter-spacing: -1.1px;
+        line-height: 1;
+        color: var(--blue);
+      }
+      .divider {
+        width: 1px;
+        height: 22px;
+        background: var(--line);
+        margin: 0 6px;
+      }
+      #status {
+        margin-left: auto;
+        color: #447160;
+        font-size: 13px;
+        font-weight: 550;
+      }
+      #status.warning {
+        color: #b74221;
+      }
+      .flat,
+      .action,
+      .row {
+        justify-content: center;
+      }
+      .flat,
+      .action {
+        border-radius: 10px;
+        gap: 8px;
+        font-size: 14px;
+        padding: 10px 14px;
+      }
+      .flat {
+        background: white;
+        border: 1px solid var(--line);
+      }
+      .flat:hover:not(:disabled) {
+        border-color: #b1c8e1;
+      }
+      .action {
+        background: var(--blue);
+        color: white;
+      }
+      button.action:hover:not(:disabled) {
+        background: #005cbf;
+        color: white;
+      }
+      main {
+        padding: clamp(19px, 4vh, 52px) 0 25px;
+      }
+      .spread {
+        justify-content: space-between;
+      }
+      .place,
+      .sub {
+        font-size: 14px;
+        color: var(--faded);
+        font-weight: 500;
+      }
+      #num {
+        color: var(--blue);
+        font-weight: 700;
+      }
+      .count {
+        font-variant-numeric: tabular-nums;
+        font-weight: 700;
+        color: var(--ink);
+      }
+      progress {
+        appearance: none;
+        width: 100%;
+        display: block;
+        height: 5px;
+        margin: 11px 0 0;
+        border-radius: 15px;
+        overflow: hidden;
+        background: #e6edf4;
+        border: none;
+        color: var(--blue);
+      }
+      progress::-webkit-progress-bar {
+        background: #e6edf4;
+      }
+      progress::-webkit-progress-value {
+        background: var(--blue);
+        border-radius: 15px;
+      }
+      progress::-moz-progress-bar {
+        background: var(--blue);
+      }
+      h1 {
+        font-size: clamp(26px, 3vw, 35px);
+        letter-spacing: -0.035em;
+        line-height: 1.23;
+        text-align: center;
+        margin: clamp(18px, 3.8vh, 40px) 0 clamp(20px, 3.6vh, 34px);
+      }
+      #sides {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: stretch;
+        gap: 22px;
+      }
+      #sides:has(details[open]) {
+        align-items: start;
+      }
+      .card {
+        border: 1px solid var(--line);
+        border-radius: 20px;
+        padding: 24px;
+        background: white;
+        display: flex;
+        flex-direction: column;
+        box-shadow: 0 2px 5px #21354705;
+        cursor: pointer;
+        transition:
+          border-color 0.12s,
+          box-shadow 0.12s;
+      }
+      @media (hover: hover) {
+        .card:hover {
+          border-color: #79aee9;
+          box-shadow: 0 3px 12px #1246720d;
+        }
+      }
+      .card.active {
+        border-color: var(--blue);
+        box-shadow: 0 0 0 2px var(--blue);
+      }
+      .identity {
+        gap: 18px;
+      }
+      .portrait {
+        border-radius: 50%;
+        overflow: hidden;
+        width: 84px;
+        aspect-ratio: 1;
+        display: grid;
+        place-items: center;
+        background: var(--tint);
+        outline: 1px solid var(--line);
+        outline-offset: 3px;
+        flex: none;
+        color: var(--blue);
+        font-size: 26px;
+        font-weight: 700;
+      }
+      .portrait img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        min-height: 0;
+        min-width: 0;
+        display: block;
+      }
+      .details {
+        min-width: 0;
+      }
+      .details h2 {
+        font-size: clamp(18px, 2vw, 22px);
+        line-height: 1.2;
+        letter-spacing: -0.025em;
+      }
+      .details a {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        font-size: 14px;
+        color: var(--faded);
+        max-width: 100%;
+        margin: 3px 0 7px;
+      }
+      .details a span {
+        overflow: hidden;
+        white-space: nowrap;
+        text-overflow: ellipsis;
+      }
+      .details a:hover {
+        color: var(--blue);
+        text-decoration: underline;
+      }
+      .details a svg {
+        width: 14px;
+        height: 14px;
+      }
+      .rating {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 7px;
+        font-size: 16px;
+        font-variant-numeric: tabular-nums;
+      }
+      .rating img {
+        width: 18px;
+      }
+      .rating small {
+        color: var(--faded);
+        font-size: 12px;
+      }
+      .title {
+        font-size: 11px;
+        line-height: 20px;
+        font-weight: 800;
+        color: white;
+        padding: 0 7px;
+        border-radius: 5px;
+      }
+      .results {
+        list-style: none;
+        border-top: 1px solid var(--line);
+        padding: 16px 0 0;
+        margin: 20px 0 0;
+        min-height: 72px;
+      }
+      li {
+        display: flex;
+        align-items: flex-start;
+        gap: 9px;
+        font-weight: 500;
+        font-size: 15px;
+      }
+      li + li {
+        margin-top: 9px;
+      }
+      li svg {
+        color: #b27813;
+        margin-top: 2px;
+        width: 17px;
+        height: 17px;
+      }
+      .history {
+        margin: auto 0 16px;
+        font-size: 14px;
+        cursor: default;
+      }
+      .history summary {
+        color: var(--blue);
+        font-weight: 600;
+        padding: 8px 0;
+        cursor: pointer;
+      }
+      .history a {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 2px 8px;
+        padding: 9px 0;
+        border-top: 1px solid var(--line);
+        text-decoration: none;
+        color: inherit;
+        font-weight: 600;
+        overflow-wrap: anywhere;
+      }
+      .history a:hover,
+      .history a:focus-visible {
+        color: var(--blue);
+        text-decoration: underline;
+      }
+      .history small {
+        flex-basis: 100%;
+        color: var(--faded);
+        font-size: 0.92em;
+        font-weight: 450;
+      }
+      .history b {
+        color: var(--blue);
+        font-variant-numeric: tabular-nums;
+        font-weight: 650;
+      }
+      .pick {
+        min-height: 46px;
+        position: relative;
+        width: 100%;
+        font-size: 15px;
+      }
+      kbd {
+        font: inherit;
+        font-size: 12px;
+        font-weight: 600;
+        line-height: 21px;
+        min-width: 23px;
+        border-radius: 5px;
+        background: #ffffff14;
+        border: 1px solid #ffffff61;
+      }
+      .active .pick,
+      .active .pick:hover:not(:disabled) {
+        background: #06764c;
+        color: white;
+      }
+      .suggestion {
+        align-items: flex-start;
+        gap: 13px;
+        margin: 20px 0 14px;
+        border-radius: 15px;
+        padding: 18px 21px;
+        background: #eaf3fe;
+        color: #144778;
+      }
+      .suggestion > svg {
+        margin-top: 2px;
+        color: var(--blue);
+        width: 21px;
+        height: 21px;
+      }
+      #why {
+        color: #2f4864;
+        margin-top: 5px;
+        line-height: 1.55;
+      }
+      #toggle {
+        margin-left: auto;
+        color: #1e65aa;
+        font-size: 13px;
+        padding: 2px 0 2px 9px;
+        white-space: nowrap;
+      }
+      .controls {
+        justify-content: space-between;
+        gap: 8px;
+        font-size: 14px;
+      }
+      .navlinks button,
+      .controls > button {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        padding: 10px 4px;
+        color: var(--faded);
+      }
+      .navlinks {
+        gap: 22px;
+      }
+      #next:not(:disabled) {
+        color: var(--blue);
+      }
+      #done {
+        margin-top: 25px;
+        border: 1px solid #bfdfd3;
+        padding: 22px;
+        text-align: center;
+        border-radius: 18px;
+        background: #f0faf6;
+      }
+      #done h2 {
+        color: #176148;
+        font-size: 21px;
+      }
+      #done p {
+        margin: 5px 0 18px;
+      }
+      dialog {
+        color: inherit;
+        border: 0;
+        border-radius: 18px;
+        padding: 0;
+        width: min(615px, 95%);
+        box-shadow: 0 18px 80px #0e203344;
+      }
+      dialog::backdrop {
+        background: rgba(20, 34, 51, 0.42);
+      }
+      .dialoghead {
+        padding: 20px 22px 14px;
+      }
+      .dialoghead h2 {
+        font-size: 21px;
+      }
+      #close {
+        font-size: 23px;
+        padding: 0 8px;
+      }
+      #find {
+        width: 100%;
+        background: var(--tint);
+        border-radius: 10px;
+        padding: 11px 14px;
+        margin: 14px 0;
+      }
+      select {
+        border-radius: 8px;
+        background: white;
+        font: inherit;
+        color: inherit;
+        border: 1px solid var(--line);
+        padding: 7px 11px;
+      }
+      #all {
+        overflow: auto;
+        max-height: 54dvh;
+        overscroll-behavior: contain;
+        scrollbar-width: thin;
+        scrollbar-color: #c0cde0 transparent;
+      }
+      .pairrow {
+        width: 100%;
+        text-align: left;
+        font-size: 14px;
+        padding: 12px 20px;
+        justify-content: space-between;
+        gap: 12px;
+        border-top: 1px solid var(--line);
+        font-weight: 500;
+      }
+      .pairrow.selected,
+      .pairrow:hover {
+        background: var(--tint);
+      }
+      .pairrow .who {
+        flex: 1;
+      }
+      .pairrow .who b {
+        color: #00714c;
+      }
+      .pairrow span:first-child {
+        width: 27px;
+        color: var(--faded);
+        font-size: 12px;
+      }
+      .pairrow svg {
+        color: #008458;
+      }
+      [hidden] {
+        display: none !important;
+      }
+      @media (max-width: 730px) {
+        .identity {
+          flex-direction: column;
+          text-align: center;
+          gap: 14px;
+        }
+        .portrait {
+          width: 66px;
+        }
+        .details {
+          width: 100%;
+        }
+        .rating {
+          justify-content: center;
+          gap: 5px;
+        }
+        .rating small,
+        kbd,
+        .wide {
+          display: none;
+        }
+        nav {
+          min-height: 56px;
+          gap: 7px;
+        }
+        .logo {
+          font-size: 20px;
+        }
+        .divider {
+          margin: 0 2px;
+        }
+        .card {
+          padding: 16px 10px 10px;
+          border-radius: 15px;
+        }
+        #sides {
+          gap: 10px;
+        }
+        .details h2 {
+          font-size: 16px;
+          overflow-wrap: anywhere;
+        }
+        .details a {
+          font-size: 12px;
+        }
+        .title {
+          font-size: 10px;
+          padding: 0 5px;
+        }
+        li {
+          font-size: 13px;
+          gap: 5px;
+          overflow-wrap: anywhere;
+        }
+        li svg {
+          width: 13px;
+          height: 13px;
+          margin-top: 3px;
+        }
+        .results {
+          margin: 13px 0 4px;
+          padding-top: 12px;
+          min-height: 0;
+        }
+        .history {
+          font-size: 12px;
+          margin-bottom: 8px;
+        }
+        .pick {
+          font-size: 14px;
+          min-height: 41px;
+          padding: 8px 3px;
+        }
+        .suggestion {
+          padding: 13px 14px;
+          gap: 7px;
+          font-size: 14px;
+          margin: 14px 0 6px;
+          position: relative;
+          display: block;
+        }
+        .suggestion > svg {
+          display: none;
+        }
+        #toggle {
+          position: absolute;
+          top: 10px;
+          right: 12px;
+        }
+        #advice {
+          display: block;
+          padding-right: 69px;
+        }
+        h1 {
+          font-size: 23px;
+        }
+        .navlinks {
+          gap: 6px;
+        }
+        .controls {
+          font-size: 13px;
+          flex-wrap: wrap;
+        }
+        .controls svg {
+          width: 16px;
+        }
+        .sub,
+        .place {
+          font-size: 13px;
+        }
+        .flat {
+          padding: 8px;
+        }
+        #status {
+          font-size: 12px;
+        }
+        .dialoghead {
+          padding: 14px;
+        }
+        .pairrow {
+          padding: 10px 13px;
+          font-size: 13px;
+          gap: 6px;
+        }
+      }
+      @media (max-width: 400px) {
+        .heading,
+        .divider,
+        li svg {
+          display: none;
+        }
+        .details h2 {
+          font-size: 15px;
+        }
+        .card {
+          padding-inline: 8px;
+        }
+        .controls {
+          font-size: 12px;
+        }
+      }
+      @media (min-width: 731px) and (max-height: 780px) {
+        main {
+          padding-top: 16px;
+        }
+        nav {
+          min-height: 54px;
+        }
+        h1 {
+          margin: 18px 0 20px;
+          font-size: 29px;
+        }
+        .card {
+          padding: 18px 21px;
+        }
+        .results {
+          min-height: 70px;
+          margin: 15px 0;
+          padding-top: 13px;
+        }
+        .suggestion {
+          margin: 15px 0 7px;
+          padding: 13px 18px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <svg xmlns="http://www.w3.org/2000/svg" style="display: none" aria-hidden="true">
+      <symbol id="participant" viewBox="0 0 24 24">
+        <circle cx="9" cy="7" r="4" />
+        <path d="M2 21v-2a6 6 0 0 1 6-6h2a6 6 0 0 1 6 6v2m0-12 2 2 4-4" />
+      </symbol>
+      <symbol id="diploma" viewBox="0 0 24 24">
+        <path
+          d="M10 18H5a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3h14a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3M6 7h12M6 11h4"
+        />
+        <circle cx="15" cy="14" r="3.5" />
+        <path d="M12.5 16.5 12 22l3-1.8 3 1.8-.5-5.5" />
+      </symbol>
+      <symbol id="trophy" viewBox="0 0 24 24">
+        <path
+          d="M6 3h12v6a6 6 0 0 1-12 0zM6 5H2v2a5 5 0 0 0 5 5m11-7h4v2a5 5 0 0 1-5 5m-5 3v5m-4 1h8"
+        />
+      </symbol>
+      <symbol id="go" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" /></symbol>
+      <symbol id="arr" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7" /></symbol>
+      <symbol id="tick" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6" /></symbol>
+      <symbol id="suggest" viewBox="0 0 24 24">
+        <path d="M9 17c0-3-4-4-4-9a7 7 0 1 1 14 0c0 5-4 6-4 9zM10 21h4m-2-4v-6" />
+      </symbol>
+      <symbol id="list" viewBox="0 0 24 24">
+        <path d="M8 5h13M8 12h13M8 19h13M3 5h.5M3 12h.5M3 19h.5" />
+      </symbol>
+      <symbol id="save" viewBox="0 0 24 24"><path d="M4 16v4h16v-4M12 3v12M7 10l5 5 5-5" /></symbol>
+    </svg>
+    <header>
+      <nav aria-label="Taqqoslash">
+        <a class="logo" href="http://127.0.0.1:8086/people" target="_blank" rel="noopener">cp.uz</a>
+        <span class="divider"></span><b class="heading">Insonlar</b>
+        <span id="status" role="status">Yuklanmoqda…</span>
+        <button class="flat" id="open" aria-haspopup="dialog">
+          <svg><use href="#list" /></svg>Juftliklar
+        </button>
+        <button
+          class="flat"
+          id="export"
+          aria-label="Tanlovlarni yuklab olish"
+          title="Tanlovlarni yuklab olish"
+        >
+          <svg><use href="#save" /></svg><span class="wide">Yuklab olish</span>
+        </button>
+      </nav>
+    </header>
+    <main>
+      <div class="place spread">
+        <span id="num"></span><span><span class="count"></span> ta tanlandi</span>
+      </div>
+      <progress aria-label="Tanlovlar soni" value="0" max="__COUNT__"></progress>
+      <section id="done" hidden>
+        <h2>__COUNT__ ta tanlov saqlandi</h2>
+        <p>
+          Saytdagi tartib o‘zgarishsiz qoldi. Endi tanlovlaringiz asosida yangi tartibni ko‘rib
+          chiqamiz.
+        </p>
+        <div class="row">
+          <button class="flat" id="review">Ko‘rib chiqish</button
+          ><button class="action" id="finish">Yuklab olish</button>
+        </div>
+      </section>
+      <section id="vote">
+        <h1>Kim yuqoriroq turishi kerak?</h1>
+        <div id="sides"></div>
+        <aside class="suggestion">
+          <svg><use href="#suggest" /></svg>
+          <div>
+            <strong id="advice"></strong>
+            <p id="why"></p>
+          </div>
+          <button id="toggle" aria-controls="why">Yashirish</button>
+        </aside>
+        <div class="controls">
+          <button id="prev">
+            <svg style="transform: rotate(180deg)"><use href="#arr" /></svg>Oldingi
+          </button>
+          <div class="navlinks">
+            <button id="clear" hidden>Tanlovni bekor qilish</button>
+            <button id="next">
+              <span>O‘tkazib yuborish</span><svg><use href="#arr" /></svg>
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+    <dialog aria-label="Barcha juftliklar">
+      <div class="dialoghead">
+        <div class="row spread">
+          <h2>Juftliklar</h2>
+          <button id="close" aria-label="Yopish">×</button>
+        </div>
+        <input
+          type="search"
+          id="find"
+          placeholder="Ism yoki @taxallus"
+          aria-label="Ism yoki taxallus bo‘yicha qidirish"
+        />
+        <div class="row spread">
+          <select id="filter" aria-label="Tanlov holati">
+            <option value="all">Barchasi</option>
+            <option value="left">Qolganlari</option>
+            <option value="picked">Tanlanganlar</option>
+          </select>
+          <span class="sub" id="found"></span>
+        </div>
+      </div>
+      <div id="all"></div>
+    </dialog>
+    <template id="candidate">
+      <article class="card">
+        <div class="identity">
+          <div class="portrait"></div>
+          <div class="details">
+            <h2></h2>
+            <a target="_blank" rel="noopener" title="To‘liq profilni ochish"
+              ><span></span><svg><use href="#go" /></svg
+            ></a>
+            <div class="rating">
+              <img alt="Codeforces" src="__CF__" /><small>CF max</small><b></b
+              ><span class="title"></span>
+            </div>
+          </div>
+        </div>
+        <ul class="results"></ul>
+        <details class="history"><summary></summary></details>
+        <button class="pick action"><kbd></kbd><span>Tanlash</span></button>
+      </article>
+    </template>
+    <script id="data" type="application/json">
+      __DATA__
+    </script>
+    <script>
+      'use strict';
+      const $ = (s) => document.querySelector(s);
+      const { cards, pairs } = JSON.parse($('#data').textContent);
+      const local = location.protocol === 'file:';
+      const storage = 'cpuz-versus-v1';
+      const titles = {
+        'International Grandmaster': ['IGM', '#cc1831'],
+        Grandmaster: ['GM', '#da1a2d'],
+        'International Master': ['IM', '#de7700'],
+        Master: ['M', '#e9ae00'],
+        'Candidate Master': ['CM', '#9333c8'],
+        Expert: ['E', '#205bd8'],
+        Specialist: ['Specialist', '#058481'],
+        Pupil: ['Pupil', '#168145'],
+        Newbie: ['Newbie', '#596778'],
+      };
+      const list = $('dialog');
+      const stack = [];
+      let index = 0,
+        votes = {},
+        hidden = false,
+        busy = true,
+        ready = false;
+      const sides = (pair) => [pair.a, pair.b];
+      const firstGap = () => pairs.findIndex((p) => !votes[p.key]);
+      const total = () => pairs.filter((p) => votes[p.key]).length;
+      const text = (tag, content) => {
+        const n = document.createElement(tag);
+        n.textContent = content;
+        return n;
+      };
+      function status(s, err = false) {
+        $('#status').textContent = s;
+        $('#status').classList.toggle('warning', err);
+      }
+      function card(slug, num) {
+        const info = cards[slug],
+          cf = info.cf;
+        const el = $('#candidate').content.firstElementChild.cloneNode(true);
+        const q = (s) => el.querySelector(s);
+        if (info.image) {
+          const image = new Image();
+          image.alt = '';
+          image.src = info.image;
+          Object.assign(image.style, info.style);
+          q('.portrait').append(image);
+        } else {
+          q('.portrait').textContent = info.name
+            .split(' ')
+            .slice(0, 2)
+            .map((p) => p[0])
+            .join('');
+        }
+        q('h2').textContent = info.name;
+        q('a').href = 'http://127.0.0.1:8086/people?person=' + encodeURIComponent(slug);
+        q('a span').textContent = '@' + cf.handle;
+        q('.rating b').textContent = cf.max_rating;
+        q('.rating').title = 'Codeforces · Eng yuqori reyting · ' + cf.max_title;
+        const [label, color] = titles[cf.max_title] || [cf.max_title, '#426180'];
+        q('.title').textContent = label;
+        q('.title').style.background = color;
+        for (const h of info.highlight.split(' • ')) {
+          const li = document.createElement('li');
+          const icon = /faxriy/i.test(h)
+            ? 'diploma'
+            : h.includes('ishtirokchisi')
+              ? 'participant'
+              : 'trophy';
+          li.innerHTML = `<svg aria-hidden="true"><use href="#${icon}"/></svg>`;
+          if (icon !== 'trophy') li.firstElementChild.style.color = 'var(--blue)';
+          li.append(text('span', h));
+          q('ul').append(li);
+        }
+        const history = q('.history');
+        q('summary').textContent = 'Natijalar (' + info.history.length + ')';
+        history.hidden = !info.history.length;
+        for (const row of info.history) {
+          const link = document.createElement('a');
+          link.href = row.url;
+          link.target = '_blank';
+          link.rel = 'noopener noreferrer';
+          link.title = 'Natija manbasini ochish';
+          link.append(text('span', row.name));
+          if (row.rank) link.append(text('b', row.rank + '-o‘rin'));
+          if (row.detail) link.append(text('small', row.detail));
+          history.append(link);
+        }
+        const selected = votes[pairs[index].key] === slug;
+        el.classList.toggle('active', selected);
+        q('.pick').setAttribute('aria-label', info.name + 'ni tanlash');
+        q('.pick').setAttribute('aria-pressed', String(selected));
+        q('kbd').textContent = num;
+        if (selected) q('.pick span').textContent = 'Tanlangan';
+        el.onclick = (event) => {
+          if (!event.target.closest('a, details') && !window.getSelection()?.toString())
+            choose(slug);
+        };
+        return el;
+      }
+      function suggestion() {
+        const pair = pairs[index];
+        $('#advice').textContent = hidden ? 'Tavsiya' : 'Tavsiya · ' + cards[pair.pick].name;
+        $('#why').hidden = hidden;
+        $('#why').textContent = hidden ? '' : pair.why;
+        $('#toggle').textContent = hidden ? 'Ko‘rsatish' : 'Yashirish';
+        $('#toggle').setAttribute('aria-expanded', String(!hidden));
+      }
+      function render() {
+        const size = total(),
+          end = index === pairs.length;
+        $('progress').value = size;
+        $('.count').textContent = size + ' / ' + pairs.length;
+        $('#num').textContent = end ? 'Yakunlandi' : index + 1 + '-juftlik';
+        $('#done').hidden = !end;
+        $('#vote').hidden = end;
+        history.replaceState(null, '', end ? '#tayyor' : '#' + (index + 1));
+        if (end) return;
+        const active = pairs[index];
+        $('#sides').replaceChildren(card(active.a, 1), card(active.b, 2));
+        $('#prev').disabled = !stack.length && index === 0;
+        $('#clear').hidden = !votes[active.key];
+        $('#next span').textContent = votes[active.key]
+          ? size === pairs.length
+            ? 'Yakunlash'
+            : 'Keyingisi'
+          : 'O‘tkazib yuborish';
+        $('#next').disabled = !votes[active.key] && size === pairs.length - 1;
+        suggestion();
+      }
+      function show(i, remember = true) {
+        if (busy || i === index) return;
+        if (remember && index < pairs.length) stack.push(index);
+        index = i;
+        render();
+      }
+      function move() {
+        const offset = pairs.findIndex((p, i) => i > index && !votes[p.key]);
+        const i = offset < 0 ? firstGap() : offset;
+        show(i < 0 ? pairs.length : i);
+      }
+      async function choose(value) {
+        if (!ready || busy || index >= pairs.length) return;
+        const { key } = pairs[index];
+        const previous = votes[key] ?? null;
+        if (previous === value) {
+          move();
+          return;
+        }
+        busy = true;
+        status('Saqlanmoqda…');
+        let advance = false;
+        try {
+          if (local) {
+            const updated = { ...votes };
+            if (value) updated[key] = value;
+            else delete updated[key];
+            localStorage.setItem(storage, JSON.stringify(updated));
+            votes = updated;
+          } else {
+            const req = await fetch('/choices', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ key, value, previous }),
+            });
+            if (req.status === 409) {
+              votes = await req.json();
+              status('Tanlov boshqa oynada o‘zgardi', true);
+              render();
+              return;
+            }
+            if (!req.ok) throw Error();
+            votes = await req.json();
+          }
+          render();
+          status(local ? 'Brauzerda saqlandi' : 'Saqlandi');
+          if (value) {
+            await new Promise((resolve) => setTimeout(resolve, 240));
+            advance = true;
+          }
+        } catch {
+          status('Saqlanmadi. Qayta urinib ko‘ring.', true);
+        } finally {
+          busy = false;
+        }
+        if (advance) move();
+      }
+      function fillList() {
+        const q = $('#find').value.toLowerCase().trim().replace(/^@/, '');
+        const filter = $('#filter').value;
+        const box = $('#all');
+        box.replaceChildren();
+        pairs.forEach((p, i) => {
+          const chosen = votes[p.key];
+          if ((filter === 'left' && chosen) || (filter === 'picked' && !chosen)) return;
+          if (
+            !sides(p).some((s) =>
+              (cards[s].name + ' ' + cards[s].cf.handle).toLowerCase().includes(q)
+            )
+          )
+            return;
+          const row = document.createElement('button');
+          row.className = 'pairrow' + (i === index ? ' selected' : '');
+          row.append(text('span', i + 1));
+          const names = document.createElement('span');
+          names.className = 'who';
+          names.append(
+            text(chosen === p.a ? 'b' : 'span', cards[p.a].name),
+            '  ·  ',
+            text(chosen === p.b ? 'b' : 'span', cards[p.b].name)
+          );
+          row.append(names);
+          if (chosen)
+            row.insertAdjacentHTML(
+              'beforeend',
+              '<svg aria-label="Tanlangan"><use href="#tick"/></svg>'
+            );
+          row.onclick = () => {
+            list.close();
+            show(i);
+          };
+          box.append(row);
+        });
+        $('#found').textContent = box.childElementCount
+          ? box.childElementCount + ' ta juftlik'
+          : 'Juftlik topilmadi';
+        box.scrollTop = 0;
+      }
+      function openList() {
+        if (!ready || busy) return;
+        $('#find').value = '';
+        $('#filter').value = 'all';
+        fillList();
+        list.showModal();
+        $('.pairrow.selected')?.scrollIntoView({ block: 'nearest' });
+      }
+      function download() {
+        if (!ready) return;
+        const result = pairs.map(({ a, b, key }, i) => ({
+          number: i + 1,
+          a,
+          b,
+          preferred: votes[key] || null,
+        }));
+        const link = document.createElement('a');
+        link.href = URL.createObjectURL(
+          new Blob([JSON.stringify(result, null, 2)], { type: 'application/json' })
+        );
+        link.download = 'cpuz-tanlovlar-' + total() + '.json';
+        link.click();
+        setTimeout(() => URL.revokeObjectURL(link.href), 2000);
+      }
+      $('#toggle').onclick = () => {
+        hidden = !hidden;
+        suggestion();
+      };
+      $('#open').onclick = $('#review').onclick = openList;
+      $('#close').onclick = () => list.close();
+      $('#find').oninput = $('#filter').onchange = fillList;
+      $('#export').onclick = $('#finish').onclick = download;
+      $('#clear').onclick = () => choose(null);
+      $('#next').onclick = move;
+      $('#prev').onclick = () => {
+        if (!busy) show(stack.pop() ?? Math.max(0, index - 1), false);
+      };
+      document.addEventListener('keydown', (e) => {
+        if (
+          busy ||
+          list.open ||
+          index >= pairs.length ||
+          e.repeat ||
+          e.ctrlKey ||
+          e.metaKey ||
+          e.altKey
+        )
+          return;
+        if (e.key === '1' || e.key === '2') {
+          e.preventDefault();
+          choose(sides(pairs[index])[Number(e.key) - 1]);
+        }
+        if (e.key === 'ArrowLeft') $('#prev').click();
+        if (e.key === 'ArrowRight') $('#next').click();
+      });
+      function linkedIndex() {
+        const n = Number(location.hash.slice(1));
+        if (Number.isInteger(n) && n > 0 && n <= pairs.length) return n - 1;
+        const gap = firstGap();
+        return gap < 0 ? pairs.length : gap;
+      }
+      window.addEventListener('hashchange', () => {
+        if (ready && !busy) show(linkedIndex());
+      });
+      async function start() {
+        try {
+          if (local) votes = JSON.parse(localStorage.getItem(storage) || '{}');
+          else {
+            const req = await fetch('/choices');
+            if (!req.ok) throw Error();
+            votes = await req.json();
+          }
+          index = linkedIndex();
+          status(local ? 'Oflayn nusxa' : total() ? 'Saqlandi' : '');
+          render();
+          ready = true;
+          busy = false;
+        } catch {
+          status('Tanlovlar yuklanmadi', true);
+          $('#vote').hidden = true;
+        }
+      }
+      start();
+    </script>
+  </body>
+</html>

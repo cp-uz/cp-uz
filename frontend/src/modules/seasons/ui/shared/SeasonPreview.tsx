@@ -1,10 +1,10 @@
-import type { SeasonEvent, SeasonRoute } from '../../domain';
+import type { SeasonEvent, SeasonRoute, SeasonChoice } from '../../domain';
 
 import { UiIcon } from 'shared/ui/UiIcon';
 import { appRoutes } from 'shared/config';
+import { useMemo, useState } from 'react';
 import { useAsyncData } from 'shared/hooks';
 import { Link as RouterLink } from 'react-router';
-import { useMemo, useState, useEffect } from 'react';
 
 import Box from '@mui/material/Box';
 import Stack from '@mui/material/Stack';
@@ -16,7 +16,9 @@ import ButtonBase from '@mui/material/ButtonBase';
 import Typography from '@mui/material/Typography';
 
 import { seasonQueries } from '../../application';
-import { SeasonSelector } from './SeasonSelector';
+import { IndependentLinks } from './IndependentLinks';
+import { seasonPath, SeasonSelector } from './SeasonSelector';
+import { independentSchedule } from '../../domain/independent-contests';
 import { SeasonRouteMark, seasonEventLogoUrl } from './SeasonRouteMark';
 import {
   isFinalSeasonEvent,
@@ -176,7 +178,8 @@ function PreviewEventLink({
 }) {
   const { event, state, badge } = item;
   const presentation = seasonEventPresentation(event, route);
-  const compactDate = formatSeasonNodeDate(event);
+  const date = formatSeasonNodeDate(event);
+  const compactDate = date === 'TBA' ? 'Sana kutilmoqda' : date;
   const stateLabel =
     state === 'completed'
       ? 'Yakunlangan'
@@ -294,7 +297,7 @@ function PreviewEventLink({
         py: 0.5,
         width: 'calc(100% - 8px)',
         minWidth: 0,
-        minHeight: 128,
+        minHeight: 106,
         display: 'flex',
         position: 'relative',
         alignItems: 'center',
@@ -369,12 +372,17 @@ function PreviewEventLink({
 }
 
 export function SeasonPreview() {
-  const [selectedSlug, setSelectedSlug] = useState('');
+  const [selection, setSelection] = useState<SeasonChoice>();
   const {
     data: seasons,
     loading: seasonsLoading,
     error: seasonsError,
   } = useAsyncData(seasonQueries.list, [], []);
+  const selected = selection ?? seasons.find((item) => item.featured) ?? seasons[0];
+  const independent = selected?.audience === 'independent';
+  const selectedSlug = independent
+    ? seasons.find((s) => s.audience === 'school' && s.slug === selected.slug)?.slug
+    : selected?.slug;
   const {
     data: fetchedSeason,
     loading: seasonLoading,
@@ -384,15 +392,10 @@ export function SeasonPreview() {
     null,
     [selectedSlug]
   );
-  const season = fetchedSeason?.slug === selectedSlug ? fetchedSeason : null;
-  const loading = seasonsLoading || seasonLoading || Boolean(selectedSlug && !season);
-  const error = seasonsError || seasonError;
-
-  useEffect(() => {
-    if (selectedSlug || seasons.length === 0) return;
-    const selected = seasons.find((item) => item.featured) ?? seasons[0];
-    setSelectedSlug(selected?.slug || '');
-  }, [seasons, selectedSlug]);
+  const season = independent ? null : fetchedSeason;
+  const loading =
+    seasonsLoading || seasonLoading || Boolean(selectedSlug && !fetchedSeason && !independent);
+  const error = seasonsError || (!independent && seasonError);
 
   const primaryRoute = useMemo(() => {
     if (!season) return undefined;
@@ -443,7 +446,7 @@ export function SeasonPreview() {
       previewEvents.map((event) => {
         if (event.status === 'live') return { event, state: 'live', badge: 'Hozir' };
         if (event.status === 'completed') return { event, state: 'completed' };
-        if (focusEvent?.id === event.id) return { event, state: 'next' };
+        if (focusEvent?.id === event.id) return { event, state: 'next', badge: 'Keyingi bosqich' };
         return { event, state: 'upcoming' };
       }),
     [focusEvent, previewEvents]
@@ -457,7 +460,9 @@ export function SeasonPreview() {
   const completedCount = routeEvents.filter((event) => event.status === 'completed').length;
   const reachedPreviewIndex = previewItems.reduce(
     (lastIndex, item, index) =>
-      item.state === 'completed' || item.state === 'live' ? index : lastIndex,
+      item.state === 'completed' || item.state === 'live' || item.state === 'next'
+        ? index
+        : lastIndex,
     -1
   );
   const routePresentation = primaryRoute
@@ -470,6 +475,16 @@ export function SeasonPreview() {
       : null;
 
   if (error) return null;
+  const fullSeasonLink = selected && (
+    <Button
+      component={RouterLink}
+      to={seasonPath(selected)}
+      endIcon={<UiIcon icon="solar:arrow-right-linear" width={18} />}
+      sx={{ px: 0, whiteSpace: 'nowrap' }}
+    >
+      To‘liq mavsum
+    </Button>
+  );
 
   return (
     <Box
@@ -480,194 +495,177 @@ export function SeasonPreview() {
         borderTop: '1px solid',
         borderColor: 'divider',
         contentVisibility: 'auto',
-        containIntrinsicSize: 'auto 560px',
+        containIntrinsicSize: 'auto 490px',
       }}
     >
       <Container maxWidth="xl">
-        <Stack
-          direction={{ xs: 'column', md: 'row' }}
-          spacing={2}
-          alignItems={{ md: 'flex-end' }}
-          justifyContent="space-between"
-        >
-          <Box>
-            <Stack direction="row" spacing={1} alignItems="center" sx={{ color: 'primary.main' }}>
-              <UiIcon icon="solar:calendar-mark-linear" width={19} />
-              <Typography component="span" variant="subtitle2">
-                Olimpiada mavsumi
-              </Typography>
-            </Stack>
-            <Typography id="season-preview-title" component="h2" variant="h3" sx={{ mt: 1 }}>
-              {loading ? <Skeleton width={270} /> : season?.title || 'Musobaqalar yo‘li'}
-            </Typography>
-            <Typography sx={{ mt: 1, maxWidth: 680, color: 'text.secondary' }}>
-              {loading ? (
-                <Skeleton width="min(520px, 80vw)" />
-              ) : (
-                season?.summary ||
-                'Saralashlardan xalqaro olimpiadalargacha bo‘lgan yo‘l, sanalar va natijalar.'
-              )}
-            </Typography>
-          </Box>
-          <Stack
-            direction="row"
-            spacing={1}
-            alignItems="center"
-            justifyContent={{ xs: 'space-between', sm: 'flex-start' }}
-          >
-            {seasons.length > 0 && (
-              <SeasonSelector
-                seasons={seasons}
-                value={selectedSlug}
-                onChange={setSelectedSlug}
-                ariaLabel="Bosh sahifadagi olimpiada mavsumini tanlash"
-              />
-            )}
-            {season && (
-              <Button
-                component={RouterLink}
-                to={appRoutes.season(season.slug)}
-                endIcon={<UiIcon icon="solar:arrow-right-linear" width={18} />}
-                sx={{ whiteSpace: 'nowrap' }}
-              >
-                To‘liq mavsum
-              </Button>
-            )}
-          </Stack>
-        </Stack>
-
-        {loading ? (
-          <Box sx={{ mt: 4 }}>
-            <Skeleton variant="rounded" height={230} />
-          </Box>
+        {selected ? (
+          <SeasonSelector
+            seasons={seasons}
+            value={selected}
+            onChange={setSelection}
+            ariaLabel="Bosh sahifadagi olimpiada mavsumini tanlash"
+            action={<Box sx={{ display: { xs: 'none', sm: 'block' } }}>{fullSeasonLink}</Box>}
+          />
         ) : (
-          season &&
-          primaryRoute && (
-            <Box
-              sx={{
-                mt: 4,
-                mx: { xs: -2, md: 0 },
-                px: { xs: 2, md: 3 },
-                py: { xs: 2.25, md: 2.5 },
-                bgcolor: 'background.neutral',
-                borderRadius: { xs: 0, md: 1.5 },
-              }}
-            >
-              <Stack
-                direction={{ xs: 'column', sm: 'row' }}
-                spacing={1}
-                alignItems={{ sm: 'center' }}
-                justifyContent="space-between"
+          <Skeleton height={108} />
+        )}
+        <Box
+          sx={{
+            border: 1,
+            borderColor: 'divider',
+            borderRadius: '18px',
+            bgcolor: 'background.paper',
+          }}
+        >
+          {loading ? (
+            <Skeleton variant="rounded" height={205} />
+          ) : independent ? (
+            <IndependentLinks
+              year={selected.slug}
+              {...independentSchedule(selected.slug, fetchedSeason?.events)}
+            />
+          ) : (
+            season &&
+            primaryRoute && (
+              <Box
+                sx={(theme) => ({
+                  p: { xs: 1.5, sm: 2.5, md: 3 },
+                  borderRadius: 'inherit',
+                  backgroundImage: `linear-gradient(180deg, ${alpha(theme.palette.primary.main, 0.035)}, transparent)`,
+                })}
               >
-                <Stack direction="row" spacing={1} alignItems="center">
-                  <UiIcon
-                    icon="solar:route-linear"
-                    width={18}
-                    style={{ color: routePresentation.color }}
-                  />
-                  <Box>
-                    <Typography component="h3" variant="subtitle2">
-                      {primaryRoute.title}
-                    </Typography>
+                <Stack
+                  direction={{ xs: 'column', sm: 'row' }}
+                  spacing={1.5}
+                  alignItems={{ sm: 'center' }}
+                  justifyContent="space-between"
+                >
+                  <Stack direction="row" spacing={1.5} alignItems="center">
+                    <Box
+                      sx={(theme) => ({
+                        width: 40,
+                        height: 40,
+                        flexShrink: 0,
+                        display: 'grid',
+                        placeItems: 'center',
+                        borderRadius: '12px',
+                        color: routePresentation.color,
+                        bgcolor: alpha(routePresentation.color, 0.09),
+                        ...theme.applyStyles('dark', {
+                          color: routePresentation.darkColor,
+                          bgcolor: alpha(routePresentation.darkColor, 0.15),
+                        }),
+                      })}
+                    >
+                      <UiIcon icon="solar:route-linear" width={23} />
+                    </Box>
+                    <Box>
+                      <Typography component="h3" variant="h6" sx={{ lineHeight: 1.35 }}>
+                        {primaryRoute.title}
+                      </Typography>
+                      <Typography variant="body2" sx={{ mt: 0.25, color: 'text.secondary' }}>
+                        {focusSummary || season.title}
+                      </Typography>
+                    </Box>
+                  </Stack>
+                  <Box sx={{ minWidth: { sm: 188 }, flexShrink: 0 }}>
                     <Typography variant="caption" sx={{ color: 'text.secondary' }}>
-                      {completedCount}/{routeEvents.length} bosqich yakunlangan
+                      <Box
+                        component="strong"
+                        sx={{ color: 'text.primary', fontVariantNumeric: 'tabular-nums' }}
+                      >
+                        {completedCount}/{routeEvents.length}
+                      </Box>{' '}
+                      bosqich yakunlangan
                     </Typography>
+                    <Stack aria-hidden direction="row" spacing={0.5} sx={{ mt: 0.75 }}>
+                      {routeEvents.map((event) => (
+                        <Box
+                          key={event.id}
+                          sx={(theme) => ({
+                            height: 5,
+                            borderRadius: 5,
+                            flex: 1,
+                            bgcolor:
+                              event.status === 'completed' ? routePresentation.color : 'divider',
+                            ...theme.applyStyles('dark', {
+                              bgcolor:
+                                event.status === 'completed'
+                                  ? routePresentation.darkColor
+                                  : 'divider',
+                            }),
+                          })}
+                        />
+                      ))}
+                    </Stack>
                   </Box>
                 </Stack>
-                {focusSummary && (
-                  <Typography
-                    variant="caption"
-                    sx={(theme) => ({
-                      alignSelf: { xs: 'flex-start', sm: 'center' },
-                      px: 1,
-                      py: 0.5,
-                      color: routePresentation.color,
-                      bgcolor: alpha(routePresentation.color, 0.08),
-                      borderRadius: 5,
-                      fontWeight: 600,
-                      ...theme.applyStyles('dark', {
-                        color: routePresentation.darkColor,
-                        bgcolor: alpha(routePresentation.darkColor, 0.12),
-                      }),
-                    })}
-                  >
-                    {focusSummary}
-                  </Typography>
-                )}
-              </Stack>
 
-              <Box sx={{ display: { xs: 'none', md: 'block' }, mt: 2.5, position: 'relative' }}>
-                <Box
-                  aria-hidden
-                  sx={{
-                    top: 27,
-                    left: `${50 / Math.max(previewItems.length, 1)}%`,
-                    right: `${50 / Math.max(previewItems.length, 1)}%`,
-                    position: 'absolute',
-                    borderTop: '2px dashed',
-                    borderColor: 'divider',
-                  }}
-                />
-                {reachedPreviewIndex >= 0 && previewItems.length > 1 && (
+                <Box sx={{ display: { xs: 'none', md: 'block' }, mt: 2.5, position: 'relative' }}>
                   <Box
                     aria-hidden
-                    sx={(theme) => ({
-                      top: 27,
-                      left: `${50 / previewItems.length}%`,
-                      width: `${(reachedPreviewIndex / previewItems.length) * 100}%`,
-                      height: 3,
+                    sx={{
+                      top: 31,
+                      left: `${50 / Math.max(previewItems.length, 1)}%`,
+                      right: `${50 / Math.max(previewItems.length, 1)}%`,
                       position: 'absolute',
-                      bgcolor: routePresentation.color,
-                      borderRadius: 2,
-                      transform: 'translateY(-0.5px)',
-                      ...theme.applyStyles('dark', { bgcolor: routePresentation.darkColor }),
-                    })}
+                      borderTop: '2px dashed',
+                      borderColor: 'divider',
+                    }}
                   />
-                )}
-                <Box
-                  sx={{
-                    display: 'grid',
-                    position: 'relative',
-                    gridTemplateColumns: `repeat(${Math.max(previewItems.length, 1)}, minmax(0, 1fr))`,
-                  }}
-                >
-                  {previewItems.map((item) => (
+                  {reachedPreviewIndex >= 0 && previewItems.length > 1 && (
+                    <Box
+                      aria-hidden
+                      sx={(theme) => ({
+                        top: 31,
+                        left: `${50 / previewItems.length}%`,
+                        width: `${(reachedPreviewIndex / previewItems.length) * 100}%`,
+                        height: 3,
+                        position: 'absolute',
+                        bgcolor: routePresentation.color,
+                        borderRadius: 2,
+                        transform: 'translateY(-0.5px)',
+                        ...theme.applyStyles('dark', { bgcolor: routePresentation.darkColor }),
+                      })}
+                    />
+                  )}
+                  <Box
+                    sx={{
+                      display: 'grid',
+                      position: 'relative',
+                      gridTemplateColumns: `repeat(${Math.max(previewItems.length, 1)}, minmax(0, 1fr))`,
+                    }}
+                  >
+                    {previewItems.map((item) => (
+                      <PreviewEventLink
+                        key={item.event.id}
+                        item={item}
+                        route={primaryRoute}
+                        seasonSlug={season.slug}
+                      />
+                    ))}
+                  </Box>
+                </Box>
+
+                <Stack spacing={1} sx={{ display: { xs: 'flex', md: 'none' }, mt: 2 }}>
+                  {mobileItems.map((item) => (
                     <PreviewEventLink
                       key={item.event.id}
+                      mobile
                       item={item}
                       route={primaryRoute}
                       seasonSlug={season.slug}
                     />
                   ))}
-                </Box>
+                </Stack>
               </Box>
-
-              <Stack spacing={1} sx={{ display: { xs: 'flex', md: 'none' }, mt: 2 }}>
-                {mobileItems.map((item) => (
-                  <PreviewEventLink
-                    key={item.event.id}
-                    mobile
-                    item={item}
-                    route={primaryRoute}
-                    seasonSlug={season.slug}
-                  />
-                ))}
-              </Stack>
-
-              <Stack
-                direction={{ xs: 'column', sm: 'row' }}
-                spacing={0.75}
-                alignItems={{ sm: 'center' }}
-                justifyContent="center"
-                sx={{ mt: { xs: 2, md: 1.5 }, color: 'text.secondary' }}
-              >
-                <Typography variant="caption">
-                  EGOI, KhIMIO, APIO va mustaqil musobaqalar
-                </Typography>
-              </Stack>
-            </Box>
-          )
-        )}
+            )
+          )}
+        </Box>
+        <Box sx={{ display: { xs: 'flex', sm: 'none' }, mt: 1, justifyContent: 'flex-end' }}>
+          {fullSeasonLink}
+        </Box>
       </Container>
     </Box>
   );

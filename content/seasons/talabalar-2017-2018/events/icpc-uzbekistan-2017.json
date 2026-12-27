@@ -1,0 +1,1457 @@
+{
+  "code": "ICPC-UZ",
+  "slug": "icpc-uzbekistan-2017",
+  "title": "ICPC Uzbekistan 2017",
+  "short_title": "O‘zbekiston bosqichi",
+  "summary": "«TUIT Urgench Branch#1» jamoasi 11 ta masalani yechib, birinchi o‘rinni egalladi.",
+  "description": "O‘zbekiston bosqichida jamoalarga 12 ta masala va besh soat vaqt berildi. Eng ko‘p masala yechgan jamoa g‘olib bo‘ladi. Yechimlar soni teng bo‘lsa, jarimasi kamroq jamoa yuqoriroq o‘rin oladi.",
+  "type": "stage",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "day",
+  "start_date": "2017-11-12",
+  "timezone": "Asia/Tashkent",
+  "location": "",
+  "venue": "",
+  "mode": "tba",
+  "platform": "Yandex Contest",
+  "organizer": "ICPC Uzbekistan",
+  "eligibility": "Bir universitet nomidan qatnashadigan uch nafar talabadan iborat jamoalar.",
+  "is_featured": true,
+  "order": 20,
+  "route_memberships": [
+    {
+      "route_code": "icpc",
+      "order": 20,
+      "label": "O‘zbekiston bosqichi",
+      "node_style": "default"
+    }
+  ],
+  "resources": [
+    {
+      "type": "scoreboard",
+      "title": "Rasmiy natijalar jadvali",
+      "url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "is_official": true,
+      "order": 10
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "Rasmiy natijalar jadvali",
+      "url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "publisher": "NERC",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    },
+    {
+      "type": "organizer",
+      "title": "Asosiy tur sanasi va jadvali",
+      "url": "https://official.contest.yandex.ru/uzbekistan2017/contest/5713/standings",
+      "publisher": "Yandex Contest",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    },
+    {
+      "type": "organizer_archive",
+      "title": "O‘zbekiston musobaqalari arxivi",
+      "url": "https://uzicpc.uz/results/",
+      "publisher": "ICPC Uzbekistan",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    },
+    {
+      "type": "official_results",
+      "title": "ICPC Global natijalari",
+      "url": "https://icpc.global/regionals/finder/Uzbekistan-Subregional-2018/standings",
+      "publisher": "ICPC Global",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    }
+  ],
+  "results": [
+    {
+      "key": "2017:team:46de8f89dd3a8478",
+      "team": {
+        "name": "TUIT Urgench Branch#1",
+        "country_code": "UZB",
+        "school": "Urgench Branch of Tashkent University of Information Technologies named after Muhammad al-Khwarizmi",
+        "roster": "Davronov Murodjon, Ibadullayev Qudrat, Aminov Shavkat",
+        "roster_slugs": [
+          "icpc-murodjon-davronov",
+          "icpc-qudrat-ibadullayev",
+          "icpc-shavkat-aminov"
+        ]
+      },
+      "rank": 1,
+      "score": 11,
+      "penalty_seconds": 82440,
+      "problem_results": "+ + + + +4 +6 + +5 + + + .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 1
+    },
+    {
+      "key": "2017:team:b3dc3d3316aff94f",
+      "team": {
+        "name": "MSU Tashkent 1",
+        "country_code": "UZB",
+        "school": "Moscow State University - Tashkent",
+        "roster": "Sitdikov Timur, Shin Kirill, Akhmedshin Raif",
+        "roster_slugs": [
+          "icpc-sitdikov-timur",
+          null,
+          null
+        ]
+      },
+      "rank": 2,
+      "score": 10,
+      "penalty_seconds": 81180,
+      "problem_results": "+ + + +1 +2 +1 +2 . +3 +2 . +1",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 2
+    },
+    {
+      "key": "2017:team:2407eafe96597e63",
+      "team": {
+        "name": "TUIT Urgench Branch#2",
+        "country_code": "UZB",
+        "school": "Urgench Branch of Tashkent University of Information Technologies named after Muhammad al-Khwarizmi",
+        "roster": "Rahimov Muhammad, Abdullayev Husanboy, Iskandarov Islom",
+        "roster_slugs": [
+          "icpc-muhammad-rahimov",
+          null,
+          "icpc-islom-iskandarov"
+        ]
+      },
+      "rank": 3,
+      "score": 9,
+      "penalty_seconds": 54240,
+      "problem_results": "+ + + +2 + +3 +3 -2 + +1 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 3
+    },
+    {
+      "key": "2017:team:21c96c87595693e9",
+      "team": {
+        "name": "MSU Tashkent 3",
+        "country_code": "UZB",
+        "school": "Moscow State University - Tashkent",
+        "roster": "Kutlimurotova Durdona, Validov Marat, Pak Evgeniy",
+        "roster_slugs": [
+          null,
+          null,
+          "icpc-evgeniy-pak"
+        ]
+      },
+      "rank": 4,
+      "score": 8,
+      "penalty_seconds": 36660,
+      "problem_results": "+ + + + + +2 +2 . . +2 . -3",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 4
+    },
+    {
+      "key": "2017:team:4d42db8b56431080",
+      "team": {
+        "name": "MSU Tashkent 5",
+        "country_code": "UZB",
+        "school": "Moscow State University - Tashkent",
+        "roster": "Adylov Sanjar, Kan Denis, Kosimov Sukhrob"
+      },
+      "rank": 5,
+      "score": 8,
+      "penalty_seconds": 44880,
+      "problem_results": "+ + + + +2 + +1 . . + . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 5
+    },
+    {
+      "key": "2017:team:81102c284f51afaf",
+      "team": {
+        "name": "MSU Tashkent 4",
+        "country_code": "UZB",
+        "school": "Moscow State University - Tashkent",
+        "roster": "Gevorkyan Konstantin, Makhsudov Rovshan, Suyunbekova Manzurakhon"
+      },
+      "rank": 6,
+      "score": 8,
+      "penalty_seconds": 47520,
+      "problem_results": "+ + + + + + + . . +7 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 6
+    },
+    {
+      "key": "2017:team:a9f53363dc48453a",
+      "team": {
+        "name": "SF-TUIT_1",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies",
+        "roster": "Shodiyev Hasan, Narzullayev Mansurbek, Rakhmonov Bakhrom"
+      },
+      "rank": 7,
+      "score": 8,
+      "penalty_seconds": 52680,
+      "problem_results": "+ + + + +5 +1 +1 . . +4 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 7
+    },
+    {
+      "key": "2017:team:1056a93bdc7eb201",
+      "team": {
+        "name": "TUIT Urgench Branch#6",
+        "country_code": "UZB",
+        "school": "Urgench Branch of Tashkent University of Information Technologies named after Muhammad al-Khwarizmi",
+        "roster": "Egamov Xudoyshukur, Sabirov Jakhongir, Kuvandikov Anvarbek"
+      },
+      "rank": 8,
+      "score": 8,
+      "penalty_seconds": 63120,
+      "problem_results": "+ + + + +8 + + . . +7 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 8
+    },
+    {
+      "key": "2017:team:720c8a13f4119123",
+      "team": {
+        "name": "MSU Tashkent 2",
+        "country_code": "UZB",
+        "school": "Moscow State University - Tashkent",
+        "roster": "Dusiyorov Anvar, Karaev Maruf, Alimov Davron"
+      },
+      "rank": 9,
+      "score": 7,
+      "penalty_seconds": 34980,
+      "problem_results": "+2 + + + + + +6 . . -7 -5 .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 9
+    },
+    {
+      "key": "2017:team:1bfafc836c12cf0f",
+      "team": {
+        "name": "UrSU1",
+        "country_code": "UZB",
+        "school": "Urgench State University",
+        "roster": "YULDASHOV OLLABERGAN, Davletov Atamurad, Sabirov Temurbek"
+      },
+      "rank": 10,
+      "score": 7,
+      "penalty_seconds": 56880,
+      "problem_results": "+ + + +1 . + -6 . + +5 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 10
+    },
+    {
+      "key": "2017:team:a14a913270565fe7",
+      "team": {
+        "name": "TUIT Fergana Branch1",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies Fergana Branch",
+        "roster": "Sattorov Nodirbek, Ahmadjonov Bahromjon, Gafurov Shaxzodbek"
+      },
+      "rank": 11,
+      "score": 7,
+      "penalty_seconds": 58380,
+      "problem_results": "+ + + + +6 -6 +6 . . +5 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 11
+    },
+    {
+      "key": "2017:team:ce5b2cc5f8bff2a3",
+      "team": {
+        "name": "Kasansay",
+        "country_code": "UZB",
+        "school": "Namangan State University",
+        "roster": "Yuldashev Abduvohid, Umarov Muzaffar, Karimov Nodirbek"
+      },
+      "rank": 12,
+      "score": 7,
+      "penalty_seconds": 61140,
+      "problem_results": "+ + +1 + -2 +5 +9 . -2 +1 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 12
+    },
+    {
+      "key": "2017:team:2c2537604a63c959",
+      "team": {
+        "name": "NUUz 5",
+        "country_code": "UZB",
+        "school": "National University of Uzbekistan",
+        "roster": "Matlatipov Sanatbek, Khasanov Temurbek, Abdurakhmonov Abdulbosit"
+      },
+      "rank": 13,
+      "score": 7,
+      "penalty_seconds": 65940,
+      "problem_results": "+ + +1 + -5 + +13 . . +3 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 13
+    },
+    {
+      "key": "2017:team:f017f76c83a86635",
+      "team": {
+        "name": "TUIT Fergana Branch2",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies Fergana Branch",
+        "roster": "SHOKIROV SARVARBEK, Mamurov Azimjon, Tojaliyev Abduqunduz"
+      },
+      "rank": 14,
+      "score": 6,
+      "penalty_seconds": 23520,
+      "problem_results": "+1 + + + -14 -4 +2 . . +2 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 14
+    },
+    {
+      "key": "2017:team:87d8db9c35fef284",
+      "team": {
+        "name": "Machine-Building zbx",
+        "country_code": "UZB",
+        "school": "Andijan Machine Building Institute",
+        "roster": "Mamajonov Bekzodbek, Iminov Navruzbek, Abduhalilov Mirzohid"
+      },
+      "rank": 15,
+      "score": 6,
+      "penalty_seconds": 25140,
+      "problem_results": "+ + + +1 + + -2 . . -2 -3 .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 15
+    },
+    {
+      "key": "2017:team:a6fa0209fe2b8cd0",
+      "team": {
+        "name": "Machine-Building JFQ",
+        "country_code": "UZB",
+        "school": "Andijan Machine Building Institute",
+        "roster": "Xamraqulov Utkirbek, Jumaboyev Farhodjon, Tohirov Kudratbek"
+      },
+      "rank": 16,
+      "score": 6,
+      "penalty_seconds": 34260,
+      "problem_results": "+2 +1 +2 +1 + +3 -16 . . -4 -5 .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 16
+    },
+    {
+      "key": "2017:team:34639292ae64e400",
+      "team": {
+        "name": "INHA7",
+        "country_code": "UZB",
+        "school": "Inha University in Tashkent",
+        "roster": "Tojimahammatov Sherzodbek, Khoshimjonov Elbek, -"
+      },
+      "rank": 17,
+      "score": 6,
+      "penalty_seconds": 40320,
+      "problem_results": "+ + + + . +7 -4 . + . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 17
+    },
+    {
+      "key": "2017:team:2988850a32085436",
+      "team": {
+        "name": "AppleTeam",
+        "country_code": "UZB",
+        "school": "Nukus Branch of the Tashkent University of Information Technologies",
+        "roster": "Menglimuratov Akbar, Nurumbetov Arislanbek, Orazbaev Alisher"
+      },
+      "rank": 18,
+      "score": 5,
+      "penalty_seconds": 23460,
+      "problem_results": "+ +1 + + . + -5 . -5 -2 -6 .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 18
+    },
+    {
+      "key": "2017:team:9d1d8dbbb531ce45",
+      "team": {
+        "name": "SF_TUIT_2",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies",
+        "roster": "Kholikulov Farrukh, Alisherov Akramboy, Khamrokulov Jovid"
+      },
+      "rank": 19,
+      "score": 5,
+      "penalty_seconds": 26040,
+      "problem_results": "+ + + + -13 . -9 . . +1 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 19
+    },
+    {
+      "key": "2017:team:ce770667e5f9b0d8",
+      "team": {
+        "name": "Google",
+        "country_code": "UZB",
+        "school": "Nukus Branch of the Tashkent University of Information Technologies",
+        "roster": "Torebaev Javlonbek, Geldibaev Begench, Abdullaev Rashid"
+      },
+      "rank": 20,
+      "score": 5,
+      "penalty_seconds": 26520,
+      "problem_results": "+ +2 + + . + -8 . . -2 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 20
+    },
+    {
+      "key": "2017:team:b0782a0557a6b47c",
+      "team": {
+        "name": "UrSU2",
+        "country_code": "UZB",
+        "school": "Urgench State University",
+        "roster": "Atayev Xudoyshukur, Rozimboyeva Dilnoza, Sadullayev Laziz"
+      },
+      "rank": 21,
+      "score": 5,
+      "penalty_seconds": 28440,
+      "problem_results": "+ + + + . . -3 . +3 -3 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 21
+    },
+    {
+      "key": "2017:team:93344847563df002",
+      "team": {
+        "name": "Avengers",
+        "country_code": "UZB",
+        "school": "Nukus Branch of the Tashkent University of Information Technologies",
+        "roster": "Bazarbayev Manas, Seydametova Begzada, Abdullayev Nurlan"
+      },
+      "rank": 22,
+      "score": 5,
+      "penalty_seconds": 29220,
+      "problem_results": "+ + +1 + . +6 -7 . . -2 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 22
+    },
+    {
+      "key": "2017:team:d519dc9e2226b338",
+      "team": {
+        "name": "SF_TUIT_3",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies",
+        "roster": "Botirov Doniyor, Qöchqorov Zoir, Salimov Sardor"
+      },
+      "rank": 23,
+      "score": 5,
+      "penalty_seconds": 30240,
+      "problem_results": "+1 + + +2 . . -10 . . +1 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 23
+    },
+    {
+      "key": "2017:team:3a958eeb1d44bf66",
+      "team": {
+        "name": "KSU Two",
+        "country_code": "UZB",
+        "school": "Karakalpak State University",
+        "roster": "Karabekov Sulaymanbek, Muxiyatdinova Gulparshin, Muxiyatdinova Aynura"
+      },
+      "rank": 24,
+      "score": 5,
+      "penalty_seconds": 33120,
+      "problem_results": "+3 + + +1 . + -8 . -9 -3 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 24
+    },
+    {
+      "key": "2017:team:3fee95da5ab69ebf",
+      "team": {
+        "name": "Simple",
+        "country_code": "UZB",
+        "school": "Nukus Branch of the Tashkent University of Information Technologies",
+        "roster": "Turumbetov Baxit, Nuraximov Allaniyaz, Nukusbaev Nawriz"
+      },
+      "rank": 25,
+      "score": 5,
+      "penalty_seconds": 34380,
+      "problem_results": "+1 + +3 + . + -4 . -2 . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 25
+    },
+    {
+      "key": "2017:team:84f0c19f9877313a",
+      "team": {
+        "name": "TUIT Urgench Branch#7",
+        "country_code": "UZB",
+        "school": "Urgench Branch of Tashkent University of Information Technologies named after Muhammad al-Khwarizmi",
+        "roster": "Masharipov Furqatbek, Sobirov Ogabek, Olimov Umidbek"
+      },
+      "rank": 26,
+      "score": 5,
+      "penalty_seconds": 46080,
+      "problem_results": "+ +7 + + . . -5 . . +7 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 26
+    },
+    {
+      "key": "2017:team:21c84458bde93349",
+      "team": {
+        "name": "TUIT Urgench Branch#3",
+        "country_code": "UZB",
+        "school": "Urgench Branch of Tashkent University of Information Technologies named after Muhammad al-Khwarizmi",
+        "roster": "Lochinbek Niyazmetov, Razzoqberdiyev Alisher, Rajabov Behzod"
+      },
+      "rank": 27,
+      "score": 4,
+      "penalty_seconds": 4800,
+      "problem_results": "+ + + + . -7 -12 . . -12 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 27
+    },
+    {
+      "key": "2017:team:84e680e68646f6b1",
+      "team": {
+        "name": "NamMPI",
+        "country_code": "UZB",
+        "school": "Namangan Engineering Pedagogical Institute",
+        "roster": "Sultonxuja Abdullayev, Ismoilov Ravshan, Abdujalilov Sodiq"
+      },
+      "rank": 28,
+      "score": 4,
+      "penalty_seconds": 11280,
+      "problem_results": "+1 + +1 + . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 28
+    },
+    {
+      "key": "2017:team:7d4413c160a3dfae",
+      "team": {
+        "name": "MSU Tashkent 9",
+        "country_code": "UZB",
+        "school": "Moscow State University - Tashkent",
+        "roster": "Radjapov Roman, Vasilenko Artem, Ayrapetyans Karine"
+      },
+      "rank": 29,
+      "score": 4,
+      "penalty_seconds": 12660,
+      "problem_results": "+3 + + + . . -5 . . -9 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 29
+    },
+    {
+      "key": "2017:team:3e796d1992ccbd03",
+      "team": {
+        "name": "MSU Tashkent 6",
+        "country_code": "UZB",
+        "school": "Moscow State University - Tashkent",
+        "roster": "Muradasilov Ruslan, Zafarjonov Shukurullo, Burganova Aliya"
+      },
+      "rank": 30,
+      "score": 4,
+      "penalty_seconds": 12840,
+      "problem_results": "+2 + + + . . -10 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 30
+    },
+    {
+      "key": "2017:team:9f9537c65304131d",
+      "team": {
+        "name": "TIU#2",
+        "country_code": "UZB",
+        "school": "Tashkent Islamic University",
+        "roster": "Oblokulov Ergashboy, Soataliyev Jahongir, Bekzod Sayidov"
+      },
+      "rank": 31,
+      "score": 4,
+      "penalty_seconds": 13860,
+      "problem_results": "+ + + +1 . . -2 . . -23 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 31
+    },
+    {
+      "key": "2017:team:216892916e73b90a",
+      "team": {
+        "name": "WitNotT",
+        "country_code": "UZB",
+        "school": "Nukus Branch of the Tashkent University of Information Technologies",
+        "roster": "Seytniyazov Azizbek, Tselikov Danil, Abdumajitova Sayora"
+      },
+      "rank": 32,
+      "score": 4,
+      "penalty_seconds": 14340,
+      "problem_results": "+1 + +2 + . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 32
+    },
+    {
+      "key": "2017:team:dbcd5e7bb7a0f538",
+      "team": {
+        "name": "Light",
+        "country_code": "UZB",
+        "school": "Inha University in Tashkent",
+        "roster": "Ismatov Murodillo, Ruzimatov Obboskhon, Mamirov Abdulmalik"
+      },
+      "rank": 33,
+      "score": 4,
+      "penalty_seconds": 15780,
+      "problem_results": "+1 +4 +1 +1 -6 . . -5 . -7 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 33
+    },
+    {
+      "key": "2017:team:e55fe37737b783cc",
+      "team": {
+        "name": "Real",
+        "country_code": "UZB",
+        "school": "Nukus Branch of the Tashkent University of Information Technologies",
+        "roster": "Nuriniyazov Arman, Kurbanbayev Allayar, Sabitov Turlan"
+      },
+      "rank": 34,
+      "score": 4,
+      "penalty_seconds": 17340,
+      "problem_results": "+1 + + + . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 34
+    },
+    {
+      "key": "2017:team:7ad29f85b660665a",
+      "team": {
+        "name": "TIU#3",
+        "country_code": "UZB",
+        "school": "Tashkent Islamic University",
+        "roster": "Xomidbekov Ozodbek, Axmadjonov Akbarjon, Abduxakimov Javohir"
+      },
+      "rank": 35,
+      "score": 4,
+      "penalty_seconds": 17640,
+      "problem_results": "+ + + +3 . . . . . -7 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 35
+    },
+    {
+      "key": "2017:team:8c1ef34ebc0e1340",
+      "team": {
+        "name": "TIU#1",
+        "country_code": "UZB",
+        "school": "Tashkent Islamic University",
+        "roster": "Ergashev Shukurullo, Qayumov Dilmurod, Atavullayev Umidjon"
+      },
+      "rank": 36,
+      "score": 4,
+      "penalty_seconds": 17700,
+      "problem_results": "+ + +2 + . . -5 . . -6 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 36
+    },
+    {
+      "key": "2017:team:cf456ae5cc60ba37",
+      "team": {
+        "name": "TUITFB3",
+        "country_code": "UZB",
+        "school": "* Tashkent University of Information Technologies Fergana Branch",
+        "roster": "-, -, -"
+      },
+      "rank": 37,
+      "score": 4,
+      "penalty_seconds": 18000,
+      "problem_results": "+2 + +2 + . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 37
+    },
+    {
+      "key": "2017:team:524724fda4bc84bd",
+      "team": {
+        "name": "DesertEagles",
+        "country_code": "UZB",
+        "school": "Nukus Branch of the Tashkent University of Information Technologies",
+        "roster": "Abdimuratov Orinbay, Axunov Farrux, Dyagay Vasiliy"
+      },
+      "rank": 38,
+      "score": 4,
+      "penalty_seconds": 19020,
+      "problem_results": "+3 + +1 +1 . . -3 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 38
+    },
+    {
+      "key": "2017:team:d92f8df6a622eb45",
+      "team": {
+        "name": "TUIT Urgench Branch#4",
+        "country_code": "UZB",
+        "school": "Urgench Branch of Tashkent University of Information Technologies named after Muhammad al-Khwarizmi",
+        "roster": "Azadov Sarvar, Yusufboy Atajanov, Sadullayev Shoxrux"
+      },
+      "rank": 39,
+      "score": 4,
+      "penalty_seconds": 19080,
+      "problem_results": "+2 + +2 +2 . . -5 . . -3 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 39
+    },
+    {
+      "key": "2017:team:fd587ae207bdfbb3",
+      "team": {
+        "name": "KSU One",
+        "country_code": "UZB",
+        "school": "Karakalpak State University",
+        "roster": "Muxiyatdinov Jamalatdin, Kalbaev Allambergen, Turganbaev Azizbek"
+      },
+      "rank": 40,
+      "score": 4,
+      "penalty_seconds": 20040,
+      "problem_results": "+ + +4 + . . -5 . . -3 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 40
+    },
+    {
+      "key": "2017:team:34b607a6ad9d556f",
+      "team": {
+        "name": "MSU Tashkent 8",
+        "country_code": "UZB",
+        "school": "Moscow State University - Tashkent",
+        "roster": "Akhmetshin Rustam, Ibragimova Muborakkhon, Pereudina Valeriya"
+      },
+      "rank": 41,
+      "score": 4,
+      "penalty_seconds": 22800,
+      "problem_results": "+3 + +3 + . -4 -9 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 41
+    },
+    {
+      "key": "2017:team:773abbaa7e929113",
+      "team": {
+        "name": "SF_TUIT_4",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies",
+        "roster": "Baxtiyorov Botir, Nurulloyev Xushvaqt, Abdullayev Akhror"
+      },
+      "rank": 42,
+      "score": 4,
+      "penalty_seconds": 24060,
+      "problem_results": "+2 + + +2 . . -12 . . -6 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 42
+    },
+    {
+      "key": "2017:team:b0cb85f3912ed3a4",
+      "team": {
+        "name": "JSPI1",
+        "country_code": "UZB",
+        "school": "Jizzakh State Pedagogical Institute",
+        "roster": "Karimov Shaxzod, Ashurov Mirjalol, Uralova Shahnoza"
+      },
+      "rank": 43,
+      "score": 4,
+      "penalty_seconds": 24300,
+      "problem_results": "+1 + + +3 . . -5 . . -7 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 43
+    },
+    {
+      "key": "2017:team:4d7de83f76e2f2ac",
+      "team": {
+        "name": "TUIT Urgench Branch#5",
+        "country_code": "UZB",
+        "school": "Urgench Branch of Tashkent University of Information Technologies named after Muhammad al-Khwarizmi",
+        "roster": "Abdullayev Abdullajon, Ibragimov Shahriyor, Sadullayev Shohruh"
+      },
+      "rank": 44,
+      "score": 4,
+      "penalty_seconds": 24960,
+      "problem_results": "+ +3 + +2 . . . . . -6 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 44
+    },
+    {
+      "key": "2017:team:f1b4ded593f2735c",
+      "team": {
+        "name": "JSPI4",
+        "country_code": "UZB",
+        "school": "Jizzakh State Pedagogical Institute",
+        "roster": "Zoirova Zebiniso, Eshqulov Mirahmad, Musurmonov Yarbek"
+      },
+      "rank": 45,
+      "score": 4,
+      "penalty_seconds": 26520,
+      "problem_results": "+ + + +2 . . -5 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 45
+    },
+    {
+      "key": "2017:team:fbb34a2104d88e10",
+      "team": {
+        "name": "Concrete",
+        "country_code": "UZB",
+        "school": "Westminster International University in Tashkent",
+        "roster": "Karimov Abduvohid, Suyunov Gayrat, Mirzayev Ikromjon"
+      },
+      "rank": 46,
+      "score": 4,
+      "penalty_seconds": 27060,
+      "problem_results": "+1 +4 + -2 . + . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 46
+    },
+    {
+      "key": "2017:team:4ca74894cb65e32e",
+      "team": {
+        "name": "MSU Tashkent 10",
+        "country_code": "UZB",
+        "school": "Moscow State University - Tashkent",
+        "roster": "Kan Igor, Lee Victor, Ivanov Nikita"
+      },
+      "rank": 47,
+      "score": 4,
+      "penalty_seconds": 27600,
+      "problem_results": "+1 +1 + . . . -14 . . + . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 47
+    },
+    {
+      "key": "2017:team:eb393349672f2374",
+      "team": {
+        "name": "Grant_123",
+        "country_code": "UZB",
+        "school": "Nukus Branch of the Tashkent University of Information Technologies",
+        "roster": "Muxiyatdinov Jamal, Jaksulikov Shariyar, Saparbayev Anvar"
+      },
+      "rank": 48,
+      "score": 4,
+      "penalty_seconds": 28680,
+      "problem_results": "+3 + +8 + . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 48
+    },
+    {
+      "key": "2017:team:269e648cd7b891cd",
+      "team": {
+        "name": "MSU Tashkent 7",
+        "country_code": "UZB",
+        "school": "Moscow State University - Tashkent",
+        "roster": "Kapkaev Nariman, Krasnov Aleksandr, Yusupov Zafarkhon"
+      },
+      "rank": 49,
+      "score": 4,
+      "penalty_seconds": 30660,
+      "problem_results": "+1 + + + . . -8 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 49
+    },
+    {
+      "key": "2017:team:9f65eb3a425e1279",
+      "team": {
+        "name": "tatuNF20171",
+        "country_code": "UZB",
+        "school": "Nukus Branch of the Tashkent University of Information Technologies",
+        "roster": "Yakubov Quvonchbek, Bozorboeva Dilrabo, Allaberganov Mahmud"
+      },
+      "rank": 50,
+      "score": 4,
+      "penalty_seconds": 31320,
+      "problem_results": "+3 + +5 + . . -15 . . -2 -4 .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 50
+    },
+    {
+      "key": "2017:team:41454f222faee079",
+      "team": {
+        "name": "Lider",
+        "country_code": "UZB",
+        "school": "Nukus Branch of the Tashkent University of Information Technologies",
+        "roster": "Ismandiyarov Berdiyar, Ametov Manas, Tleumuratova Zamira"
+      },
+      "rank": 51,
+      "score": 4,
+      "penalty_seconds": 33120,
+      "problem_results": "+1 +3 + + . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 51
+    },
+    {
+      "key": "2017:team:3175be5ffe83e2d8",
+      "team": {
+        "name": "NUUZ_4",
+        "country_code": "UZB",
+        "school": "National University of Uzbekistan",
+        "roster": "Ergashev Shoxruxxoja, Tojiboev Fakhriddin, Bahromov Ramziddin"
+      },
+      "rank": 52,
+      "score": 4,
+      "penalty_seconds": 33900,
+      "problem_results": "+ + + + . . . . . . -2 .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 52
+    },
+    {
+      "key": "2017:team:0d21bd52022ca7f7",
+      "team": {
+        "name": "Online",
+        "country_code": "UZB",
+        "school": "Nukus Branch of the Tashkent University of Information Technologies",
+        "roster": "Alimbaev Taxir, Saparbaeva Munira, Mambetnazarova Aysuliw"
+      },
+      "rank": 53,
+      "score": 4,
+      "penalty_seconds": 35100,
+      "problem_results": "+3 + + +1 . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 53
+    },
+    {
+      "key": "2017:team:b6b0909751a5768f",
+      "team": {
+        "name": "NUUZ_1",
+        "country_code": "UZB",
+        "school": "National University of Uzbekistan",
+        "roster": "Murodullayev Muminjon, Tojiboyeva Nafisa, Aripova Sayyora"
+      },
+      "rank": 54,
+      "score": 4,
+      "penalty_seconds": 35220,
+      "problem_results": "+3 + + + . -3 . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 54
+    },
+    {
+      "key": "2017:team:5142412151b03e8d",
+      "team": {
+        "name": "Bermud",
+        "country_code": "UZB",
+        "school": "Nukus Branch of the Tashkent University of Information Technologies",
+        "roster": "Torebayev Maqset, Qutlimuratov Dawletyar, Tenbayeva Aynura"
+      },
+      "rank": 55,
+      "score": 4,
+      "penalty_seconds": 36240,
+      "problem_results": "+1 +4 +4 + . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 55
+    },
+    {
+      "key": "2017:team:78ba04fd8c160ac8",
+      "team": {
+        "name": "INHA5",
+        "country_code": "UZB",
+        "school": "Inha University in Tashkent",
+        "roster": "Shaymonov Bekhzod, Sadullaev Narzulla, Noraliev Navruz"
+      },
+      "rank": 56,
+      "score": 4,
+      "penalty_seconds": 38640,
+      "problem_results": "+ + +4 -3 . +1 -4 . . -5 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 56
+    },
+    {
+      "key": "2017:team:b40a4c8e01bac0d8",
+      "team": {
+        "name": "ProgZaDengC 1",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies",
+        "roster": "Shamsiyev Farhodbek, Yuldoshev Ilyos, Abdinazarov Shahzod"
+      },
+      "rank": 57,
+      "score": 4,
+      "penalty_seconds": 39060,
+      "problem_results": "+9 + + + . . -4 . . -4 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 57
+    },
+    {
+      "key": "2017:team:7e1c50a32307c9a6",
+      "team": {
+        "name": "LevelUp",
+        "country_code": "UZB",
+        "school": "Nukus Branch of the Tashkent University of Information Technologies",
+        "roster": "Charjaubaev Dawirxan, Nokisbaev Mambetali, Qaljanov Alisher"
+      },
+      "rank": 58,
+      "score": 4,
+      "penalty_seconds": 39780,
+      "problem_results": "+ +1 + + . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 58
+    },
+    {
+      "key": "2017:team:ada11e4a2ecd3d18",
+      "team": {
+        "name": "MSU Tashkent 11",
+        "country_code": "UZB",
+        "school": "Moscow State University - Tashkent",
+        "roster": "Mammaev Gajikurban, Chernozubov Danil, Abelkharisov Albert"
+      },
+      "rank": 59,
+      "score": 4,
+      "penalty_seconds": 40560,
+      "problem_results": "+3 + + +5 -2 . . . . -4 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 59
+    },
+    {
+      "key": "2017:team:8e8644acaa89ad66",
+      "team": {
+        "name": "ProgZaDengC 2",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies",
+        "roster": "Karimov Islom, Choriyev Mirjalol, Xalilov Abbos"
+      },
+      "rank": 60,
+      "score": 4,
+      "penalty_seconds": 42720,
+      "problem_results": "+5 + +4 +1 . . -5 . . -2 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 60
+    },
+    {
+      "key": "2017:team:da5c9e28032447b2",
+      "team": {
+        "name": "INHA8",
+        "country_code": "UZB",
+        "school": "Inha University in Tashkent",
+        "roster": "Yakhyaev Rasul, Juraev Kamronbek, Abdusamatov Abdumutal"
+      },
+      "rank": 61,
+      "score": 4,
+      "penalty_seconds": 63660,
+      "problem_results": "+3 +18 + +3 . . . -3 . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 61
+    },
+    {
+      "key": "2017:team:efa6203e23c41ceb",
+      "team": {
+        "name": "SF TUIT_11",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies",
+        "roster": "Xoliyorov Xolbek, Qilichov Suhrob, Qutfiddinov Shamsiddin"
+      },
+      "rank": 62,
+      "score": 4,
+      "penalty_seconds": 70140,
+      "problem_results": "+5 + +2 +4 . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 62
+    },
+    {
+      "key": "2017:team:6d04bc7c798f02f5",
+      "team": {
+        "name": "GulDU",
+        "country_code": "UZB",
+        "school": "Gulistan State University",
+        "roster": "Buronov Nurmuhammad, Tursunboyev Jamshid, Mahmudov Eldorbek"
+      },
+      "rank": 63,
+      "score": 3,
+      "penalty_seconds": 1560,
+      "problem_results": "+ + + -11 . . -6 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 63
+    },
+    {
+      "key": "2017:team:9185f5eb7bb7879d",
+      "team": {
+        "name": "INHA3",
+        "country_code": "UZB",
+        "school": "Inha University in Tashkent",
+        "roster": "Valiev Dilmurod, Rakhimov Ilkhom, Isomiddinov Shakhzodbek"
+      },
+      "rank": 64,
+      "score": 3,
+      "penalty_seconds": 2220,
+      "problem_results": "+ + + -7 . -7 -6 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 64
+    },
+    {
+      "key": "2017:team:2f905fe0967adf96",
+      "team": {
+        "name": "INHA1",
+        "country_code": "UZB",
+        "school": "Inha University in Tashkent",
+        "roster": "Rajabov Umarjon, Botirov Saidamir, Sirojiddinov Mukhammadjon"
+      },
+      "rank": 65,
+      "score": 3,
+      "penalty_seconds": 4980,
+      "problem_results": "+ + +1 . . . -5 -5 . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 65
+    },
+    {
+      "key": "2017:team:69698b1f2eabcbbc",
+      "team": {
+        "name": "SamSU_1",
+        "country_code": "UZB",
+        "school": "Samarkand State University",
+        "roster": "Qaytarov Zohid, Allayorov Jasur, Rashidov Akbar"
+      },
+      "rank": 66,
+      "score": 3,
+      "penalty_seconds": 7080,
+      "problem_results": "+1 + + -3 . . -12 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 66
+    },
+    {
+      "key": "2017:team:cfbb7566744b20f8",
+      "team": {
+        "name": "marakanda2017",
+        "country_code": "UZB",
+        "school": "Samarkand State University",
+        "roster": "Khudoyberdiyev Dilshodbek, Eshbekov Rayxonbek, Ahmedov Shuhratjon"
+      },
+      "rank": 67,
+      "score": 3,
+      "penalty_seconds": 7380,
+      "problem_results": "+ + +1 -2 . -4 -5 . . -9 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 67
+    },
+    {
+      "key": "2017:team:2c7e63313045bbdf",
+      "team": {
+        "name": "Creative",
+        "country_code": "UZB",
+        "school": "Nukus Branch of the Tashkent University of Information Technologies",
+        "roster": "Jumaniyazov Sanjar, Sultanov Nurmurod, Xakimov Jaqsibay"
+      },
+      "rank": 68,
+      "score": 3,
+      "penalty_seconds": 19620,
+      "problem_results": "+1 +2 . +1 . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 68
+    },
+    {
+      "key": "2017:team:c508146438a2ba65",
+      "team": {
+        "name": "INHA4",
+        "country_code": "UZB",
+        "school": "Inha University in Tashkent",
+        "roster": "Utepbergenov Yunus, Khasanov Rakhmatjon, Abdukhashimov Madiyor"
+      },
+      "rank": 69,
+      "score": 3,
+      "penalty_seconds": 22680,
+      "problem_results": "+1 +4 + . -3 . . -2 . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 69
+    },
+    {
+      "key": "2017:team:4cfe72b75fdd60f7",
+      "team": {
+        "name": "SF TUIT_14",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies",
+        "roster": "Gulomov Olimjon, Ilyosbekov Sukhrobbek, Kudratov Sukhrob"
+      },
+      "rank": 70,
+      "score": 3,
+      "penalty_seconds": 28740,
+      "problem_results": "+3 +3 + . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 70
+    },
+    {
+      "key": "2017:team:1f631042eebcb2e7",
+      "team": {
+        "name": "TUIT Urgench Branch#8",
+        "country_code": "UZB",
+        "school": "Urgench Branch of Tashkent University of Information Technologies named after Muhammad al-Khwarizmi",
+        "roster": "Otabekov Mansur, Sherkulov Farrukh, Xujamov Doniyor"
+      },
+      "rank": 71,
+      "score": 3,
+      "penalty_seconds": 30360,
+      "problem_results": "+3 + +3 -9 . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 71
+    },
+    {
+      "key": "2017:team:b66f62a39ebf557d",
+      "team": {
+        "name": "SF TUIT_10",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies",
+        "roster": "Valiyev Azamat, Khamrakulov Farrukh, Khakimov Nodir"
+      },
+      "rank": 72,
+      "score": 3,
+      "penalty_seconds": 32100,
+      "problem_results": "+3 + +2 . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 72
+    },
+    {
+      "key": "2017:team:5667f0b2a7b0cf4e",
+      "team": {
+        "name": "JSPI3",
+        "country_code": "UZB",
+        "school": "Jizzakh State Pedagogical Institute",
+        "roster": "Hasanova Mahliyo, Turopov Jonibek, Sadulloyev Amrullo"
+      },
+      "rank": 73,
+      "score": 3,
+      "penalty_seconds": 32880,
+      "problem_results": "+2 +1 +3 -2 . . -10 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 73
+    },
+    {
+      "key": "2017:team:6c0708008152dd9b",
+      "team": {
+        "name": "TUIT Urgench branch #9",
+        "country_code": "UZB",
+        "school": "Urgench Branch of Tashkent University of Information Technologies named after Muhammad al-Khwarizmi",
+        "roster": "Rajabboyev Farrux, Boltayev Nazarbek, Sharipov Javlon"
+      },
+      "rank": 74,
+      "score": 3,
+      "penalty_seconds": 53220,
+      "problem_results": "+9 +1 +7 . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 74
+    },
+    {
+      "key": "2017:team:1767bd29b092d746",
+      "team": {
+        "name": "NamSU",
+        "country_code": "UZB",
+        "school": "Namangan State University",
+        "roster": "Jaloliddinov Zuxriddin, Azibayev Ahmadxon, Abdullayeva Shaxlo"
+      },
+      "rank": 75,
+      "score": 2,
+      "penalty_seconds": 300,
+      "problem_results": "+ . + . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 75
+    },
+    {
+      "key": "2017:team:02db2e1e568eedaf",
+      "team": {
+        "name": "SamSU_2",
+        "country_code": "UZB",
+        "school": "Samarkand State University",
+        "roster": "Eshtemirov Bunyod, Hoshimov Donobek, Saydiyev Sardor"
+      },
+      "rank": 76,
+      "score": 2,
+      "penalty_seconds": 7800,
+      "problem_results": "+1 -8 + -2 . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 76
+    },
+    {
+      "key": "2017:team:e1cbbb8109a4ab21",
+      "team": {
+        "name": "tjbakt2",
+        "country_code": "UZB",
+        "school": "Bukhara Engineering Technological Institute",
+        "roster": "Fatulloyev Umed, Bakhridinov Mukhammaddin, Bakaev Alexander"
+      },
+      "rank": 77,
+      "score": 2,
+      "penalty_seconds": 11640,
+      "problem_results": "+3 . + . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 77
+    },
+    {
+      "key": "2017:team:422d0268379acfce",
+      "team": {
+        "name": "tjbakt3",
+        "country_code": "UZB",
+        "school": "Bukhara Engineering Technological Institute",
+        "roster": "Muhammadiyev Bekmirzo, Bozorov Jamshid, Sultonov Temurbek"
+      },
+      "rank": 78,
+      "score": 2,
+      "penalty_seconds": 13140,
+      "problem_results": "+4 -6 + . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 78
+    },
+    {
+      "key": "2017:team:41f5a245b5f6a7fc",
+      "team": {
+        "name": "tjabkt1",
+        "country_code": "UZB",
+        "school": "Bukhara Engineering Technological Institute",
+        "roster": "Toxirov Umrzoq, Sayfiyev Hasan, Shaymardonov Javlon"
+      },
+      "rank": 79,
+      "score": 2,
+      "penalty_seconds": 16680,
+      "problem_results": "+7 -21 + -3 . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 79
+    },
+    {
+      "key": "2017:team:100fd45d4281a710",
+      "team": {
+        "name": "INHA6",
+        "country_code": "UZB",
+        "school": "Inha University in Tashkent",
+        "roster": "Rakhimov Sardorbek, Rakhimov Alisherbek, Mukhammadjonov Adkham"
+      },
+      "rank": 80,
+      "score": 2,
+      "penalty_seconds": 40860,
+      "problem_results": "+4 -3 +9 . . -2 . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 80
+    },
+    {
+      "key": "2017:team:735be4f51cce03ee",
+      "team": {
+        "name": "JSPI2",
+        "country_code": "UZB",
+        "school": "Jizzakh State Pedagogical Institute",
+        "roster": "Nurmurodova Madina, Tojiyev Ganisher, Tojiyev Alisher"
+      },
+      "rank": 81,
+      "score": 1,
+      "penalty_seconds": 3000,
+      "problem_results": "+2 -2 -2 . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 81
+    },
+    {
+      "key": "2017:team:c57970d8becda7ee",
+      "team": {
+        "name": "TaTuPy",
+        "country_code": "UZB",
+        "school": "Nukus Branch of the Tashkent University of Information Technologies",
+        "roster": "Utegenov Axmet, Kalmuratov Nurdawlet, Turganbaev Sharyar"
+      },
+      "rank": 82,
+      "score": 1,
+      "penalty_seconds": 28800,
+      "problem_results": ". . . . . +10 -3 . . -4 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 82
+    },
+    {
+      "key": "2017:team:c79cae2b47a69aa9",
+      "team": {
+        "name": "Just",
+        "country_code": "UZB",
+        "school": "Westminster International University in Tashkent",
+        "roster": "Karimov Jakhongir, Kuldoshev Jaloliddin, Iskandarov Azizbek"
+      },
+      "rank": 83,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-15 -8 . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 83
+    },
+    {
+      "key": "2017:team:c25c00ede01a1db4",
+      "team": {
+        "name": "NUUZ_2",
+        "country_code": "UZB",
+        "school": "National University of Uzbekistan",
+        "roster": "Bardiyev Abdulla, Normurodov Jahongir, Alijonov Abdurasul"
+      },
+      "rank": 83,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-4 . -3 . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 84
+    },
+    {
+      "key": "2017:team:bb3b4175ee4fed45",
+      "team": {
+        "name": "NUUZ_3",
+        "country_code": "UZB",
+        "school": "National University of Uzbekistan",
+        "roster": "Dxalillayev Doston, Xudayberganov Shoxrux, Saparbayev jamshid"
+      },
+      "rank": 83,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2017/uzbekistan/standings.html",
+      "order": 85
+    }
+  ],
+  "date_label": "12-noyabr, 2017 · 13:10–18:10 (Toshkent vaqti)"
+}

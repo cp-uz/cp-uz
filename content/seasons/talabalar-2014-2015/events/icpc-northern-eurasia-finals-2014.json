@@ -1,0 +1,135 @@
+{
+  "code": "ICPC-NEF",
+  "slug": "icpc-northern-eurasia-finals-2014",
+  "title": "ICPC 2014 — Shimoli-sharqiy Yevropa finali",
+  "short_title": "Shimoli-sharqiy Yevropa finali",
+  "summary": "«Moscow State University - Tashkent 1» jamoasi 5 ta masala yechib, 89-o‘rinni egalladi.",
+  "description": "Jadvalda O‘zbekiston vakillari qatnashgan jamoalardan tanlangan natijalar keltirilgan. O‘rinlar xalqaro jadvaldagi tartibda berilgan.",
+  "type": "international",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "day",
+  "start_date": "2014-12-07",
+  "timezone": "Asia/Tashkent",
+  "location": "Toshkent, O‘zbekiston",
+  "mode": "onsite",
+  "organizer": "ICPC Northern Eurasia",
+  "is_featured": false,
+  "order": 30,
+  "route_memberships": [
+    {
+      "route_code": "icpc",
+      "order": 30,
+      "label": "Shimoli-sharqiy Yevropa finali",
+      "node_style": "final"
+    }
+  ],
+  "resources": [
+    {
+      "type": "results",
+      "title": "To‘liq natijalar jadvali",
+      "url": "https://neerc.ifmo.ru/archive/2014/standings.html",
+      "is_official": true,
+      "order": 10
+    },
+    {
+      "type": "tasks",
+      "title": "Final masalalari (PDF)",
+      "url": "https://neerc.ifmo.ru/archive/2014/neerc-2014-statements.pdf",
+      "is_official": true,
+      "order": 20
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "Mintaqaviy final natijalari",
+      "url": "https://neerc.ifmo.ru/archive/2014/standings.html",
+      "publisher": "ICPC Northern Eurasia",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "Musobaqa sanasi va masalalari",
+      "url": "https://neerc.ifmo.ru/archive/2014/neerc-2014-statements.pdf",
+      "publisher": "ICPC Northern Eurasia",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "O‘zbekiston bosqichidagi jamoalar tarkibi",
+      "url": "https://neerc.ifmo.ru/archive/2014/uzbekistan/standings.html",
+      "publisher": "ICPC",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    }
+  ],
+  "results": [
+    {
+      "key": "nef2014:team:1",
+      "team": {
+        "name": "Moscow State University - Tashkent 1",
+        "school": "Tashkent University of Information Technologies",
+        "country_code": "UZB",
+        "roster": "Soliev, Usmonov, Bistrigova",
+        "roster_slugs": [
+          null,
+          null,
+          "icpc-anastasiya-bistrigova"
+        ]
+      },
+      "rank": 89,
+      "score": 5,
+      "penalty_seconds": 40680,
+      "problem_results": "+1 +6 . . . + . . . + +",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2014/standings.html",
+      "order": 1
+    },
+    {
+      "key": "nef2014:team:2",
+      "team": {
+        "name": "Tashkent University of Information Technologies Urgench 2",
+        "school": "Tashkent University of Information Technologies",
+        "country_code": "UZB",
+        "roster": "Aminov, Yusupov, Sultonov",
+        "roster_slugs": [
+          "icpc-shavkat-aminov",
+          null,
+          null
+        ]
+      },
+      "rank": 170,
+      "score": 3,
+      "penalty_seconds": 53640,
+      "problem_results": "+7 . . . . . . . . +12 +",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2014/standings.html",
+      "order": 2
+    },
+    {
+      "key": "nef2014:team:3",
+      "team": {
+        "name": "Tashkent University of Information Technologies Urgench 3",
+        "school": "Tashkent University of Information Technologies",
+        "country_code": "UZB",
+        "roster": "Ozodov, Jumaboyev, Iskandarov",
+        "roster_slugs": [
+          null,
+          null,
+          "icpc-islom-iskandarov"
+        ]
+      },
+      "rank": 217,
+      "score": 1,
+      "penalty_seconds": 13620,
+      "problem_results": "-12 . . . . . . . . -5 +2",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2014/standings.html",
+      "order": 3
+    }
+  ]
+}

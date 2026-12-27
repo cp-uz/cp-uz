@@ -1,0 +1,85 @@
+{
+  "code": "ICPC-WF",
+  "slug": "icpc-world-finals-2025",
+  "title": "ICPC World Finals 2025 · Boku",
+  "short_title": "Jahon finali",
+  "summary": "Dilshodbek Xo‘jayev Boku finalida Qatardagi Carnegie Mellon universiteti jamoasi safida qatnashdi.",
+  "description": "2024–2025 mavsumining jahon finalida jamoa 12 ta masaladan 5 tasini yechdi va 729 daqiqa jarima bilan 116-o‘rinni egalladi. Jamoa Afrika va Arab mamlakatlari mintaqasidan yo‘llanma olgan.",
+  "type": "international",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "day",
+  "start_date": "2025-09-04",
+  "timezone": "Asia/Baku",
+  "location": "Boku, Ozarbayjon",
+  "mode": "onsite",
+  "organizer": "ICPC",
+  "is_featured": false,
+  "order": 40,
+  "route_memberships": [
+    {
+      "route_code": "icpc-acpc",
+      "order": 40,
+      "node_style": "final",
+      "label": "Jahon finali"
+    }
+  ],
+  "resources": [
+    {
+      "type": "results",
+      "title": "Jahon finalining to‘liq jadvali",
+      "url": "https://worldfinals.icpc.global/scoreboard/2025/finals/index.html",
+      "is_official": true,
+      "order": 10
+    },
+    {
+      "type": "participants",
+      "title": "Jamoalar tarkibi",
+      "url": "https://cphof.org/university/Carnegie%20Mellon%20University%20in%20Qatar",
+      "is_official": false,
+      "order": 20
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "Jahon finali natijalari",
+      "url": "https://worldfinals.icpc.global/scoreboard/2025/finals/index.html",
+      "publisher": "ICPC",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "Jamoa tarkibi",
+      "url": "https://cphof.org/university/Carnegie%20Mellon%20University%20in%20Qatar",
+      "publisher": "Competitive Programming Hall of Fame",
+      "accessed_on": "2026-12-27",
+      "is_primary": false
+    }
+  ],
+  "results": [
+    {
+      "key": "wf2025:team:1",
+      "team": {
+        "name": "See, emm, you?",
+        "school": "Carnegie Mellon University in Qatar",
+        "country_code": "QAT",
+        "roster": "Dilshodbek Khujaev, George Chkhaidze, Thang Bui-Nguyen",
+        "roster_slugs": [
+          "dilshodbek-xojayev",
+          null,
+          null
+        ]
+      },
+      "rank": 116,
+      "score": 5,
+      "penalty_seconds": 43740,
+      "is_local": false,
+      "result_url": "https://worldfinals.icpc.global/scoreboard/2025/finals/index.html",
+      "order": 1,
+      "problem_results": ". . . + -3 +1 . . +1 +4 . +"
+    }
+  ]
+}

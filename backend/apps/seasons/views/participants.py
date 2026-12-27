@@ -1,50 +1,28 @@
-from django.db.models import Prefetch
+from django.http import Http404
 from drf_spectacular.utils import extend_schema
-from rest_framework import generics, permissions
+from rest_framework import permissions
+from rest_framework.response import Response
+from rest_framework.views import APIView
 
-from ..models import (
-    Participant,
-    ParticipantPlatformAccount,
-    PublicationStatus,
-    ResultEntry,
-)
-from ..serializers import (
-    ParticipantDetailSerializer,
-)
+from ..selectors.people import public_profiles
+from ..serializers.participants import ParticipantDetailSerializer, StandingSerializer
 
 
-@extend_schema(tags=["Seasons"], responses=ParticipantDetailSerializer)
-class ParticipantDetailView(generics.RetrieveAPIView):
+class PeopleView(APIView):
     permission_classes = (permissions.AllowAny,)
-    serializer_class = ParticipantDetailSerializer
-    lookup_field = "slug"
-    lookup_url_kwarg = "participant_slug"
 
-    def get_queryset(self):
-        season_slug = self.kwargs["season_slug"]
-        season_results = (
-            ResultEntry.objects.filter(
-                event__season__slug=season_slug,
-                event__season__publication_status=PublicationStatus.PUBLISHED,
-                event__publication_status=PublicationStatus.PUBLISHED,
-            )
-            .select_related("event")
-            .order_by("event__start_date", "event__order", "order", "rank")
-        )
-        return (
-            Participant.objects.filter(
-                is_active=True,
-                results__event__season__slug=season_slug,
-                results__event__season__publication_status=PublicationStatus.PUBLISHED,
-                results__event__publication_status=PublicationStatus.PUBLISHED,
-            )
-            .prefetch_related(
-                "aliases",
-                Prefetch(
-                    "platform_accounts",
-                    queryset=ParticipantPlatformAccount.objects.filter(is_public=True),
-                ),
-                Prefetch("results", queryset=season_results, to_attr="season_results"),
-            )
-            .distinct()
-        )
+    @extend_schema(tags=["Seasons"], responses=StandingSerializer(many=True))
+    def get(self, request):
+        standings = [p.standing for p in public_profiles()]
+        return Response(StandingSerializer(standings, many=True).data)
+
+
+class ParticipantDetailView(APIView):
+    permission_classes = (permissions.AllowAny,)
+
+    @extend_schema(tags=["Seasons"], responses=ParticipantDetailSerializer)
+    def get(self, request, participant_slug, season_slug=None):
+        person = next(public_profiles(slug=participant_slug, season_slug=season_slug), None)
+        if person is None:
+            raise Http404
+        return Response(ParticipantDetailSerializer(person).data)

@@ -1,0 +1,972 @@
+{
+  "code": "ICPC-UZ",
+  "slug": "icpc-uzbekistan-2010",
+  "title": "ICPC Uzbekistan 2010",
+  "short_title": "O‘zbekiston bosqichi",
+  "summary": "«MSU Tashkent 1» jamoasi 5 ta masalani yechib, birinchi o‘rinni egalladi.",
+  "description": "O‘zbekiston bosqichida jamoalarga 11 ta masala va besh soat vaqt berildi. Eng ko‘p masala yechgan jamoa g‘olib bo‘ladi. Yechimlar soni teng bo‘lsa, jarimasi kamroq jamoa yuqoriroq o‘rin oladi.",
+  "type": "stage",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "day",
+  "start_date": "2010-10-30",
+  "timezone": "Asia/Tashkent",
+  "location": "Toshkent",
+  "venue": "",
+  "mode": "tba",
+  "platform": "",
+  "organizer": "ICPC Uzbekistan",
+  "eligibility": "Bir universitet nomidan qatnashadigan uch nafar talabadan iborat jamoalar.",
+  "is_featured": true,
+  "order": 20,
+  "route_memberships": [
+    {
+      "route_code": "icpc",
+      "order": 20,
+      "label": "O‘zbekiston bosqichi",
+      "node_style": "default"
+    }
+  ],
+  "resources": [
+    {
+      "type": "scoreboard",
+      "title": "Rasmiy natijalar jadvali",
+      "url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "is_official": true,
+      "order": 10
+    },
+    {
+      "type": "tasks",
+      "title": "Masalalar (PDF)",
+      "url": "https://neerc.ifmo.ru/archive/2010/northern/problems.pdf",
+      "is_official": true,
+      "order": 20
+    },
+    {
+      "type": "editorial",
+      "title": "Masalalar tahlili (PDF)",
+      "url": "https://neerc.ifmo.ru/archive/2010/northern/analysis.pdf",
+      "is_official": true,
+      "order": 30
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "Rasmiy natijalar jadvali",
+      "url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "publisher": "NERC",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "Musobaqa va masalalar arxivi",
+      "url": "https://icpc-contest-archive.github.io/contests/contest/uzbekistan-2010.html",
+      "publisher": "ICPC Contest Archive",
+      "accessed_on": "2026-12-27",
+      "is_primary": false
+    },
+    {
+      "type": "organizer_archive",
+      "title": "O‘zbekiston musobaqalari arxivi",
+      "url": "https://uzicpc.uz/results/",
+      "publisher": "ICPC Uzbekistan",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    },
+    {
+      "type": "official",
+      "title": "ICPC taqvimi",
+      "url": "https://icpc.global/regionals/finder/Uzbekistan-Subregional-2011",
+      "publisher": "ICPC Global",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    }
+  ],
+  "results": [
+    {
+      "key": "2010:team:b3dc3d3316aff94f",
+      "team": {
+        "name": "MSU Tashkent 1",
+        "country_code": "UZB"
+      },
+      "rank": 1,
+      "score": 5,
+      "penalty_seconds": 41040,
+      "problem_results": ". . . + + . . +1 +2 . +",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 1
+    },
+    {
+      "key": "2010:team:29a4b15a7aa626fb",
+      "team": {
+        "name": "Tashkent U of IT 1",
+        "country_code": "UZB"
+      },
+      "rank": 2,
+      "score": 4,
+      "penalty_seconds": 31980,
+      "problem_results": "-2 . . + + . . + . . +",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 2
+    },
+    {
+      "key": "2010:team:21c96c87595693e9",
+      "team": {
+        "name": "MSU Tashkent 3",
+        "country_code": "UZB"
+      },
+      "rank": 3,
+      "score": 4,
+      "penalty_seconds": 41100,
+      "problem_results": ". . . + + . . +1 . . +2",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 3
+    },
+    {
+      "key": "2010:team:97572d4187bcaddf",
+      "team": {
+        "name": "Al-Khorezmy 3",
+        "country_code": "UZB"
+      },
+      "rank": 4,
+      "score": 4,
+      "penalty_seconds": 46380,
+      "problem_results": ". . . + + . . +1 . . +5",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 4
+    },
+    {
+      "key": "2010:team:32ce6f4c3a5d1fbd",
+      "team": {
+        "name": "RSU Tashkent OG",
+        "country_code": "UZB"
+      },
+      "rank": 5,
+      "score": 3,
+      "penalty_seconds": 13620,
+      "problem_results": ". . . +1 + . . -3 . . +",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 5
+    },
+    {
+      "key": "2010:team:81102c284f51afaf",
+      "team": {
+        "name": "MSU Tashkent 4",
+        "country_code": "UZB"
+      },
+      "rank": 6,
+      "score": 3,
+      "penalty_seconds": 25320,
+      "problem_results": ". . . + + . . . . . +3",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 6
+    },
+    {
+      "key": "2010:team:720c8a13f4119123",
+      "team": {
+        "name": "MSU Tashkent 2",
+        "country_code": "UZB"
+      },
+      "rank": 7,
+      "score": 3,
+      "penalty_seconds": 31020,
+      "problem_results": ". . . + +1 . . . . . +8",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 7
+    },
+    {
+      "key": "2010:team:0e48c6777315c330",
+      "team": {
+        "name": "Tashkent U of IT NVI",
+        "country_code": "UZB"
+      },
+      "rank": 8,
+      "score": 2,
+      "penalty_seconds": 7320,
+      "problem_results": ". . . +1 + . . . -2 . -1",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 8
+    },
+    {
+      "key": "2010:team:5d41f056a91d9ed4",
+      "team": {
+        "name": "Al-Khorezmy 2",
+        "country_code": "UZB"
+      },
+      "rank": 9,
+      "score": 2,
+      "penalty_seconds": 7740,
+      "problem_results": ". . . +1 + . . . . . -6",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 9
+    },
+    {
+      "key": "2010:team:856a8a4bcd6c67ed",
+      "team": {
+        "name": "NUUZ 2",
+        "country_code": "UZB"
+      },
+      "rank": 10,
+      "score": 2,
+      "penalty_seconds": 8940,
+      "problem_results": ". . . +1 + . . . -2 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 10
+    },
+    {
+      "key": "2010:team:2498814c7e0dd01e",
+      "team": {
+        "name": "TUIT 08",
+        "country_code": "UZB"
+      },
+      "rank": 11,
+      "score": 2,
+      "penalty_seconds": 9420,
+      "problem_results": ". . . +1 + . . . . . -1",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 11
+    },
+    {
+      "key": "2010:team:30fb4bd5f09b9200",
+      "team": {
+        "name": "Al-Khorezmy 1",
+        "country_code": "UZB"
+      },
+      "rank": 12,
+      "score": 2,
+      "penalty_seconds": 11280,
+      "problem_results": ". . . + + . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 12
+    },
+    {
+      "key": "2010:team:13eec604aee9fa79",
+      "team": {
+        "name": "Tashkent U of IT 4",
+        "country_code": "UZB"
+      },
+      "rank": 13,
+      "score": 2,
+      "penalty_seconds": 12360,
+      "problem_results": "-1 . . +1 + . . . -5 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 13
+    },
+    {
+      "key": "2010:team:c30edcd100202975",
+      "team": {
+        "name": "TUIT 07",
+        "country_code": "UZB"
+      },
+      "rank": 14,
+      "score": 2,
+      "penalty_seconds": 12420,
+      "problem_results": ". . -5 +3 + . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 14
+    },
+    {
+      "key": "2010:team:cd7598ee1bded94f",
+      "team": {
+        "name": "UrSU",
+        "country_code": "UZB"
+      },
+      "rank": 15,
+      "score": 2,
+      "penalty_seconds": 13740,
+      "problem_results": "-3 . . +1 + . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 15
+    },
+    {
+      "key": "2010:team:ad9cc7c06f880d0d",
+      "team": {
+        "name": "NUUZ 1",
+        "country_code": "UZB"
+      },
+      "rank": 16,
+      "score": 2,
+      "penalty_seconds": 14760,
+      "problem_results": ". . . +3 + . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 16
+    },
+    {
+      "key": "2010:team:4d42db8b56431080",
+      "team": {
+        "name": "MSU Tashkent 5",
+        "country_code": "UZB"
+      },
+      "rank": 17,
+      "score": 2,
+      "penalty_seconds": 16440,
+      "problem_results": ". . . +2 +2 . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 17
+    },
+    {
+      "key": "2010:team:d86a39e15841f263",
+      "team": {
+        "name": "Tashkent U of IT 5",
+        "country_code": "UZB"
+      },
+      "rank": 18,
+      "score": 2,
+      "penalty_seconds": 17400,
+      "problem_results": ". . . +3 +3 . . . . . -1",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 18
+    },
+    {
+      "key": "2010:team:67474bf51e80755c",
+      "team": {
+        "name": "TUIT 02",
+        "country_code": "UZB"
+      },
+      "rank": 19,
+      "score": 2,
+      "penalty_seconds": 19380,
+      "problem_results": ". . . + + . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 19
+    },
+    {
+      "key": "2010:team:98ae7c8790dfd1bd",
+      "team": {
+        "name": "BukhSU 1",
+        "country_code": "UZB"
+      },
+      "rank": 20,
+      "score": 2,
+      "penalty_seconds": 19440,
+      "problem_results": "-1 . . +2 +2 -5 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 20
+    },
+    {
+      "key": "2010:team:6e69998c48d1b469",
+      "team": {
+        "name": "Tashkent U of IT 6",
+        "country_code": "UZB"
+      },
+      "rank": 21,
+      "score": 2,
+      "penalty_seconds": 21300,
+      "problem_results": ". . . + + . -1 . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 21
+    },
+    {
+      "key": "2010:team:7594b78d234c7037",
+      "team": {
+        "name": "TUIT 15",
+        "country_code": "UZB"
+      },
+      "rank": 22,
+      "score": 2,
+      "penalty_seconds": 25260,
+      "problem_results": ". . . +1 + . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 22
+    },
+    {
+      "key": "2010:team:3e61c8a8c581af35",
+      "team": {
+        "name": "TUIT 16",
+        "country_code": "UZB"
+      },
+      "rank": 23,
+      "score": 2,
+      "penalty_seconds": 26640,
+      "problem_results": ". . . +7 + . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 23
+    },
+    {
+      "key": "2010:team:eff554dfc9fc2fe3",
+      "team": {
+        "name": "GulSu 1",
+        "country_code": "UZB"
+      },
+      "rank": 24,
+      "score": 2,
+      "penalty_seconds": 27420,
+      "problem_results": ". . . -2 +1 . . . +2 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 24
+    },
+    {
+      "key": "2010:team:e9417cd6afe89704",
+      "team": {
+        "name": "TUIT 14",
+        "country_code": "UZB"
+      },
+      "rank": 25,
+      "score": 2,
+      "penalty_seconds": 27780,
+      "problem_results": ". . . +7 +2 . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 25
+    },
+    {
+      "key": "2010:team:3d23c76da392d3d7",
+      "team": {
+        "name": "TUIT 09",
+        "country_code": "UZB"
+      },
+      "rank": 26,
+      "score": 2,
+      "penalty_seconds": 34020,
+      "problem_results": ". . . +11 + . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 26
+    },
+    {
+      "key": "2010:team:3e796d1992ccbd03",
+      "team": {
+        "name": "MSU Tashkent 6",
+        "country_code": "UZB"
+      },
+      "rank": 27,
+      "score": 2,
+      "penalty_seconds": 45660,
+      "problem_results": ". . . +17 +3 . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 27
+    },
+    {
+      "key": "2010:team:12d6bb5a73b1db77",
+      "team": {
+        "name": "TSTU 1",
+        "country_code": "UZB"
+      },
+      "rank": 28,
+      "score": 1,
+      "penalty_seconds": 4620,
+      "problem_results": ". . . -7 + . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 28
+    },
+    {
+      "key": "2010:team:8f1c7fb6c6c084c5",
+      "team": {
+        "name": "TSUE",
+        "country_code": "UZB"
+      },
+      "rank": 29,
+      "score": 1,
+      "penalty_seconds": 5820,
+      "problem_results": ". . . . + . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 29
+    },
+    {
+      "key": "2010:team:e3ec821456984c6f",
+      "team": {
+        "name": "UWED",
+        "country_code": "UZB"
+      },
+      "rank": 30,
+      "score": 1,
+      "penalty_seconds": 7440,
+      "problem_results": ". . . . + . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 30
+    },
+    {
+      "key": "2010:team:029a7a7b03724b64",
+      "team": {
+        "name": "TDPU Nizami",
+        "country_code": "UZB"
+      },
+      "rank": 31,
+      "score": 1,
+      "penalty_seconds": 7620,
+      "problem_results": ". . . -10 +2 . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 31
+    },
+    {
+      "key": "2010:team:a27fcc9920f4beae",
+      "team": {
+        "name": "Bukhara Technology",
+        "country_code": "UZB"
+      },
+      "rank": 32,
+      "score": 1,
+      "penalty_seconds": 9300,
+      "problem_results": ". . . -3 + . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 32
+    },
+    {
+      "key": "2010:team:01765538eed5e368",
+      "team": {
+        "name": "Tashkent U of IT 2",
+        "country_code": "UZB"
+      },
+      "rank": 33,
+      "score": 1,
+      "penalty_seconds": 10020,
+      "problem_results": ". . . -8 +3 . . . -2 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 33
+    },
+    {
+      "key": "2010:team:7400c711d3bd0578",
+      "team": {
+        "name": "Samarkand SU 2",
+        "country_code": "UZB"
+      },
+      "rank": 34,
+      "score": 1,
+      "penalty_seconds": 10200,
+      "problem_results": ". . . . +1 . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 34
+    },
+    {
+      "key": "2010:team:a0a14096b5a21d20",
+      "team": {
+        "name": "Karshi 2700",
+        "country_code": "UZB"
+      },
+      "rank": 35,
+      "score": 1,
+      "penalty_seconds": 10380,
+      "problem_results": ". . . -5 +1 . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 35
+    },
+    {
+      "key": "2010:team:b55b90492545add6",
+      "team": {
+        "name": "TUITFF",
+        "country_code": "UZB"
+      },
+      "rank": 36,
+      "score": 1,
+      "penalty_seconds": 10500,
+      "problem_results": "-4 . . . + . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 36
+    },
+    {
+      "key": "2010:team:84887696c6c3bcf2",
+      "team": {
+        "name": "Sam TUIT 1",
+        "country_code": "UZB"
+      },
+      "rank": 37,
+      "score": 1,
+      "penalty_seconds": 12300,
+      "problem_results": ". . . . +1 . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 37
+    },
+    {
+      "key": "2010:team:0e69a5a7162a892a",
+      "team": {
+        "name": "TITLP 1",
+        "country_code": "UZB"
+      },
+      "rank": 38,
+      "score": 1,
+      "penalty_seconds": 14280,
+      "problem_results": ". . . -12 + . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 38
+    },
+    {
+      "key": "2010:team:dd85042533c13bb4",
+      "team": {
+        "name": "TUIT 13",
+        "country_code": "UZB"
+      },
+      "rank": 39,
+      "score": 1,
+      "penalty_seconds": 18300,
+      "problem_results": ". . . -1 +1 . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 39
+    },
+    {
+      "key": "2010:team:282515cae1cb7d7f",
+      "team": {
+        "name": "BukhSU 2",
+        "country_code": "UZB"
+      },
+      "rank": 40,
+      "score": 1,
+      "penalty_seconds": 18600,
+      "problem_results": ". . . -6 +5 . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 40
+    },
+    {
+      "key": "2010:team:479ee69551ef3546",
+      "team": {
+        "name": "Samarkand SU",
+        "country_code": "UZB"
+      },
+      "rank": 41,
+      "score": 1,
+      "penalty_seconds": 23220,
+      "problem_results": ". . . . +5 . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 41
+    },
+    {
+      "key": "2010:team:cd760d457c3e518e",
+      "team": {
+        "name": "KarSU 1",
+        "country_code": "UZB"
+      },
+      "rank": 42,
+      "score": 1,
+      "penalty_seconds": 24840,
+      "problem_results": ". . . -21 +8 . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 42
+    },
+    {
+      "key": "2010:team:f6012f1502abf4fc",
+      "team": {
+        "name": "TAYI intellect",
+        "country_code": "UZB"
+      },
+      "rank": 43,
+      "score": 1,
+      "penalty_seconds": 26520,
+      "problem_results": ". . . . +8 . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 43
+    },
+    {
+      "key": "2010:team:67bb59c0e5413ebc",
+      "team": {
+        "name": "AndEEI",
+        "country_code": "UZB"
+      },
+      "rank": 44,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-2 -1 -1 -1 . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 44
+    },
+    {
+      "key": "2010:team:6a789d88058f5954",
+      "team": {
+        "name": "Angren TRSPI",
+        "country_code": "UZB"
+      },
+      "rank": 44,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 45
+    },
+    {
+      "key": "2010:team:4bb0dd3a576d1263",
+      "team": {
+        "name": "Farpi 1",
+        "country_code": "UZB"
+      },
+      "rank": 44,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . -7 -5 . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 46
+    },
+    {
+      "key": "2010:team:f9c514b637de648e",
+      "team": {
+        "name": "Farpi 2",
+        "country_code": "UZB"
+      },
+      "rank": 44,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 47
+    },
+    {
+      "key": "2010:team:8f327c01a37cf0c8",
+      "team": {
+        "name": "GulSu 2",
+        "country_code": "UZB"
+      },
+      "rank": 44,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-1 -1 -1 -1 -1 -1 -2 -1 -1 -1 -1",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 48
+    },
+    {
+      "key": "2010:team:e84760e8897deafe",
+      "team": {
+        "name": "Karshi 1",
+        "country_code": "UZB"
+      },
+      "rank": 44,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-2 -1 -1 -3 -2 . . . . -1 -1",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 49
+    },
+    {
+      "key": "2010:team:1e35767af1050807",
+      "team": {
+        "name": "NamEPI",
+        "country_code": "UZB"
+      },
+      "rank": 44,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . -4 -25 . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 50
+    },
+    {
+      "key": "2010:team:e034498531f6af46",
+      "team": {
+        "name": "Sam TUIT 2",
+        "country_code": "UZB"
+      },
+      "rank": 44,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . -1 . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 51
+    },
+    {
+      "key": "2010:team:98333c720b59e2d1",
+      "team": {
+        "name": "Tashiit",
+        "country_code": "UZB"
+      },
+      "rank": 44,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . -4 -3 . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 52
+    },
+    {
+      "key": "2010:team:5cff93b037f8b573",
+      "team": {
+        "name": "Tashkent U of IT 3",
+        "country_code": "UZB"
+      },
+      "rank": 44,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-1 . . -7 -8 . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 53
+    },
+    {
+      "key": "2010:team:36311cf53aefdab4",
+      "team": {
+        "name": "Tashkent U of IT Juniors",
+        "country_code": "UZB"
+      },
+      "rank": 44,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 54
+    },
+    {
+      "key": "2010:team:bcaf34303b141ce2",
+      "team": {
+        "name": "TashPharmi",
+        "country_code": "UZB"
+      },
+      "rank": 44,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-1 . . . -1 . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 55
+    },
+    {
+      "key": "2010:team:c4aff87bff64d267",
+      "team": {
+        "name": "TIU experts",
+        "country_code": "UZB"
+      },
+      "rank": 44,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-1 -1 -1 -1 -5 . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 56
+    },
+    {
+      "key": "2010:team:22ab97a841a154b0",
+      "team": {
+        "name": "TSTU 2",
+        "country_code": "UZB"
+      },
+      "rank": 44,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 57
+    },
+    {
+      "key": "2010:team:9f8cc22857982e3b",
+      "team": {
+        "name": "TUIT 10",
+        "country_code": "UZB"
+      },
+      "rank": 44,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . -5 . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 58
+    },
+    {
+      "key": "2010:team:2f72820331a2db0f",
+      "team": {
+        "name": "TUIT 11",
+        "country_code": "UZB"
+      },
+      "rank": 44,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 59
+    },
+    {
+      "key": "2010:team:7ff011c5209a4085",
+      "team": {
+        "name": "TUIT 12",
+        "country_code": "UZB"
+      },
+      "rank": 44,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . -5 . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 60
+    },
+    {
+      "key": "2010:team:20e310df8ee3b6b4",
+      "team": {
+        "name": "TUIT NF",
+        "country_code": "UZB"
+      },
+      "rank": 44,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 61
+    },
+    {
+      "key": "2010:team:f51d44843b0cc27d",
+      "team": {
+        "name": "TUIT NF 2",
+        "country_code": "UZB"
+      },
+      "rank": 44,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 62
+    },
+    {
+      "key": "2010:team:6f382c2ee63abb75",
+      "team": {
+        "name": "Greatpharm",
+        "country_code": "UZB"
+      },
+      "rank": 44,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-1 . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2010/uzbekistan/standings.html",
+      "order": 63
+    }
+  ]
+}

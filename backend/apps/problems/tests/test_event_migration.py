@@ -9,8 +9,8 @@ class ProblemEventMigrationTests(TransactionTestCase):
 
     def setUp(self):
         executor = MigrationExecutor(connection)
-        executor.migrate([self.migrate_from])
-        self.old_apps = executor.loader.project_state([self.migrate_from]).apps
+        # Rolling back problems leaves independent seasons migrations applied.
+        self.old_apps = executor.migrate([self.migrate_from]).apps
         Season = self.old_apps.get_model("seasons", "Season")
         Event = self.old_apps.get_model("seasons", "Event")
         ProblemSet = self.old_apps.get_model("problems", "ProblemSet")
@@ -38,10 +38,7 @@ class ProblemEventMigrationTests(TransactionTestCase):
 
     def test_existing_statement_identity_is_preserved_and_event_is_backfilled(self):
         executor = MigrationExecutor(connection)
-        executor.migrate([self.migrate_to])
-        Problem = executor.loader.project_state([self.migrate_to]).apps.get_model(
-            "problems", "Problem"
-        )
+        Problem = executor.migrate([self.migrate_to]).apps.get_model("problems", "Problem")
         problem = Problem.objects.get(pk=self.original.pk)
         self.assertEqual(problem.event_id, self.event.pk)
         self.assertEqual(problem.problem_set_id, self.first_set.pk)

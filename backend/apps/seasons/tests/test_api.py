@@ -32,6 +32,7 @@ class SeasonApiTests(TestCase):
         self.assertEqual(response.status_code, 200)
         self.assertEqual(len(response.data), 1)
         self.assertEqual(response.data[0]["slug"], "2025-2026")
+        self.assertEqual(response.data[0]["audience"], "school")
         self.assertEqual(response.data[0]["event_count"], 2)
 
     def test_list_orders_seasons_from_oldest_to_newest(self):

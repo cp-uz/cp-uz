@@ -1,0 +1,85 @@
+{
+  "code": "IOI15",
+  "slug": "ioi-2015",
+  "title": "Xalqaro informatika olimpiadasi — IOI 2015",
+  "short_title": "IOI 2015",
+  "summary": "O‘zbekiston nomidan 2 nafar o‘quvchi qatnashdi.",
+  "description": "Terma jamoada Andrey Li va Raif Akhmedshin ishtirok etdi.",
+  "type": "international",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "range",
+  "start_date": "2015-07-26",
+  "end_date": "2015-08-02",
+  "timezone": "Asia/Almaty",
+  "location": "Olmaota, Qozog‘iston",
+  "mode": "onsite",
+  "organizer": "IOI 2015 tashkiliy qo‘mitasi",
+  "is_featured": true,
+  "order": 200,
+  "route_memberships": [
+    {
+      "route_code": "main",
+      "order": 20,
+      "node_style": "final",
+      "label": "IOI"
+    }
+  ],
+  "resources": [
+    {
+      "type": "official_page",
+      "title": "IOI 2015 arxivi",
+      "url": "https://stats.ioinformatics.org/olympiads/2015",
+      "is_official": true,
+      "order": 10
+    },
+    {
+      "type": "results",
+      "title": "O‘zbekiston natijalari",
+      "url": "https://stats.ioinformatics.org/results/UZB",
+      "is_official": true,
+      "order": 20
+    }
+  ],
+  "sources": [
+    {
+      "type": "archive",
+      "title": "IOI 2015 rasmiy arxivi",
+      "url": "https://stats.ioinformatics.org/olympiads/2015",
+      "publisher": "IOI Statistics",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "official_results",
+      "title": "O‘zbekiston terma jamoasi natijalari",
+      "url": "https://stats.ioinformatics.org/results/UZB",
+      "publisher": "IOI Statistics",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    }
+  ],
+  "results": [
+    {
+      "key": "IOI15:participant:andrey-li",
+      "participant": "andrey-li",
+      "rank": 228,
+      "score": "108.45",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://stats.ioinformatics.org/results/UZB",
+      "order": 1
+    },
+    {
+      "key": "IOI15:participant:raif-akhmedshin",
+      "participant": "raif-akhmedshin",
+      "rank": 307,
+      "score": 30,
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://stats.ioinformatics.org/results/UZB",
+      "order": 2
+    }
+  ]
+}

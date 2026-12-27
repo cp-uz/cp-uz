@@ -1,0 +1,1104 @@
+{
+  "as_of": "2026-12-27",
+  "order": [
+    "asilbek-sunnatov",
+    "jahonali-xaydaraliyev",
+    "icpc-sitdikov-timur",
+    "dilshodbek-xojayev",
+    "icpc-ildar-yalalov",
+    "ulugbek-raxmatullayev",
+    "timur-kadirbergenov",
+    "jahongirshoh-avazxonov",
+    "dilyorbek-valijonov",
+    "icpc-davlatbek-mirokilov",
+    "icpc-sunatullo-hojiyev",
+    "icpc-anastasiya-bistrigova",
+    "icpc-asadullo-ganiev",
+    "icpc-akmal-ashirmatov",
+    "mardon-hazratov",
+    "shohruh-rahmatillayev",
+    "icpc-nazarbek-boltabayev",
+    "icpc-husayn-hasanov-tuit",
+    "icpc-shavkat-aminov",
+    "husanboy-mansuraliyev",
+    "icpc-shaxzod-toshpulatov",
+    "icpc-rafael-ashrapov",
+    "icpc-bakhodir-ashirmatov",
+    "temurbek-khujaev",
+    "icpc-svyatoslav-kim",
+    "rayxona-sanakulova",
+    "icpc-murodjon-davronov",
+    "sardor-salimov",
+    "humoyun-abduraufov",
+    "icpc-jamshidxon-qodirov",
+    "icpc-sirojiddin-abdukarimov",
+    "icpc-azizbek-marufjonov",
+    "icpc-qudrat-ibadullayev",
+    "icpc-islom-iskandarov",
+    "oysha-mirzatillayeva",
+    "isamatdin-baybolov",
+    "javohir-toshtemirov",
+    "muhammadayubxon-erkinov",
+    "temurbek-ubaydullayev",
+    "icpc-ulugbek-abdimanabov",
+    "ulugbek-kamalov",
+    "icpc-muhammad-rahimov",
+    "shahruz-erkinov",
+    "otabek-jurabekov",
+    "icpc-evgeniy-pak",
+    "ravshan-rahmiddinov",
+    "muhammadqodir-muhammadov",
+    "malika-xojamuratova",
+    "zarnigor-raximova",
+    "behruzbek-rahimboev",
+    "izzat-akbarov"
+  ],
+  "people": {
+    "asilbek-sunnatov": {
+      "highlight": "IOI 2025 · Kumush medal • ICPC Uzbekistan 2025 g‘olibi • IZhO 2024 · Oltin medal • IZhO 2025 · Kumush medal • IZhO 2023 · Bronza medal • APIO 2024 · Bronza medal • KEP Junior Algorithmics, Ninja IT va Yosh dasturchi 2024 g‘olibi",
+      "photo_url": "/assets/seasons/participants/asilbek-sunnatov.webp",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "AsilbekSunnatov",
+          "max_rating": 2362,
+          "max_title": "International Master"
+        },
+        {
+          "platform": "atcoder",
+          "handle": "The_Samurai",
+          "max_rating": 2043,
+          "max_title": "1 Dan"
+        },
+        {
+          "platform": "kepuz",
+          "handle": "The_Samurai",
+          "max_rating": 2752,
+          "max_title": "Malik"
+        }
+      ]
+    },
+    "behruzbek-rahimboev": {
+      "highlight": "KhIMIO 2026 · Kumush medal",
+      "photo_url": "/assets/seasons/participants/xorazmiy-informatika-2026.jpg#behruzbek",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "Nasa",
+          "max_rating": 1653,
+          "max_title": "Expert"
+        },
+        {
+          "platform": "atcoder",
+          "handle": "BehruzbekX",
+          "max_rating": 1946,
+          "max_title": "1 Kyu"
+        },
+        {
+          "platform": "kepuz",
+          "handle": "Behruzbek",
+          "max_rating": 1705,
+          "max_title": "Legat"
+        },
+        {
+          "platform": "robocontest",
+          "handle": "john_constable",
+          "max_rating": 1982,
+          "max_title": "Candidate Master"
+        }
+      ]
+    },
+    "dilshodbek-xojayev": {
+      "highlight": "IOI 2023 · Bronza medal • ICPC World Finals 2025 • IZhO 2023 · Bronza medal • APIO 2023 · Bronza medal",
+      "photo_url": "/assets/team/dilshodbek-khujaev.webp",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "DilshodbekX",
+          "max_rating": 2258,
+          "max_title": "Master"
+        }
+      ]
+    },
+    "dilyorbek-valijonov": {
+      "highlight": "IOI 2023 · Bronza medal • IZhO 2023 · Kumush medal",
+      "photo_url": "/assets/team/dilyorbek-valijanov.webp",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "drdilyor",
+          "max_rating": 2220,
+          "max_title": "Master"
+        },
+        {
+          "platform": "atcoder",
+          "handle": "drdilyor",
+          "max_rating": 1941,
+          "max_title": "1 Kyu"
+        },
+        {
+          "platform": "kepuz",
+          "handle": "drdilyor",
+          "max_rating": 2666,
+          "max_title": "Malik"
+        },
+        {
+          "platform": "robocontest",
+          "handle": "youknowwho",
+          "max_rating": 2151,
+          "max_title": "Master"
+        }
+      ]
+    },
+    "humoyun-abduraufov": {
+      "highlight": "KhIMIO 2025 va 2026 · Ikkita oltin medal • IZhO 2026 · Bronza medal",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "khba",
+          "max_rating": 1995,
+          "max_title": "Candidate Master"
+        },
+        {
+          "platform": "atcoder",
+          "handle": "khba",
+          "max_rating": 1913,
+          "max_title": "1 Kyu"
+        },
+        {
+          "platform": "kepuz",
+          "handle": "khba",
+          "max_rating": 1862,
+          "max_title": "Master"
+        },
+        {
+          "platform": "robocontest",
+          "handle": "humanfc",
+          "max_rating": 2183,
+          "max_title": "Master"
+        }
+      ]
+    },
+    "husanboy-mansuraliyev": {
+      "highlight": "IOI 2022 va 2024 ishtirokchisi • ICPC Uzbekistan · 2024–2026-yillarda uch marta 3-o‘rin • IZhO 2024 · Kumush medal • IZhO 2023 · Bronza medal",
+      "photo_url": "/assets/seasons/participants/husanboy-mansuraliyev.jpg",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "Husanboy",
+          "max_rating": 2066,
+          "max_title": "Candidate Master"
+        },
+        {
+          "platform": "kepuz",
+          "handle": "Husantoy",
+          "max_rating": 1817,
+          "max_title": "Master"
+        }
+      ]
+    },
+    "icpc-akmal-ashirmatov": {
+      "full_name": "Akmal Ashirmatov",
+      "highlight": "ICPC Uzbekistan · 2019, 2021 va 2022-yillar g‘olibi • IT Park Cup 2021 g‘olibi",
+      "photo_url": "/assets/seasons/participants/icpc-akmal-ashirmatov.png",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "Capitan",
+          "max_rating": 2124,
+          "max_title": "Master"
+        },
+        {
+          "platform": "atcoder",
+          "handle": "Capitan",
+          "max_rating": 1577,
+          "max_title": "3 Kyu"
+        }
+      ]
+    },
+    "icpc-anastasiya-bistrigova": {
+      "full_name": "Anastasiya Bistrigova",
+      "highlight": "ICPC World Finals 2014 · 37-o‘rin • ICPC Uzbekistan 2013 g‘olibi",
+      "photo_url": "/assets/seasons/participants/icpc-anastasiya-bistrigova.jpg",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "abistrigova",
+          "max_rating": 2181,
+          "max_title": "Master"
+        }
+      ]
+    },
+    "icpc-asadullo-ganiev": {
+      "full_name": "Asadullo Ganiev",
+      "highlight": "ICPC World Finals 2024 · 124-o‘rin • NWERC 2023 · Oltin medal • IZhO 2019 · Bronza medal",
+      "photo_url": "/assets/seasons/participants/asadullo-ganiev-it-park.jpg",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "solvemproblr",
+          "max_rating": 2179,
+          "max_title": "Master"
+        }
+      ]
+    },
+    "icpc-azizbek-marufjonov": {
+      "full_name": "Azizbek Ma'rufjonov",
+      "highlight": "ICPC Uzbekistan · 2024 va 2026-yillar g‘olibi • IT Park Code Cup 2026 g‘olibi",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "azizbek_",
+          "max_rating": 1777,
+          "max_title": "Expert"
+        },
+        {
+          "platform": "atcoder",
+          "handle": "azizbek_",
+          "max_rating": 719,
+          "max_title": "7 Kyu"
+        },
+        {
+          "platform": "kepuz",
+          "handle": "azizbek_",
+          "max_rating": 1463,
+          "max_title": "Liktor"
+        },
+        {
+          "platform": "robocontest",
+          "handle": "azizbek_",
+          "max_rating": 2097,
+          "max_title": "Master"
+        }
+      ],
+      "photo_url": "/assets/seasons/participants/azizbek-marufjonov-webinar.png"
+    },
+    "icpc-bakhodir-ashirmatov": {
+      "full_name": "Bakhodir Ashirmatov",
+      "highlight": "ICPC Uzbekistan 2009 · 1-o‘rin",
+      "photo_url": "/assets/seasons/participants/icpc-bakhodir-ashirmatov.jpg",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "helThazar",
+          "max_rating": 2215,
+          "max_title": "Master"
+        },
+        {
+          "platform": "atcoder",
+          "handle": "helThazar",
+          "max_rating": 1948,
+          "max_title": "1 Kyu"
+        }
+      ]
+    },
+    "icpc-davlatbek-mirokilov": {
+      "full_name": "Davlatbek Mirokilov",
+      "highlight": "ICPC Uzbekistan · 2023, 2024 va 2026-yillar g‘olibi • Robo Coders 2026 va IT Park Code Cup 2026 g‘olibi",
+      "photo_url": "/assets/team/davlatbek-mirakilov.webp",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "MDSPro",
+          "max_rating": 2143,
+          "max_title": "Master"
+        },
+        {
+          "platform": "atcoder",
+          "handle": "MDSPro",
+          "max_rating": 1160,
+          "max_title": "5 Kyu"
+        },
+        {
+          "platform": "kepuz",
+          "handle": "MDSPro",
+          "max_rating": 2452,
+          "max_title": "Archon"
+        },
+        {
+          "platform": "robocontest",
+          "handle": "mdspro",
+          "max_rating": 2236,
+          "max_title": "International Master"
+        }
+      ]
+    },
+    "icpc-husayn-hasanov-tuit": {
+      "full_name": "Husayn Hasanov",
+      "highlight": "ICPC Uzbekistan 2020 · 1-o‘rin • IOI 2016 va 2017 ishtirokchisi • Davlat inspeksiyasining onlayn musobaqasi 2020 va IT Marafon 2022 g‘olibi",
+      "photo_url": "/assets/seasons/participants/icpc-husayn-hasanov-tuit.jpg",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "Abu_Muhammad",
+          "max_rating": 2073,
+          "max_title": "Candidate Master"
+        }
+      ]
+    },
+    "icpc-ildar-yalalov": {
+      "full_name": "Ildar Yalalov",
+      "photo_url": "/assets/seasons/participants/ildar-yalalov.jpg",
+      "highlight": "ICPC World Finals 2020 · 35-o‘rin • NERC 2019 · Kumush medal",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "the_art_of_war",
+          "max_rating": 2411,
+          "max_title": "Grandmaster"
+        },
+        {
+          "platform": "atcoder",
+          "handle": "the_art_of_war",
+          "max_rating": 1934,
+          "max_title": "1 Kyu"
+        }
+      ]
+    },
+    "icpc-islom-iskandarov": {
+      "full_name": "Islom Iskandarov",
+      "photo_url": "/assets/seasons/participants/tatu-urganch-jamoa.png#islom",
+      "highlight": "ICPC Uzbekistan 2016 · 1-o‘rin • TATU, filiallari va INHA olimpiadasi 2017 g‘olibi",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "Iskandarov_Islom",
+          "max_rating": 1932,
+          "max_title": "Candidate Master"
+        },
+        {
+          "platform": "kepuz",
+          "handle": "IslomIskandarov",
+          "max_rating": 1442,
+          "max_title": "Liktor"
+        }
+      ]
+    },
+    "icpc-jamshidxon-qodirov": {
+      "full_name": "Jamshidxon Qodirov",
+      "photo_url": "/assets/seasons/participants/it-park-cup-jamoa.png#jamshidxon",
+      "highlight": "ICPC Uzbekistan · 2020 va 2023-yillar g‘olibi • IT Marafon 2022 g‘olibi",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "JKadirov",
+          "max_rating": 1825,
+          "max_title": "Expert"
+        }
+      ]
+    },
+    "icpc-murodjon-davronov": {
+      "full_name": "Murodjon Davronov",
+      "photo_url": "/assets/seasons/participants/murodjon-davronov-jamoa.png#murodjon",
+      "highlight": "ICPC Uzbekistan · 2017 va 2018-yillar g‘olibi",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "MuRoD",
+          "max_rating": 1932,
+          "max_title": "Candidate Master"
+        }
+      ]
+    },
+    "icpc-nazarbek-boltabayev": {
+      "full_name": "Nazarbek Boltabayev",
+      "hidden_from_ranking": true,
+      "highlight": "ICPC Uzbekistan · 2018 va 2020-yillar g‘olibi • ROBO CODERS 2019 g‘olibi • IT Marafon 2022 g‘olibi",
+      "photo_url": "/assets/team/nazarbek-baltabaev.webp",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "Odminbey",
+          "max_rating": 2157,
+          "max_title": "Master"
+        }
+      ]
+    },
+    "icpc-qudrat-ibadullayev": {
+      "full_name": "Qudrat Ibadullayev",
+      "photo_url": "/assets/seasons/participants/tatu-urganch-jamoa.png#qudrat",
+      "highlight": "ICPC Uzbekistan · 2016 va 2017-yillar g‘olibi • TATU, filiallari va INHA olimpiadasi 2017 g‘olibi",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "Qudrat_Ibadullayev",
+          "max_rating": 1872,
+          "max_title": "Expert"
+        }
+      ]
+    },
+    "icpc-rafael-ashrapov": {
+      "full_name": "Rafael Ashrapov",
+      "highlight": "ICPC Uzbekistan 2022 · 1-o‘rin",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "Rawael",
+          "max_rating": 2171,
+          "max_title": "Master"
+        }
+      ],
+      "photo_url": "/assets/seasons/participants/icpc-rafael-ashrapov.jpg"
+    },
+    "icpc-shavkat-aminov": {
+      "full_name": "Shavkat Aminov",
+      "photo_url": "/assets/seasons/participants/tatu-urganch-jamoa.png#shavkat",
+      "highlight": "ICPC Uzbekistan · 2016 va 2017-yillar g‘olibi • TATU, filiallari va INHA olimpiadasi 2017 g‘olibi",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "Shavkat_Aminov",
+          "max_rating": 2107,
+          "max_title": "Master"
+        }
+      ]
+    },
+    "icpc-shaxzod-toshpulatov": {
+      "full_name": "Shakhzod Toshpulatov",
+      "highlight": "ICPC Uzbekistan · 2019, 2021 va 2022-yillar g‘olibi • IT Park Cup 2021 g‘olibi",
+      "photo_url": "/assets/seasons/participants/icpc-shaxzod-toshpulatov.jpg",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "Shakhzod_Toshpulatov",
+          "max_rating": 2128,
+          "max_title": "Master"
+        },
+        {
+          "platform": "kepuz",
+          "handle": "ШахзодТошпулатов",
+          "max_rating": 1557,
+          "max_title": "Liktor"
+        }
+      ]
+    },
+    "icpc-sitdikov-timur": {
+      "full_name": "Timur Sitdikov",
+      "highlight": "ICPC World Finals 2014 · 37-o‘rin • ICPC Uzbekistan · 2012 va 2013-yillar g‘olibi",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "Timur_Sitdikov",
+          "max_rating": 2699,
+          "max_title": "International Grandmaster"
+        },
+        {
+          "platform": "atcoder",
+          "handle": "Timur_Sitdikov",
+          "max_rating": 2792,
+          "max_title": "4 Dan"
+        }
+      ],
+      "photo_url": "/assets/seasons/participants/timur-sitdikov.png"
+    },
+    "icpc-sunatullo-hojiyev": {
+      "full_name": "Sunatullo Hojiyev",
+      "photo_url": "/assets/seasons/participants/sunatullo-hojiyev-it-park.jpg",
+      "highlight": "ICPC Uzbekistan 2014 g‘olibi • REVO CUP 2025 g‘olibi • IT Park Cup va Davlat inspeksiyasining onlayn musobaqasi 2020 g‘olibi",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "Sunnat",
+          "max_rating": 2196,
+          "max_title": "Master"
+        },
+        {
+          "platform": "atcoder",
+          "handle": "Sunnat",
+          "max_rating": 1313,
+          "max_title": "4 Kyu"
+        },
+        {
+          "platform": "kepuz",
+          "handle": "Sunnat",
+          "max_rating": 1978,
+          "max_title": "Master"
+        },
+        {
+          "platform": "robocontest",
+          "handle": "sunnat",
+          "max_rating": 2407,
+          "max_title": "Grandmaster"
+        }
+      ]
+    },
+    "icpc-svyatoslav-kim": {
+      "full_name": "Svyatoslav Kim",
+      "highlight": "IOI 2022 ishtirokchisi • ICPC Uzbekistan · 2023, 2024 va 2026-yillarda 2-o‘rin",
+      "photo_url": "/assets/seasons/participants/icpc-svyatoslav-kim.jpg",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "thatsramen",
+          "max_rating": 2030,
+          "max_title": "Candidate Master"
+        },
+        {
+          "platform": "atcoder",
+          "handle": "thatsramen",
+          "max_rating": 1757,
+          "max_title": "2 Kyu"
+        },
+        {
+          "platform": "kepuz",
+          "handle": "thatsramen",
+          "max_rating": 1360,
+          "max_title": "Ritor"
+        }
+      ]
+    },
+    "isamatdin-baybolov": {
+      "highlight": "KhIMIO 2025 va 2026 · Ikkita oltin medal • IZhO 2026 · Bronza medal",
+      "photo_url": "/assets/seasons/participants/xorazmiy-informatika-2026.jpg#isamatdin",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "Isamatdin",
+          "max_rating": 1852,
+          "max_title": "Expert"
+        },
+        {
+          "platform": "atcoder",
+          "handle": "Isamatdin",
+          "max_rating": 1411,
+          "max_title": "3 Kyu"
+        },
+        {
+          "platform": "kepuz",
+          "handle": "Isamatdin",
+          "max_rating": 1543,
+          "max_title": "Liktor"
+        },
+        {
+          "platform": "robocontest",
+          "handle": "isamatdin",
+          "max_rating": 2103,
+          "max_title": "Master"
+        }
+      ]
+    },
+    "izzat-akbarov": {
+      "highlight": "APIO 2025 · Bronza medal",
+      "photo_url": "/assets/seasons/participants/izzat-akbarov.jpg",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "AI_2512",
+          "max_rating": 1507,
+          "max_title": "Specialist"
+        },
+        {
+          "platform": "kepuz",
+          "handle": "AI_2512",
+          "max_rating": 1200,
+          "max_title": "Ritor"
+        }
+      ]
+    },
+    "jahonali-xaydaraliyev": {
+      "photo_url": "/assets/seasons/participants/ioi-2026-natijalar.jpg#jahonali",
+      "highlight": "IOI 2026 · Kumush medal • IZhO 2026 · Oltin medal • KhIMIO 2025 va 2026 · Ikkita oltin medal • InfO(1)Cup 2026 · Oltin medal • IZhO 2025 · Kumush medal • APIO 2026 · Bronza medal",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "JahonaliX",
+          "max_rating": 2434,
+          "max_title": "Grandmaster"
+        },
+        {
+          "platform": "atcoder",
+          "handle": "JahonaliX",
+          "max_rating": 2085,
+          "max_title": "1 Dan"
+        },
+        {
+          "platform": "kepuz",
+          "handle": "JahonaliX",
+          "max_rating": 1978,
+          "max_title": "Master"
+        },
+        {
+          "platform": "robocontest",
+          "handle": "jahonalix",
+          "max_rating": 2451,
+          "max_title": "Grandmaster"
+        }
+      ]
+    },
+    "jahongirshoh-avazxonov": {
+      "highlight": "IOI 2026 · Bronza medal • REVO CUP 2026 g‘olibi • KhIMIO 2025 · Kumush medal • IZhO 2026 · Kumush medal",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "_Jahongir_",
+          "max_rating": 2196,
+          "max_title": "Master"
+        },
+        {
+          "platform": "kepuz",
+          "handle": "_Jahongir_",
+          "max_rating": 2161,
+          "max_title": "Magistr"
+        },
+        {
+          "platform": "robocontest",
+          "handle": "aj_official",
+          "max_rating": 2029,
+          "max_title": "Master"
+        }
+      ]
+    },
+    "javohir-toshtemirov": {
+      "highlight": "APIO 2025 · Bronza medal",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "Alfa",
+          "max_rating": 1937,
+          "max_title": "Candidate Master"
+        },
+        {
+          "platform": "kepuz",
+          "handle": "alfraganus",
+          "max_rating": 1793,
+          "max_title": "Legat"
+        }
+      ],
+      "photo_url": "/assets/seasons/participants/javohir-toshtemirov.jpg"
+    },
+    "malika-xojamuratova": {
+      "highlight": "EGOI 2025 va 2026 · Ikkita bronza medal",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "molekula",
+          "max_rating": 1529,
+          "max_title": "Specialist"
+        },
+        {
+          "platform": "kepuz",
+          "handle": "khome",
+          "max_rating": 1343,
+          "max_title": "Ritor"
+        }
+      ]
+    },
+    "mardon-hazratov": {
+      "highlight": "IOI 2024 · Bronza medal • ICPC Uzbekistan · 2024–2026-yillarda uch marta 3-o‘rin • IT Park Code Cup 2026 · 2-o‘rin",
+      "photo_url": "/assets/seasons/participants/mardon-hazratov.jpg",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "MardonbekHazratov",
+          "max_rating": 1951,
+          "max_title": "Candidate Master"
+        },
+        {
+          "platform": "kepuz",
+          "handle": "mardonbekhazratov",
+          "max_rating": 1788,
+          "max_title": "Legat"
+        },
+        {
+          "platform": "robocontest",
+          "handle": "mardonbekhazratov",
+          "max_rating": 1863,
+          "max_title": "Candidate Master"
+        }
+      ]
+    },
+    "muhammadayubxon-erkinov": {
+      "highlight": "ICPC Uzbekistan · 2024–2026-yillarda uch marta 3-o‘rin",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "Erkinoff_Mohammed",
+          "max_rating": 1927,
+          "max_title": "Candidate Master"
+        },
+        {
+          "platform": "robocontest",
+          "handle": "erkinoff_mohammed",
+          "max_rating": 1803,
+          "max_title": "Candidate Master"
+        }
+      ]
+    },
+    "otabek-jurabekov": {
+      "highlight": "IOI 2023 ishtirokchisi • ICPC Uzbekistan 2023 · 3-o‘rin • IZhO 2023 · Bronza medal",
+      "photo_url": "/assets/seasons/participants/otabek-jurabekov.jpg",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "OtabekJurabekov",
+          "max_rating": 1642,
+          "max_title": "Expert"
+        },
+        {
+          "platform": "kepuz",
+          "handle": "OtabekJurabekov",
+          "max_rating": 1789,
+          "max_title": "Legat"
+        }
+      ]
+    },
+    "oysha-mirzatillayeva": {
+      "highlight": "EGOI 2026 · Kumush medal",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "Aisham",
+          "max_rating": 1822,
+          "max_title": "Expert"
+        },
+        {
+          "platform": "kepuz",
+          "handle": "Aisha.m",
+          "max_rating": 1612,
+          "max_title": "Legat"
+        },
+        {
+          "platform": "robocontest",
+          "handle": "aisha",
+          "max_rating": 2057,
+          "max_title": "Master"
+        }
+      ]
+    },
+    "ravshan-rahmiddinov": {
+      "highlight": "IOI 2026 ishtirokchisi · O‘zbekiston 2 • Robo Coders 2026 · 3-o‘rin",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "conqueror_of_timosh",
+          "max_rating": 1761,
+          "max_title": "Expert"
+        },
+        {
+          "platform": "atcoder",
+          "handle": "hackstar",
+          "max_rating": 420,
+          "max_title": "8 Kyu"
+        },
+        {
+          "platform": "kepuz",
+          "handle": "hackstar",
+          "max_rating": 1550,
+          "max_title": "Liktor"
+        },
+        {
+          "platform": "robocontest",
+          "handle": "hackstar",
+          "max_rating": 2172,
+          "max_title": "Master"
+        }
+      ],
+      "photo_url": "/assets/seasons/participants/ioi-2026-qoshimcha.png#ravshan"
+    },
+    "rayxona-sanakulova": {
+      "highlight": "APIO va EGOI 2026 · Ikkita kumush medal",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "AzulSafiro",
+          "max_rating": 1684,
+          "max_title": "Expert"
+        },
+        {
+          "platform": "atcoder",
+          "handle": "AzulSafiro",
+          "max_rating": 3,
+          "max_title": "18 Kyu"
+        }
+      ]
+    },
+    "sardor-salimov": {
+      "highlight": "IOI 2026 · Faxriy yorliq • IZhO 2025 · Bronza medal",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "0gur4ik",
+          "max_rating": 2127,
+          "max_title": "Master"
+        }
+      ]
+    },
+    "shahruz-erkinov": {
+      "highlight": "KhIMIO 2026 · Oltin medal",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "Shakuu",
+          "max_rating": 1955,
+          "max_title": "Candidate Master"
+        },
+        {
+          "platform": "atcoder",
+          "handle": "Shakuu",
+          "max_rating": 1588,
+          "max_title": "3 Kyu"
+        },
+        {
+          "platform": "kepuz",
+          "handle": "Shakuu",
+          "max_rating": 1605,
+          "max_title": "Legat"
+        },
+        {
+          "platform": "robocontest",
+          "handle": "shakuu003",
+          "max_rating": 1889,
+          "max_title": "Candidate Master"
+        }
+      ]
+    },
+    "shohruh-rahmatillayev": {
+      "highlight": "ICPC Uzbekistan · 2024 va 2026-yillar g‘olibi • IT Park Code Cup 2026 g‘olibi",
+      "photo_url": "/assets/seasons/participants/shohruh-rahmatillayev.jpg",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "rshohruh",
+          "max_rating": 2109,
+          "max_title": "Master"
+        },
+        {
+          "platform": "atcoder",
+          "handle": "rshohruh",
+          "max_rating": 1649,
+          "max_title": "2 Kyu"
+        },
+        {
+          "platform": "kepuz",
+          "handle": "rshohruh",
+          "max_rating": 1581,
+          "max_title": "Liktor"
+        },
+        {
+          "platform": "robocontest",
+          "handle": "rshohruh",
+          "max_rating": 2218,
+          "max_title": "International Master"
+        }
+      ]
+    },
+    "temurbek-ubaydullayev": {
+      "highlight": "KhIMIO 2026 · Oltin medal",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "temurbekubaydullayev700",
+          "max_rating": 2021,
+          "max_title": "Candidate Master"
+        },
+        {
+          "platform": "kepuz",
+          "handle": "temurbekubaydullayev700",
+          "max_rating": 1572,
+          "max_title": "Liktor"
+        },
+        {
+          "platform": "robocontest",
+          "handle": "temurbek_0912",
+          "max_rating": 1921,
+          "max_title": "Candidate Master"
+        }
+      ],
+      "photo_url": ""
+    },
+    "timur-kadirbergenov": {
+      "highlight": "IOI 2026 · Bronza medal • IZhO 2025 va 2026 · Ikkita kumush medal • APIO 2025 va 2026 · Ikkita bronza medal",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "Timosh",
+          "max_rating": 2292,
+          "max_title": "Master"
+        },
+        {
+          "platform": "atcoder",
+          "handle": "Timosh",
+          "max_rating": 2047,
+          "max_title": "1 Dan"
+        },
+        {
+          "platform": "kepuz",
+          "handle": "Timosh",
+          "max_rating": 2266,
+          "max_title": "Pretor"
+        },
+        {
+          "platform": "robocontest",
+          "handle": "kadirbergenov",
+          "max_rating": 2433,
+          "max_title": "Grandmaster"
+        }
+      ]
+    },
+    "ulugbek-kamalov": {
+      "highlight": "IOI 2026 ishtirokchisi · O‘zbekiston 2 • ICPC Uzbekistan 2026 · 4-o‘rin",
+      "photo_url": "/assets/seasons/participants/ulugbek-kamalov.jpg",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "HCCoder",
+          "max_rating": 2032,
+          "max_title": "Candidate Master"
+        },
+        {
+          "platform": "atcoder",
+          "handle": "HCCoder",
+          "max_rating": 1769,
+          "max_title": "2 Kyu"
+        }
+      ]
+    },
+    "ulugbek-raxmatullayev": {
+      "highlight": "IOI 2025 va 2026 · Ikkita bronza medal • IZhO 2026 · Oltin medal • IZhO 2025 · Kumush medal",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "heaven2808h",
+          "max_rating": 2105,
+          "max_title": "Master"
+        },
+        {
+          "platform": "kepuz",
+          "handle": "ulugbek",
+          "max_rating": 1727,
+          "max_title": "Legat"
+        }
+      ]
+    },
+    "zarnigor-raximova": {
+      "highlight": "EGOI 2024 · Bronza medal • Dasturchi qizlar 2024 g‘olibi",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "rakhimova",
+          "max_rating": 1577,
+          "max_title": "Specialist"
+        },
+        {
+          "platform": "atcoder",
+          "handle": "rakhimova",
+          "max_rating": 809,
+          "max_title": "6 Kyu"
+        },
+        {
+          "platform": "kepuz",
+          "handle": "rakhimova",
+          "max_rating": 1553,
+          "max_title": "Liktor"
+        }
+      ],
+      "photo_url": ""
+    },
+    "icpc-sirojiddin-abdukarimov": {
+      "full_name": "Sirojiddin Abdukarimov",
+      "photo_url": "/assets/seasons/participants/icpc-sirojiddin-abdukarimov.jpg",
+      "highlight": "ICPC Uzbekistan 2014 g‘olibi • ROBO CODERS 2019 g‘olibi",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "Sirojiddin",
+          "max_rating": 1928,
+          "max_title": "Candidate Master"
+        },
+        {
+          "platform": "atcoder",
+          "handle": "Sirojiddin",
+          "max_rating": 179,
+          "max_title": "10 Kyu"
+        },
+        {
+          "platform": "kepuz",
+          "handle": "Sirojiddin",
+          "max_rating": 1200,
+          "max_title": "Ritor"
+        }
+      ]
+    },
+    "icpc-ulugbek-abdimanabov": {
+      "full_name": "Ulug‘bek Abdimanabov",
+      "photo_url": "/assets/seasons/participants/icpc-ulugbek-abdimanabov.jpg",
+      "highlight": "ICPC Uzbekistan · 2020 va 2021-yillarda 3-o‘rin • Respublika informatika olimpiadasi 2018 g‘olibi",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "ULUSHA",
+          "max_rating": 1819,
+          "max_title": "Expert"
+        }
+      ]
+    },
+    "muhammadqodir-muhammadov": {
+      "highlight": "KhIMIO 2025 · Bronza medal • Toshkent shahar olimpiadasi 2026 · 1-o‘rin",
+      "photo_url": "/assets/seasons/participants/xorazmiy-toshkent-2026.jpg#muhammadqodir",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "thismagic",
+          "max_rating": 1853,
+          "max_title": "Expert"
+        },
+        {
+          "platform": "atcoder",
+          "handle": "thismagic",
+          "max_rating": 1222,
+          "max_title": "4 Kyu"
+        },
+        {
+          "platform": "kepuz",
+          "handle": "thismagic",
+          "max_rating": 1450,
+          "max_title": "Liktor"
+        },
+        {
+          "platform": "robocontest",
+          "handle": "thismagic",
+          "max_rating": 2066,
+          "max_title": "Master"
+        }
+      ]
+    },
+    "icpc-muhammad-rahimov": {
+      "full_name": "Muhammad Rahimov",
+      "highlight": "ICPC Uzbekistan · 2016 va 2019-yillarda 2-o‘rin • ICPC Uzbekistan 2017 · 3-o‘rin",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "Muhammad_Rahimov",
+          "max_rating": 1704,
+          "max_title": "Expert"
+        }
+      ]
+    },
+    "icpc-evgeniy-pak": {
+      "full_name": "Evgeniy Pak",
+      "photo_url": "/assets/seasons/participants/icpc-evgeniy-pak.jpg",
+      "highlight": "ICPC Uzbekistan 2018 · 3-o‘rin • TUIT Open 2018 g‘olibi • Westminster Open 2019 · 2-o‘rin",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "PakEvgeniy",
+          "max_rating": 1743,
+          "max_title": "Expert"
+        }
+      ]
+    },
+    "temurbek-khujaev": {
+      "full_name": "Temurbek Xo‘jayev",
+      "photo_url": "/assets/seasons/participants/temurbek-khujaev.jpg",
+      "highlight": "ICPC World Finals 2022 ga yo‘llanma • IOI 2017 ishtirokchisi",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "xTemur",
+          "max_rating": 2221,
+          "max_title": "Master"
+        }
+      ]
+    }
+  }
+}

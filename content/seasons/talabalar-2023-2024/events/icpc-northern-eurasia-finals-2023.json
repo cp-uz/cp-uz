@@ -1,0 +1,157 @@
+{
+  "code": "ICPC-NEF",
+  "slug": "icpc-northern-eurasia-finals-2023",
+  "title": "ICPC 2023 — Shimoliy Yevrosiyo finali",
+  "short_title": "Shimoliy Yevrosiyo finali",
+  "summary": "«Code of Duty» jamoasi 6 ta masala yechib, 77-o‘rinni egalladi.",
+  "description": "Jadvalda O‘zbekiston vakillari qatnashgan jamoalardan tanlangan natijalar keltirilgan. O‘rinlar xalqaro jadvaldagi tartibda berilgan.",
+  "type": "international",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "day",
+  "start_date": "2023-12-13",
+  "timezone": "Asia/Almaty",
+  "location": "Ostona, Qozog‘iston",
+  "mode": "onsite",
+  "organizer": "ICPC Northern Eurasia",
+  "is_featured": false,
+  "order": 30,
+  "route_memberships": [
+    {
+      "route_code": "icpc",
+      "order": 30,
+      "label": "Shimoliy Yevrosiyo finali",
+      "node_style": "final"
+    }
+  ],
+  "resources": [
+    {
+      "type": "results",
+      "title": "To‘liq natijalar jadvali",
+      "url": "https://neerc.ifmo.ru/archive/2023/standings.html",
+      "is_official": true,
+      "order": 10
+    },
+    {
+      "type": "tasks",
+      "title": "Final masalalari (PDF)",
+      "url": "https://neerc.ifmo.ru/archive/2023/nef-2023-statement.pdf",
+      "is_official": true,
+      "order": 20
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "Mintaqaviy final natijalari",
+      "url": "https://neerc.ifmo.ru/archive/2023/standings.html",
+      "publisher": "ICPC Northern Eurasia",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "Musobaqa sanasi va masalalari",
+      "url": "https://neerc.ifmo.ru/archive/2023/nef-2023-statement.pdf",
+      "publisher": "ICPC Northern Eurasia",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "O‘zbekiston bosqichidagi jamoalar tarkibi",
+      "url": "https://official.contest.yandex.com/contest/53824/standings/?p=1",
+      "publisher": "ICPC",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    }
+  ],
+  "results": [
+    {
+      "key": "nef2023:team:1",
+      "team": {
+        "name": "Code of Duty",
+        "school": "Tashkent University of Information Technologies - Tashkent",
+        "country_code": "UZB",
+        "roster": "Quvonchbek Umurzoqov, Mirakilov Davlatbek, Jamshidxon Qodirov",
+        "roster_slugs": [
+          null,
+          "icpc-davlatbek-mirokilov",
+          "icpc-jamshidxon-qodirov"
+        ]
+      },
+      "rank": 77,
+      "score": 6,
+      "penalty_seconds": 75360,
+      "problem_results": "+5 +3 . +1 +1 . . . . . + +",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2023/standings.html",
+      "order": 1,
+      "award_title": "III darajali diplom"
+    },
+    {
+      "key": "nef2023:team:2",
+      "team": {
+        "name": "Awesome Team",
+        "school": "Moscow State University - Tashkent",
+        "country_code": "UZB",
+        "roster": "Rafael Ashrapov, Vyacheslav Shilov, Svyatoslav Kim",
+        "roster_slugs": [
+          "icpc-rafael-ashrapov",
+          null,
+          "icpc-svyatoslav-kim"
+        ]
+      },
+      "rank": 132,
+      "score": 4,
+      "penalty_seconds": 40740,
+      "problem_results": "+3 . . + . . . . . . +1 +",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2023/standings.html",
+      "order": 2
+    },
+    {
+      "key": "nef2023:team:3",
+      "team": {
+        "name": "NEWUU4",
+        "school": "New Uzbekistan University",
+        "country_code": "UZB",
+        "roster": "Muhammadayubkhon Erkinov, Sevarakhon Ostonova, Muzaffarbek Mamadiyev",
+        "roster_slugs": [
+          "muhammadayubxon-erkinov",
+          null,
+          null
+        ]
+      },
+      "rank": 239,
+      "score": 1,
+      "penalty_seconds": 1800,
+      "problem_results": "-8 . . . . . . . . . . +",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2023/standings.html",
+      "order": 3
+    },
+    {
+      "key": "nef2023:team:4",
+      "team": {
+        "name": "IMA",
+        "school": "Tashkent University of Information Technologies - Tashkent",
+        "country_code": "UZB",
+        "roster": "Azizbek Ma'rufjonov, Ibrohim Ahmadjonov, Muhammadjafar Zokirov",
+        "roster_slugs": [
+          "icpc-azizbek-marufjonov",
+          null,
+          null
+        ]
+      },
+      "rank": 254,
+      "score": 1,
+      "penalty_seconds": 3780,
+      "problem_results": "-10 . . . . . . . . . . +1",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2023/standings.html",
+      "order": 4
+    }
+  ]
+}

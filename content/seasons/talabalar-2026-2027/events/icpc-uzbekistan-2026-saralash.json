@@ -1,0 +1,3351 @@
+{
+  "code": "ICPC-Q",
+  "slug": "icpc-uzbekistan-2026-saralash",
+  "title": "ICPC 2026 — O‘zbekiston saralashi",
+  "short_title": "Saralash",
+  "summary": "«Attack on Contest: THE LAST ATTACK» jamoasi 7 ta masalani yechib, birinchi o‘rinni egalladi.",
+  "description": "Jamoalar besh soatda 11 ta masala ustida ishladi. TATU va Yangi O‘zbekiston universiteti jamoalari yettitadan masalani yechdi. G‘olibni jarima vaqti aniqladi.\n\nCPFED jadvalidagi 200 qatordan 188 tasida odatiy natija bor. Qolgan 12 qatordagi −9999 qiymati yechilgan masalalar soniga kiritilmadi. ICPC Global 188 ta natijani ko‘rsatadi.",
+  "type": "selection",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "day",
+  "start_date": "2026-10-18",
+  "timezone": "Asia/Tashkent",
+  "location": "O‘zbekiston, 13 hududiy markaz",
+  "venue": "",
+  "mode": "onsite",
+  "platform": "CPFED",
+  "organizer": "ICPC Uzbekistan",
+  "eligibility": "Bir universitet nomidan qatnashadigan uch nafar talabadan iborat jamoalar.",
+  "is_featured": false,
+  "order": 10,
+  "route_memberships": [
+    {
+      "route_code": "icpc",
+      "order": 10,
+      "label": "Saralash",
+      "node_style": "default"
+    }
+  ],
+  "resources": [
+    {
+      "type": "scoreboard",
+      "title": "Rasmiy natijalar jadvali",
+      "url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "is_official": true,
+      "order": 10
+    },
+    {
+      "type": "participants",
+      "title": "Shimoliy Yevrosiyo finaliga yo‘llanma olganlar",
+      "url": "https://uzicpc.uz/news/2026-quarterfinal/",
+      "is_official": true,
+      "order": 20
+    },
+    {
+      "type": "tasks",
+      "title": "11 ta masala (o‘zbekcha)",
+      "url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=problems&content_lang=uz",
+      "is_official": true,
+      "order": 30
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "Rasmiy natijalar jadvali",
+      "url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "publisher": "CPFED",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    },
+    {
+      "type": "organizer",
+      "title": "O‘zbekiston bosqichi va yo‘llanma olgan 26 jamoa",
+      "url": "https://uzicpc.uz/news/2026-quarterfinal/",
+      "publisher": "ICPC Uzbekistan",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    },
+    {
+      "type": "official",
+      "title": "Saralash markazlari",
+      "url": "https://icpc.global/regionals/finder/UzbekistanQ-2027",
+      "publisher": "ICPC Global",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    },
+    {
+      "type": "organizer_archive",
+      "title": "O‘zbekiston musobaqalari arxivi",
+      "url": "https://uzicpc.uz/results/",
+      "publisher": "ICPC Uzbekistan",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    },
+    {
+      "type": "official_results",
+      "title": "ICPC Global natijalari",
+      "url": "https://icpc.global/regionals/finder/UzbekistanQ-2027/standings",
+      "publisher": "ICPC Global",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    },
+    {
+      "type": "official",
+      "title": "ICPC formati va bosqichlari",
+      "url": "https://uzicpc.uz/about/",
+      "publisher": "ICPC Uzbekistan",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    }
+  ],
+  "results": [
+    {
+      "key": "q26:team:0c2393fe568cbe0a",
+      "team": {
+        "name": "Attack on Contest: THE LAST ATTACK",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies",
+        "roster": "Ma'rufjonov, Mirokilov, Rahmatillayev",
+        "roster_slugs": [
+          "icpc-azizbek-marufjonov",
+          "icpc-davlatbek-mirokilov",
+          "shohruh-rahmatillayev"
+        ]
+      },
+      "rank": 1,
+      "score": 7,
+      "penalty_seconds": 42714,
+      "problem_results": "+1 + +2 . +2 -7 +2 + +4 -1 .",
+      "award_title": "I darajali diplom",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 1
+    },
+    {
+      "key": "q26:team:6100b3c01cc93f4d",
+      "team": {
+        "name": "Three Dinosaurs",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University",
+        "roster": "Erkinov, Hazratov, Mansuraliyev",
+        "roster_slugs": [
+          "muhammadayubxon-erkinov",
+          "mardon-hazratov",
+          "husanboy-mansuraliyev"
+        ]
+      },
+      "rank": 2,
+      "score": 7,
+      "penalty_seconds": 44920,
+      "problem_results": "+ +2 +1 . + -1 +3 + +6 . .",
+      "award_title": "I darajali diplom",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 2
+    },
+    {
+      "key": "q26:team:adbeb5400d7d5334",
+      "team": {
+        "name": "one more time please",
+        "country_code": "UZB",
+        "school": "Tashkent branch of Moscow State University",
+        "roster": "Ashrapov, Kim, Rezontov"
+      },
+      "rank": 3,
+      "score": 6,
+      "penalty_seconds": 21669,
+      "problem_results": "+ + +1 . + -4 + + -1 . .",
+      "award_title": "I darajali diplom",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 3
+    },
+    {
+      "key": "q26:team:f53d15b5032dc33d",
+      "team": {
+        "name": "Asteroids",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University",
+        "roster": "Anvarov, Baxriddinov, Inoyatov"
+      },
+      "rank": 4,
+      "score": 6,
+      "penalty_seconds": 29839,
+      "problem_results": "+ + +3 . + . +2 + . -1 .",
+      "award_title": "I darajali diplom",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 4
+    },
+    {
+      "key": "q26:team:f291848f2272bb75",
+      "team": {
+        "name": "pick any",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University",
+        "roster": "Baxtiyorov, Rustamov, Yo'ldashev"
+      },
+      "rank": 5,
+      "score": 6,
+      "penalty_seconds": 30558,
+      "problem_results": "+ + +1 . + . + +1 -5 . .",
+      "award_title": "I darajali diplom",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 5
+    },
+    {
+      "key": "q26:team:7e748b88c60346cd",
+      "team": {
+        "name": "Ovoshi",
+        "country_code": "UZB",
+        "school": "Westminster International University in Tashkent",
+        "roster": "Asatullayev, Kamalov, Maksudov",
+        "roster_slugs": [
+          null,
+          "ulugbek-kamalov",
+          null
+        ]
+      },
+      "rank": 6,
+      "score": 6,
+      "penalty_seconds": 37393,
+      "problem_results": "+ + +3 . +2 -2 + + -1 . -1",
+      "award_title": "I darajali diplom",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 6
+    },
+    {
+      "key": "q26:team:7c85b1a3948466b1",
+      "team": {
+        "name": "Unfazed 4.0",
+        "country_code": "UZB",
+        "school": "Westminster International University in Tashkent",
+        "roster": "Khamidov, Madvaliev, Sotimkulov"
+      },
+      "rank": 7,
+      "score": 6,
+      "penalty_seconds": 40012,
+      "problem_results": "+1 + +3 . +1 . +3 + . . .",
+      "award_title": "I darajali diplom",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 7
+    },
+    {
+      "key": "q26:team:4bc99f7d398cae9b",
+      "team": {
+        "name": "Starborn: Supernova",
+        "country_code": "UZB",
+        "school": "Bukhara State University",
+        "roster": "Amonov, Amonov, Muxtorov"
+      },
+      "rank": 8,
+      "score": 6,
+      "penalty_seconds": 42074,
+      "problem_results": "+ + + . +4 -10 +3 + -1 . .",
+      "award_title": "I darajali diplom",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 8
+    },
+    {
+      "key": "q26:team:5e875a3474a967aa",
+      "team": {
+        "name": "Ratatouille",
+        "country_code": "UZB",
+        "school": "University of Exact and Social Sciences",
+        "roster": "Abdullayev, Artilbayev, Suyunov"
+      },
+      "rank": 9,
+      "score": 6,
+      "penalty_seconds": 44548,
+      "problem_results": "+1 +1 +3 . +3 -1 +1 + . . -1",
+      "award_title": "I darajali diplom",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 9
+    },
+    {
+      "key": "q26:team:f2f054676dc1eb8d",
+      "team": {
+        "name": "Tomorrow's Problem",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies",
+        "roster": "Akramova, Avezmurodov, Uteshova"
+      },
+      "rank": 10,
+      "score": 5,
+      "penalty_seconds": 18891,
+      "problem_results": "+ + +2 . +1 . -3 + . . .",
+      "award_title": "II darajali diplom",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 10
+    },
+    {
+      "key": "q26:team:e497135e5c9481c3",
+      "team": {
+        "name": "Whatever",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University",
+        "roster": "Khusanov, Muhibbillayev, SHOKIROV"
+      },
+      "rank": 11,
+      "score": 5,
+      "penalty_seconds": 25755,
+      "problem_results": "+2 + -19 . + . +1 + . . .",
+      "award_title": "II darajali diplom",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 11
+    },
+    {
+      "key": "q26:team:365941be3b41a533",
+      "team": {
+        "name": "Why Not = !y",
+        "country_code": "UZB",
+        "school": "Amity University in Tashkent",
+        "roster": "Abdurashidova, Kobiljonova, Rakhimova",
+        "roster_slugs": [
+          null,
+          null,
+          "zarnigor-raximova"
+        ]
+      },
+      "rank": 12,
+      "score": 5,
+      "penalty_seconds": 31949,
+      "problem_results": "+1 + +7 . + . -2 + . . .",
+      "award_title": "II darajali diplom",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 12
+    },
+    {
+      "key": "q26:team:655c6b9ce87f9cf1",
+      "team": {
+        "name": "The Economists",
+        "country_code": "UZB",
+        "school": "Tashkent State University of Economics",
+        "roster": "Abdusattorov, Boymuhamedov, Xudayqulov"
+      },
+      "rank": 13,
+      "score": 5,
+      "penalty_seconds": 36823,
+      "problem_results": "+2 + +8 . +1 . -5 + . . .",
+      "award_title": "II darajali diplom",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 13
+    },
+    {
+      "key": "q26:team:17d8f04c10324e5e",
+      "team": {
+        "name": "Algo Arena",
+        "country_code": "UZB",
+        "school": "Japan Digital University",
+        "roster": "Madaminov, Normurodova, Saimov"
+      },
+      "rank": 14,
+      "score": 5,
+      "penalty_seconds": 41981,
+      "problem_results": "+2 +3 -10 . +1 . +1 + . . .",
+      "award_title": "II darajali diplom",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 14
+    },
+    {
+      "key": "q26:team:e24fbd8800ea1d70",
+      "team": {
+        "name": "SAI",
+        "country_code": "UZB",
+        "school": "University of Digital Economics and Agrotechnologies",
+        "roster": "Abilkosimov, Qurbannazarov, Soyibov"
+      },
+      "rank": 15,
+      "score": 5,
+      "penalty_seconds": 45666,
+      "problem_results": "+ + +6 . +3 . . + . . -2",
+      "award_title": "II darajali diplom",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 15
+    },
+    {
+      "key": "q26:team:38292e2484d26df3",
+      "team": {
+        "name": "New Way",
+        "country_code": "UZB",
+        "school": "Central Asian University",
+        "roster": "Abduqayumov, Doniyorbekov, Jumanazarov"
+      },
+      "rank": 16,
+      "score": 5,
+      "penalty_seconds": 46230,
+      "problem_results": "+ + +10 . +2 . . + . . .",
+      "award_title": "II darajali diplom",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 16
+    },
+    {
+      "key": "q26:team:9c075bec91482af0",
+      "team": {
+        "name": "SLD group",
+        "country_code": "UZB",
+        "school": "Kimyo International University in Tashkent",
+        "roster": "Abdiyeva, G'aniyeva, Narzullayev"
+      },
+      "rank": 17,
+      "score": 5,
+      "penalty_seconds": 46966,
+      "problem_results": "+ + +5 . + . . +6 . . .",
+      "award_title": "II darajali diplom",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 17
+    },
+    {
+      "key": "q26:team:1a17a0847ab95a73",
+      "team": {
+        "name": "Claude's plan",
+        "country_code": "UZB",
+        "school": "Westminster International University in Tashkent",
+        "roster": "Ismatullayev, Shin, Zayniddinov"
+      },
+      "rank": 18,
+      "score": 5,
+      "penalty_seconds": 55264,
+      "problem_results": "+ + +10 . -13 . +1 + . . .",
+      "award_title": "II darajali diplom",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 18
+    },
+    {
+      "key": "q26:team:a3de8833721929de",
+      "team": {
+        "name": "SamAlgo",
+        "country_code": "UZB",
+        "school": "Samarkand State University",
+        "roster": "Adxamov, Asrorova, Oripov"
+      },
+      "rank": 19,
+      "score": 5,
+      "penalty_seconds": 57213,
+      "problem_results": "+1 + +8 . +1 . . +5 . . .",
+      "award_title": "II darajali diplom",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 19
+    },
+    {
+      "key": "q26:team:535f975e41745817",
+      "team": {
+        "name": "Falcons",
+        "country_code": "UZB",
+        "school": "Webster University in Tashkent",
+        "roster": "Esonov, Khoshimjonov, Otamurodov"
+      },
+      "rank": 20,
+      "score": 4,
+      "penalty_seconds": 10158,
+      "problem_results": "+ + -5 . +1 . . + . . .",
+      "award_title": "II darajali diplom",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 20
+    },
+    {
+      "key": "q26:team:d80f8229579dc8e0",
+      "team": {
+        "name": "BWC",
+        "country_code": "UZB",
+        "school": "Urgench State University",
+        "roster": "Aminbayev, Madiyorov, Nuraddinov"
+      },
+      "rank": 21,
+      "score": 4,
+      "penalty_seconds": 24329,
+      "problem_results": "+ + -8 . -4 . +2 + . . .",
+      "award_title": "II darajali diplom",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 21
+    },
+    {
+      "key": "q26:team:7958ceeaf52eb25c",
+      "team": {
+        "name": "Asl or Asil?",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University",
+        "roster": "Bekmurodov, Muhammadjonov, Yallaboyev"
+      },
+      "rank": 22,
+      "score": 4,
+      "penalty_seconds": 27402,
+      "problem_results": "+1 + +5 . -5 . -3 + . . .",
+      "award_title": "II darajali diplom",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 22
+    },
+    {
+      "key": "q26:team:21a38fc6d2e758d2",
+      "team": {
+        "name": "RealCoders",
+        "country_code": "UZB",
+        "school": "Samarkand State University",
+        "roster": "Baymatov, Farruxov, Jo’raqulob"
+      },
+      "rank": 23,
+      "score": 4,
+      "penalty_seconds": 27700,
+      "problem_results": "+2 +2 -11 . +3 . . + . . .",
+      "award_title": "II darajali diplom",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 23
+    },
+    {
+      "key": "q26:team:7477bd835e41ac35",
+      "team": {
+        "name": "Binary Legends",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies",
+        "roster": "Dalaboyev, Halimov, Mirzapo'latov"
+      },
+      "rank": 24,
+      "score": 4,
+      "penalty_seconds": 32144,
+      "problem_results": "+1 + +7 . +2 . . -11 . . .",
+      "award_title": "II darajali diplom",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 24
+    },
+    {
+      "key": "q26:team:977bf0331fa5da27",
+      "team": {
+        "name": "Frain Buckers",
+        "country_code": "UZB",
+        "school": "NewUU",
+        "roster": "Muhsinov, Nematxonov, Ravshanbekov"
+      },
+      "rank": 25,
+      "score": 4,
+      "penalty_seconds": 32150,
+      "problem_results": "+ +2 +3 . -15 . . + . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 25
+    },
+    {
+      "key": "q26:team:06d9e1f2f9d63e8e",
+      "team": {
+        "name": "Beginners luck",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University",
+        "roster": "Abdujabborov, Shukurullayev, Sobirov"
+      },
+      "rank": 26,
+      "score": 4,
+      "penalty_seconds": 41106,
+      "problem_results": "+ +1 -6 . -2 . +3 +3 . . .",
+      "award_title": "II darajali diplom",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 26
+    },
+    {
+      "key": "q26:team:d2c986e1719a6d7d",
+      "team": {
+        "name": "JXM",
+        "country_code": "UZB",
+        "school": "Samarkand State University",
+        "roster": "Elmurodov, Esonboyev, Xayitmurodov"
+      },
+      "rank": 27,
+      "score": 4,
+      "penalty_seconds": 47029,
+      "problem_results": "+ + +8 . -3 . . + . . .",
+      "award_title": "II darajali diplom",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 27
+    },
+    {
+      "key": "q26:team:f01a389aa3bb81cb",
+      "team": {
+        "name": "NUUz2",
+        "country_code": "UZB",
+        "school": "National University of Uzbekistan",
+        "roster": "Boynazarov, Farmonov, Oʻrinboyeva"
+      },
+      "rank": 28,
+      "score": 4,
+      "penalty_seconds": 48946,
+      "problem_results": "+ +3 +7 . -7 . -2 +10 . . -4",
+      "award_title": "II darajali diplom",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 28
+    },
+    {
+      "key": "q26:team:79bb5317c8e4c78a",
+      "team": {
+        "name": "NMTU1",
+        "country_code": "UZB",
+        "school": "Nukus State Technical University",
+        "roster": "Ashirbaev, Reyimbaev, Ruslan"
+      },
+      "rank": 29,
+      "score": 4,
+      "penalty_seconds": 50589,
+      "problem_results": "+ +3 +5 . . . -6 +1 . . .",
+      "award_title": "II darajali diplom",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 29
+    },
+    {
+      "key": "q26:team:95d1996c9dce3f53",
+      "team": {
+        "name": "Liberto",
+        "country_code": "UZB",
+        "school": "Inha University in Tashkent",
+        "roster": "Baxodirov, Sattorov, Valijonov"
+      },
+      "rank": 30,
+      "score": 4,
+      "penalty_seconds": 51033,
+      "problem_results": "+ +1 +7 . -6 . . +3 . . .",
+      "award_title": "II darajali diplom",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 30
+    },
+    {
+      "key": "q26:team:ad83c58578fce5fa",
+      "team": {
+        "name": "F3RGANA",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University",
+        "roster": "Abdulhayev, Jamoliddinova, Xurmatillayev"
+      },
+      "rank": 31,
+      "score": 4,
+      "penalty_seconds": 58739,
+      "problem_results": "+ + +7 . +15 . -2 -14 . . .",
+      "award_title": "II darajali diplom",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 31
+    },
+    {
+      "key": "q26:team:93dd2747e5251243",
+      "team": {
+        "name": "CodeCraft",
+        "country_code": "UZB",
+        "school": "Nukus State Technical University",
+        "roster": "Amangeldieva, Bekimbetov, Saparbaev"
+      },
+      "rank": 32,
+      "score": 4,
+      "penalty_seconds": 59665,
+      "problem_results": "+ +3 +8 . . . -1 + . . .",
+      "award_title": "II darajali diplom",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 32
+    },
+    {
+      "key": "q26:team:ef83c74c9b04857e",
+      "team": {
+        "name": "DR. MANS",
+        "country_code": "UZB",
+        "school": "Bukhara State University",
+        "roster": "Merajov, Rajabov, Samadov"
+      },
+      "rank": 33,
+      "score": 3,
+      "penalty_seconds": 10263,
+      "problem_results": "+ + -4 . +3 . -5 -3 . . .",
+      "award_title": "III darajali diplom",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 33
+    },
+    {
+      "key": "q26:team:5637d32cf3c7538a",
+      "team": {
+        "name": "Destroyers",
+        "country_code": "UZB",
+        "school": "Westminster International University in Tashkent",
+        "roster": "Hasanov, Kuldashev, Majidov"
+      },
+      "rank": 34,
+      "score": 3,
+      "penalty_seconds": 11043,
+      "problem_results": "+ +1 . . -12 . -7 +1 . . .",
+      "award_title": "III darajali diplom",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 34
+    },
+    {
+      "key": "q26:team:370278090ae6bff4",
+      "team": {
+        "name": "Uno Dos Tres",
+        "country_code": "UZB",
+        "school": "Inha University in Tashkent",
+        "roster": "Muxtarxonov, Sharipov, Sharipov"
+      },
+      "rank": 35,
+      "score": 3,
+      "penalty_seconds": 13612,
+      "problem_results": "+ + -4 . -6 . . + . . .",
+      "award_title": "III darajali diplom",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 35
+    },
+    {
+      "key": "q26:team:1a03bd2fd107c453",
+      "team": {
+        "name": "Debug",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University",
+        "roster": "Boyxo'rozov, Choriyev, Ko'charov"
+      },
+      "rank": 36,
+      "score": 3,
+      "penalty_seconds": 13866,
+      "problem_results": "+ + -4 . -2 . -3 + . . .",
+      "award_title": "III darajali diplom",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 36
+    },
+    {
+      "key": "q26:team:a090249ea91f8508",
+      "team": {
+        "name": "Ologn",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University",
+        "roster": "Azimurodov, Do'ngboyev, Suyunov"
+      },
+      "rank": 37,
+      "score": 3,
+      "penalty_seconds": 14359,
+      "problem_results": "+ + . . . . -6 + . . .",
+      "award_title": "III darajali diplom",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 37
+    },
+    {
+      "key": "q26:team:eafc9a9b057cfaff",
+      "team": {
+        "name": "Binarybrothers",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies",
+        "roster": "Bashirkhonov, Faxretdinov, Marufov"
+      },
+      "rank": 38,
+      "score": 3,
+      "penalty_seconds": 16009,
+      "problem_results": "+ + -5 . +7 . -6 -12 . . .",
+      "award_title": "III darajali diplom",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 38
+    },
+    {
+      "key": "q26:team:52d1deeb234f90b9",
+      "team": {
+        "name": "GaiminGladiators",
+        "country_code": "UZB",
+        "school": "Urgench State University",
+        "roster": "Rakhimberganov, sitmamatov, Xudoyberganov"
+      },
+      "rank": 39,
+      "score": 3,
+      "penalty_seconds": 18858,
+      "problem_results": "+ +2 -1 . +1 . -1 -4 . . .",
+      "award_title": "III darajali diplom",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 39
+    },
+    {
+      "key": "q26:team:030dc1f936c3415a",
+      "team": {
+        "name": "Lorem Ipsum",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University",
+        "roster": "Ravshanov, Raxmatulloyev, Yusupov"
+      },
+      "rank": 40,
+      "score": 3,
+      "penalty_seconds": 19290,
+      "problem_results": "+2 + -8 . +2 . . . . . .",
+      "award_title": "III darajali diplom",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 40
+    },
+    {
+      "key": "q26:team:f23046a340264749",
+      "team": {
+        "name": "SheCodes",
+        "country_code": "UZB",
+        "school": "Samarkand State University",
+        "roster": "Geldiyeva, Musurmonova, Tarmasheva"
+      },
+      "rank": 41,
+      "score": 3,
+      "penalty_seconds": 22363,
+      "problem_results": "+ +1 +6 . -1 . . . . . .",
+      "award_title": "III darajali diplom",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 41
+    },
+    {
+      "key": "q26:team:0eeee9cb9746af13",
+      "team": {
+        "name": "UZO(1)",
+        "country_code": "UZB",
+        "school": "International Islamic Academy of Uzbekistan",
+        "roster": "Hamidov, Lutfullayev, Otabayev"
+      },
+      "rank": 42,
+      "score": 3,
+      "penalty_seconds": 23124,
+      "problem_results": "+ +1 -2 . -3 . +3 . . . -1",
+      "award_title": "III darajali diplom",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 42
+    },
+    {
+      "key": "q26:team:02312c4a09006677",
+      "team": {
+        "name": "BAZOOKA",
+        "country_code": "UZB",
+        "school": "Samarkand State University",
+        "roster": "Otaboyev, Qarshiboyev, Quvondiqov"
+      },
+      "rank": 43,
+      "score": 3,
+      "penalty_seconds": 26099,
+      "problem_results": "+1 + -7 . -3 . -2 +2 . . .",
+      "award_title": "III darajali diplom",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 43
+    },
+    {
+      "key": "q26:team:d6817747498df41d",
+      "team": {
+        "name": "CyberX",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies",
+        "roster": "O'tkir, Raximboyev, Sattorov"
+      },
+      "rank": 44,
+      "score": 3,
+      "penalty_seconds": 26291,
+      "problem_results": "+ +1 +6 . -4 . -3 -18 . . .",
+      "award_title": "III darajali diplom",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 44
+    },
+    {
+      "key": "q26:team:c61dea0be590b9a4",
+      "team": {
+        "name": "BAM",
+        "country_code": "UZB",
+        "school": "Bauman Moscow State Technical University",
+        "roster": "Boboev, Nasakin, Rasulov"
+      },
+      "rank": 45,
+      "score": 3,
+      "penalty_seconds": 26782,
+      "problem_results": "+ +4 -1 . -3 . -3 +1 . . .",
+      "award_title": "III darajali diplom",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 45
+    },
+    {
+      "key": "q26:team:0f463d5e27466bca",
+      "team": {
+        "name": "CCPC",
+        "country_code": "UZB",
+        "school": "Urgench State University",
+        "roster": "Ahmadjonova, Ismoilov, Jumaniyozov"
+      },
+      "rank": 46,
+      "score": 3,
+      "penalty_seconds": 27028,
+      "problem_results": "+2 +1 -4 . -9 . -5 +1 . . .",
+      "award_title": "III darajali diplom",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 46
+    },
+    {
+      "key": "q26:team:9216c2f62364a047",
+      "team": {
+        "name": "IIAU Coders",
+        "country_code": "UZB",
+        "school": "International Islamic Academy of Uzbekistan",
+        "roster": "Alimjonov, Xoliqulov, Yuldoshov"
+      },
+      "rank": 47,
+      "score": 3,
+      "penalty_seconds": 30718,
+      "problem_results": "+1 + -7 . -5 . . +10 . . .",
+      "award_title": "III darajali diplom",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 47
+    },
+    {
+      "key": "q26:team:f729abbf12272419",
+      "team": {
+        "name": "Cyber",
+        "country_code": "UZB",
+        "school": "Cyber University",
+        "roster": "Abduvokhidov, Azimjonov, Ergashev"
+      },
+      "rank": 48,
+      "score": 3,
+      "penalty_seconds": 34746,
+      "problem_results": "+ +1 +8 . -8 . . -8 . . .",
+      "award_title": "III darajali diplom",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 48
+    },
+    {
+      "key": "q26:team:ea91e8f6ec14baae",
+      "team": {
+        "name": "ASU_Eagles",
+        "country_code": "UZB",
+        "school": "Andijan State University",
+        "roster": "Maksumov, Muxtoraliyev, Turdiyev"
+      },
+      "rank": 49,
+      "score": 3,
+      "penalty_seconds": 41831,
+      "problem_results": "+3 + +20 . -3 . . -28 . . .",
+      "award_title": "III darajali diplom",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 49
+    },
+    {
+      "key": "q26:team:3c0c08c378142fc5",
+      "team": {
+        "name": "Super coder",
+        "country_code": "UZB",
+        "school": "Bukhara State University",
+        "roster": "Azimov, Badriddinova, Nuritdinov"
+      },
+      "rank": 50,
+      "score": 2,
+      "penalty_seconds": 1055,
+      "problem_results": "+ + -9 . -4 . . -2 . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 50
+    },
+    {
+      "key": "q26:team:a467da82da540f56",
+      "team": {
+        "name": "Ace",
+        "country_code": "UZB",
+        "school": "Bukhara State University",
+        "roster": "Dilmurodova, Nasilloyeva, Raupov"
+      },
+      "rank": 51,
+      "score": 2,
+      "penalty_seconds": 1499,
+      "problem_results": "+ + -5 . -4 . . -1 . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 51
+    },
+    {
+      "key": "q26:team:10a0d424f76e3813",
+      "team": {
+        "name": "Infinitives",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies",
+        "roster": "Abduraimov, Jorayev, Sotiboldiyev"
+      },
+      "rank": 52,
+      "score": 2,
+      "penalty_seconds": 2473,
+      "problem_results": "+ + -5 . -6 . -1 -6 . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 52
+    },
+    {
+      "key": "q26:team:cbc6c747bde3251c",
+      "team": {
+        "name": "It's Wrong",
+        "country_code": "UZB",
+        "school": "Namangan State University",
+        "roster": "Rayimjonova, Toirxanov, Tursunpo‘latova"
+      },
+      "rank": 53,
+      "score": 2,
+      "penalty_seconds": 2532,
+      "problem_results": "+ +1 -13 . -6 . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 53
+    },
+    {
+      "key": "q26:team:dfa4587f6732fbb5",
+      "team": {
+        "name": "INVAR",
+        "country_code": "UZB",
+        "school": "Al-Khwarizmi University",
+        "roster": "Karimov, Oktyabrov, Xasanov"
+      },
+      "rank": 54,
+      "score": 2,
+      "penalty_seconds": 2828,
+      "problem_results": "+ + -5 . -3 . -3 -7 . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 54
+    },
+    {
+      "key": "q26:team:a756741a2e052306",
+      "team": {
+        "name": "(Nodirbek) don't be shocked",
+        "country_code": "UZB",
+        "school": "Namangan State University",
+        "roster": "Jo‘rayeva, Muhammadiev, SULTONMURODOVA"
+      },
+      "rank": 55,
+      "score": 2,
+      "penalty_seconds": 3269,
+      "problem_results": "+ +1 -17 . -1 . . . . . -6",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 55
+    },
+    {
+      "key": "q26:team:2d6127b506cb12f1",
+      "team": {
+        "name": "Algo Masters",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies",
+        "roster": "Baxriddinov, Shavkatov, xojamqulov"
+      },
+      "rank": 56,
+      "score": 2,
+      "penalty_seconds": 4048,
+      "problem_results": "+ + -3 . . . -1 . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 56
+    },
+    {
+      "key": "q26:team:8c765f98fcd0ce73",
+      "team": {
+        "name": "Hope",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies",
+        "roster": "Begaliyev, Bobojonov, Obidjonov"
+      },
+      "rank": 57,
+      "score": 2,
+      "penalty_seconds": 4232,
+      "problem_results": "+ + -5 . -5 . -1 -4 . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 57
+    },
+    {
+      "key": "q26:team:5374afd30b1f165b",
+      "team": {
+        "name": "Honored1s",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University",
+        "roster": "Abdimuradov, Jumayev, Sharifboyev"
+      },
+      "rank": 58,
+      "score": 2,
+      "penalty_seconds": 4855,
+      "problem_results": "+2 + -1 . -1 . -2 . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 58
+    },
+    {
+      "key": "q26:team:b8833d87bf5d7e8e",
+      "team": {
+        "name": "ByteForce",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University",
+        "roster": "Jumayev, Kozimov, Toʻlqinjonov"
+      },
+      "rank": 59,
+      "score": 2,
+      "penalty_seconds": 5188,
+      "problem_results": "+ +1 -3 . -5 . -3 . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 59
+    },
+    {
+      "key": "q26:team:4e19895d83ec055a",
+      "team": {
+        "name": "TriCore",
+        "country_code": "UZB",
+        "school": "University of Digital Economics and Agrotechnologies",
+        "roster": "Choriyev, Mamazoxidov, Rafiqov"
+      },
+      "rank": 60,
+      "score": 2,
+      "penalty_seconds": 5317,
+      "problem_results": "+ + -2 . -1 . . -3 . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 60
+    },
+    {
+      "key": "q26:team:da206ea43bf3ca30",
+      "team": {
+        "name": "Ultra Bangers",
+        "country_code": "UZB",
+        "school": "Webster University in Tashkent",
+        "roster": "Jo'raqulov, Mirvaliyev, Ubaydulloyev"
+      },
+      "rank": 61,
+      "score": 2,
+      "penalty_seconds": 5515,
+      "problem_results": "+ + -2 . -5 . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 61
+    },
+    {
+      "key": "q26:team:b9e2d1fb9809cc11",
+      "team": {
+        "name": "AVANGARD",
+        "country_code": "UZB",
+        "school": "University of Military Security and Defense of Uzbekistan",
+        "roster": "O'zbekov, Ro'ziyev, Yoqubjonov"
+      },
+      "rank": 62,
+      "score": 2,
+      "penalty_seconds": 5670,
+      "problem_results": "+ + -3 . -4 . -1 -5 . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 62
+    },
+    {
+      "key": "q26:team:1752604b17d00efb",
+      "team": {
+        "name": "Solomon",
+        "country_code": "UZB",
+        "school": "Tashkent State University of Economics",
+        "roster": "Khursandov, Maxmudov, Sulaymonov"
+      },
+      "rank": 63,
+      "score": 2,
+      "penalty_seconds": 5920,
+      "problem_results": "+ + -2 . -4 . . -1 . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 63
+    },
+    {
+      "key": "q26:team:f278ac358046c8bb",
+      "team": {
+        "name": "Crazy devs",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies",
+        "roster": "Ahrorov, Habibullayev, Yoqubov"
+      },
+      "rank": 64,
+      "score": 2,
+      "penalty_seconds": 5942,
+      "problem_results": "+1 + -6 . -3 . . -4 . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 64
+    },
+    {
+      "key": "q26:team:e27604d45797ea26",
+      "team": {
+        "name": "ASU_AI",
+        "country_code": "UZB",
+        "school": "Andijan State University",
+        "roster": "Abdulkhaev, ABDULXAYEV, Otuzov"
+      },
+      "rank": 65,
+      "score": 2,
+      "penalty_seconds": 6120,
+      "problem_results": "+2 +1 -6 . -7 . -6 -9 . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 65
+    },
+    {
+      "key": "q26:team:0d3074a3be129e51",
+      "team": {
+        "name": "TSUE_N1",
+        "country_code": "UZB",
+        "school": "Tashkent State University of Economics",
+        "roster": "Bahodirov, Bahramov, Numonov"
+      },
+      "rank": 66,
+      "score": 2,
+      "penalty_seconds": 6145,
+      "problem_results": "+2 +1 -14 . -8 . -3 -8 . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 66
+    },
+    {
+      "key": "q26:team:e95d85fa51bf4942",
+      "team": {
+        "name": "ASU_Universe",
+        "country_code": "UZB",
+        "school": "Andijan State University",
+        "roster": "Abdumutalipova, Nematillayeva, Umaraliyeva"
+      },
+      "rank": 67,
+      "score": 2,
+      "penalty_seconds": 6277,
+      "problem_results": "+ +1 -5 . -1 . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 67
+    },
+    {
+      "key": "q26:team:1a255e1609327466",
+      "team": {
+        "name": "942-24",
+        "country_code": "UZB",
+        "school": "Urgench State University",
+        "roster": "Boltaboyev, Ergashboyev, Oʻrinboyev"
+      },
+      "rank": 68,
+      "score": 2,
+      "penalty_seconds": 6295,
+      "problem_results": "+1 + -9 . -2 . . -5 . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 68
+    },
+    {
+      "key": "q26:team:83835e369eba2720",
+      "team": {
+        "name": "Big O",
+        "country_code": "UZB",
+        "school": "Inha University in Tashkent",
+        "roster": "Isroilov, Karimov, Rahmatjonov"
+      },
+      "rank": 69,
+      "score": 2,
+      "penalty_seconds": 6462,
+      "problem_results": "+ +2 -7 . -5 . . -1 . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 69
+    },
+    {
+      "key": "q26:team:98a66e9745c9cb5e",
+      "team": {
+        "name": "Trial",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies",
+        "roster": "Mullaboyev, O'rinov, Toshqulov"
+      },
+      "rank": 70,
+      "score": 2,
+      "penalty_seconds": 7007,
+      "problem_results": "+ + -6 . -4 . -1 -2 . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 70
+    },
+    {
+      "key": "q26:team:86eeb6b2f61fc15c",
+      "team": {
+        "name": "CodeUnity",
+        "country_code": "UZB",
+        "school": "Westminster International University in Tashkent",
+        "roster": "Agzamova, Faxriddinova, Rustamova"
+      },
+      "rank": 71,
+      "score": 2,
+      "penalty_seconds": 7142,
+      "problem_results": "+ +2 -5 . -4 . . -5 . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 71
+    },
+    {
+      "key": "q26:team:5ee4b7688aaf81ba",
+      "team": {
+        "name": "Elite Coders",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies",
+        "roster": "Berdiyev, Kabirov, Vaqqosov"
+      },
+      "rank": 72,
+      "score": 2,
+      "penalty_seconds": 7338,
+      "problem_results": "+ +1 -21 . -7 . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 72
+    },
+    {
+      "key": "q26:team:4f072a97e4b80ba9",
+      "team": {
+        "name": "NUUZ_5",
+        "country_code": "UZB",
+        "school": "National University of Uzbekistan",
+        "roster": "Rustamov, Safarov, Yaxshiboyev"
+      },
+      "rank": 73,
+      "score": 2,
+      "penalty_seconds": 7466,
+      "problem_results": "+ + . . . . . -2 . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 73
+    },
+    {
+      "key": "q26:team:a9119306dcbece8f",
+      "team": {
+        "name": "Dream Team",
+        "country_code": "UZB",
+        "school": "Samarkand State University",
+        "roster": "Karimov, Karimov, Yuldoshev"
+      },
+      "rank": 74,
+      "score": 2,
+      "penalty_seconds": 7751,
+      "problem_results": "+ +4 -5 . -3 . -4 -8 . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 74
+    },
+    {
+      "key": "q26:team:172c0208a2eee91a",
+      "team": {
+        "name": "NewUU2",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University",
+        "roster": "Ibodov, Kenjayeva, Normamatov"
+      },
+      "rank": 75,
+      "score": 2,
+      "penalty_seconds": 8051,
+      "problem_results": "+ + -2 . -1 . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 75
+    },
+    {
+      "key": "q26:team:b0e4b56e9c9ced41",
+      "team": {
+        "name": "CSU Byte Force",
+        "country_code": "UZB",
+        "school": "Cyber University",
+        "roster": "Abdullayev, Komilov, Muxiddinov"
+      },
+      "rank": 76,
+      "score": 2,
+      "penalty_seconds": 8144,
+      "problem_results": "+ +2 -10 . -1 . . -1 . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 76
+    },
+    {
+      "key": "q26:team:f152cce9456feac8",
+      "team": {
+        "name": "Megamind",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies",
+        "roster": "Ba'diyev, Sardorbek, Yuldashev"
+      },
+      "rank": 77,
+      "score": 2,
+      "penalty_seconds": 8157,
+      "problem_results": "+ +2 -19 . -1 -2 -4 . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 77
+    },
+    {
+      "key": "q26:team:1697eea4e7fdbf22",
+      "team": {
+        "name": "jspu_codex",
+        "country_code": "UZB",
+        "school": "Jizzakh State Pedagogical University",
+        "roster": "Mamasharibov, QODIROV, SHERMATOV"
+      },
+      "rank": 78,
+      "score": 2,
+      "penalty_seconds": 9008,
+      "problem_results": "+ + -1 . -1 . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 78
+    },
+    {
+      "key": "q26:team:e5b75e5cae10423b",
+      "team": {
+        "name": "Naah",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies",
+        "roster": "Choriyeva, Sidikov, Usmonova"
+      },
+      "rank": 79,
+      "score": 2,
+      "penalty_seconds": 9258,
+      "problem_results": "+1 +1 -3 . -2 . -1 -1 . . -3",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 79
+    },
+    {
+      "key": "q26:team:2e5592d2803e8f37",
+      "team": {
+        "name": "Divergent",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University",
+        "roster": "Eraliyeva, Ibadlayeva, Muxitdinova"
+      },
+      "rank": 80,
+      "score": 2,
+      "penalty_seconds": 9497,
+      "problem_results": "+ +2 -4 . -6 . -3 -3 . . -1",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 80
+    },
+    {
+      "key": "q26:team:5904798e004ab0cc",
+      "team": {
+        "name": "Winners",
+        "country_code": "UZB",
+        "school": "Fergana State Technical University",
+        "roster": "Abdullajonov, Orifjonov, Primberdiyev"
+      },
+      "rank": 81,
+      "score": 2,
+      "penalty_seconds": 9817,
+      "problem_results": "+ + -3 . -4 . -2 . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 81
+    },
+    {
+      "key": "q26:team:9ab3f191dd509f32",
+      "team": {
+        "name": "MLEngineers",
+        "country_code": "UZB",
+        "school": "National University of Uzbekistan",
+        "roster": "Abduazizova, Ibrohimov, Malikov"
+      },
+      "rank": 82,
+      "score": 2,
+      "penalty_seconds": 9849,
+      "problem_results": "+ +1 -4 . -1 . . -5 . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 82
+    },
+    {
+      "key": "q26:team:48811728c6aeaf1a",
+      "team": {
+        "name": "Trinary",
+        "country_code": "UZB",
+        "school": "Al-Khwarizmi University",
+        "roster": "Ergasheva, Ollanazarov, Omonboyeva"
+      },
+      "rank": 83,
+      "score": 2,
+      "penalty_seconds": 11031,
+      "problem_results": "+ +1 -1 . -2 . -2 -1 . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 83
+    },
+    {
+      "key": "q26:team:3c3501147f944aef",
+      "team": {
+        "name": "JBNUU_Masters",
+        "country_code": "UZB",
+        "school": "Jizzakh branch of National University of Uzbekistan",
+        "roster": "Muhammadiyev, Raxmonqulov, Tolibjon"
+      },
+      "rank": 84,
+      "score": 2,
+      "penalty_seconds": 11081,
+      "problem_results": "+1 + -8 . -3 . . -4 . . -2",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 84
+    },
+    {
+      "key": "q26:team:d9869d3ebf1bb476",
+      "team": {
+        "name": "ANS",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University",
+        "roster": "Ibroximov, Saparaliyev, Tojiboyev"
+      },
+      "rank": 85,
+      "score": 2,
+      "penalty_seconds": 11149,
+      "problem_results": "+2 +1 -2 . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 85
+    },
+    {
+      "key": "q26:team:9c71721e35cef6c9",
+      "team": {
+        "name": "gavagroup",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies",
+        "roster": "Mubillayev, Olimov, Vaqqosov"
+      },
+      "rank": 86,
+      "score": 2,
+      "penalty_seconds": 11423,
+      "problem_results": "+4 +2 -18 . . . . -2 . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 86
+    },
+    {
+      "key": "q26:team:c46b5a5bd11426e6",
+      "team": {
+        "name": "Lord of the Strings",
+        "country_code": "UZB",
+        "school": "American University of Technology in Tashkent",
+        "roster": "Aliyev, Khaydarov, Xolmamatov"
+      },
+      "rank": 87,
+      "score": 2,
+      "penalty_seconds": 11973,
+      "problem_results": "+ +2 -16 . -3 . -1 . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 87
+    },
+    {
+      "key": "q26:team:0a156563bdba7a34",
+      "team": {
+        "name": "Hackers",
+        "country_code": "UZB",
+        "school": "Samarkand State University",
+        "roster": "Ermalaev, Murtazayev, Shukurov"
+      },
+      "rank": 88,
+      "score": 2,
+      "penalty_seconds": 12122,
+      "problem_results": "+2 +1 -13 . -4 . . . . . -1",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 88
+    },
+    {
+      "key": "q26:team:51a81e3a6c87fd29",
+      "team": {
+        "name": "Aspasia",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies",
+        "roster": "Aytmuratova, Ergasheva, Kobeysinova"
+      },
+      "rank": 89,
+      "score": 2,
+      "penalty_seconds": 12575,
+      "problem_results": "+ -3 -2 . -1 . . +1 . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 89
+    },
+    {
+      "key": "q26:team:f8f27e2be786a0f3",
+      "team": {
+        "name": "Turan",
+        "country_code": "UZB",
+        "school": "Turan International University",
+        "roster": "Inomboyev, Obidjanov, Yunusov"
+      },
+      "rank": 90,
+      "score": 2,
+      "penalty_seconds": 13081,
+      "problem_results": "+2 +1 -10 . -2 . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 90
+    },
+    {
+      "key": "q26:team:2373c9ad63fdfd89",
+      "team": {
+        "name": "ProCoders",
+        "country_code": "UZB",
+        "school": "Fergana State Technical University",
+        "roster": "Abdumutalov, Ahmadaliev, Rahimov"
+      },
+      "rank": 91,
+      "score": 2,
+      "penalty_seconds": 13198,
+      "problem_results": "+ + -5 . . . . -5 . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 91
+    },
+    {
+      "key": "q26:team:c31359cd090750ad",
+      "team": {
+        "name": "-vibe",
+        "country_code": "UZB",
+        "school": "American University of Technology in Tashkent",
+        "roster": "Ernazarova, Iskandarov, Nazarov"
+      },
+      "rank": 92,
+      "score": 2,
+      "penalty_seconds": 13361,
+      "problem_results": "+2 +2 -6 . -4 . . -3 . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 92
+    },
+    {
+      "key": "q26:team:19bf222922611fbf",
+      "team": {
+        "name": "Prime Minds",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies",
+        "roster": "Ibrohimov, Rahmonov, Saidov"
+      },
+      "rank": 93,
+      "score": 2,
+      "penalty_seconds": 13450,
+      "problem_results": "+ +1 -2 . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 93
+    },
+    {
+      "key": "q26:team:e1f3ad1779136f87",
+      "team": {
+        "name": "UnkownTeam",
+        "country_code": "UZB",
+        "school": "Tashkent branch of Moscow State University",
+        "roster": "Babadzhanov, Fazliddinov, Ionov"
+      },
+      "rank": 94,
+      "score": 2,
+      "penalty_seconds": 14115,
+      "problem_results": "+ + -2 . . . -1 -4 . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 94
+    },
+    {
+      "key": "q26:team:d0067cad9a63e081",
+      "team": {
+        "name": "Infinity",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies",
+        "roster": "Alimuradov, Ibrohimov, Jalolov"
+      },
+      "rank": 95,
+      "score": 2,
+      "penalty_seconds": 14257,
+      "problem_results": "+ +6 -5 . -5 . -7 -4 . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 95
+    },
+    {
+      "key": "q26:team:b8a098e9233b4c5f",
+      "team": {
+        "name": "BrutoForce",
+        "country_code": "UZB",
+        "school": "National University of Uzbekistan",
+        "roster": "Baxranov, Baxronov, Masharipov"
+      },
+      "rank": 96,
+      "score": 2,
+      "penalty_seconds": 14425,
+      "problem_results": "+ +2 -13 . -1 . -1 -3 . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 96
+    },
+    {
+      "key": "q26:team:a35977db0324a4e7",
+      "team": {
+        "name": "BallOne",
+        "country_code": "UZB",
+        "school": "Samarkand State University",
+        "roster": "Fayzullayev, Habibov, Umerov"
+      },
+      "rank": 97,
+      "score": 2,
+      "penalty_seconds": 14448,
+      "problem_results": "+ +6 -6 . -9 . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 97
+    },
+    {
+      "key": "q26:team:429dddb99353bec7",
+      "team": {
+        "name": "ASU_ComEng",
+        "country_code": "UZB",
+        "school": "Andijan State University",
+        "roster": "Abdurasul, Azimjonov, Zamonov"
+      },
+      "rank": 98,
+      "score": 2,
+      "penalty_seconds": 14984,
+      "problem_results": "+ +3 -7 . -3 . -3 -2 . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 98
+    },
+    {
+      "key": "q26:team:4eae733676f38827",
+      "team": {
+        "name": "Off by one",
+        "country_code": "UZB",
+        "school": "Fergana State Technical University",
+        "roster": "Bekboyev, Ibragimjanov, Xonimqulov"
+      },
+      "rank": 99,
+      "score": 2,
+      "penalty_seconds": 15492,
+      "problem_results": "+ +4 -2 -1 . . -4 -3 . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 99
+    },
+    {
+      "key": "q26:team:2fc406132745aaff",
+      "team": {
+        "name": "Code Benders",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies",
+        "roster": "Axmadjanov, Olimxo'jayev, Ravshanov"
+      },
+      "rank": 100,
+      "score": 2,
+      "penalty_seconds": 15824,
+      "problem_results": "+3 + -1 . -3 . . -5 . . -2",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 100
+    },
+    {
+      "key": "q26:team:06b87af96259f07e",
+      "team": {
+        "name": "Velvet Venom",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies",
+        "roster": "G'ofurova, Raxmonberdiyeva, Xusanboyeva"
+      },
+      "rank": 101,
+      "score": 2,
+      "penalty_seconds": 16279,
+      "problem_results": "+4 +1 -5 . -1 . -7 -6 . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 101
+    },
+    {
+      "key": "q26:team:5f8e84b8174cbe23",
+      "team": {
+        "name": "Yappucino",
+        "country_code": "UZB",
+        "school": "Central Asian University",
+        "roster": "Abdusattorov, Muhammadjon, Rajabov"
+      },
+      "rank": 102,
+      "score": 2,
+      "penalty_seconds": 17863,
+      "problem_results": "+ +2 -9 . -1 . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 102
+    },
+    {
+      "key": "q26:team:4088c4ad1f9c1d04",
+      "team": {
+        "name": "finita_automata",
+        "country_code": "UZB",
+        "school": "Inha University in Tashkent",
+        "roster": "Baxromjonov, Kim, Pulatov"
+      },
+      "rank": 103,
+      "score": 2,
+      "penalty_seconds": 18101,
+      "problem_results": "+4 +2 -8 . . . -3 -1 . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 103
+    },
+    {
+      "key": "q26:team:2df940623686f66b",
+      "team": {
+        "name": "AlgoRythm",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University",
+        "roster": "Abdumajitov, Urazmetov, Yashnarbekov"
+      },
+      "rank": 104,
+      "score": 2,
+      "penalty_seconds": 18534,
+      "problem_results": "+ +6 -6 . -5 . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 104
+    },
+    {
+      "key": "q26:team:37bff951e2520000",
+      "team": {
+        "name": "BBF",
+        "country_code": "UZB",
+        "school": "Inha University in Tashkent",
+        "roster": "Egamov, Murodkulov, Saidjanov"
+      },
+      "rank": 105,
+      "score": 2,
+      "penalty_seconds": 18968,
+      "problem_results": "+ +3 . . -2 . . -4 . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 105
+    },
+    {
+      "key": "q26:team:6f1021bf365fa2cf",
+      "team": {
+        "name": "Centopia",
+        "country_code": "UZB",
+        "school": "Westminster International University in Tashkent",
+        "roster": "Abdullayeva, Agitaeva, Kadirbekova"
+      },
+      "rank": 106,
+      "score": 2,
+      "penalty_seconds": 20192,
+      "problem_results": "+ +1 -3 . -2 . -3 . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 106
+    },
+    {
+      "key": "q26:team:630c752585e70694",
+      "team": {
+        "name": "KIUT Leaders",
+        "country_code": "UZB",
+        "school": "Kimyo International University in Tashkent",
+        "roster": "Alimxo'jayev, Baxtiyorov, Muradov"
+      },
+      "rank": 107,
+      "score": 2,
+      "penalty_seconds": 20771,
+      "problem_results": "+ + -7 . . . -3 -1 . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 107
+    },
+    {
+      "key": "q26:team:6a0f94f8ccbddfad",
+      "team": {
+        "name": "FSTU XMS",
+        "country_code": "UZB",
+        "school": "Fergana State Technical University",
+        "roster": "Abdujalilov, Mahmudov, Muminov"
+      },
+      "rank": 108,
+      "score": 2,
+      "penalty_seconds": 20917,
+      "problem_results": "+ +3 -3 . -2 . -3 . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 108
+    },
+    {
+      "key": "q26:team:4bc50fb322c76fa0",
+      "team": {
+        "name": "Kvant",
+        "country_code": "UZB",
+        "school": "University of Military Security and Defense of Uzbekistan",
+        "roster": "Orifjonov, Shakarov, Shohrux"
+      },
+      "rank": 109,
+      "score": 2,
+      "penalty_seconds": 21738,
+      "problem_results": "+2 +5 -2 . -2 . . -5 . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 109
+    },
+    {
+      "key": "q26:team:059b26f1e0f45558",
+      "team": {
+        "name": "Tri Pechenki",
+        "country_code": "UZB",
+        "school": "Japan Digital University",
+        "roster": "Habibullohxojaev, Ibroximov, Xurramova"
+      },
+      "rank": 110,
+      "score": 2,
+      "penalty_seconds": 22450,
+      "problem_results": "+1 +6 -1 . -11 . . -2 . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 110
+    },
+    {
+      "key": "q26:team:e44a1bcbf4437091",
+      "team": {
+        "name": "Primordials",
+        "country_code": "UZB",
+        "school": "Fergana State Technical University",
+        "roster": "Rahmiddin, Timur, Zoxidov"
+      },
+      "rank": 111,
+      "score": 2,
+      "penalty_seconds": 23711,
+      "problem_results": "+ +7 -6 . . . -8 . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 111
+    },
+    {
+      "key": "q26:team:89125eb7547135ec",
+      "team": {
+        "name": "ORA Team",
+        "country_code": "UZB",
+        "school": "Tashkent Institute of Irrigation and Agriculture Mechanization Engineers",
+        "roster": "Ivatov, Mirzaqulov, O’roqov"
+      },
+      "rank": 112,
+      "score": 2,
+      "penalty_seconds": 25382,
+      "problem_results": "+3 +3 -19 . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 112
+    },
+    {
+      "key": "q26:team:08d1623c441b55a6",
+      "team": {
+        "name": "C4",
+        "country_code": "UZB",
+        "school": "Urgench State University",
+        "roster": "Egamberdiyev, Qadirberganov, Qurbonov"
+      },
+      "rank": 113,
+      "score": 2,
+      "penalty_seconds": 25885,
+      "problem_results": "+ +15 -3 . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 113
+    },
+    {
+      "key": "q26:team:0f44ff0e57441b89",
+      "team": {
+        "name": "Phoenix",
+        "country_code": "UZB",
+        "school": "Inha University in Tashkent",
+        "roster": "Jumaboyev, Xo'jayev, Xudoyarov"
+      },
+      "rank": 114,
+      "score": 2,
+      "penalty_seconds": 30247,
+      "problem_results": "+ +11 -2 . -1 . . -7 . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 114
+    },
+    {
+      "key": "q26:team:da1c67c22b19c691",
+      "team": {
+        "name": "CyberSamSU",
+        "country_code": "UZB",
+        "school": "Samarkand State University",
+        "roster": "Abduhalimov, Jumaboyev, Shodiyev"
+      },
+      "rank": 115,
+      "score": 2,
+      "penalty_seconds": 30556,
+      "problem_results": "+3 +5 -7 . -2 . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 115
+    },
+    {
+      "key": "q26:team:d90280dcbc58eaf9",
+      "team": {
+        "name": "Zefir",
+        "country_code": "UZB",
+        "school": "International Islamic Academy of Uzbekistan",
+        "roster": "To'rabekova, Toshkulova, Tuxtabayeva Muxlisa"
+      },
+      "rank": 116,
+      "score": 2,
+      "penalty_seconds": 31695,
+      "problem_results": "+ +4 -9 . -5 . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 116
+    },
+    {
+      "key": "q26:team:81072e3db1c10aef",
+      "team": {
+        "name": "ARDENT SOFT",
+        "country_code": "UZB",
+        "school": "Urgench State University",
+        "roster": "Marimov, Qo'ziboyeva, Urunov"
+      },
+      "rank": 117,
+      "score": 2,
+      "penalty_seconds": 35541,
+      "problem_results": "+ +16 -6 . . . -4 -6 . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 117
+    },
+    {
+      "key": "q26:team:8da1b7ce45d98fb9",
+      "team": {
+        "name": "Novique",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies",
+        "roster": "Komilov, Saidova, Tursunaliyev"
+      },
+      "rank": 118,
+      "score": 2,
+      "penalty_seconds": 40131,
+      "problem_results": "+1 +7 . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 118
+    },
+    {
+      "key": "q26:team:d2cd4ce9b4b4aad4",
+      "team": {
+        "name": "Brain Bytes",
+        "country_code": "UZB",
+        "school": "Samarkand State University",
+        "roster": "Jasmina, Muminova, Saidxonova"
+      },
+      "rank": 119,
+      "score": 2,
+      "penalty_seconds": 44167,
+      "problem_results": "+3 +11 -3 . -2 . -5 . . . -1",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 119
+    },
+    {
+      "key": "q26:team:6803483c0a2fcb23",
+      "team": {
+        "name": "ALFA",
+        "country_code": "UZB",
+        "school": "Tashkent Institute of Chemical Technology",
+        "roster": "Adhamov, Qarshiboyev, To'xtaboyev"
+      },
+      "rank": 120,
+      "score": 1,
+      "penalty_seconds": 909,
+      "problem_results": "+ -2 -2 -1 -1 -1 -1 -3 -1 -1 -1",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 120
+    },
+    {
+      "key": "q26:team:dc2dbacb3ca1edc3",
+      "team": {
+        "name": "ASTI2026",
+        "country_code": "UZB",
+        "school": "Andijan State Technical Institute",
+        "roster": "Mirzadavlatov, Nishonov, Umarov"
+      },
+      "rank": 121,
+      "score": 1,
+      "penalty_seconds": 1203,
+      "problem_results": "+ -11 -3 . . . -12 . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 121
+    },
+    {
+      "key": "q26:team:ac848864d4cd16d4",
+      "team": {
+        "name": "NUUz1",
+        "country_code": "UZB",
+        "school": "National University of Uzbekistan",
+        "roster": "Mamadiyorov, Panjiev, Usmonov"
+      },
+      "rank": 122,
+      "score": 1,
+      "penalty_seconds": 1221,
+      "problem_results": "+ -2 -3 . . . -2 . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 122
+    },
+    {
+      "key": "q26:team:2b0b4de2be684ed8",
+      "team": {
+        "name": "Golden Dawn",
+        "country_code": "UZB",
+        "school": "Samarkand State University",
+        "roster": "Nazarov, Ostonov, Sunnatov"
+      },
+      "rank": 123,
+      "score": 1,
+      "penalty_seconds": 1912,
+      "problem_results": "+1 -3 . . . . . -1 . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 123
+    },
+    {
+      "key": "q26:team:ca80fdf769702c2d",
+      "team": {
+        "name": "United",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies",
+        "roster": "Karimov, Olimov, Shokirov"
+      },
+      "rank": 124,
+      "score": 1,
+      "penalty_seconds": 2214,
+      "problem_results": "+ -2 . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 124
+    },
+    {
+      "key": "q26:team:e5a1de33e4d32ce0",
+      "team": {
+        "name": "Code Crusaders",
+        "country_code": "UZB",
+        "school": "Andijan State Pedagogical Institute",
+        "roster": "Muhriddin, Sarvarbek, Sulaymonova"
+      },
+      "rank": 125,
+      "score": 1,
+      "penalty_seconds": 2221,
+      "problem_results": "+1 . . . . . -1 . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 125
+    },
+    {
+      "key": "q26:team:1e269af75eb05544",
+      "team": {
+        "name": "Notorious",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies",
+        "roster": "Rasuljonov, Vaqqosov, VAXOBJONOV"
+      },
+      "rank": 126,
+      "score": 1,
+      "penalty_seconds": 2457,
+      "problem_results": "+ -1 -2 . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 126
+    },
+    {
+      "key": "q26:team:a1f16ae2c95225be",
+      "team": {
+        "name": "Momentum zero",
+        "country_code": "UZB",
+        "school": "Urgench State University",
+        "roster": "Mominboyeva, Ollayorova, Rahimberganova"
+      },
+      "rank": 127,
+      "score": 1,
+      "penalty_seconds": 2561,
+      "problem_results": "+1 -4 -1 . . . . -2 . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 127
+    },
+    {
+      "key": "q26:team:ef97d7d497ad9114",
+      "team": {
+        "name": "ASTI1",
+        "country_code": "UZB",
+        "school": "Andijan State Technical Institute",
+        "roster": "Abduxalimova, Bobojonov, Olimova"
+      },
+      "rank": 128,
+      "score": 1,
+      "penalty_seconds": 2599,
+      "problem_results": "+ -6 -1 . -1 -3 -4 -3 -1 -1 .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 128
+    },
+    {
+      "key": "q26:team:f2dda15d2642bd57",
+      "team": {
+        "name": "WonderFull",
+        "country_code": "UZB",
+        "school": "Namangan State University",
+        "roster": "Abduraxmonova, Akramjonova, Xujanova"
+      },
+      "rank": 129,
+      "score": 1,
+      "penalty_seconds": 2876,
+      "problem_results": "+ . -8 . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 129
+    },
+    {
+      "key": "q26:team:5069e3cf68b58973",
+      "team": {
+        "name": "NUUz3",
+        "country_code": "UZB",
+        "school": "National University of Uzbekistan",
+        "roster": "Arifjanov, Jo'rayev, Nasrullayev"
+      },
+      "rank": 130,
+      "score": 1,
+      "penalty_seconds": 3209,
+      "problem_results": "+ . -11 . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 130
+    },
+    {
+      "key": "q26:team:f136c0eb036d2685",
+      "team": {
+        "name": "IDK",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies",
+        "roster": "Maxkamova, Sultonov, Yusupova"
+      },
+      "rank": 131,
+      "score": 1,
+      "penalty_seconds": 3672,
+      "problem_results": "+ -1 -5 . . . -1 . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 131
+    },
+    {
+      "key": "q26:team:9db22d416e293660",
+      "team": {
+        "name": "Obsidian",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University",
+        "roster": "Ergashev, Khabibullaev, Umarxojayev"
+      },
+      "rank": 132,
+      "score": 1,
+      "penalty_seconds": 4305,
+      "problem_results": "+ -26 -6 . . -1 . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 132
+    },
+    {
+      "key": "q26:team:6402a5d287024f12",
+      "team": {
+        "name": "404 brain not found",
+        "country_code": "UZB",
+        "school": "Westminster International University in Tashkent",
+        "roster": "Baxodirov, Brusentsov, Nabi"
+      },
+      "rank": 133,
+      "score": 1,
+      "penalty_seconds": 4862,
+      "problem_results": "+ -4 . . -1 . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 133
+    },
+    {
+      "key": "q26:team:8a716159a6854658",
+      "team": {
+        "name": "Kernel",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University",
+        "roster": "Abdulakimova, Maxmudova, Uralova"
+      },
+      "rank": 134,
+      "score": 1,
+      "penalty_seconds": 5168,
+      "problem_results": "+ -1 . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 134
+    },
+    {
+      "key": "q26:team:81ac889a91fdb3a0",
+      "team": {
+        "name": "Brainrot gang",
+        "country_code": "UZB",
+        "school": "Ajou University in Tashkent",
+        "roster": "Ganiyev, Tohirov, Yaxyayev"
+      },
+      "rank": 135,
+      "score": 1,
+      "penalty_seconds": 5435,
+      "problem_results": "+ -7 -3 -1 . . -1 . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 135
+    },
+    {
+      "key": "q26:team:a39f002e96205239",
+      "team": {
+        "name": "TIU_2",
+        "country_code": "UZB",
+        "school": "Tashkent International University",
+        "roster": "Bahtiyorov, Inomiddinov, Sharafiddinov"
+      },
+      "rank": 136,
+      "score": 1,
+      "penalty_seconds": 5738,
+      "problem_results": "+1 . -3 . . . -4 . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 136
+    },
+    {
+      "key": "q26:team:23b2d5dae0a87cf9",
+      "team": {
+        "name": "Cybersecurity",
+        "country_code": "UZB",
+        "school": "Gulistan State University",
+        "roster": "Nurmaxamadov, Rayimjonov, Sunnatullaev"
+      },
+      "rank": 137,
+      "score": 1,
+      "penalty_seconds": 5771,
+      "problem_results": "+ -1 -1 -1 -1 -1 -2 -1 -1 -1 -1",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 137
+    },
+    {
+      "key": "q26:team:5d114e7f7a1b05d0",
+      "team": {
+        "name": "Loopback",
+        "country_code": "UZB",
+        "school": "University of Military Security and Defense of Uzbekistan",
+        "roster": "Boltayev, Muxammadali, Tursunov"
+      },
+      "rank": 138,
+      "score": 1,
+      "penalty_seconds": 6338,
+      "problem_results": "+1 -1 -4 . -1 . . . . -1 .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 138
+    },
+    {
+      "key": "q26:team:fc799da2088d4e67",
+      "team": {
+        "name": "Developers",
+        "country_code": "UZB",
+        "school": "Inha University in Tashkent",
+        "roster": "Madaminov, PARPIYEV, Zoxidov"
+      },
+      "rank": 139,
+      "score": 1,
+      "penalty_seconds": 7005,
+      "problem_results": "+ -3 -3 . -1 . -2 . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 139
+    },
+    {
+      "key": "q26:team:f580555a67e6479e",
+      "team": {
+        "name": "TechGirls",
+        "country_code": "UZB",
+        "school": "Bukhara State University",
+        "roster": "Aziza, Hazratova, Zarina"
+      },
+      "rank": 140,
+      "score": 1,
+      "penalty_seconds": 7171,
+      "problem_results": "+ -7 -4 . . . -4 . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 140
+    },
+    {
+      "key": "q26:team:da7b54a6a0aa079b",
+      "team": {
+        "name": "Focus Tech",
+        "country_code": "UZB",
+        "school": "Fergana State Technical University",
+        "roster": "Abdurashidov, Miraxmedov, Sattorov"
+      },
+      "rank": 141,
+      "score": 1,
+      "penalty_seconds": 7296,
+      "problem_results": "+ -1 . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 141
+    },
+    {
+      "key": "q26:team:c72f12b27d47fb4e",
+      "team": {
+        "name": "FutureDevs",
+        "country_code": "UZB",
+        "school": "Bukhara State University",
+        "roster": "Nafisa, Oʻroqova, Qobilova"
+      },
+      "rank": 142,
+      "score": 1,
+      "penalty_seconds": 9652,
+      "problem_results": "+ -7 -9 . . . -1 -3 . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 142
+    },
+    {
+      "key": "q26:team:eef656f5d91ceee4",
+      "team": {
+        "name": "Tough Cookies",
+        "country_code": "UZB",
+        "school": "Japan Digital University",
+        "roster": "Abdulaxatov, Bakhodirov, Qurbonov"
+      },
+      "rank": 143,
+      "score": 1,
+      "penalty_seconds": 12337,
+      "problem_results": "+6 -5 -6 . -1 . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 143
+    },
+    {
+      "key": "q26:team:9a511ce3c1e3f638",
+      "team": {
+        "name": "Toppers",
+        "country_code": "UZB",
+        "school": "Inha University in Tashkent",
+        "roster": "Abdukarimova, Ko'charov, Mahamatjonov"
+      },
+      "rank": 144,
+      "score": 1,
+      "penalty_seconds": 12521,
+      "problem_results": "+ . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 144
+    },
+    {
+      "key": "q26:team:afd00bba216e824b",
+      "team": {
+        "name": "Bug Hunters",
+        "country_code": "UZB",
+        "school": "Jizzakh branch of National University of Uzbekistan",
+        "roster": "O'rolova, Sattorov, Soparova"
+      },
+      "rank": 145,
+      "score": 1,
+      "penalty_seconds": 12885,
+      "problem_results": "+2 . . . . . -6 -1 . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 145
+    },
+    {
+      "key": "q26:team:dc5c5c8afee07b2e",
+      "team": {
+        "name": "Epstein's team",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies",
+        "roster": "Abduhamidov, Farrukh, Urazmaxambetov"
+      },
+      "rank": 146,
+      "score": 1,
+      "penalty_seconds": 13071,
+      "problem_results": "+7 -16 . . -5 . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 146
+    },
+    {
+      "key": "q26:team:c72ecf6e7cf2c37f",
+      "team": {
+        "name": "404_ERROR",
+        "country_code": "UZB",
+        "school": "Tashkent Institute of Chemical Technology",
+        "roster": "julanov, Kamoliddinov, Saydullayev"
+      },
+      "rank": 147,
+      "score": 1,
+      "penalty_seconds": 19755,
+      "problem_results": "+12 -2 -1 . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 147
+    },
+    {
+      "key": "q26:team:bb84bf7552c1f1f5",
+      "team": {
+        "name": "404 team",
+        "country_code": "UZB",
+        "school": "Fergana State Technical University",
+        "roster": "Abdug'afforov, Adkhamov, Baxtiyorjonova"
+      },
+      "rank": 148,
+      "score": 1,
+      "penalty_seconds": 19874,
+      "problem_results": "+4 . -10 . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 148
+    },
+    {
+      "key": "q26:team:24121c94086fcb07",
+      "team": {
+        "name": "OOOmagad",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies",
+        "roster": "Baliyev, Mamatkarimov, Saidaliyev"
+      },
+      "rank": 149,
+      "score": 1,
+      "penalty_seconds": 20094,
+      "problem_results": "+2 -27 . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 149
+    },
+    {
+      "key": "q26:team:bdf03daabe9cb8cf",
+      "team": {
+        "name": "Apex",
+        "country_code": "UZB",
+        "school": "Bukhara State University",
+        "roster": "Azimova, Ferangiza, Gaybullayeva"
+      },
+      "rank": 150,
+      "score": 1,
+      "penalty_seconds": 28732,
+      "problem_results": "+14 -2 -4 . . . -7 . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 150
+    },
+    {
+      "key": "q26:team:7660ca9b0e5175bf",
+      "team": {
+        "name": "ASTI_3",
+        "country_code": "UZB",
+        "school": "Andijan State Technical Institute",
+        "roster": "Abduvaliyev, Ergashev, Shaxriyor"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-19 -3 -1 . . . -2 . . . -1",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 151
+    },
+    {
+      "key": "q26:team:ef0c855940954822",
+      "team": {
+        "name": "BitStorm",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies",
+        "roster": "Jumanazarova, Kazakova, Sotvoldiyeva"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-3 -5 -9 . -3 . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 152
+    },
+    {
+      "key": "q26:team:5c3159cd6e35fc31",
+      "team": {
+        "name": "AIU_team",
+        "country_code": "UZB",
+        "school": "Asia International University",
+        "roster": "Aminjonova, Artikov, Sotimboyev"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-21 -1 . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 153
+    },
+    {
+      "key": "q26:team:c12db150555ae8af",
+      "team": {
+        "name": "LogicLords",
+        "country_code": "UZB",
+        "school": "Fergana State Technical University",
+        "roster": "Abdurahimov, Nabijonov, Xoshimov"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". -10 -2 -1 -1 . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 154
+    },
+    {
+      "key": "q26:team:08fe6319ca63abef",
+      "team": {
+        "name": "Dev_Coders_Uz",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies",
+        "roster": "Hamidjon, Shoxrux, Turakulov"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". -1 -1 -1 -1 -1 -1 -2 -3 -1 -1",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 155
+    },
+    {
+      "key": "q26:team:ec653e8e8748dbab",
+      "team": {
+        "name": "Nova",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies",
+        "roster": "Kurashova, Kurbanmuratova, Rayxon"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-3 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 156
+    },
+    {
+      "key": "q26:team:5b980ae0f2bc0f06",
+      "team": {
+        "name": "AlgoMasters",
+        "country_code": "UZB",
+        "school": "Samarkand branch of Tashkent University of Information Technologies",
+        "roster": "Murtazoyev, MUXAMMADIYEV, Xusenaliyev"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-5 -1 -4 . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 157
+    },
+    {
+      "key": "q26:team:5f4232e241092f1f",
+      "team": {
+        "name": "ASTI-3",
+        "country_code": "UZB",
+        "school": "Andijan State Technical Institute",
+        "roster": "Abdivositov, Ismoilov, Nabijonov"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-2 -1 . . . . . . . -1 .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 158
+    },
+    {
+      "key": "q26:team:f2c3526915d35ece",
+      "team": {
+        "name": "Bars",
+        "country_code": "UZB",
+        "school": "Andijan State Technical Institute",
+        "roster": "Alimov, Mamirov, Usmonov"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-3 -3 -1 . -5 . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 159
+    },
+    {
+      "key": "q26:team:cb54880d003ff7d9",
+      "team": {
+        "name": "Zenith",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University",
+        "roster": "Abdulazizova, Abdurashidova, Aygabulova"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". -7 -4 . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 160
+    },
+    {
+      "key": "q26:team:0b89b876bea8db46",
+      "team": {
+        "name": "Algoritm",
+        "country_code": "UZB",
+        "school": "Tashkent Institute of Chemical Technology",
+        "roster": "Karimova, Numonjonova, Toʻrayeva"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 161
+    },
+    {
+      "key": "q26:team:0cdb50bf604b0a69",
+      "team": {
+        "name": "while(1)",
+        "country_code": "UZB",
+        "school": "International Islamic Academy of Uzbekistan",
+        "roster": "Abdugofforova, Ayitqulova, Qo'shimmatova"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". -7 . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 162
+    },
+    {
+      "key": "q26:team:ae6b83df80522942",
+      "team": {
+        "name": "Medlix",
+        "country_code": "UZB",
+        "school": "Gulistan State Pedagogical Institute",
+        "roster": "Dadajonov, MUHIDDIN, Oyatillo"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-1 -2 -1 . . . -2 . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 163
+    },
+    {
+      "key": "q26:team:126f1a696669064b",
+      "team": {
+        "name": "TIU_1",
+        "country_code": "UZB",
+        "school": "Tashkent International University",
+        "roster": "Ibrohimov, Maxmudov, sobitov"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-1 . -2 . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 164
+    },
+    {
+      "key": "q26:team:e6535c127ed0aba1",
+      "team": {
+        "name": "AIU_team_1",
+        "country_code": "UZB",
+        "school": "Asia International University",
+        "roster": "Babadjanov, Karimov, Odamboyev"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-1 -3 -4 . . . -1 . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 165
+    },
+    {
+      "key": "q26:team:b4bf5d7e5fcf89ef",
+      "team": {
+        "name": "cyber",
+        "country_code": "UZB",
+        "school": "Andijan State Technical Institute",
+        "roster": "Ismoilov, Mansurov, Xayitov"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-8 -1 . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 166
+    },
+    {
+      "key": "q26:team:d72f1277232ff7fa",
+      "team": {
+        "name": "Kiber-Qalqon",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies",
+        "roster": "Mengilov, Moydinov, SuLtonov"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". -6 -2 . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 167
+    },
+    {
+      "key": "q26:team:863f0a9554e1d5c9",
+      "team": {
+        "name": "FSTU FBM",
+        "country_code": "UZB",
+        "school": "Fergana State Technical University",
+        "roster": "Fozilov, Qodirov, Qoxxoraliyev"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-2 -5 . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 168
+    },
+    {
+      "key": "q26:team:7475082b19e3fc74",
+      "team": {
+        "name": "Assasin's",
+        "country_code": "UZB",
+        "school": "University of Military Security and Defense of Uzbekistan",
+        "roster": "Akobir, Aliqulov, Soliyev"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . -3 . . . -4 . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 169
+    },
+    {
+      "key": "q26:team:1cb33366822a8ce2",
+      "team": {
+        "name": "Contants",
+        "country_code": "UZB",
+        "school": "Jizzax Sambhram University",
+        "roster": "Ma'mura, Qahramonov, Yunus"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 170
+    },
+    {
+      "key": "q26:team:5985039f106df054",
+      "team": {
+        "name": "Team",
+        "country_code": "UZB",
+        "school": "Pharmaceutical Technical University",
+        "roster": "G'apporov, Otanazarov, Ozotova"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-2 . -1 . . . -1 . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 171
+    },
+    {
+      "key": "q26:team:3c118f1e615d07b7",
+      "team": {
+        "name": "Digitopia",
+        "country_code": "UZB",
+        "school": "Al-Khwarizmi University",
+        "roster": "Baxtiyorova, Qo'zibayeva, Sharipov"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". -5 . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 172
+    },
+    {
+      "key": "q26:team:2d7fff076d9235b6",
+      "team": {
+        "name": "CyberQalqon",
+        "country_code": "UZB",
+        "school": "Kokand University",
+        "roster": "Abdulatif, ANVAROV, Doniyorov"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-1 . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 173
+    },
+    {
+      "key": "q26:team:03e48191ae3908f2",
+      "team": {
+        "name": "TechNova",
+        "country_code": "UZB",
+        "school": "Fergana State Technical University",
+        "roster": "Gulsanam, Tursunaliyev, Yoqubjonova"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 174
+    },
+    {
+      "key": "q26:team:10e0d9e20c9e4948",
+      "team": {
+        "name": "Muhandis dasturchilar",
+        "country_code": "UZB",
+        "school": "Samarkand State Technical University",
+        "roster": "Murotkulov, Turayev, Yunusov"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". -4 . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 175
+    },
+    {
+      "key": "q26:team:745a838e57904e87",
+      "team": {
+        "name": "Nizamiy",
+        "country_code": "UZB",
+        "school": "National Pedagogical University of Uzbekistan named after Nizami",
+        "roster": "Karimova, Ruziboyeva, Xurramov"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 176
+    },
+    {
+      "key": "q26:team:79a3b25a69320bba",
+      "team": {
+        "name": "CodeMasters",
+        "country_code": "UZB",
+        "school": "Andijan State Pedagogical Institute",
+        "roster": "Isroilov, Mahamadaminova, Ravshanbekova"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . -3 . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 177
+    },
+    {
+      "key": "q26:team:9b774d6d7e546789",
+      "team": {
+        "name": "PTU",
+        "country_code": "UZB",
+        "school": "Pharmaceutical Technical University",
+        "roster": "Ismailov, Mirtursunov, Tojikhonov"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". -1 -2 . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 178
+    },
+    {
+      "key": "q26:team:cb800304381e2fe4",
+      "team": {
+        "name": "Mognus_Carlson",
+        "country_code": "UZB",
+        "school": "American University of Technology in Tashkent",
+        "roster": "Jakhongirov, Shatskiy, Vosiqxoja"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . -1 . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 179
+    },
+    {
+      "key": "q26:team:5cc5e61e31b1ad2a",
+      "team": {
+        "name": "Logic Knights",
+        "country_code": "UZB",
+        "school": "Inha University in Tashkent",
+        "roster": "Fayzullayev, Mirzakulov, Murodilov"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-2 -1 . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 180
+    },
+    {
+      "key": "q26:team:908f47033fa8fdf5",
+      "team": {
+        "name": "Nizamiy2",
+        "country_code": "UZB",
+        "school": "National Pedagogical University of Uzbekistan named after Nizami",
+        "roster": "Ochilova, Sobirova, Xidirqulov"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-1 -1 . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 181
+    },
+    {
+      "key": "q26:team:8428a92699723dca",
+      "team": {
+        "name": "Miracle",
+        "country_code": "UZB",
+        "school": "Pharmaceutical Technical University",
+        "roster": "Abdujalilova, Davenov, Xamrakulova"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-1 . . . -1 . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 182
+    },
+    {
+      "key": "q26:team:48d649c5e8f5988e",
+      "team": {
+        "name": "Intellekt",
+        "country_code": "UZB",
+        "school": "International Islamic Academy of Uzbekistan",
+        "roster": "Hamrayeva, Isoqjonov, Sodiqov"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". -2 . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 183
+    },
+    {
+      "key": "q26:team:3b804b1df7b42ce8",
+      "team": {
+        "name": "NUUz6",
+        "country_code": "UZB",
+        "school": "National University of Uzbekistan",
+        "roster": "Komilova, Sayfitdinova, Ziyodulloyeva"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 184
+    },
+    {
+      "key": "q26:team:8720d86105ed8b28",
+      "team": {
+        "name": "ASTI-2",
+        "country_code": "UZB",
+        "school": "Andijan State Technical Institute",
+        "roster": "Abdumuhtorov, o`ktamov, Xursanov"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . -1 . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 185
+    },
+    {
+      "key": "q26:team:54684bfb4ea01ec6",
+      "team": {
+        "name": "FSTU XEM",
+        "country_code": "UZB",
+        "school": "Fergana State Technical University",
+        "roster": "Kenjaboev, Nurmahammadova, Zakirov"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . -1 . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 186
+    },
+    {
+      "key": "q26:team:d7161e9a28e1859a",
+      "team": {
+        "name": "PinkByte",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies",
+        "roster": "Artiqboyeva, Oribboyeva, Sharipova"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 187
+    },
+    {
+      "key": "q26:team:77fda496f7203b0a",
+      "team": {
+        "name": "MnMs",
+        "country_code": "UZB",
+        "school": "University of Digital Economics and Agrotechnologies",
+        "roster": "Abduxalilov, Ismoilova, Karimova"
+      },
+      "rank": 151,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". -1 . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 188
+    },
+    {
+      "key": "q26:team:4b19f6062cb2d2dc",
+      "team": {
+        "name": "FSTU-ATvaSI",
+        "country_code": "UZB",
+        "school": "Fergana STU",
+        "roster": "Anvarjonov, Isroilova, Tojimatov"
+      },
+      "rank": 189,
+      "category": "CPFED jadvalida −9999",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 189
+    },
+    {
+      "key": "q26:team:6f8ba2b3bb21668f",
+      "team": {
+        "name": "FSTU MADSH",
+        "country_code": "UZB",
+        "school": "Fergana STU",
+        "roster": "Chagayev, Muhidjonov, Sobirov"
+      },
+      "rank": 189,
+      "category": "CPFED jadvalida −9999",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 190
+    },
+    {
+      "key": "q26:team:beac5ecc982f82ee",
+      "team": {
+        "name": "Falcon",
+        "country_code": "UZB",
+        "school": "Jizzakh NUUz",
+        "roster": "Allamuratov, Lochin, Narzullayev"
+      },
+      "rank": 189,
+      "category": "CPFED jadvalida −9999",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 191
+    },
+    {
+      "key": "q26:team:0615570f9ea13694",
+      "team": {
+        "name": "Claude",
+        "country_code": "UZB",
+        "school": "Kokand U",
+        "roster": "Ganiyev, Habibullayev, Raxmonov"
+      },
+      "rank": 189,
+      "category": "CPFED jadvalida −9999",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 192
+    },
+    {
+      "key": "q26:team:5ec18e3456d4b77a",
+      "team": {
+        "name": "Algolife",
+        "country_code": "UZB",
+        "school": "SamSU",
+        "roster": "Abdugafforov, Abduxamidov, Saparov"
+      },
+      "rank": 189,
+      "category": "CPFED jadvalida −9999",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 193
+    },
+    {
+      "key": "q26:team:36033ec1a4624c46",
+      "team": {
+        "name": "M-CODERS",
+        "country_code": "UZB",
+        "school": "Fergana STU",
+        "roster": "Ahadjonov, Ismoilov, Saydullayev"
+      },
+      "rank": 189,
+      "category": "CPFED jadvalida −9999",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 194
+    },
+    {
+      "key": "q26:team:1668a5c08024cdd4",
+      "team": {
+        "name": "Infinity Loop",
+        "country_code": "UZB",
+        "school": "Fergana STU",
+        "roster": "Hamdamov, Maxametov, Toshtemirov"
+      },
+      "rank": 189,
+      "category": "CPFED jadvalida −9999",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 195
+    },
+    {
+      "key": "q26:team:c1c1009d3f37ec05",
+      "team": {
+        "name": "Update",
+        "country_code": "UZB",
+        "school": "SamSU",
+        "roster": "Murtozaqulova, Saydullayeva, Umirzoqova"
+      },
+      "rank": 189,
+      "category": "CPFED jadvalida −9999",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 196
+    },
+    {
+      "key": "q26:team:c9b43a584dbaa941",
+      "team": {
+        "name": "SAMKI",
+        "country_code": "UZB",
+        "school": "SamSU",
+        "roster": "Faxriddin, Mavlonov, Mirzamurodov"
+      },
+      "rank": 189,
+      "category": "CPFED jadvalida −9999",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 197
+    },
+    {
+      "key": "q26:team:32f66b80ceb5642e",
+      "team": {
+        "name": "CppCoder",
+        "country_code": "UZB",
+        "school": "SamSU",
+        "roster": "Abdullayeva, Ergashov, Murodov"
+      },
+      "rank": 189,
+      "category": "CPFED jadvalida −9999",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 198
+    },
+    {
+      "key": "q26:team:a3603f55656f5a7c",
+      "team": {
+        "name": "Fenix",
+        "country_code": "UZB",
+        "school": "Kokand U",
+        "roster": "Muxtoraliyev, Rasulov, Tursunaliyev"
+      },
+      "rank": 189,
+      "category": "CPFED jadvalida −9999",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 199
+    },
+    {
+      "key": "q26:team:3b9bb23b0e2ba61c",
+      "team": {
+        "name": "Team Sambhram",
+        "country_code": "UZB",
+        "school": "Jizzax Sambhram U",
+        "roster": "Mamatqulov, Norpulatov, Zafarov"
+      },
+      "rank": 189,
+      "category": "CPFED jadvalida −9999",
+      "is_local": true,
+      "result_url": "https://cpfed.kz/ru/contests/the-2026-icpc-uzbekistan-18?tab=rating",
+      "order": 200
+    }
+  ],
+  "date_label": "18-oktabr, 2026 · 12:20–17:20 (Toshkent vaqti)"
+}

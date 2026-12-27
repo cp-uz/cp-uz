@@ -1,0 +1,1455 @@
+{
+  "code": "ICPC-UZ",
+  "slug": "icpc-uzbekistan-2026",
+  "title": "ICPC Uzbekistan 2026",
+  "short_title": "O‘zbekiston bosqichi",
+  "summary": "«Attack on Contest: THE LAST ATTACK» jamoasi 8 ta masalani yechib, birinchi o‘rinni egalladi.",
+  "description": "Toshkentdagi chorak finalda jamoalar besh soatda 13 ta masala ustida ishladi. TATU va MDU Toshkent filiali jamoalari sakkiztadan masalani yechdi. Jarima vaqti kamroq bo‘lgan TATU g‘olib chiqdi. 26 ta jamoa Shimoliy Yevrosiyo finaliga yo‘llanma oldi.\n\nTashkilotchi 79 ta jamoa qatnashganini bildirgan. OpenTrains va ICPC Global yakuniy jadvallarida 80 ta qator bor. Teng natijalar bir xil o‘rin bilan berilgan.",
+  "type": "stage",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "day",
+  "start_date": "2026-11-08",
+  "timezone": "Asia/Tashkent",
+  "location": "Toshkent",
+  "venue": "School 21",
+  "mode": "onsite",
+  "platform": "OpenTrains",
+  "organizer": "Raqamli texnologiyalar vazirligi, IT Park Uzbekistan, ITPU va School 21",
+  "eligibility": "Bir universitet nomidan qatnashadigan uch nafar talabadan iborat jamoalar.",
+  "is_featured": true,
+  "order": 20,
+  "route_memberships": [
+    {
+      "route_code": "icpc",
+      "order": 20,
+      "label": "O‘zbekiston bosqichi",
+      "node_style": "default"
+    }
+  ],
+  "resources": [
+    {
+      "type": "scoreboard",
+      "title": "Rasmiy natijalar jadvali",
+      "url": "https://opentrains.opencup.org/uz2026res",
+      "is_official": true,
+      "order": 10
+    },
+    {
+      "type": "participants",
+      "title": "Shimoliy Yevrosiyo finaliga yo‘llanma olganlar",
+      "url": "https://uzicpc.uz/news/2026-quarterfinal/",
+      "is_official": true,
+      "order": 20
+    },
+    {
+      "type": "videos",
+      "title": "Musobaqa translyatsiyasi",
+      "url": "https://www.youtube.com/watch?v=DeRLAR7BnvM",
+      "is_official": true,
+      "order": 30
+    },
+    {
+      "type": "rules",
+      "title": "Keyingi bosqichga saralash qoidalari",
+      "url": "https://nerc.icpc.global/information/selection-rules.html",
+      "is_official": true,
+      "order": 40
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "Rasmiy natijalar jadvali",
+      "url": "https://opentrains.opencup.org/uz2026res",
+      "publisher": "OpenTrains",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    },
+    {
+      "type": "organizer",
+      "title": "O‘zbekiston bosqichi va yo‘llanma olgan 26 jamoa",
+      "url": "https://uzicpc.uz/news/2026-quarterfinal/",
+      "publisher": "ICPC Uzbekistan",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    },
+    {
+      "type": "government_news",
+      "title": "Chorak final yakunlari",
+      "url": "https://digital.uz/en/news/view/245226",
+      "publisher": "Raqamli texnologiyalar vazirligi",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    },
+    {
+      "type": "organizer_archive",
+      "title": "O‘zbekiston musobaqalari arxivi",
+      "url": "https://uzicpc.uz/results/",
+      "publisher": "ICPC Uzbekistan",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    },
+    {
+      "type": "official_results",
+      "title": "ICPC Global natijalari",
+      "url": "https://icpc.global/regionals/finder/Uzbekistan-Regional-2027/standings",
+      "publisher": "ICPC Global",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    },
+    {
+      "type": "official",
+      "title": "ICPC formati va bosqichlari",
+      "url": "https://uzicpc.uz/about/",
+      "publisher": "ICPC Uzbekistan",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    }
+  ],
+  "results": [
+    {
+      "key": "2026:team:0c2393fe568cbe0a",
+      "team": {
+        "name": "Attack on Contest: THE LAST ATTACK",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies",
+        "roster": "Shohruh Rahmatillayev, Azizbek Ma'rufjonov, Davlatbek Mirokilov",
+        "roster_slugs": [
+          "shohruh-rahmatillayev",
+          "icpc-azizbek-marufjonov",
+          "icpc-davlatbek-mirokilov"
+        ]
+      },
+      "rank": 1,
+      "score": 8,
+      "penalty_seconds": 63540,
+      "problem_results": "+ + +1 -10 . . + +1 +1 + + . .",
+      "category": "Shimoliy Yevrosiyo finaliga yo‘llanma",
+      "award_title": "MacBook Pro",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 1
+    },
+    {
+      "key": "2026:team:b2a01d4e1241f9ea",
+      "team": {
+        "name": "One Last Plov",
+        "country_code": "UZB",
+        "school": "Tashkent branch of Moscow State University",
+        "roster": "Rafael Ashrapov, Svyatoslav Kim, Kirill Rezontov",
+        "roster_slugs": [
+          "icpc-rafael-ashrapov",
+          "icpc-svyatoslav-kim",
+          null
+        ]
+      },
+      "rank": 2,
+      "score": 8,
+      "penalty_seconds": 77100,
+      "problem_results": "+ + +2 -4 . . + +1 + + + . -1",
+      "category": "Shimoliy Yevrosiyo finaliga yo‘llanma",
+      "award_title": "iPad Pro",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 2
+    },
+    {
+      "key": "2026:team:6100b3c01cc93f4d",
+      "team": {
+        "name": "Three Dinosaurs",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University",
+        "roster": "Mardon Hazratov, Muhammadayubkhon Erkinov, Husanboy Mansuraliyev",
+        "roster_slugs": [
+          "mardon-hazratov",
+          "muhammadayubxon-erkinov",
+          "husanboy-mansuraliyev"
+        ]
+      },
+      "rank": 3,
+      "score": 6,
+      "penalty_seconds": 71040,
+      "problem_results": "+2 +3 +9 -4 -6 . + . +3 . + . .",
+      "category": "Shimoliy Yevrosiyo finaliga yo‘llanma",
+      "award_title": "iPad Air",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 3
+    },
+    {
+      "key": "2026:team:7e748b88c60346cd",
+      "team": {
+        "name": "Ovoshi",
+        "country_code": "UZB",
+        "school": "Westminster International University in Tashkent",
+        "roster": "Xabibulloh Asatullayev, Ulugbek Kamalov, Behzod Maksudov",
+        "roster_slugs": [
+          null,
+          "ulugbek-kamalov",
+          null
+        ]
+      },
+      "rank": 4,
+      "score": 5,
+      "penalty_seconds": 52320,
+      "problem_results": "+4 + -5 . . . +1 . + -3 + . .",
+      "category": "Shimoliy Yevrosiyo finaliga yo‘llanma",
+      "award_title": "Fitbit",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 4
+    },
+    {
+      "key": "2026:team:1a17a0847ab95a73",
+      "team": {
+        "name": "Claude's plan",
+        "country_code": "UZB",
+        "school": "Westminster International University in Tashkent",
+        "roster": "Javohir Ismatullayev, Mirsolih Zayniddinov, Igor Shin"
+      },
+      "rank": 5,
+      "score": 4,
+      "penalty_seconds": 37800,
+      "problem_results": "-1 +1 -5 . . . +2 . + . + . .",
+      "category": "Shimoliy Yevrosiyo finaliga yo‘llanma",
+      "award_title": "Fitbit",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 5
+    },
+    {
+      "key": "2026:team:655c6b9ce87f9cf1",
+      "team": {
+        "name": "The Economists",
+        "country_code": "UZB",
+        "school": "Tashkent State University of Economics",
+        "roster": "Komronbek Boymuhamedov, Abbos Abdusattorov, Kamronbek Xudayqulov"
+      },
+      "rank": 6,
+      "score": 4,
+      "penalty_seconds": 38100,
+      "problem_results": ". +5 -2 -1 . . +1 . +2 . +2 . -6",
+      "category": "Shimoliy Yevrosiyo finaliga yo‘llanma",
+      "award_title": "Fitbit",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 6
+    },
+    {
+      "key": "2026:team:f53d15b5032dc33d",
+      "team": {
+        "name": "Asteroids",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University",
+        "roster": "Eldor Anvarov, Ismoilmirzo Inoyatov, Maqsud Baxriddinov"
+      },
+      "rank": 7,
+      "score": 4,
+      "penalty_seconds": 39960,
+      "problem_results": ". +1 -3 -5 . . + . -10 +5 + . .",
+      "category": "Shimoliy Yevrosiyo finaliga yo‘llanma",
+      "award_title": "Fitbit · Uzum maxsus sovrini · so‘nggi daqiqadagi yechim",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 7
+    },
+    {
+      "key": "2026:team:9c075bec91482af0",
+      "team": {
+        "name": "SLD group",
+        "country_code": "UZB",
+        "school": "Kimyo International University in Tashkent",
+        "roster": "Saidmurod Narzullayev, Ezoza Abdiyeva, Xadiyja G'aniyeva"
+      },
+      "rank": 8,
+      "score": 4,
+      "penalty_seconds": 73020,
+      "problem_results": ". +9 . . . . +5 . +7 . +4 . .",
+      "category": "Shimoliy Yevrosiyo finaliga yo‘llanma",
+      "award_title": "Fitbit",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 8
+    },
+    {
+      "key": "2026:team:f291848f2272bb75",
+      "team": {
+        "name": "pick any",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University",
+        "roster": "Ulugbek Baxtiyorov, Azamat Rustamov, Shahriyor Yo'ldashev"
+      },
+      "rank": 9,
+      "score": 3,
+      "penalty_seconds": 24060,
+      "problem_results": ". +2 -5 -2 . . +1 . . . +1 . .",
+      "category": "Shimoliy Yevrosiyo finaliga yo‘llanma",
+      "award_title": "Fitbit",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 9
+    },
+    {
+      "key": "2026:team:a3de8833721929de",
+      "team": {
+        "name": "SamAlgo",
+        "country_code": "UZB",
+        "school": "Samarkand State University",
+        "roster": "Ozodbek Oripov, Og'abek Adxamov, Nozima Asrorova"
+      },
+      "rank": 10,
+      "score": 3,
+      "penalty_seconds": 30240,
+      "problem_results": ". + . . . . + . . . +2 . .",
+      "category": "Shimoliy Yevrosiyo finaliga yo‘llanma",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 10
+    },
+    {
+      "key": "2026:team:7958ceeaf52eb25c",
+      "team": {
+        "name": "Asl or Asil?",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University",
+        "roster": "Aslbek Bekmurodov, Dilyorbek Muhammadjonov, Asilbek Yallaboyev"
+      },
+      "rank": 11,
+      "score": 3,
+      "penalty_seconds": 40740,
+      "problem_results": ". +3 -1 -1 . . +6 . -2 . +2 . .",
+      "category": "Shimoliy Yevrosiyo finaliga yo‘llanma",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 11
+    },
+    {
+      "key": "2026:team:d2c986e1719a6d7d",
+      "team": {
+        "name": "JXM",
+        "country_code": "UZB",
+        "school": "Samarkand State University",
+        "roster": "Muhammad Esonboyev, Jasur Xayitmurodov, Xumoyun Elmurodov"
+      },
+      "rank": 12,
+      "score": 3,
+      "penalty_seconds": 42540,
+      "problem_results": ". . -1 . . . + . . . +1 . +",
+      "category": "Shimoliy Yevrosiyo finaliga yo‘llanma",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 12
+    },
+    {
+      "key": "2026:team:7c85b1a3948466b1",
+      "team": {
+        "name": "Unfazed 4.0",
+        "country_code": "UZB",
+        "school": "Westminster International University in Tashkent",
+        "roster": "Izzat Sotimkulov, Anvar Madvaliev, Komiljon Khamidov"
+      },
+      "rank": 13,
+      "score": 3,
+      "penalty_seconds": 49560,
+      "problem_results": ". + . . . . +7 . . . +1 . .",
+      "category": "Shimoliy Yevrosiyo finaliga yo‘llanma",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 13
+    },
+    {
+      "key": "2026:team:4bc99f7d398cae9b",
+      "team": {
+        "name": "Starborn: Supernova",
+        "country_code": "UZB",
+        "school": "Bukhara State University",
+        "roster": "Aminjon Amonov, Javohirbek Muxtorov, Ahmadjon Amonov"
+      },
+      "rank": 14,
+      "score": 3,
+      "penalty_seconds": 49860,
+      "problem_results": ". +3 +10 -2 . . + . . -1 -6 . .",
+      "category": "Shimoliy Yevrosiyo finaliga yo‘llanma",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 14
+    },
+    {
+      "key": "2026:team:e497135e5c9481c3",
+      "team": {
+        "name": "Whatever",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University",
+        "roster": "MUHAMMADIYOR SHOKIROV, Abduraxmon Muhibbillayev, Umidjon Khusanov"
+      },
+      "rank": 15,
+      "score": 3,
+      "penalty_seconds": 57540,
+      "problem_results": ". +6 -11 . . . +2 . . . +3 . .",
+      "category": "Shimoliy Yevrosiyo finaliga yo‘llanma",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 15
+    },
+    {
+      "key": "2026:team:f729abbf12272419",
+      "team": {
+        "name": "Cyber",
+        "country_code": "UZB",
+        "school": "Cyber University",
+        "roster": "Jorabek Ergashev, Mukhammadsiddik Abduvokhidov, Azizbek Azimjonov"
+      },
+      "rank": 16,
+      "score": 3,
+      "penalty_seconds": 80280,
+      "problem_results": ". +30 -2 . . . +9 . . . +1 . .",
+      "category": "Shimoliy Yevrosiyo finaliga yo‘llanma",
+      "award_title": "Uzum maxsus sovrini · eng ko‘p yuborilgan yechim",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 16
+    },
+    {
+      "key": "2026:team:535f975e41745817",
+      "team": {
+        "name": "Falcons",
+        "country_code": "UZB",
+        "school": "Webster University in Tashkent",
+        "roster": "Jasur Esonov, Begzod Khoshimjonov, Nurmuhammad Otamurodov"
+      },
+      "rank": 17,
+      "score": 2,
+      "penalty_seconds": 10020,
+      "problem_results": ". +1 -4 -3 . -1 . . . . +1 . .",
+      "category": "Shimoliy Yevrosiyo finaliga yo‘llanma",
+      "award_title": "Uzum maxsus sovrini · birinchi yechimlardan biri",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 17
+    },
+    {
+      "key": "2026:team:f01a389aa3bb81cb",
+      "team": {
+        "name": "NUUz2",
+        "country_code": "UZB",
+        "school": "National University of Uzbekistan",
+        "roster": "Ruxsora Oʻrinboyeva, Bexruz Boynazarov, Suhrobjon Farmonov"
+      },
+      "rank": 18,
+      "score": 2,
+      "penalty_seconds": 17100,
+      "problem_results": "-1 -4 -8 -9 . . + . . . +5 . .",
+      "category": "Shimoliy Yevrosiyo finaliga yo‘llanma",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 18
+    },
+    {
+      "key": "2026:team:f2f054676dc1eb8d",
+      "team": {
+        "name": "Tomorrow's Problem",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies",
+        "roster": "Durdona Akramova, Nurbaxsh Avezmurodov, Raxima Uteshova"
+      },
+      "rank": 19,
+      "score": 2,
+      "penalty_seconds": 17880,
+      "problem_results": ". -22 +1 . . . +1 . -4 -1 -5 . .",
+      "category": "Shimoliy Yevrosiyo finaliga yo‘llanma",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 19
+    },
+    {
+      "key": "2026:team:0eeee9cb9746af13",
+      "team": {
+        "name": "UZO(1)",
+        "country_code": "UZB",
+        "school": "International Islamic Academy of Uzbekistan",
+        "roster": "Ubaydullo Hamidov, Ziyodulla Lutfullayev, Otabek Otabayev"
+      },
+      "rank": 20,
+      "score": 2,
+      "penalty_seconds": 19200,
+      "problem_results": ". + . . . . + . . . -2 . .",
+      "category": "Shimoliy Yevrosiyo finaliga yo‘llanma",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 20
+    },
+    {
+      "key": "2026:team:5e875a3474a967aa",
+      "team": {
+        "name": "Ratatouille",
+        "country_code": "UZB",
+        "school": "University of Exact and Social Sciences",
+        "roster": "Bexruz Suyunov, Ibrohim Artilbayev, Muxriddin Abdullayev"
+      },
+      "rank": 21,
+      "score": 2,
+      "penalty_seconds": 24600,
+      "problem_results": ". +4 . . . . +2 . -4 . -15 . .",
+      "category": "Shimoliy Yevrosiyo finaliga yo‘llanma",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 21
+    },
+    {
+      "key": "2026:team:365941be3b41a533",
+      "team": {
+        "name": "Why Not = !y",
+        "country_code": "UZB",
+        "school": "Amity University in Tashkent",
+        "roster": "Zarnigor Rakhimova, Zebiniso Abdurashidova, Robiyabonu Kobiljonova",
+        "roster_slugs": [
+          "zarnigor-raximova",
+          null,
+          null
+        ]
+      },
+      "rank": 22,
+      "score": 2,
+      "penalty_seconds": 25560,
+      "problem_results": ". +2 -9 . . . +1 . . . -7 . .",
+      "category": "Shimoliy Yevrosiyo finaliga yo‘llanma",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 22
+    },
+    {
+      "key": "2026:team:02312c4a09006677",
+      "team": {
+        "name": "BAZOOKA",
+        "country_code": "UZB",
+        "school": "Samarkand State University",
+        "roster": "Axror Otaboyev, Jaxongir Qarshiboyev, Muhammad Quvondiqov"
+      },
+      "rank": 23,
+      "score": 2,
+      "penalty_seconds": 26220,
+      "problem_results": ". +3 -1 . . . -8 . . . + . -1",
+      "category": "Shimoliy Yevrosiyo finaliga yo‘llanma",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 23
+    },
+    {
+      "key": "2026:team:21a38fc6d2e758d2",
+      "team": {
+        "name": "RealCoders",
+        "country_code": "UZB",
+        "school": "Samarkand State University",
+        "roster": "Bobur Baymatov, Davlatjon Jo’raqulov, Davlat Farruxov"
+      },
+      "rank": 24,
+      "score": 2,
+      "penalty_seconds": 26340,
+      "problem_results": ". -13 . -3 . . +2 . . . +2 . -1",
+      "category": "Shimoliy Yevrosiyo finaliga yo‘llanma",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 24
+    },
+    {
+      "key": "2026:team:38292e2484d26df3",
+      "team": {
+        "name": "New Way",
+        "country_code": "UZB",
+        "school": "Central Asian University",
+        "roster": "Asilbek Abduqayumov, Ravshan Jumanazarov, Muhammadsodiq Doniyorbekov"
+      },
+      "rank": 25,
+      "score": 2,
+      "penalty_seconds": 26760,
+      "problem_results": ". -3 . . . . + . . . +2 . -2",
+      "category": "Shimoliy Yevrosiyo finaliga yo‘llanma",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 25
+    },
+    {
+      "key": "2026:team:370278090ae6bff4",
+      "team": {
+        "name": "Uno Dos Tres",
+        "country_code": "UZB",
+        "school": "Inha University in Tashkent",
+        "roster": "Bekzod Muxtarxonov, Shohruh Sharipov, Jonibek Sharipov"
+      },
+      "rank": 26,
+      "score": 2,
+      "penalty_seconds": 27000,
+      "problem_results": ". -2 -10 . . . +3 . . . + . .",
+      "category": "Shimoliy Yevrosiyo finaliga yo‘llanma",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 26
+    },
+    {
+      "key": "2026:team:7477bd835e41ac35",
+      "team": {
+        "name": "Binary Legends",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies",
+        "roster": "Ma'murjon Mirzapo'latov, Sarvarbek Halimov, Ozodbek Dalaboyev"
+      },
+      "rank": 27,
+      "score": 2,
+      "penalty_seconds": 34980,
+      "problem_results": ". +2 -17 . . . +7 . . . -10 . .",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 27
+    },
+    {
+      "key": "2026:team:43824db5003e474b",
+      "team": {
+        "name": "Fame Busters",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University",
+        "roster": "Abdurasul Nematxonov, Muhammadqodir Muhsinov, Ulugbek Ravshanbekov"
+      },
+      "rank": 28,
+      "score": 2,
+      "penalty_seconds": 36120,
+      "problem_results": ". +5 . . . . +2 . . . -9 . .",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 28
+    },
+    {
+      "key": "2026:team:d6817747498df41d",
+      "team": {
+        "name": "CyberX",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies",
+        "roster": "Razzoqov O'tkir, Suhrob Sattorov, Anvarbek Raximboyev"
+      },
+      "rank": 29,
+      "score": 2,
+      "penalty_seconds": 46860,
+      "problem_results": ". +4 . . . . -6 -1 -5 . +9 . .",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 29
+    },
+    {
+      "key": "2026:team:0d3074a3be129e51",
+      "team": {
+        "name": "TSUE_N1",
+        "country_code": "UZB",
+        "school": "Tashkent State University of Economics",
+        "roster": "Akhrorbek Bahodirov, Alisher Numonov, Feruzbek Bahramov"
+      },
+      "rank": 30,
+      "score": 2,
+      "penalty_seconds": 67380,
+      "problem_results": ". -3 . . . . +16 . . . +13 . .",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 30
+    },
+    {
+      "key": "2026:team:ef83c74c9b04857e",
+      "team": {
+        "name": "DR. MANS",
+        "country_code": "UZB",
+        "school": "Bukhara State University",
+        "roster": "Diyorbek Rajabov, Nurmuhammad Merajov, Avazbek Samadov"
+      },
+      "rank": 31,
+      "score": 1,
+      "penalty_seconds": 1980,
+      "problem_results": ". -3 -3 . . . -8 . . . + . .",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 31
+    },
+    {
+      "key": "2026:team:a756741a2e052306",
+      "team": {
+        "name": "(Nodirbek) don't be shocked",
+        "country_code": "UZB",
+        "school": "Namangan State University",
+        "roster": "BEKZODAXON SULTONMURODOVA, Jahongir Muhammadiev, Shahzoda Jo‘rayeva"
+      },
+      "rank": 32,
+      "score": 1,
+      "penalty_seconds": 5700,
+      "problem_results": ". -1 -7 . . . -4 . . . +1 . .",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 32
+    },
+    {
+      "key": "2026:team:d80f8229579dc8e0",
+      "team": {
+        "name": "BWC",
+        "country_code": "UZB",
+        "school": "Urgench State University",
+        "roster": "Sirojiddin Nuraddinov, Javohir Madiyorov, Yusufbek Aminbayev"
+      },
+      "rank": 33,
+      "score": 1,
+      "penalty_seconds": 7560,
+      "problem_results": ". -1 -5 . -1 . + . . . . . .",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 33
+    },
+    {
+      "key": "2026:team:ad83c58578fce5fa",
+      "team": {
+        "name": "F3RGANA",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University",
+        "roster": "Jasurbek Xurmatillayev, Abdulvosid Abdulhayev, Gulruxsor Jamoliddinova"
+      },
+      "rank": 34,
+      "score": 1,
+      "penalty_seconds": 8280,
+      "problem_results": ". . . . . . -6 . . . + . .",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 34
+    },
+    {
+      "key": "2026:team:5f8e84b8174cbe23",
+      "team": {
+        "name": "Yappucino",
+        "country_code": "UZB",
+        "school": "Central Asian University",
+        "roster": "Ruslan Rajabov, Parpiyev Muhammadjon, Shukurullo Abdusattorov"
+      },
+      "rank": 35,
+      "score": 1,
+      "penalty_seconds": 11820,
+      "problem_results": ". . -7 . . . . . . . +1 . .",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 35
+    },
+    {
+      "key": "2026:team:e24fbd8800ea1d70",
+      "team": {
+        "name": "SAI",
+        "country_code": "UZB",
+        "school": "University of Digital Economics and Agrotechnologies",
+        "roster": "Ilyosbek Qurbannazarov, Asilbek Soyibov, Sarkobek Abilkosimov"
+      },
+      "rank": 36,
+      "score": 1,
+      "penalty_seconds": 12180,
+      "problem_results": ". . -8 . . . +5 . . . -2 . .",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 36
+    },
+    {
+      "key": "2026:team:b0e4b56e9c9ced41",
+      "team": {
+        "name": "CSU Byte Force",
+        "country_code": "UZB",
+        "school": "Cyber University",
+        "roster": "Javohir Komilov, Xusanboy Abdullayev, Xaqqulbek Muxiddinov"
+      },
+      "rank": 37,
+      "score": 1,
+      "penalty_seconds": 17520,
+      "problem_results": ". . . . . . . . . . +9 . .",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 37
+    },
+    {
+      "key": "2026:team:9216c2f62364a047",
+      "team": {
+        "name": "IIAU Coders",
+        "country_code": "UZB",
+        "school": "International Islamic Academy of Uzbekistan",
+        "roster": "Abdulvosit Alimjonov, Javlonbek Xoliqulov, Shohrux Yuldoshov"
+      },
+      "rank": 38,
+      "score": 1,
+      "penalty_seconds": 21480,
+      "problem_results": ". . . . . . +6 . . . -1 . .",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 38
+    },
+    {
+      "key": "2026:team:4f072a97e4b80ba9",
+      "team": {
+        "name": "NUUZ_5",
+        "country_code": "UZB",
+        "school": "National University of Uzbekistan",
+        "roster": "Adhambek Yaxshiboyev, Sarvar Safarov, Abdulla Rustamov"
+      },
+      "rank": 39,
+      "score": 1,
+      "penalty_seconds": 22920,
+      "problem_results": ". . . . . . . . . . +5 . .",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 39
+    },
+    {
+      "key": "2026:team:0f463d5e27466bca",
+      "team": {
+        "name": "CCPC",
+        "country_code": "UZB",
+        "school": "Urgench State University",
+        "roster": "Saidbek Jumaniyozov, Feruza Ahmadjonova, Diyorbek Ismoilov"
+      },
+      "rank": 40,
+      "score": 1,
+      "penalty_seconds": 23220,
+      "problem_results": ". . . . . . -11 . . . +6 . .",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 40
+    },
+    {
+      "key": "2026:team:5637d32cf3c7538a",
+      "team": {
+        "name": "Destroyers",
+        "country_code": "UZB",
+        "school": "Westminster International University in Tashkent",
+        "roster": "Jahongir Majidov, Javohir Hasanov, Amir Kuldashev"
+      },
+      "rank": 41,
+      "score": 1,
+      "penalty_seconds": 23400,
+      "problem_results": ". -1 -4 -2 . . +9 . . . -5 . .",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 41
+    },
+    {
+      "key": "2026:team:b9e2d1fb9809cc11",
+      "team": {
+        "name": "AVANGARD",
+        "country_code": "UZB",
+        "school": "University of Military Security and Defense of Uzbekistan",
+        "roster": "Nodir Ro'ziyev, Nurali O'zbekov, Foziljon Yoqubjonov"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-3 -2 -3 -2 -2 -2 -8 -2 -2 -2 -2 -3 -2",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 42
+    },
+    {
+      "key": "2026:team:e27604d45797ea26",
+      "team": {
+        "name": "ASU_AI",
+        "country_code": "UZB",
+        "school": "Andijan State University",
+        "roster": "XASANBOY ABDULXAYEV, Tirkesh Otuzov, Xusanboy Abdulkhaev"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". -5 . . . . -9 -2 -7 . -2 . -9",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 43
+    },
+    {
+      "key": "2026:team:4bc50fb322c76fa0",
+      "team": {
+        "name": "Kvant",
+        "country_code": "UZB",
+        "school": "University of Military Security and Defense of Uzbekistan",
+        "roster": "Saidnazarov Shohrux, Navro'zbek Shakarov, Doniyor Orifjonov"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-1 -1 -1 -1 -1 -1 -10 -5 -2 -1 -7 -1 -1",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 44
+    },
+    {
+      "key": "2026:team:ea91e8f6ec14baae",
+      "team": {
+        "name": "ASU_Eagles",
+        "country_code": "UZB",
+        "school": "Andijan State University",
+        "roster": "Mansurbek Turdiyev, Oybek Muxtoraliyev, Saidabbosxon Maksumov"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . -1 -14 . . . -9 . .",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 45
+    },
+    {
+      "key": "2026:team:06d9e1f2f9d63e8e",
+      "team": {
+        "name": "Beginners luck",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University",
+        "roster": "Abror Shukurullayev, Samir Sobirov, Shaxriyor Abdujabborov"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . -12 . . . -3 . . . -7 . .",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 46
+    },
+    {
+      "key": "2026:team:059b26f1e0f45558",
+      "team": {
+        "name": "Tri Pechenki",
+        "country_code": "UZB",
+        "school": "Japan Digital University",
+        "roster": "Halilullohxoja Habibullohxojaev, Hamida Xurramova, Sardorbek Ibroximov"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . -15 . . . -7 . .",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 47
+    },
+    {
+      "key": "2026:team:eafc9a9b057cfaff",
+      "team": {
+        "name": "Binarybrothers",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies",
+        "roster": "Azimjon Faxretdinov, Sardor Marufov, Zohidullokhon Bashirkhonov"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . -10 . . . -8 . . . -3 . .",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 48
+    },
+    {
+      "key": "2026:team:c31359cd090750ad",
+      "team": {
+        "name": "-vibe",
+        "country_code": "UZB",
+        "school": "American University of Technology in Tashkent",
+        "roster": "Azimjon Nazarov, Mohinur Ernazarova, Javoxir Iskandarov"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . -3 . . . -7 . . . -11 . .",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 49
+    },
+    {
+      "key": "2026:team:4e19895d83ec055a",
+      "team": {
+        "name": "TriCore",
+        "country_code": "UZB",
+        "school": "University of Digital Economics and Agrotechnologies",
+        "roster": "Otabek Mamazoxidov, Javohir Rafiqov, Asliddin Choriyev"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-1 -1 -4 -1 -3 -1 -2 -1 -1 -1 -1 -1 -1",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 50
+    },
+    {
+      "key": "2026:team:9ab3f191dd509f32",
+      "team": {
+        "name": "MLEngineers",
+        "country_code": "UZB",
+        "school": "National University of Uzbekistan",
+        "roster": "Muhiddin Ibrohimov, Oybek Malikov, Nozima Abduazizova"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-2 -1 -1 -2 . . -4 . . . -8 . .",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 51
+    },
+    {
+      "key": "2026:team:3c0c08c378142fc5",
+      "team": {
+        "name": "Super coder",
+        "country_code": "UZB",
+        "school": "Bukhara State University",
+        "roster": "Rasul Nuritdinov, Gulnoza Badriddinova, Ilhomjon Azimov"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . -5 . . . . -2 . . -10 . .",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 52
+    },
+    {
+      "key": "2026:team:630c752585e70694",
+      "team": {
+        "name": "KIUT Leaders",
+        "country_code": "UZB",
+        "school": "Kimyo International University in Tashkent",
+        "roster": "Saydulla Alimxo'jayev, Azizbek Muradov, Diyorbek Baxtiyorov"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". -4 . . . . -6 -1 . . -5 . .",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 53
+    },
+    {
+      "key": "2026:team:17d8f04c10324e5e",
+      "team": {
+        "name": "Algo Arena",
+        "country_code": "UZB",
+        "school": "Japan Digital University",
+        "roster": "Javohir Saimov, Nilufar Normurodova, Mahmudjon Madaminov"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-9 . . . . . -4 . . . -2 . .",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 54
+    },
+    {
+      "key": "2026:team:93dd2747e5251243",
+      "team": {
+        "name": "CodeCraft",
+        "country_code": "UZB",
+        "school": "Nukus State Technical University",
+        "roster": "Nilufar Amangeldieva, Ruslan Saparbaev, Baxram Bekimbetov"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". -5 -5 . . . -5 . . . . . .",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 55
+    },
+    {
+      "key": "2026:team:f23046a340264749",
+      "team": {
+        "name": "SheCodes",
+        "country_code": "UZB",
+        "school": "Samarkand State University",
+        "roster": "Jasmina Tarmasheva, Arzigul Geldiyeva, Ibodat Musurmonova"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . -10 . . . -4 . .",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 56
+    },
+    {
+      "key": "2026:team:d90280dcbc58eaf9",
+      "team": {
+        "name": "Zefir",
+        "country_code": "UZB",
+        "school": "International Islamic Academy of Uzbekistan",
+        "roster": "Shirin To'rabekova, Muxlisa Tuxtabayeva Muxlisa, Nigina Toshkulova"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". -1 . . . . -5 . . . -7 . .",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 57
+    },
+    {
+      "key": "2026:team:95d1996c9dce3f53",
+      "team": {
+        "name": "Liberto",
+        "country_code": "UZB",
+        "school": "Inha University in Tashkent",
+        "roster": "Bahodirjon Valijonov, Akmal Baxodirov, Farrux Sattorov"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . -3 . . . -4 . . . -5 . .",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 58
+    },
+    {
+      "key": "2026:team:c61dea0be590b9a4",
+      "team": {
+        "name": "BAM",
+        "country_code": "UZB",
+        "school": "Bauman Moscow State Technical University",
+        "roster": "Abdurahmon Rasulov, Bekhzod Boboev, Mihail Nasakin"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . -4 . -5 . -3 . .",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 59
+    },
+    {
+      "key": "2026:team:dc2dbacb3ca1edc3",
+      "team": {
+        "name": "ASTI2026",
+        "country_code": "UZB",
+        "school": "Andijan State Technical Institute",
+        "roster": "Fayzali Nishonov, Mirzaabdulloh Mirzadavlatov, Muhammadyusuf Umarov"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . -4 . . . . . . . -8 . .",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 60
+    },
+    {
+      "key": "2026:team:a090249ea91f8508",
+      "team": {
+        "name": "Ologn",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University",
+        "roster": "Muxammad Suyunov, Shaxriyor Do'ngboyev, Ozodbek Azimurodov"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". -3 -4 . . . . . . . -3 . .",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 61
+    },
+    {
+      "key": "2026:team:52d1deeb234f90b9",
+      "team": {
+        "name": "GaiminGladiators",
+        "country_code": "UZB",
+        "school": "Urgench State University",
+        "roster": "saidkomil sitmamatov, Azizbek Xudoyberganov, Ali Rakhimberganov"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". -1 -2 . . . -7 . . . . . .",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 62
+    },
+    {
+      "key": "2026:team:83835e369eba2720",
+      "team": {
+        "name": "Big O",
+        "country_code": "UZB",
+        "school": "Inha University in Tashkent",
+        "roster": "Shermukhammad Karimov, Behruz Rahmatjonov, Nursulton Isroilov"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . -1 -1 -1 -1 -1 -3 -1 -1",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 63
+    },
+    {
+      "key": "2026:team:3c3501147f944aef",
+      "team": {
+        "name": "JBNUU_Masters",
+        "country_code": "UZB",
+        "school": "Jizzakh branch of National University of Uzbekistan",
+        "roster": "Eshdavlatov Tolibjon, Diyorjon Raxmonqulov, Giyosiddin Muhammadiyev"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . -5 . . . . . . . -5 . .",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 64
+    },
+    {
+      "key": "2026:team:1a03bd2fd107c453",
+      "team": {
+        "name": "Debug",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University",
+        "roster": "Aslbek Boyxo'rozov, Muhammad Ko'charov, Suhrob Choriyev"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . -5 . . . -4 . .",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 65
+    },
+    {
+      "key": "2026:team:2373c9ad63fdfd89",
+      "team": {
+        "name": "ProCoders",
+        "country_code": "UZB",
+        "school": "Fergana State Technical University",
+        "roster": "Jamshid Rahimov, Jamshidbek Abdumutalov, Saidakbar Ahmadaliev"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-1 . . . . . -4 . . . -3 . .",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 66
+    },
+    {
+      "key": "2026:team:79bb5317c8e4c78a",
+      "team": {
+        "name": "NMTU1",
+        "country_code": "UZB",
+        "school": "Nukus State Technical University",
+        "roster": "Konisbaev Ruslan, Samandar Reyimbaev, Fozilbek Ashirbaev"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . . -3 . . -4 . .",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 67
+    },
+    {
+      "key": "2026:team:dfa4587f6732fbb5",
+      "team": {
+        "name": "INVAR",
+        "country_code": "UZB",
+        "school": "Al-Khwarizmi University",
+        "roster": "Umrbek Oktyabrov, Javohir Karimov, Doniyorbek Xasanov"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . -4 -1 . . . . . . -2 . .",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 68
+    },
+    {
+      "key": "2026:team:48811728c6aeaf1a",
+      "team": {
+        "name": "Trinary",
+        "country_code": "UZB",
+        "school": "Al-Khwarizmi University",
+        "roster": "Marjona Ergasheva, Asaloy Omonboyeva, Adhamjon Ollanazarov"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-2 . . . . . -3 . . . -2 . .",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 69
+    },
+    {
+      "key": "2026:team:030dc1f936c3415a",
+      "team": {
+        "name": "Lorem Ipsum",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University",
+        "roster": "Husniddin Ravshanov, Ja'farbek Yusupov, Azizbek Raxmatulloyev"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . -6 . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 70
+    },
+    {
+      "key": "2026:team:5904798e004ab0cc",
+      "team": {
+        "name": "Winners",
+        "country_code": "UZB",
+        "school": "Fergana State Technical University",
+        "roster": "Muhammadqodir Abdullajonov, Nodirbek Orifjonov, Dilshod Primberdiyev"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". -1 . . . . -5 . . . . . .",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 71
+    },
+    {
+      "key": "2026:team:e1f3ad1779136f87",
+      "team": {
+        "name": "UnkownTeam",
+        "country_code": "UZB",
+        "school": "Tashkent branch of Moscow State University",
+        "roster": "Oscar Ionov, Ibrohim Fazliddinov, Samir Babadzhanov"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . -1 -1 . . -2 . . . -2 . .",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 72
+    },
+    {
+      "key": "2026:team:c46b5a5bd11426e6",
+      "team": {
+        "name": "Lord of the Strings",
+        "country_code": "UZB",
+        "school": "American University of Technology in Tashkent",
+        "roster": "Timur Khaydarov, Temur Aliyev, Abdulaziz Xolmamatov"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . -2 . -1 . -2 . .",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 73
+    },
+    {
+      "key": "2026:team:a39f002e96205239",
+      "team": {
+        "name": "TIU_2",
+        "country_code": "UZB",
+        "school": "Tashkent International University",
+        "roster": "Asadxoja Inomiddinov, Saloxiddin Sharafiddinov, Abdulloh Bahtiyorov"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . . . . . -4 . -1",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 74
+    },
+    {
+      "key": "2026:team:1752604b17d00efb",
+      "team": {
+        "name": "Solomon",
+        "country_code": "UZB",
+        "school": "Tashkent State University of Economics",
+        "roster": "Shohruh Sulaymonov, Kamoliddin Khursandov, Umar Maxmudov"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". -1 . . . . . . -1 . -2 . .",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 75
+    },
+    {
+      "key": "2026:team:e5a1de33e4d32ce0",
+      "team": {
+        "name": "Code Crusaders",
+        "country_code": "UZB",
+        "school": "Andijan State Pedagogical Institute",
+        "roster": "Rohila Sulaymonova, Muhriddin Abduqahhorov, Sarvarbek Olponov"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . -4 . . . . . .",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 76
+    },
+    {
+      "key": "2026:team:e95d85fa51bf4942",
+      "team": {
+        "name": "ASU_Universe",
+        "country_code": "UZB",
+        "school": "Andijan State University",
+        "roster": "Madina Nematillayeva, Oysha Umaraliyeva, Bibisora Abdumutalipova"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". -1 . . . . -2 . . . . . .",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 77
+    },
+    {
+      "key": "2026:team:4eae733676f38827",
+      "team": {
+        "name": "Off by one",
+        "country_code": "UZB",
+        "school": "Fergana State Technical University",
+        "roster": "Umidjon Ibragimjanov, Asilbek Bekboyev, Anasxon Xonimqulov"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . -2 . . . . . .",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 78
+    },
+    {
+      "key": "2026:team:1697eea4e7fdbf22",
+      "team": {
+        "name": "jspu_codex",
+        "country_code": "UZB",
+        "school": "Jizzakh State Pedagogical University",
+        "roster": "Behro'z Mamasharibov, HUMOYUN QODIROV, NURBEK SHERMATOV"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . -1 . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 79
+    },
+    {
+      "key": "2026:team:89125eb7547135ec",
+      "team": {
+        "name": "ORA Team",
+        "country_code": "UZB",
+        "school": "Tashkent Institute of Irrigation and Agriculture Mechanization Engineers",
+        "roster": "Ibrohim O’roqov, Ravshanbek Ivatov, Alisher Mirzaqulov"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . . . . . -1 . .",
+      "is_local": true,
+      "result_url": "https://opentrains.opencup.org/uz2026res",
+      "order": 80
+    }
+  ]
+}

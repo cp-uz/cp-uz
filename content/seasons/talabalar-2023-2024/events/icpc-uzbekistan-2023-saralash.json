@@ -1,0 +1,2196 @@
+{
+  "code": "ICPC-Q",
+  "slug": "icpc-uzbekistan-2023-saralash",
+  "title": "ICPC 2023 — O‘zbekiston va Tojikiston saralashi",
+  "short_title": "Saralash",
+  "summary": "«Code of Duty» jamoasi 9 ta masalani yechib, birinchi o‘rinni egalladi.",
+  "description": "IT Park ma’lumotiga ko‘ra, hududiy filiallar va TATUda o‘tgan saralashda 150 ta jamoa qatnashgan. 80 ta jamoa Toshkentdagi respublika bosqichiga yo‘llanma olgan.\n\nICPC Global jadvalida 152 ta natija bor. Tashkilotchi qatnashgan jamoalar sonini alohida hisoblagan.",
+  "type": "selection",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "day",
+  "start_date": "2023-10-08",
+  "timezone": "Asia/Tashkent",
+  "location": "O‘zbekiston va Tojikiston",
+  "venue": "",
+  "mode": "online",
+  "platform": "",
+  "organizer": "ICPC Uzbekistan",
+  "eligibility": "Bir universitet nomidan qatnashadigan uch nafar talabadan iborat jamoalar.",
+  "is_featured": false,
+  "order": 10,
+  "route_memberships": [
+    {
+      "route_code": "icpc",
+      "order": 10,
+      "label": "Saralash",
+      "node_style": "default"
+    }
+  ],
+  "resources": [
+    {
+      "type": "scoreboard",
+      "title": "Rasmiy natijalar jadvali",
+      "url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "is_official": true,
+      "order": 10
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "Rasmiy natijalar jadvali",
+      "url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "publisher": "ICPC Global",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    },
+    {
+      "type": "organizer",
+      "title": "Saralash natijalari va respublika bosqichi",
+      "url": "https://www.it-park.uz/ru/itpark/news/v-uzbekistane-proshel-otborochnyy-etap-olimpiady-icpc",
+      "publisher": "IT Park Uzbekistan",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    },
+    {
+      "type": "official",
+      "title": "Musobaqa ma’lumotlari",
+      "url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024",
+      "publisher": "ICPC Global",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    }
+  ],
+  "results": [
+    {
+      "key": "q23:team:42b9f036e50ff2d4",
+      "team": {
+        "name": "Code of Duty",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies"
+      },
+      "rank": 1,
+      "score": 9,
+      "penalty_seconds": 54060,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 1
+    },
+    {
+      "key": "q23:team:1d0d8050591bf616",
+      "team": {
+        "name": "Awesome Team",
+        "country_code": "UZB",
+        "school": "Tashkent branch of Moscow State University"
+      },
+      "rank": 2,
+      "score": 7,
+      "penalty_seconds": 21660,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 2
+    },
+    {
+      "key": "q23:team:54ded4e964add698",
+      "team": {
+        "name": "B-Force",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University"
+      },
+      "rank": 3,
+      "score": 7,
+      "penalty_seconds": 47400,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 3
+    },
+    {
+      "key": "q23:team:46de8f89dd3a8478",
+      "team": {
+        "name": "TUIT Urgench Branch#1",
+        "country_code": "UZB",
+        "school": "Urgench branch of Tashkent University of Information Technologies"
+      },
+      "rank": 4,
+      "score": 7,
+      "penalty_seconds": 50700,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 4
+    },
+    {
+      "key": "q23:team:d92f8df6a622eb45",
+      "team": {
+        "name": "TUIT Urgench Branch#4",
+        "country_code": "UZB",
+        "school": "Urgench branch of Tashkent University of Information Technologies"
+      },
+      "rank": 5,
+      "score": 7,
+      "penalty_seconds": 55140,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 5
+    },
+    {
+      "key": "q23:team:81c61fa7b40b442e",
+      "team": {
+        "name": "3 idiots",
+        "country_code": "UZB",
+        "school": "National University of Uzbekistan"
+      },
+      "rank": 6,
+      "score": 7,
+      "penalty_seconds": 63060,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 6
+    },
+    {
+      "key": "q23:team:411c82e10c673633",
+      "team": {
+        "name": "StarbornBukhara",
+        "country_code": "UZB",
+        "school": "Bukhara State University"
+      },
+      "rank": 7,
+      "score": 6,
+      "penalty_seconds": 29760,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 7
+    },
+    {
+      "key": "q23:team:c80ee9c6558a4c46",
+      "team": {
+        "name": "Algo Experts",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies"
+      },
+      "rank": 8,
+      "score": 6,
+      "penalty_seconds": 30900,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 8
+    },
+    {
+      "key": "q23:team:974909aa1de2aa1c",
+      "team": {
+        "name": "NEWUU4",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University"
+      },
+      "rank": 9,
+      "score": 6,
+      "penalty_seconds": 33900,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 9
+    },
+    {
+      "key": "q23:team:21c84458bde93349",
+      "team": {
+        "name": "TUIT Urgench Branch#3",
+        "country_code": "UZB",
+        "school": "Urgench branch of Tashkent University of Information Technologies"
+      },
+      "rank": 10,
+      "score": 6,
+      "penalty_seconds": 39000,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 10
+    },
+    {
+      "key": "q23:team:2407eafe96597e63",
+      "team": {
+        "name": "TUIT Urgench Branch#2",
+        "country_code": "UZB",
+        "school": "Urgench branch of Tashkent University of Information Technologies"
+      },
+      "rank": 11,
+      "score": 6,
+      "penalty_seconds": 45480,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 11
+    },
+    {
+      "key": "q23:team:21cbc6ffdcadbaf3",
+      "team": {
+        "name": "Algomers",
+        "country_code": "UZB",
+        "school": "AKFA University"
+      },
+      "rank": 12,
+      "score": 6,
+      "penalty_seconds": 64560,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 12
+    },
+    {
+      "key": "q23:team:ca18c6c78902ee6b",
+      "team": {
+        "name": "Green coders",
+        "country_code": "UZB",
+        "school": "Fergana branch of Tashkent University of Information Technologies"
+      },
+      "rank": 13,
+      "score": 6,
+      "penalty_seconds": 67740,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 13
+    },
+    {
+      "key": "q23:team:4d7de83f76e2f2ac",
+      "team": {
+        "name": "TUIT Urgench Branch#5",
+        "country_code": "UZB",
+        "school": "Urgench branch of Tashkent University of Information Technologies"
+      },
+      "rank": 14,
+      "score": 6,
+      "penalty_seconds": 71700,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 14
+    },
+    {
+      "key": "q23:team:030dc1f936c3415a",
+      "team": {
+        "name": "Lorem Ipsum",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies"
+      },
+      "rank": 15,
+      "score": 6,
+      "penalty_seconds": 96600,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 15
+    },
+    {
+      "key": "q23:team:388b76ba8249d26a",
+      "team": {
+        "name": "DP... What's DP?",
+        "country_code": "UZB",
+        "school": "Samarkand branch of Tashkent University of Information Technologies"
+      },
+      "rank": 16,
+      "score": 5,
+      "penalty_seconds": 18840,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 16
+    },
+    {
+      "key": "q23:team:de4ce865eeebf2f2",
+      "team": {
+        "name": "NamSU #3",
+        "country_code": "UZB",
+        "school": "Namangan State University"
+      },
+      "rank": 17,
+      "score": 5,
+      "penalty_seconds": 27000,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 17
+    },
+    {
+      "key": "q23:team:f1d900598a08c421",
+      "team": {
+        "name": "Interstellar",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies"
+      },
+      "rank": 18,
+      "score": 5,
+      "penalty_seconds": 30540,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 18
+    },
+    {
+      "key": "q23:team:d98045914cbbc975",
+      "team": {
+        "name": "Algorists",
+        "country_code": "UZB",
+        "school": "Inha University in Tashkent"
+      },
+      "rank": 19,
+      "score": 5,
+      "penalty_seconds": 32220,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 19
+    },
+    {
+      "key": "q23:team:401841db8d0d4430",
+      "team": {
+        "name": "URSU6_",
+        "country_code": "UZB",
+        "school": "Urgench State University"
+      },
+      "rank": 20,
+      "score": 5,
+      "penalty_seconds": 32700,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 20
+    },
+    {
+      "key": "q23:team:085a94116164fe97",
+      "team": {
+        "name": "IT_space",
+        "country_code": "UZB",
+        "school": "Bukhara State University"
+      },
+      "rank": 21,
+      "score": 5,
+      "penalty_seconds": 33420,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 21
+    },
+    {
+      "key": "q23:team:7bb30d340c705b6d",
+      "team": {
+        "name": "Vikings",
+        "country_code": "UZB",
+        "school": "Namangan State University"
+      },
+      "rank": 22,
+      "score": 5,
+      "penalty_seconds": 33660,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 22
+    },
+    {
+      "key": "q23:team:dadfa98c49c1db15",
+      "team": {
+        "name": "URSU1",
+        "country_code": "UZB",
+        "school": "Urgench State University"
+      },
+      "rank": 23,
+      "score": 5,
+      "penalty_seconds": 34020,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 23
+    },
+    {
+      "key": "q23:team:65c5ffb0384ef1e8",
+      "team": {
+        "name": "Cyberwarfare",
+        "country_code": "UZB",
+        "school": "National University of Uzbekistan"
+      },
+      "rank": 24,
+      "score": 5,
+      "penalty_seconds": 40080,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 24
+    },
+    {
+      "key": "q23:team:a26b3e3c86d28245",
+      "team": {
+        "name": "TUITNB",
+        "country_code": "UZB",
+        "school": "Nurafshan branch of Tashkent University of Information Technologies"
+      },
+      "rank": 25,
+      "score": 5,
+      "penalty_seconds": 43740,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 25
+    },
+    {
+      "key": "q23:team:da5fdc99354c8b3a",
+      "team": {
+        "name": "MIICTS_01",
+        "country_code": "UZB",
+        "school": "University of Military Security and Defense of Uzbekistan"
+      },
+      "rank": 26,
+      "score": 5,
+      "penalty_seconds": 45780,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 26
+    },
+    {
+      "key": "q23:team:4497f588d3d5dea5",
+      "team": {
+        "name": "NUUz_3",
+        "country_code": "UZB",
+        "school": "National University of Uzbekistan"
+      },
+      "rank": 27,
+      "score": 5,
+      "penalty_seconds": 46620,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 27
+    },
+    {
+      "key": "q23:team:5850440eb60351f7",
+      "team": {
+        "name": "iTEAM",
+        "country_code": "UZB",
+        "school": "University of Military Security and Defense of Uzbekistan"
+      },
+      "rank": 28,
+      "score": 5,
+      "penalty_seconds": 47460,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 28
+    },
+    {
+      "key": "q23:team:ff8af55c3395720c",
+      "team": {
+        "name": "Unfazed",
+        "country_code": "UZB",
+        "school": "Westminster International University in Tashkent"
+      },
+      "rank": 29,
+      "score": 5,
+      "penalty_seconds": 48120,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 29
+    },
+    {
+      "key": "q23:team:dc281127577cbacf",
+      "team": {
+        "name": "NEWUU14",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University"
+      },
+      "rank": 30,
+      "score": 5,
+      "penalty_seconds": 48480,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 30
+    },
+    {
+      "key": "q23:team:049b003834504d5d",
+      "team": {
+        "name": "Team 7",
+        "country_code": "UZB",
+        "school": "International Islamic Academy of Uzbekistan"
+      },
+      "rank": 31,
+      "score": 5,
+      "penalty_seconds": 51120,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 31
+    },
+    {
+      "key": "q23:team:16b76d3b1a72f63f",
+      "team": {
+        "name": "NEWUU1",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University"
+      },
+      "rank": 32,
+      "score": 5,
+      "penalty_seconds": 52440,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 32
+    },
+    {
+      "key": "q23:team:b8833d87bf5d7e8e",
+      "team": {
+        "name": "ByteForce",
+        "country_code": "UZB",
+        "school": "Bukhara State University"
+      },
+      "rank": 33,
+      "score": 5,
+      "penalty_seconds": 52620,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 33
+    },
+    {
+      "key": "q23:team:95ac3275dca81f35",
+      "team": {
+        "name": "NUUz_1",
+        "country_code": "UZB",
+        "school": "National University of Uzbekistan"
+      },
+      "rank": 34,
+      "score": 5,
+      "penalty_seconds": 56940,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 34
+    },
+    {
+      "key": "q23:team:5750a156c5633bf3",
+      "team": {
+        "name": "Just solve it!",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies"
+      },
+      "rank": 35,
+      "score": 5,
+      "penalty_seconds": 57960,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 35
+    },
+    {
+      "key": "q23:team:2ab8c4e6387425c6",
+      "team": {
+        "name": "TIIAME NRU 1",
+        "country_code": "UZB",
+        "school": "Tashkent Institute of Irrigation and Agriculture Mechanization Engineers"
+      },
+      "rank": 36,
+      "score": 5,
+      "penalty_seconds": 58440,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 36
+    },
+    {
+      "key": "q23:team:c97af734656ec0df",
+      "team": {
+        "name": "IIAU Youngers",
+        "country_code": "UZB",
+        "school": "International Islamic Academy of Uzbekistan"
+      },
+      "rank": 37,
+      "score": 5,
+      "penalty_seconds": 59280,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 37
+    },
+    {
+      "key": "q23:team:ae6bb21f73364075",
+      "team": {
+        "name": "Majoris",
+        "country_code": "UZB",
+        "school": "Bukhara State University"
+      },
+      "rank": 38,
+      "score": 5,
+      "penalty_seconds": 64980,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 38
+    },
+    {
+      "key": "q23:team:22bc08d60a84e11c",
+      "team": {
+        "name": "SLD Group",
+        "country_code": "UZB",
+        "school": "Samarkand branch of Tashkent University of Information Technologies"
+      },
+      "rank": 39,
+      "score": 5,
+      "penalty_seconds": 66540,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 39
+    },
+    {
+      "key": "q23:team:9e6ad6db21dbc4cc",
+      "team": {
+        "name": "Smart",
+        "country_code": "UZB",
+        "school": "Bukhara State University"
+      },
+      "rank": 40,
+      "score": 5,
+      "penalty_seconds": 71880,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 40
+    },
+    {
+      "key": "q23:team:b516fa7629936105",
+      "team": {
+        "name": "AlgoExperts",
+        "country_code": "UZB",
+        "school": "National University of Uzbekistan"
+      },
+      "rank": 41,
+      "score": 5,
+      "penalty_seconds": 83340,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 41
+    },
+    {
+      "key": "q23:team:e7794bfcfab5abd4",
+      "team": {
+        "name": "URSU2",
+        "country_code": "UZB",
+        "school": "Urgench State University"
+      },
+      "rank": 42,
+      "score": 5,
+      "penalty_seconds": 84540,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 42
+    },
+    {
+      "key": "q23:team:050b509e5da6feed",
+      "team": {
+        "name": "IMA",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies"
+      },
+      "rank": 43,
+      "score": 4,
+      "penalty_seconds": 20820,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 43
+    },
+    {
+      "key": "q23:team:7dae90d0c5be47ec",
+      "team": {
+        "name": "NEWUU6",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University"
+      },
+      "rank": 44,
+      "score": 4,
+      "penalty_seconds": 27600,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 44
+    },
+    {
+      "key": "q23:team:17c764d690ddd381",
+      "team": {
+        "name": "SamCoding",
+        "country_code": "UZB",
+        "school": "Samarkand State University"
+      },
+      "rank": 45,
+      "score": 4,
+      "penalty_seconds": 31740,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 45
+    },
+    {
+      "key": "q23:team:85208797b3db7484",
+      "team": {
+        "name": "Valley Coders",
+        "country_code": "UZB",
+        "school": "Fergana branch of Tashkent University of Information Technologies"
+      },
+      "rank": 46,
+      "score": 4,
+      "penalty_seconds": 34140,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 46
+    },
+    {
+      "key": "q23:team:089b6936d2fdb267",
+      "team": {
+        "name": "Paqildoq",
+        "country_code": "UZB",
+        "school": "Inha University in Tashkent"
+      },
+      "rank": 47,
+      "score": 4,
+      "penalty_seconds": 35220,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 47
+    },
+    {
+      "key": "q23:team:65783b9ab300379d",
+      "team": {
+        "name": "NEWUU2",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University"
+      },
+      "rank": 48,
+      "score": 4,
+      "penalty_seconds": 38280,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 48
+    },
+    {
+      "key": "q23:team:12e5a34314711bad",
+      "team": {
+        "name": "SamSU 2",
+        "country_code": "UZB",
+        "school": "Samarkand State University"
+      },
+      "rank": 49,
+      "score": 4,
+      "penalty_seconds": 40620,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 49
+    },
+    {
+      "key": "q23:team:ea27f24fb27f6af1",
+      "team": {
+        "name": "AAP Coders",
+        "country_code": "UZB",
+        "school": "Samarkand State University"
+      },
+      "rank": 50,
+      "score": 4,
+      "penalty_seconds": 41280,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 50
+    },
+    {
+      "key": "q23:team:b457f658eb060e46",
+      "team": {
+        "name": "IUT Hedgehog",
+        "country_code": "UZB",
+        "school": "Inha University in Tashkent"
+      },
+      "rank": 51,
+      "score": 4,
+      "penalty_seconds": 41340,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 51
+    },
+    {
+      "key": "q23:team:8dc1c962ecdc75a3",
+      "team": {
+        "name": "NEWUU10",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University"
+      },
+      "rank": 52,
+      "score": 4,
+      "penalty_seconds": 41460,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 52
+    },
+    {
+      "key": "q23:team:00efe962884f4b88",
+      "team": {
+        "name": "SAAM",
+        "country_code": "UZB",
+        "school": "Inha University in Tashkent"
+      },
+      "rank": 53,
+      "score": 4,
+      "penalty_seconds": 44040,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 53
+    },
+    {
+      "key": "q23:team:08d44fd63300b4a6",
+      "team": {
+        "name": "LifePC",
+        "country_code": "UZB",
+        "school": "Samarkand State University"
+      },
+      "rank": 54,
+      "score": 4,
+      "penalty_seconds": 44160,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 54
+    },
+    {
+      "key": "q23:team:d0067cad9a63e081",
+      "team": {
+        "name": "Infinity",
+        "country_code": "UZB",
+        "school": "Bukhara State University"
+      },
+      "rank": 55,
+      "score": 4,
+      "penalty_seconds": 45180,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 55
+    },
+    {
+      "key": "q23:team:86b9135f2fd71b5d",
+      "team": {
+        "name": "Code Bit",
+        "country_code": "UZB",
+        "school": "Inha University in Tashkent"
+      },
+      "rank": 56,
+      "score": 4,
+      "penalty_seconds": 45600,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 56
+    },
+    {
+      "key": "q23:team:6ac9a4dbec319176",
+      "team": {
+        "name": "Seniors",
+        "country_code": "UZB",
+        "school": "Inha University in Tashkent"
+      },
+      "rank": 57,
+      "score": 4,
+      "penalty_seconds": 46260,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 57
+    },
+    {
+      "key": "q23:team:8ee9e9323430df4d",
+      "team": {
+        "name": "New Comers",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University"
+      },
+      "rank": 58,
+      "score": 4,
+      "penalty_seconds": 49560,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 58
+    },
+    {
+      "key": "q23:team:a25f123edc005ad6",
+      "team": {
+        "name": "BUKHSU1",
+        "country_code": "UZB",
+        "school": "Bukhara State University"
+      },
+      "rank": 59,
+      "score": 4,
+      "penalty_seconds": 57900,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 59
+    },
+    {
+      "key": "q23:team:e42b52f6023fc177",
+      "team": {
+        "name": "AJOU coders",
+        "country_code": "UZB",
+        "school": "Ajou University in Tashkent"
+      },
+      "rank": 60,
+      "score": 4,
+      "penalty_seconds": 62640,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 60
+    },
+    {
+      "key": "q23:team:83d9dd2f3c06339b",
+      "team": {
+        "name": "Code_Building_23",
+        "country_code": "UZB",
+        "school": "Samarkand branch of Tashkent University of Information Technologies"
+      },
+      "rank": 61,
+      "score": 4,
+      "penalty_seconds": 79320,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 61
+    },
+    {
+      "key": "q23:team:38f14db7f08250f9",
+      "team": {
+        "name": "hie_boys",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University"
+      },
+      "rank": 62,
+      "score": 3,
+      "penalty_seconds": 10020,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 62
+    },
+    {
+      "key": "q23:team:e35992a2d32be366",
+      "team": {
+        "name": "funtime",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies"
+      },
+      "rank": 63,
+      "score": 3,
+      "penalty_seconds": 17520,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 63
+    },
+    {
+      "key": "q23:team:ed9fb8d6bdbb36ea",
+      "team": {
+        "name": "NEWUU8",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University"
+      },
+      "rank": 64,
+      "score": 3,
+      "penalty_seconds": 18360,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 64
+    },
+    {
+      "key": "q23:team:0bb87393e956eeca",
+      "team": {
+        "name": "cHub",
+        "country_code": "UZB",
+        "school": "Inha University in Tashkent"
+      },
+      "rank": 65,
+      "score": 3,
+      "penalty_seconds": 20820,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 65
+    },
+    {
+      "key": "q23:team:38627b07ee5a3270",
+      "team": {
+        "name": "NamSU #2",
+        "country_code": "UZB",
+        "school": "Namangan State University"
+      },
+      "rank": 66,
+      "score": 3,
+      "penalty_seconds": 23280,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 66
+    },
+    {
+      "key": "q23:team:02eb9ca37630f062",
+      "team": {
+        "name": "NUUz_2",
+        "country_code": "UZB",
+        "school": "National University of Uzbekistan"
+      },
+      "rank": 67,
+      "score": 3,
+      "penalty_seconds": 24600,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 67
+    },
+    {
+      "key": "q23:team:796e17b7cef6af35",
+      "team": {
+        "name": "Ravenclaw",
+        "country_code": "UZB",
+        "school": "Inha University in Tashkent"
+      },
+      "rank": 68,
+      "score": 3,
+      "penalty_seconds": 25860,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 68
+    },
+    {
+      "key": "q23:team:a700f40f6552a05c",
+      "team": {
+        "name": "Kamanda",
+        "country_code": "UZB",
+        "school": "Tashkent branch of Moscow State University"
+      },
+      "rank": 69,
+      "score": 3,
+      "penalty_seconds": 25980,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 69
+    },
+    {
+      "key": "q23:team:adb1380f9729569a",
+      "team": {
+        "name": "Turan IU",
+        "country_code": "UZB",
+        "school": "Turan International University"
+      },
+      "rank": 70,
+      "score": 3,
+      "penalty_seconds": 26280,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 70
+    },
+    {
+      "key": "q23:team:aea3fb0357b0cd5a",
+      "team": {
+        "name": "NotFound",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies"
+      },
+      "rank": 71,
+      "score": 3,
+      "penalty_seconds": 27480,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 71
+    },
+    {
+      "key": "q23:team:d15ccf1b41f83404",
+      "team": {
+        "name": "Al-Khwarizmi",
+        "country_code": "UZB",
+        "school": "Nukus branch of Tashkent University of Information Technologies"
+      },
+      "rank": 72,
+      "score": 3,
+      "penalty_seconds": 28740,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 72
+    },
+    {
+      "key": "q23:team:f6e406064d6598a3",
+      "team": {
+        "name": "IIAUcoders",
+        "country_code": "UZB",
+        "school": "International Islamic Academy of Uzbekistan"
+      },
+      "rank": 73,
+      "score": 3,
+      "penalty_seconds": 30060,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 73
+    },
+    {
+      "key": "q23:team:6025bc9718a0f1cc",
+      "team": {
+        "name": "NEWUU7",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University"
+      },
+      "rank": 74,
+      "score": 3,
+      "penalty_seconds": 30120,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 74
+    },
+    {
+      "key": "q23:team:8b8826cf130c5fcf",
+      "team": {
+        "name": "Alfarganus",
+        "country_code": "UZB",
+        "school": "Jizzakh branch of National University of Uzbekistan"
+      },
+      "rank": 75,
+      "score": 3,
+      "penalty_seconds": 31500,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 75
+    },
+    {
+      "key": "q23:team:89c834f47be842ee",
+      "team": {
+        "name": "ZDZ group",
+        "country_code": "UZB",
+        "school": "Samarkand branch of Tashkent University of Information Technologies"
+      },
+      "rank": 76,
+      "score": 3,
+      "penalty_seconds": 31920,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 76
+    },
+    {
+      "key": "q23:team:df12b8f89b61274c",
+      "team": {
+        "name": "Crypto",
+        "country_code": "UZB",
+        "school": "Inha University in Tashkent"
+      },
+      "rank": 77,
+      "score": 3,
+      "penalty_seconds": 33300,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 77
+    },
+    {
+      "key": "q23:team:3dc4426d2d542993",
+      "team": {
+        "name": "Lazy programmers",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies"
+      },
+      "rank": 78,
+      "score": 3,
+      "penalty_seconds": 33780,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 78
+    },
+    {
+      "key": "q23:team:ba998e83b3127dcb",
+      "team": {
+        "name": "IIAU Tech Girls",
+        "country_code": "UZB",
+        "school": "International Islamic Academy of Uzbekistan"
+      },
+      "rank": 79,
+      "score": 3,
+      "penalty_seconds": 37740,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 79
+    },
+    {
+      "key": "q23:team:56f1b08fb1e89379",
+      "team": {
+        "name": "Uch bahodir",
+        "country_code": "UZB",
+        "school": "Nukus branch of Tashkent University of Information Technologies"
+      },
+      "rank": 80,
+      "score": 3,
+      "penalty_seconds": 40680,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 80
+    },
+    {
+      "key": "q23:team:d899fd78d8729a27",
+      "team": {
+        "name": "Devsimir",
+        "country_code": "UZB",
+        "school": "Jizzakh branch of National University of Uzbekistan"
+      },
+      "rank": 81,
+      "score": 3,
+      "penalty_seconds": 41880,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 81
+    },
+    {
+      "key": "q23:team:c3646dc9bc2524ec",
+      "team": {
+        "name": "TSUE1",
+        "country_code": "UZB",
+        "school": "Tashkent State University of Economics"
+      },
+      "rank": 82,
+      "score": 3,
+      "penalty_seconds": 44580,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 82
+    },
+    {
+      "key": "q23:team:d0792d4515205ad8",
+      "team": {
+        "name": "SIR",
+        "country_code": "UZB",
+        "school": "Tashkent branch of Moscow State University"
+      },
+      "rank": 83,
+      "score": 3,
+      "penalty_seconds": 46200,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 83
+    },
+    {
+      "key": "q23:team:ad5c22a76fa73849",
+      "team": {
+        "name": "AYDUH",
+        "country_code": "UZB",
+        "school": "IT Park University"
+      },
+      "rank": 84,
+      "score": 3,
+      "penalty_seconds": 50340,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 84
+    },
+    {
+      "key": "q23:team:18f0c0b5a99c9902",
+      "team": {
+        "name": "AYDUH 2",
+        "country_code": "UZB",
+        "school": "IT Park University"
+      },
+      "rank": 85,
+      "score": 3,
+      "penalty_seconds": 50400,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 85
+    },
+    {
+      "key": "q23:team:6624962aaf4d57c9",
+      "team": {
+        "name": "Best Team",
+        "country_code": "UZB",
+        "school": "Samarkand branch of Tashkent University of Information Technologies"
+      },
+      "rank": 86,
+      "score": 2,
+      "penalty_seconds": 8520,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 86
+    },
+    {
+      "key": "q23:team:f6fc05818d7cf8dd",
+      "team": {
+        "name": "SofromMedinaH",
+        "country_code": "UZB",
+        "school": "Samarkand branch of Tashkent University of Information Technologies"
+      },
+      "rank": 87,
+      "score": 2,
+      "penalty_seconds": 10800,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 87
+    },
+    {
+      "key": "q23:team:dd96a1342a516471",
+      "team": {
+        "name": "abagda",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies"
+      },
+      "rank": 88,
+      "score": 2,
+      "penalty_seconds": 11340,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 88
+    },
+    {
+      "key": "q23:team:5344c4110f483793",
+      "team": {
+        "name": "502",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University"
+      },
+      "rank": 89,
+      "score": 2,
+      "penalty_seconds": 11700,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 89
+    },
+    {
+      "key": "q23:team:cee2277eafee8281",
+      "team": {
+        "name": "JSPU1_Calibri",
+        "country_code": "UZB",
+        "school": "Djizakh State Pedagogical Institute"
+      },
+      "rank": 90,
+      "score": 2,
+      "penalty_seconds": 12540,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 90
+    },
+    {
+      "key": "q23:team:decf398c616b6fd8",
+      "team": {
+        "name": "Everest",
+        "country_code": "UZB",
+        "school": "Samarkand branch of Tashkent University of Information Technologies"
+      },
+      "rank": 91,
+      "score": 2,
+      "penalty_seconds": 12660,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 91
+    },
+    {
+      "key": "q23:team:5c7c76eb53160885",
+      "team": {
+        "name": "Cyberspace Duty",
+        "country_code": "UZB",
+        "school": "PDP University"
+      },
+      "rank": 92,
+      "score": 2,
+      "penalty_seconds": 13200,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 92
+    },
+    {
+      "key": "q23:team:4131f07330bba4bc",
+      "team": {
+        "name": "Ursu5",
+        "country_code": "UZB",
+        "school": "Urgench State University"
+      },
+      "rank": 93,
+      "score": 2,
+      "penalty_seconds": 13260,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 93
+    },
+    {
+      "key": "q23:team:a7bfcf63d38b8dd0",
+      "team": {
+        "name": "NEWUU11",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University"
+      },
+      "rank": 94,
+      "score": 2,
+      "penalty_seconds": 15180,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 94
+    },
+    {
+      "key": "q23:team:42d787a32df184ac",
+      "team": {
+        "name": "JSPU3_Critical",
+        "country_code": "UZB",
+        "school": "Djizakh State Pedagogical Institute"
+      },
+      "rank": 95,
+      "score": 2,
+      "penalty_seconds": 17820,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 95
+    },
+    {
+      "key": "q23:team:cf57cfe4d1931873",
+      "team": {
+        "name": "Elite Encoders",
+        "country_code": "UZB",
+        "school": "Jizzakh branch of National University of Uzbekistan"
+      },
+      "rank": 96,
+      "score": 2,
+      "penalty_seconds": 19320,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 96
+    },
+    {
+      "key": "q23:team:1d234f136a1c75d9",
+      "team": {
+        "name": "Kelajak",
+        "country_code": "UZB",
+        "school": "Karshi State University"
+      },
+      "rank": 97,
+      "score": 2,
+      "penalty_seconds": 20160,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 97
+    },
+    {
+      "key": "q23:team:6b64024fbc826d7d",
+      "team": {
+        "name": "Algorithmic",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies"
+      },
+      "rank": 98,
+      "score": 2,
+      "penalty_seconds": 21000,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 98
+    },
+    {
+      "key": "q23:team:d06eeb7fd52df5b3",
+      "team": {
+        "name": "SamSU",
+        "country_code": "UZB",
+        "school": "Samarkand State University"
+      },
+      "rank": 99,
+      "score": 2,
+      "penalty_seconds": 21540,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 99
+    },
+    {
+      "key": "q23:team:fe164bba37ac77de",
+      "team": {
+        "name": "IIAU_developers",
+        "country_code": "UZB",
+        "school": "International Islamic Academy of Uzbekistan"
+      },
+      "rank": 100,
+      "score": 2,
+      "penalty_seconds": 21780,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 100
+    },
+    {
+      "key": "q23:team:dbe79b3da717ff29",
+      "team": {
+        "name": "Simple Team",
+        "country_code": "UZB",
+        "school": "Fergana branch of Tashkent University of Information Technologies"
+      },
+      "rank": 101,
+      "score": 2,
+      "penalty_seconds": 22320,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 101
+    },
+    {
+      "key": "q23:team:5921ef4335362803",
+      "team": {
+        "name": "Brogramers",
+        "country_code": "UZB",
+        "school": "Fergana branch of Tashkent University of Information Technologies"
+      },
+      "rank": 102,
+      "score": 2,
+      "penalty_seconds": 25620,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 102
+    },
+    {
+      "key": "q23:team:765ff06e98ba9949",
+      "team": {
+        "name": "TeamIT",
+        "country_code": "UZB",
+        "school": "Jizzakh branch of National University of Uzbekistan"
+      },
+      "rank": 103,
+      "score": 2,
+      "penalty_seconds": 26700,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 103
+    },
+    {
+      "key": "q23:team:620f07efc452a276",
+      "team": {
+        "name": "BinaryBuddies",
+        "country_code": "UZB",
+        "school": "PDP University"
+      },
+      "rank": 104,
+      "score": 2,
+      "penalty_seconds": 27840,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 104
+    },
+    {
+      "key": "q23:team:19a1230f528f3b4f",
+      "team": {
+        "name": "URSU4",
+        "country_code": "UZB",
+        "school": "Urgench State University"
+      },
+      "rank": 105,
+      "score": 2,
+      "penalty_seconds": 28320,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 105
+    },
+    {
+      "key": "q23:team:38da8135d8cf1d0b",
+      "team": {
+        "name": "IGD",
+        "country_code": "UZB",
+        "school": "Karshi State Technical University"
+      },
+      "rank": 106,
+      "score": 2,
+      "penalty_seconds": 36780,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 106
+    },
+    {
+      "key": "q23:team:cf2737c39fbeae83",
+      "team": {
+        "name": "TSUE2",
+        "country_code": "UZB",
+        "school": "Tashkent State University of Economics"
+      },
+      "rank": 107,
+      "score": 2,
+      "penalty_seconds": 37980,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 107
+    },
+    {
+      "key": "q23:team:65117213fb269613",
+      "team": {
+        "name": "URSU3",
+        "country_code": "UZB",
+        "school": "Urgench State University"
+      },
+      "rank": 108,
+      "score": 1,
+      "penalty_seconds": 240,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 108
+    },
+    {
+      "key": "q23:team:be0469c001e2053d",
+      "team": {
+        "name": "NamSU #4",
+        "country_code": "UZB",
+        "school": "Namangan State University"
+      },
+      "rank": 109,
+      "score": 1,
+      "penalty_seconds": 360,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 109
+    },
+    {
+      "key": "q23:team:8952c84cbb4f2f3a",
+      "team": {
+        "name": "IBA",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies"
+      },
+      "rank": 110,
+      "score": 1,
+      "penalty_seconds": 1320,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 110
+    },
+    {
+      "key": "q23:team:87ab68de17faf844",
+      "team": {
+        "name": "ADU-ATKIF-2",
+        "country_code": "UZB",
+        "school": "Andijan State University"
+      },
+      "rank": 111,
+      "score": 1,
+      "penalty_seconds": 1620,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 111
+    },
+    {
+      "key": "q23:team:86865bcc67ecf9b9",
+      "team": {
+        "name": "ADU-ATKIF-1",
+        "country_code": "UZB",
+        "school": "Andijan State University"
+      },
+      "rank": 112,
+      "score": 1,
+      "penalty_seconds": 2160,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 112
+    },
+    {
+      "key": "q23:team:3ad67276f0af769c",
+      "team": {
+        "name": "SamSU_DU_))",
+        "country_code": "UZB",
+        "school": "Samarkand State University"
+      },
+      "rank": 113,
+      "score": 1,
+      "penalty_seconds": 2460,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 113
+    },
+    {
+      "key": "q23:team:b99e8c9a33fa95ce",
+      "team": {
+        "name": "ALGOTEAM",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies"
+      },
+      "rank": 114,
+      "score": 1,
+      "penalty_seconds": 2640,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 114
+    },
+    {
+      "key": "q23:team:a41387942e136a62",
+      "team": {
+        "name": "Phoenix TUITFB",
+        "country_code": "UZB",
+        "school": "Fergana branch of Tashkent University of Information Technologies"
+      },
+      "rank": 115,
+      "score": 1,
+      "penalty_seconds": 4020,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 115
+    },
+    {
+      "key": "q23:team:e1900b068907b88c",
+      "team": {
+        "name": "Alfraganus",
+        "country_code": "UZB",
+        "school": "Alfraganus University"
+      },
+      "rank": 116,
+      "score": 1,
+      "penalty_seconds": 4620,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 116
+    },
+    {
+      "key": "q23:team:086f9f2dc87f31ca",
+      "team": {
+        "name": "Special One",
+        "country_code": "UZB",
+        "school": "Samarkand branch of Tashkent University of Information Technologies"
+      },
+      "rank": 117,
+      "score": 1,
+      "penalty_seconds": 4920,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 117
+    },
+    {
+      "key": "q23:team:a1a47bded7f2c84d",
+      "team": {
+        "name": "Al-Khorazmiy",
+        "country_code": "UZB",
+        "school": "Bukhara State University"
+      },
+      "rank": 118,
+      "score": 1,
+      "penalty_seconds": 5100,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 118
+    },
+    {
+      "key": "q23:team:0f7d46d154f5f7eb",
+      "team": {
+        "name": "Robo",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies"
+      },
+      "rank": 119,
+      "score": 1,
+      "penalty_seconds": 5400,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 119
+    },
+    {
+      "key": "q23:team:6c2d88a4917a4ccf",
+      "team": {
+        "name": "the_boys",
+        "country_code": "UZB",
+        "school": "Tashkent Institute of Irrigation and Agriculture Mechanization Engineers"
+      },
+      "rank": 120,
+      "score": 1,
+      "penalty_seconds": 6240,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 120
+    },
+    {
+      "key": "q23:team:061220626138173c",
+      "team": {
+        "name": "IIAU 1",
+        "country_code": "UZB",
+        "school": "International Islamic Academy of Uzbekistan"
+      },
+      "rank": 121,
+      "score": 1,
+      "penalty_seconds": 6420,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 121
+    },
+    {
+      "key": "q23:team:4720f094e034b4e2",
+      "team": {
+        "name": "SamSU_AI)))",
+        "country_code": "UZB",
+        "school": "Samarkand State University"
+      },
+      "rank": 122,
+      "score": 1,
+      "penalty_seconds": 6660,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 122
+    },
+    {
+      "key": "q23:team:47de10493ba44dd4",
+      "team": {
+        "name": "gophers",
+        "country_code": "UZB",
+        "school": "Samarkand branch of Tashkent University of Information Technologies"
+      },
+      "rank": 123,
+      "score": 1,
+      "penalty_seconds": 6900,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 123
+    },
+    {
+      "key": "q23:team:c9208b1da9c51da2",
+      "team": {
+        "name": "NEWUU3",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University"
+      },
+      "rank": 124,
+      "score": 1,
+      "penalty_seconds": 7800,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 124
+    },
+    {
+      "key": "q23:team:f97efa5a9c442c6d",
+      "team": {
+        "name": "Algorithmus",
+        "country_code": "UZB",
+        "school": "University of Military Security and Defense of Uzbekistan"
+      },
+      "rank": 125,
+      "score": 1,
+      "penalty_seconds": 8280,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 125
+    },
+    {
+      "key": "q23:team:287c18029af3f833",
+      "team": {
+        "name": "Pygroup23",
+        "country_code": "UZB",
+        "school": "International Digital University"
+      },
+      "rank": 126,
+      "score": 1,
+      "penalty_seconds": 8760,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 126
+    },
+    {
+      "key": "q23:team:66c9ab177708cbc6",
+      "team": {
+        "name": "Maximum",
+        "country_code": "UZB",
+        "school": "Nukus branch of Tashkent University of Information Technologies"
+      },
+      "rank": 127,
+      "score": 1,
+      "penalty_seconds": 9660,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 127
+    },
+    {
+      "key": "q23:team:4a8e30bd2f1126a9",
+      "team": {
+        "name": "JSPU2_Creative",
+        "country_code": "UZB",
+        "school": "Djizakh State Pedagogical Institute"
+      },
+      "rank": 128,
+      "score": 1,
+      "penalty_seconds": 10440,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 128
+    },
+    {
+      "key": "q23:team:27fae7ea911d830d",
+      "team": {
+        "name": "BigBros",
+        "country_code": "UZB",
+        "school": "Samarkand State University"
+      },
+      "rank": 129,
+      "score": 1,
+      "penalty_seconds": 10680,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 129
+    },
+    {
+      "key": "q23:team:3af511ae7e64d296",
+      "team": {
+        "name": "UrSU 11",
+        "country_code": "UZB",
+        "school": "Urgench State University"
+      },
+      "rank": 130,
+      "score": 1,
+      "penalty_seconds": 10740,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 130
+    },
+    {
+      "key": "q23:team:9f250017dd7e4b18",
+      "team": {
+        "name": "IIAU Apex",
+        "country_code": "UZB",
+        "school": "International Islamic Academy of Uzbekistan"
+      },
+      "rank": 131,
+      "score": 1,
+      "penalty_seconds": 11880,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 131
+    },
+    {
+      "key": "q23:team:d7d7fa34f7ccb6d4",
+      "team": {
+        "name": "MIITC_02",
+        "country_code": "UZB",
+        "school": "University of Military Security and Defense of Uzbekistan"
+      },
+      "rank": 132,
+      "score": 1,
+      "penalty_seconds": 12300,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 132
+    },
+    {
+      "key": "q23:team:acfccdf719e69371",
+      "team": {
+        "name": "Programmers",
+        "country_code": "UZB",
+        "school": "Samarkand branch of Tashkent University of Information Technologies"
+      },
+      "rank": 133,
+      "score": 1,
+      "penalty_seconds": 12660,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 133
+    },
+    {
+      "key": "q23:team:7ef2ea733030ed55",
+      "team": {
+        "name": "IIAU  coders",
+        "country_code": "UZB",
+        "school": "International Islamic Academy of Uzbekistan"
+      },
+      "rank": 134,
+      "score": 1,
+      "penalty_seconds": 14760,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 134
+    },
+    {
+      "key": "q23:team:36585bc920b07032",
+      "team": {
+        "name": "IIAU KI",
+        "country_code": "UZB",
+        "school": "International Islamic Academy of Uzbekistan"
+      },
+      "rank": 135,
+      "score": 1,
+      "penalty_seconds": 16080,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 135
+    },
+    {
+      "key": "q23:team:e3cc149f4c84156f",
+      "team": {
+        "name": "noTidu",
+        "country_code": "UZB",
+        "school": "International Digital University"
+      },
+      "rank": 136,
+      "score": 1,
+      "penalty_seconds": 16140,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 136
+    },
+    {
+      "key": "q23:team:b6d244bf441317a1",
+      "team": {
+        "name": "Code masters",
+        "country_code": "UZB",
+        "school": "Fergana branch of Tashkent University of Information Technologies"
+      },
+      "rank": 137,
+      "score": 1,
+      "penalty_seconds": 17460,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 137
+    },
+    {
+      "key": "q23:team:e0e2b1cb2013b911",
+      "team": {
+        "name": "JBM",
+        "country_code": "UZB",
+        "school": "Inha University in Tashkent"
+      },
+      "rank": 138,
+      "score": 1,
+      "penalty_seconds": 21120,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 138
+    },
+    {
+      "key": "q23:team:ef5eea509d9f8b3b",
+      "team": {
+        "name": "Qomarun",
+        "country_code": "UZB",
+        "school": "Inha University in Tashkent"
+      },
+      "rank": 139,
+      "score": 0,
+      "penalty_seconds": 0,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 139
+    },
+    {
+      "key": "q23:team:bf246986b98f6724",
+      "team": {
+        "name": "Team 436",
+        "country_code": "UZB",
+        "school": "Inha University in Tashkent"
+      },
+      "rank": 139,
+      "score": 0,
+      "penalty_seconds": 0,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 140
+    },
+    {
+      "key": "q23:team:6b63ed1dc3610476",
+      "team": {
+        "name": "nextjet",
+        "country_code": "UZB",
+        "school": "Fergana branch of Tashkent University of Information Technologies"
+      },
+      "rank": 139,
+      "score": 0,
+      "penalty_seconds": 0,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 141
+    },
+    {
+      "key": "q23:team:620107c184098547",
+      "team": {
+        "name": "TSUE3",
+        "country_code": "UZB",
+        "school": "Tashkent State University of Economics"
+      },
+      "rank": 139,
+      "score": 0,
+      "penalty_seconds": 0,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 142
+    },
+    {
+      "key": "q23:team:dbe099f4607494d5",
+      "team": {
+        "name": "Al-Xorazmiy",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies"
+      },
+      "rank": 139,
+      "score": 0,
+      "penalty_seconds": 0,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 143
+    },
+    {
+      "key": "q23:team:ec30736ae2b4c052",
+      "team": {
+        "name": "Math_uzzz",
+        "country_code": "UZB",
+        "school": "National University of Uzbekistan"
+      },
+      "rank": 139,
+      "score": 0,
+      "penalty_seconds": 0,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 144
+    },
+    {
+      "key": "q23:team:fa44c1780be8a7d0",
+      "team": {
+        "name": "TIIAME NRU 2",
+        "country_code": "UZB",
+        "school": "Tashkent Institute of Irrigation and Agriculture Mechanization Engineers"
+      },
+      "rank": 139,
+      "score": 0,
+      "penalty_seconds": 0,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 145
+    },
+    {
+      "key": "q23:team:4f9f99decaedda62",
+      "team": {
+        "name": "kras",
+        "country_code": "UZB",
+        "school": "Inha University in Tashkent"
+      },
+      "rank": 139,
+      "score": 0,
+      "penalty_seconds": 0,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 146
+    },
+    {
+      "key": "q23:team:a06ac5a24b8cc436",
+      "team": {
+        "name": "NEWUU5",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University"
+      },
+      "rank": 139,
+      "score": 0,
+      "penalty_seconds": 0,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 147
+    },
+    {
+      "key": "q23:team:7857ccb256b46c57",
+      "team": {
+        "name": "TIIAME NRU 3",
+        "country_code": "UZB",
+        "school": "Tashkent Institute of Irrigation and Agriculture Mechanization Engineers"
+      },
+      "rank": 139,
+      "score": 0,
+      "penalty_seconds": 0,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 148
+    },
+    {
+      "key": "q23:team:d323751f69c8821d",
+      "team": {
+        "name": "NEWUU12",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University"
+      },
+      "rank": 139,
+      "score": 0,
+      "penalty_seconds": 0,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 149
+    },
+    {
+      "key": "q23:team:455b9c9c16dfeb3a",
+      "team": {
+        "name": "Rising Generation",
+        "country_code": "UZB",
+        "school": "Tashkent University of Information Technologies"
+      },
+      "rank": 139,
+      "score": 0,
+      "penalty_seconds": 0,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 150
+    },
+    {
+      "key": "q23:team:d6b40c9a26d972ee",
+      "team": {
+        "name": "thephaza",
+        "country_code": "UZB",
+        "school": "Samarkand branch of Tashkent University of Information Technologies"
+      },
+      "rank": 139,
+      "score": 0,
+      "penalty_seconds": 0,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 151
+    },
+    {
+      "key": "q23:team:1dfe33c0cf060631",
+      "team": {
+        "name": "NEWUU15",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University"
+      },
+      "rank": 139,
+      "score": 0,
+      "penalty_seconds": 0,
+      "is_local": true,
+      "result_url": "https://icpc.global/regionals/finder/UzbekistanTajikistanQ-2024/standings",
+      "order": 152
+    }
+  ]
+}

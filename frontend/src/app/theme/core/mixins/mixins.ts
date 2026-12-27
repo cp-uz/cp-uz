@@ -1,6 +1,4 @@
-import type { Theme, CSSObject, MixinsOptions } from '@mui/material/styles';
-
-import { varAlpha } from 'shared/lib/theme';
+import type { CSSObject, MixinsOptions } from '@mui/material/styles';
 
 import { borderGradient } from './border';
 import { maxLine, textGradient } from './text';
@@ -22,7 +20,6 @@ export type * from './global-styles-components';
 export type MixinsExtend = {
   hideScrollX: CSSObject;
   hideScrollY: CSSObject;
-  scrollbarStyles: (theme: Theme) => CSSObject;
   bgBlur: typeof bgBlur;
   maxLine: typeof maxLine;
   bgGradient: typeof bgGradient;
@@ -50,10 +47,6 @@ export const mixins: MixinsOptions = {
     overflowY: 'auto',
     '&::-webkit-scrollbar': { display: 'none' },
   },
-  scrollbarStyles: (theme: Theme): CSSObject => ({
-    scrollbarWidth: 'thin',
-    scrollbarColor: `${varAlpha(theme.vars.palette.text.disabledChannel, 0.4)} ${varAlpha(theme.vars.palette.text.disabledChannel, 0.08)}`,
-  }),
   bgBlur,
   maxLine,
   bgGradient,

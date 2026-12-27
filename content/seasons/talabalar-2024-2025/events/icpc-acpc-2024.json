@@ -1,0 +1,109 @@
+{
+  "code": "ICPC-ACPC",
+  "slug": "icpc-acpc-2024",
+  "title": "ICPC 2024 — Afrika va Arab mamlakatlari mintaqaviy bosqichi",
+  "short_title": "ACPC",
+  "summary": "Dilshodbek Xo‘jayev jamoasi 10-o‘rinni egallab, bronza medal va jahon finaliga yo‘llanma oldi.",
+  "description": "Qatardagi Carnegie Mellon universiteti jamoasi 112 ta jamoa orasida 8 ta masalani yechib, 595 daqiqa jarima bilan o‘ninchi bo‘ldi. Dilshodbek Xo‘jayev, George Chkhaidze va Thang Bui-Nguyen shu tarkibda Bokudagi jahon finalida ham qatnashdi.",
+  "type": "international",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "day",
+  "start_date": "2024-12-08",
+  "timezone": "Africa/Cairo",
+  "location": "Luksor, Misr",
+  "mode": "onsite",
+  "organizer": "Africa and Arab Collegiate Programming Championship",
+  "is_featured": false,
+  "order": 35,
+  "route_memberships": [
+    {
+      "route_code": "icpc-acpc",
+      "order": 35,
+      "label": "ACPC",
+      "node_style": "final"
+    }
+  ],
+  "resources": [
+    {
+      "type": "results",
+      "title": "Natijalar jadvali",
+      "url": "https://icpc.global/regionals/finder/ACPC-2025/standings",
+      "is_official": true,
+      "order": 10
+    },
+    {
+      "type": "participants",
+      "title": "Jamoa tarkibi",
+      "url": "https://www.qatar.cmu.edu/news/cmu-q-team-wins-bronze-medal-at-africa-and-arab-collegiate-programming-championship/",
+      "is_official": true,
+      "order": 20
+    },
+    {
+      "type": "results",
+      "title": "Jadvalning arxiv nusxasi",
+      "url": "https://icpc-contest-archive.github.io/replay-3/a/acpc/acpc-2024/standings/api-20261113/standings.html",
+      "is_official": false,
+      "order": 30
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "Yakuniy natijalar",
+      "url": "https://icpc.global/regionals/finder/ACPC-2025/standings",
+      "publisher": "ICPC",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "Jamoa tarkibi va natijasi",
+      "url": "https://www.qatar.cmu.edu/news/cmu-q-team-wins-bronze-medal-at-africa-and-arab-collegiate-programming-championship/",
+      "publisher": "Carnegie Mellon University in Qatar",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "Jadvalning arxiv nusxasi",
+      "url": "https://icpc-contest-archive.github.io/replay-3/a/acpc/acpc-2024/standings/api-20261113/standings.html",
+      "publisher": "ICPC Contest Archive",
+      "accessed_on": "2026-12-28",
+      "is_primary": false
+    },
+    {
+      "type": "archive",
+      "title": "Musobaqa sanasi",
+      "url": "https://icpc-contest-archive.github.io/contests/contest/acpc-2024.html",
+      "publisher": "ICPC Contest Archive",
+      "accessed_on": "2026-12-28",
+      "is_primary": false
+    }
+  ],
+  "results": [
+    {
+      "key": "icpc-acpc-2024:team:1",
+      "team": {
+        "name": "See, emm, you?",
+        "school": "Carnegie Mellon University in Qatar",
+        "country_code": "QAT",
+        "roster": "Dilshodbek Khujaev, George Chkhaidze, Thang Bui-Nguyen",
+        "roster_slugs": [
+          "dilshodbek-xojayev",
+          null,
+          null
+        ]
+      },
+      "rank": 10,
+      "score": 8,
+      "penalty_seconds": 35700,
+      "is_local": false,
+      "result_url": "https://icpc.global/regionals/finder/ACPC-2025/standings",
+      "order": 1,
+      "category": "ICPC World Finals 2025 musobaqasiga yo‘llanma",
+      "medal": "bronze"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "code": "ICPC-NEF",
+  "slug": "icpc-northern-eurasia-finals-2012",
+  "title": "ICPC 2012 — Shimoli-sharqiy Yevropa finali",
+  "short_title": "Shimoli-sharqiy Yevropa finali",
+  "summary": "«MSU Tashkent 1» jamoasi 4 ta masala yechib, 45-o‘rinni egalladi.",
+  "description": "Jadvalda O‘zbekiston vakillari qatnashgan jamoalardan tanlangan natijalar keltirilgan. O‘rinlar xalqaro jadvaldagi tartibda berilgan.",
+  "type": "international",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "day",
+  "start_date": "2012-12-02",
+  "timezone": "Asia/Tashkent",
+  "location": "Toshkent, O‘zbekiston",
+  "mode": "onsite",
+  "organizer": "ICPC Northern Eurasia",
+  "is_featured": false,
+  "order": 30,
+  "route_memberships": [
+    {
+      "route_code": "icpc",
+      "order": 30,
+      "label": "Shimoli-sharqiy Yevropa finali",
+      "node_style": "final"
+    }
+  ],
+  "resources": [
+    {
+      "type": "results",
+      "title": "To‘liq natijalar jadvali",
+      "url": "https://neerc.ifmo.ru/archive/2012/standings.html",
+      "is_official": true,
+      "order": 10
+    },
+    {
+      "type": "tasks",
+      "title": "Final masalalari (PDF)",
+      "url": "https://neerc.ifmo.ru/archive/2012/problems.pdf",
+      "is_official": true,
+      "order": 20
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "Mintaqaviy final natijalari",
+      "url": "https://neerc.ifmo.ru/archive/2012/standings.html",
+      "publisher": "ICPC Northern Eurasia",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "Musobaqa sanasi va masalalari",
+      "url": "https://neerc.ifmo.ru/archive/2012/problems.pdf",
+      "publisher": "ICPC Northern Eurasia",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "O‘zbekiston bosqichidagi jamoalar tarkibi",
+      "url": "https://neerc.ifmo.ru/archive/2012/uzbekistan/standings.html",
+      "publisher": "ICPC",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    }
+  ],
+  "results": [
+    {
+      "key": "nef2012:team:1",
+      "team": {
+        "name": "MSU Tashkent 1",
+        "school": "Tashkent branch of Moscow State University",
+        "country_code": "UZB",
+        "roster": "Chirevko, Kabulov, Sitdikov",
+        "roster_slugs": [
+          null,
+          null,
+          "icpc-sitdikov-timur"
+        ]
+      },
+      "rank": 45,
+      "score": 4,
+      "penalty_seconds": 25140,
+      "problem_results": "+ . -6 . + . + +1 . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2012/standings.html",
+      "order": 1
+    },
+    {
+      "key": "nef2012:team:2",
+      "team": {
+        "name": "Tashkent U of IT 6",
+        "school": "Tashkent University of Information Technologies",
+        "country_code": "UZB",
+        "roster": "Boqijonov, Hojiyev, Ubaydullaev",
+        "roster_slugs": [
+          null,
+          "icpc-sunatullo-hojiyev",
+          null
+        ]
+      },
+      "rank": 93,
+      "score": 3,
+      "penalty_seconds": 33180,
+      "problem_results": "+2 . . . +6 . +5 -4 -4 . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2012/standings.html",
+      "order": 2
+    },
+    {
+      "key": "nef2012:team:3",
+      "team": {
+        "name": "MSU Tashkent 2",
+        "school": "Moscow State University - Tashkent",
+        "country_code": "UZB",
+        "roster": "Bistrigova, Mirolimjonov, Soliev",
+        "roster_slugs": [
+          "icpc-anastasiya-bistrigova",
+          null,
+          null
+        ]
+      },
+      "rank": 107,
+      "score": 2,
+      "penalty_seconds": 6240,
+      "problem_results": "+ . . . -3 . +1 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2012/standings.html",
+      "order": 3
+    }
+  ]
+}

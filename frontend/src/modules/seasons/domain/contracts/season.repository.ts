@@ -1,6 +1,14 @@
-import type { SeasonEvent, SeasonDetail, SeasonSummary, SeasonParticipant } from '../entities';
+import type {
+  SeasonEvent,
+  SeasonDetail,
+  SeasonSummary,
+  PersonStanding,
+  SeasonParticipant,
+} from '../entities';
 
 export interface SeasonRepository {
+  people(): Promise<PersonStanding[]>;
+  person(slug: string): Promise<SeasonParticipant>;
   list(): Promise<SeasonSummary[]>;
   getCurrent(): Promise<SeasonDetail | null>;
   get(slug: string): Promise<SeasonDetail | null>;

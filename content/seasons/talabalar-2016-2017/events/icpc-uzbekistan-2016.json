@@ -1,0 +1,869 @@
+{
+  "code": "ICPC-UZ",
+  "slug": "icpc-uzbekistan-2016",
+  "title": "ICPC Uzbekistan 2016",
+  "short_title": "O‘zbekiston bosqichi",
+  "summary": "«Urgench Branch of TUIT #1» jamoasi 9 ta masalani yechib, birinchi o‘rinni egalladi.",
+  "description": "Jamoalar besh soatda 10 ta masala ustida ishladi. Tashkilotchilar 25 jamoaga yarim final yo‘llanmasini berdi. Tanlovda kamida to‘rtta masalani yechish va bir universitetdan ko‘pi bilan to‘rtta jamoani o‘tkazish qoidasi amal qildi.",
+  "type": "stage",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "day",
+  "start_date": "2016-11-13",
+  "timezone": "Asia/Tashkent",
+  "location": "",
+  "venue": "",
+  "mode": "online",
+  "platform": "Yandex Contest",
+  "organizer": "ICPC Uzbekistan",
+  "eligibility": "Bir universitet nomidan qatnashadigan uch nafar talabadan iborat jamoalar.",
+  "is_featured": true,
+  "order": 20,
+  "route_memberships": [
+    {
+      "route_code": "icpc",
+      "order": 20,
+      "label": "O‘zbekiston bosqichi",
+      "node_style": "default"
+    }
+  ],
+  "resources": [
+    {
+      "type": "scoreboard",
+      "title": "Rasmiy natijalar jadvali",
+      "url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "is_official": true,
+      "order": 10
+    },
+    {
+      "type": "tasks",
+      "title": "Masalalar (PDF, inglizcha)",
+      "url": "https://archive.algo.is/opencup/och/gp6/problems2-e.pdf",
+      "is_official": false,
+      "order": 20
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "Rasmiy natijalar jadvali",
+      "url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "publisher": "NERC",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    },
+    {
+      "type": "organizer_archive",
+      "title": "Musobaqa sanasi va mezboni",
+      "url": "https://web.archive.org/web/20161113191146/http://neerc.ifmo.ru/subregions/uzbekistan.html",
+      "publisher": "NEERC · Internet Archive",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    },
+    {
+      "type": "organizer",
+      "title": "Musobaqa reglamenti va yo‘llanmalar",
+      "url": "https://official.contest.yandex.ru/uzbekistan2016/",
+      "publisher": "Yandex Contest",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    },
+    {
+      "type": "organizer_archive",
+      "title": "O‘zbekiston musobaqalari arxivi",
+      "url": "https://uzicpc.uz/results/",
+      "publisher": "ICPC Uzbekistan",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    },
+    {
+      "type": "official_results",
+      "title": "ICPC Global natijalari",
+      "url": "https://icpc.global/regionals/finder/Uzbekistan-Subregional-2017/standings",
+      "publisher": "ICPC Global",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    }
+  ],
+  "results": [
+    {
+      "key": "2016:team:ea2fb9a40d858e18",
+      "team": {
+        "name": "Urgench Branch of TUIT #1",
+        "country_code": "UZB",
+        "roster": "Shavkat Aminov, Qudrat Ibadullayev, Islom Iskandarov",
+        "roster_slugs": [
+          "icpc-shavkat-aminov",
+          "icpc-qudrat-ibadullayev",
+          "icpc-islom-iskandarov"
+        ]
+      },
+      "rank": 1,
+      "score": 9,
+      "penalty_seconds": 55140,
+      "problem_results": "+ -6 +1 + + +2 +1 +3 +2 +",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "order": 1
+    },
+    {
+      "key": "2016:team:c475ddb16d0cf3e8",
+      "team": {
+        "name": "Urgench Branch of TUIT #2",
+        "country_code": "UZB",
+        "roster": "Murodjon Davronov, Davlatmurod Jumaboyev, Muhammad Rahimov",
+        "roster_slugs": [
+          "icpc-murodjon-davronov",
+          null,
+          "icpc-muhammad-rahimov"
+        ]
+      },
+      "rank": 2,
+      "score": 8,
+      "penalty_seconds": 43560,
+      "problem_results": "+1 -4 +1 + + +1 + . +2 +",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "order": 2
+    },
+    {
+      "key": "2016:team:b3dc3d3316aff94f",
+      "team": {
+        "name": "MSU Tashkent 1",
+        "country_code": "UZB",
+        "school": "Tashkent branch of Moscow State University",
+        "roster": "Akhmedshin Raif, Shin Kirill, Kosimov Sukhrob"
+      },
+      "rank": 3,
+      "score": 8,
+      "penalty_seconds": 48660,
+      "problem_results": "+ . +1 + +1 + +1 +2 -2 +",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "order": 3
+    },
+    {
+      "key": "2016:team:21c96c87595693e9",
+      "team": {
+        "name": "MSU Tashkent 3",
+        "country_code": "UZB",
+        "school": "Tashkent branch of Moscow State University",
+        "roster": "Suyunbekova Manzurakhon, Makhsudov Rovshan, Kudratullayev Abdullokh"
+      },
+      "rank": 4,
+      "score": 7,
+      "penalty_seconds": 27240,
+      "problem_results": "+ -4 + + + +1 +1 . . +",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "order": 4
+    },
+    {
+      "key": "2016:team:720c8a13f4119123",
+      "team": {
+        "name": "MSU Tashkent 2",
+        "country_code": "UZB",
+        "school": "Tashkent branch of Moscow State University",
+        "roster": "Komilova Iklima, Karaev Maruf, Pak Evgeniy",
+        "roster_slugs": [
+          null,
+          null,
+          "icpc-evgeniy-pak"
+        ]
+      },
+      "rank": 5,
+      "score": 7,
+      "penalty_seconds": 35220,
+      "problem_results": "+ . +2 +2 + +3 +2 -5 -5 +",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "order": 5
+    },
+    {
+      "key": "2016:team:78519c35ec9fa1cb",
+      "team": {
+        "name": "Inha UT 1",
+        "country_code": "UZB",
+        "roster": "Khoshimjonov Elbek, Ismatov Qudratillo, Tojimahammatov Sherzodbek"
+      },
+      "rank": 6,
+      "score": 7,
+      "penalty_seconds": 38940,
+      "problem_results": "+ . + + + + +1 . . +",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "order": 6
+    },
+    {
+      "key": "2016:team:d1d594a48d27f0e9",
+      "team": {
+        "name": "Samarkand br of TUIT #1",
+        "country_code": "UZB",
+        "roster": "Rakhmonov Bakhrom, Narzullayev Mansurbek, Raupov Ruslan"
+      },
+      "rank": 7,
+      "score": 7,
+      "penalty_seconds": 44820,
+      "problem_results": "+ -2 + + +1 + +1 . . +",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "order": 7
+    },
+    {
+      "key": "2016:team:f0c7fce8dc352109",
+      "team": {
+        "name": "Urgench Branch of TUIT #5",
+        "country_code": "UZB",
+        "roster": "Yo'ldoshboy Sultonov, Anvar Quvondiqov, Jahongir Sobirov"
+      },
+      "rank": 8,
+      "score": 7,
+      "penalty_seconds": 72240,
+      "problem_results": "+ . +4 +1 +2 + +3 . . +2",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "order": 8
+    },
+    {
+      "key": "2016:team:13de5e01ac59225c",
+      "team": {
+        "name": "Urgench SU",
+        "country_code": "UZB",
+        "roster": "Allayarov Sardorbek, Sabirov Temurbek, Matlatipov Sanatbek"
+      },
+      "rank": 9,
+      "score": 6,
+      "penalty_seconds": 29460,
+      "problem_results": "+ . +1 + +2 + -3 . . +",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "order": 9
+    },
+    {
+      "key": "2016:team:ac848864d4cd16d4",
+      "team": {
+        "name": "NUUz1",
+        "country_code": "UZB",
+        "school": "NU of Uzbekistan",
+        "roster": "Abdurakhmonov Abdulbosit, Umarov Saydimurod, Khasanov Temurbek"
+      },
+      "rank": 10,
+      "score": 6,
+      "penalty_seconds": 30360,
+      "problem_results": "+ . +1 + + +4 -7 . . +1",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "order": 10
+    },
+    {
+      "key": "2016:team:211dd4d13b9bc4f7",
+      "team": {
+        "name": "NUUz",
+        "country_code": "UZB",
+        "school": "NU of Uzbekistan",
+        "roster": "Akbarov Ulugbek, Israilov Shomansur, Agzamov Sherzod"
+      },
+      "rank": 11,
+      "score": 6,
+      "penalty_seconds": 37680,
+      "problem_results": "+ . +1 + + +1 -6 . . +2",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "order": 11
+    },
+    {
+      "key": "2016:team:c7618379a316498b",
+      "team": {
+        "name": "GulSU",
+        "country_code": "UZB",
+        "school": "Gulistan SU",
+        "roster": "Botirov Jamshid, Xalmuratov Farrux, Tursunboyev Jamshid"
+      },
+      "rank": 12,
+      "score": 6,
+      "penalty_seconds": 38520,
+      "problem_results": "+ . +3 +1 + +4 -7 . . +",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "order": 12
+    },
+    {
+      "key": "2016:team:f4ef7e0c7423524c",
+      "team": {
+        "name": "Samarkand br of TUIT #4",
+        "country_code": "UZB",
+        "roster": "Mukhamedov Farrukh, Inadullayev Kholbek, Abdullayev Akhror"
+      },
+      "rank": 13,
+      "score": 6,
+      "penalty_seconds": 39300,
+      "problem_results": "+ . +3 + + +2 . . . +",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "order": 13
+    },
+    {
+      "key": "2016:team:a6a8c3f47736c8fe",
+      "team": {
+        "name": "GulSU1",
+        "country_code": "UZB",
+        "school": "Gulistan SU",
+        "roster": "Mahmudov Eldorbek, Safarov Jumanazar, Raximov Rustam"
+      },
+      "rank": 14,
+      "score": 6,
+      "penalty_seconds": 39660,
+      "problem_results": "+ . +1 + + +2 . . . +",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "order": 14
+    },
+    {
+      "key": "2016:team:269e648cd7b891cd",
+      "team": {
+        "name": "MSU Tashkent 7",
+        "country_code": "UZB",
+        "school": "Tashkent branch of Moscow State University",
+        "roster": "Yuldashev Khumoyun, Validov Marat, Alimov Davron"
+      },
+      "rank": 15,
+      "score": 6,
+      "penalty_seconds": 48540,
+      "problem_results": "+1 . +2 + + +1 -6 . . +3",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "order": 15
+    },
+    {
+      "key": "2016:team:95ac5a839c6d0f23",
+      "team": {
+        "name": "Urgench Branch of TUIT #3",
+        "country_code": "UZB",
+        "roster": "O'gabek Sobirov, Umidbek Olimov, Furqat Masharipov"
+      },
+      "rank": 16,
+      "score": 6,
+      "penalty_seconds": 51960,
+      "problem_results": "+ . +8 + + +2 -2 . . +",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "order": 16
+    },
+    {
+      "key": "2016:team:f0582552f9586254",
+      "team": {
+        "name": "Urgench Branch of TUIT #6",
+        "country_code": "UZB",
+        "roster": "Maqsud Otojonov, Xudoyshukur Egamov, G'iyos Yusupov"
+      },
+      "rank": 17,
+      "score": 6,
+      "penalty_seconds": 65700,
+      "problem_results": "+2 . +4 + +2 +3 . . . +7",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "order": 17
+    },
+    {
+      "key": "2016:team:3fe4483d8dda8434",
+      "team": {
+        "name": "Stormtroopers",
+        "country_code": "UZB",
+        "school": "Westminster IUT",
+        "roster": "Ikramov Azizbek, Umidov Iskandar, Saidkhodjaev Temur"
+      },
+      "rank": 18,
+      "score": 5,
+      "penalty_seconds": 27180,
+      "problem_results": "+ . +1 + + -9 . . . +",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "order": 18
+    },
+    {
+      "key": "2016:team:9a9fe6021cabd40d",
+      "team": {
+        "name": "Qarshi Branch of TUIT 3",
+        "country_code": "UZB",
+        "roster": "Karimov Islom, Xalilov Abbos, Choriyev Mirjalol"
+      },
+      "rank": 19,
+      "score": 5,
+      "penalty_seconds": 27240,
+      "problem_results": "+ -2 -21 + +1 +1 -6 . . +2",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "order": 19
+    },
+    {
+      "key": "2016:team:81102c284f51afaf",
+      "team": {
+        "name": "MSU Tashkent 4",
+        "country_code": "UZB",
+        "school": "Tashkent branch of Moscow State University",
+        "roster": "Rustamov Diyor, Mukhammadsidikov Firdavs, Mirzakhidov Mirabror"
+      },
+      "rank": 20,
+      "score": 5,
+      "penalty_seconds": 35220,
+      "problem_results": "+ . -3 +1 + +6 . . . +",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "order": 20
+    },
+    {
+      "key": "2016:team:c9fe7cf67ebaab6a",
+      "team": {
+        "name": "Qarshi Branch of TUIT 7",
+        "country_code": "UZB",
+        "roster": "Abdinazarov Shahzod, Yuldoshev Ilyos, Shamsiyev Farhodbek"
+      },
+      "rank": 21,
+      "score": 5,
+      "penalty_seconds": 41400,
+      "problem_results": "+ . -5 +3 + +5 . . . +5",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "order": 21
+    },
+    {
+      "key": "2016:team:bf4f7be4842a6100",
+      "team": {
+        "name": "FB_1",
+        "country_code": "UZB",
+        "school": "Ferghana br of TUIT",
+        "roster": "Sattorov Nodirbek, Ahmadjonov Bahromjon, Gafurov Shaxzod"
+      },
+      "rank": 22,
+      "score": 5,
+      "penalty_seconds": 43680,
+      "problem_results": "+ . +1 +3 + -6 . . . +2",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "order": 22
+    },
+    {
+      "key": "2016:team:925b7673cd4747f5",
+      "team": {
+        "name": "Samarkand br of TUIT #3",
+        "country_code": "UZB",
+        "roster": "Botirov Doniyor, Amirovich Shakhzod, Kholikulov Farrukh"
+      },
+      "rank": 23,
+      "score": 5,
+      "penalty_seconds": 46260,
+      "problem_results": "+ . -2 + +4 +2 . . . +",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "order": 23
+    },
+    {
+      "key": "2016:team:4d8ac9a8d0bc2796",
+      "team": {
+        "name": "Inha UT 3",
+        "country_code": "UZB",
+        "roster": "Mamataliev Darkhonbek, Kayumov Abduaziz, Khamidov Bedilbek"
+      },
+      "rank": 24,
+      "score": 4,
+      "penalty_seconds": 32400,
+      "problem_results": "+ . -6 +1 +1 . . . . +2",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "order": 24
+    },
+    {
+      "key": "2016:team:3bbd0a0fe74df026",
+      "team": {
+        "name": "Samarkand br of TUIT #2",
+        "country_code": "UZB",
+        "roster": "Rakhmonov Murodjon, Ravshanov Jaloliddin, Shodiyev Hasan"
+      },
+      "rank": 25,
+      "score": 4,
+      "penalty_seconds": 33660,
+      "problem_results": "+2 . -3 +1 + -2 . . . +",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "order": 25
+    },
+    {
+      "key": "2016:team:4f25c2464a8e11bc",
+      "team": {
+        "name": "Urgench Branch of TUIT #4",
+        "country_code": "UZB",
+        "roster": "Umarjon Atabayev, Husanboy Abdullayev, Shoxrux Sadullayev"
+      },
+      "rank": 26,
+      "score": 4,
+      "penalty_seconds": 35700,
+      "problem_results": "+ . +1 -3 +2 -4 . . . +1",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "order": 26
+    },
+    {
+      "key": "2016:team:4d42db8b56431080",
+      "team": {
+        "name": "MSU Tashkent 5",
+        "country_code": "UZB",
+        "school": "Tashkent branch of Moscow State University",
+        "roster": "Shorahmedova Nodira, Gevorkyan Konstantin, Zavadskiy Andrey"
+      },
+      "rank": 27,
+      "score": 4,
+      "penalty_seconds": 39660,
+      "problem_results": "+ . -4 +5 + -3 . . . +1",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "order": 27
+    },
+    {
+      "key": "2016:team:ee505234c4b13ebc",
+      "team": {
+        "name": "Inha UT 5",
+        "country_code": "UZB",
+        "roster": "Botirov Saidamir, Jurakhonov Javokhir, Rakhimov Ilkhom"
+      },
+      "rank": 28,
+      "score": 4,
+      "penalty_seconds": 49980,
+      "problem_results": "+1 . . +3 +2 . . . . +1",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "order": 28
+    },
+    {
+      "key": "2016:team:cac7704ad3c972c4",
+      "team": {
+        "name": "Inha UT 6",
+        "country_code": "UZB",
+        "roster": "Ibrokhimov Bunyodbek, Nasridinov Botirjon, Kholdarbekov Umar"
+      },
+      "rank": 29,
+      "score": 4,
+      "penalty_seconds": 52020,
+      "problem_results": "+ . . +3 + +3 . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "order": 29
+    },
+    {
+      "key": "2016:team:9bf327eb366cdd7b",
+      "team": {
+        "name": "Inha UT 4",
+        "country_code": "UZB",
+        "roster": "Tulkinbekov Khikmatullo, Bakhadirov Khikmet, Abdiroziqov Jasurbek"
+      },
+      "rank": 30,
+      "score": 3,
+      "penalty_seconds": 18240,
+      "problem_results": "+1 . . + + -7 -3 . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "order": 30
+    },
+    {
+      "key": "2016:team:63a2f5e37cb77cea",
+      "team": {
+        "name": "Jizzakh S Ped I 1",
+        "country_code": "UZB",
+        "roster": "Nurmurodova Kamola, Shayzoqov To'xtagul, Dustqulov Jahongir"
+      },
+      "rank": 31,
+      "score": 3,
+      "penalty_seconds": 19200,
+      "problem_results": "+ . -6 +2 +1 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "order": 31
+    },
+    {
+      "key": "2016:team:6822b885590b081e",
+      "team": {
+        "name": "FB_2",
+        "country_code": "UZB",
+        "school": "Ferghana br of TUIT",
+        "roster": "Sarimsakov Saidbek, Abdujabborov Abdumalik, Qaxxarov Nurali"
+      },
+      "rank": 32,
+      "score": 3,
+      "penalty_seconds": 24240,
+      "problem_results": "+ . -2 -3 + -3 . . . +1",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "order": 32
+    },
+    {
+      "key": "2016:team:a1cc8bd050d9b9e3",
+      "team": {
+        "name": "Namangan EPI",
+        "country_code": "UZB",
+        "roster": "Hakimjonov Burgutali, Abdujalilov Sodiq, Ismoilov Ravshan"
+      },
+      "rank": 33,
+      "score": 3,
+      "penalty_seconds": 33480,
+      "problem_results": "+ . . + +6 -3 . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "order": 33
+    },
+    {
+      "key": "2016:team:39ab5b599392990a",
+      "team": {
+        "name": "Inha UT 2",
+        "country_code": "UZB",
+        "roster": "Toshnazarov Qobiljon, Ismoilov Muhriddin, Kamolov Ozodbek"
+      },
+      "rank": 34,
+      "score": 3,
+      "penalty_seconds": 35280,
+      "problem_results": "+ . -4 +2 . +3 . . . -2",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "order": 34
+    },
+    {
+      "key": "2016:team:67d117382c6af193",
+      "team": {
+        "name": "Jizzakh S Ped I 2",
+        "country_code": "UZB",
+        "roster": "Ashurov Mirjalol, Abduhakimov Rashid, Rakhmatov Doston"
+      },
+      "rank": 35,
+      "score": 3,
+      "penalty_seconds": 35460,
+      "problem_results": "+1 . . +7 +1 -4 . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "order": 35
+    },
+    {
+      "key": "2016:team:9154196f82b1c09f",
+      "team": {
+        "name": "Urgench Branch of TUIT #8",
+        "country_code": "UZB",
+        "roster": "Dilmurod Allabergenov, Jamol Axmedov, Shohruh Durdiev"
+      },
+      "rank": 36,
+      "score": 2,
+      "penalty_seconds": 4200,
+      "problem_results": "+ . . + . . . . . -7",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "order": 36
+    },
+    {
+      "key": "2016:team:5945a67b69da5667",
+      "team": {
+        "name": "Bukhara SU 2",
+        "country_code": "UZB",
+        "roster": "Qoldosh Jurayev, Shahlo Rahmatova, Shahzod Mustafoyev"
+      },
+      "rank": 37,
+      "score": 2,
+      "penalty_seconds": 14460,
+      "problem_results": "+ . . +3 . -7 . . . -5",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "order": 37
+    },
+    {
+      "key": "2016:team:946b99c274cca59b",
+      "team": {
+        "name": "Bukhara SU",
+        "country_code": "UZB",
+        "roster": "Dilshodbek Toshev, Samandar Ibragimov, Ubaydullo Arabov"
+      },
+      "rank": 38,
+      "score": 2,
+      "penalty_seconds": 16500,
+      "problem_results": "+ . . +6 . -9 -3 . . -4",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "order": 38
+    },
+    {
+      "key": "2016:team:3e796d1992ccbd03",
+      "team": {
+        "name": "MSU Tashkent 6",
+        "country_code": "UZB",
+        "school": "Tashkent branch of Moscow State University",
+        "roster": "Kan Igor, Lee Victor, Ivanov Nikita"
+      },
+      "rank": 39,
+      "score": 2,
+      "penalty_seconds": 17100,
+      "problem_results": "+2 . -4 + . -5 . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "order": 39
+    },
+    {
+      "key": "2016:team:17307f3ed1d610ae",
+      "team": {
+        "name": "Urgench Branch of TUIT #7",
+        "country_code": "UZB",
+        "roster": "Xoshnud Jumaniyozov, Jasurbek Otamurotov, Feruzbek Rustamov"
+      },
+      "rank": 40,
+      "score": 2,
+      "penalty_seconds": 36000,
+      "problem_results": "+1 . . +5 . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "order": 40
+    },
+    {
+      "key": "2016:team:f947da549be7f282",
+      "team": {
+        "name": "Samarkand SU 1",
+        "country_code": "UZB",
+        "roster": "Erkin Urinboyev, Qaytarov Zohid, Elmurod Quriyozov"
+      },
+      "rank": 41,
+      "score": 1,
+      "penalty_seconds": 480,
+      "problem_results": "+ . -2 . -5 . . . . -7",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "order": 41
+    },
+    {
+      "key": "2016:team:34b607a6ad9d556f",
+      "team": {
+        "name": "MSU Tashkent 8",
+        "country_code": "UZB",
+        "school": "Tashkent branch of Moscow State University",
+        "roster": "Vasilyeva Alexandra, Pereudina Valeriya, Ibragimova Muborakkhon"
+      },
+      "rank": 42,
+      "score": 1,
+      "penalty_seconds": 5400,
+      "problem_results": "+ . . -8 . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "order": 42
+    },
+    {
+      "key": "2016:team:eff5f815a1b95cd8",
+      "team": {
+        "name": "Andijan Machine Building Institute",
+        "country_code": "UZB",
+        "roster": "Abdukamilov Jurabek, Jurayev Suhrob, Ostanayev Husniddin"
+      },
+      "rank": 43,
+      "score": 1,
+      "penalty_seconds": 9360,
+      "problem_results": "-6 . . -6 . -8 . -2 . +",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "order": 43
+    },
+    {
+      "key": "2016:team:b974956c24d01b31",
+      "team": {
+        "name": "Inha UT 7",
+        "country_code": "UZB",
+        "roster": "Abdulazizov Shakhboz, Abduazimov Azamat, Khamidov Farrukh"
+      },
+      "rank": 44,
+      "score": 1,
+      "penalty_seconds": 15600,
+      "problem_results": "-2 . . -7 . -2 . . . +",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "order": 44
+    },
+    {
+      "key": "2016:team:73e3588abe610f7c",
+      "team": {
+        "name": "Namangan SU",
+        "country_code": "UZB",
+        "roster": "Hasanov Saidjalol, Karimov Nodir, Jamolov Olimjon"
+      },
+      "rank": 45,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . -3 -5 -11 . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "order": 45
+    },
+    {
+      "key": "2016:team:e3d5a4c5f5f193ae",
+      "team": {
+        "name": "Westminster IUT",
+        "country_code": "UZB",
+        "roster": "Abduakhatov Shohruh, Gayrat Rahimov, Vohidjon Karimov"
+      },
+      "rank": 45,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . -8 . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "order": 46
+    },
+    {
+      "key": "2016:team:7400c711d3bd0578",
+      "team": {
+        "name": "Samarkand SU 2",
+        "country_code": "UZB",
+        "roster": "Yusupov Ozod, Akramov Ikrom, Hamidov Munis"
+      },
+      "rank": 45,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . -2 -4 -2 . . . -3",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "order": 47
+    },
+    {
+      "key": "2016:team:eb862e1e4ba88766",
+      "team": {
+        "name": "Namangan SU 2",
+        "country_code": "UZB",
+        "roster": "Yuldashev, Abdullayeva, Ibrohimova"
+      },
+      "rank": 45,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . -5 . . . . . -2",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "order": 48
+    },
+    {
+      "key": "2016:team:0aabb5b6270cd1b3",
+      "team": {
+        "name": "uzb2016-qual-77",
+        "country_code": ""
+      },
+      "rank": 45,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . -2 . . . . . . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "order": 49
+    },
+    {
+      "key": "2016:team:18586de89c2d4c4a",
+      "team": {
+        "name": "uzb2016-qual-76",
+        "country_code": ""
+      },
+      "rank": 45,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . . . . .",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2016/uzbekistan/standings.html",
+      "order": 50
+    }
+  ]
+}

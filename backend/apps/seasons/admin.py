@@ -18,7 +18,26 @@ from .models import (
     Team,
     TeamMember,
     VerificationStatus,
+    VersusChoice,
 )
+
+
+@admin.register(VersusChoice)
+class VersusChoiceAdmin(admin.ModelAdmin):
+    list_display = ("first", "second", "winner", "updated_at")
+    list_select_related = ("first", "second", "winner")
+    search_fields = ("first__full_name", "second__full_name")
+    list_filter = (("winner", admin.RelatedOnlyFieldListFilter),)
+    exclude = ("user",)
+
+    def has_add_permission(self, request):
+        return False
+
+    def has_change_permission(self, request, obj=None):
+        return False
+
+    def has_delete_permission(self, request, obj=None):
+        return False
 
 
 class RouteInline(admin.TabularInline):
@@ -48,6 +67,7 @@ class EventInline(admin.TabularInline):
 class SeasonAdmin(admin.ModelAdmin):
     list_display = (
         "title",
+        "audience",
         "start_date",
         "end_date",
         "publication_status",
@@ -56,7 +76,7 @@ class SeasonAdmin(admin.ModelAdmin):
         "event_count",
         "updated_at",
     )
-    list_filter = ("publication_status", "verification_status", "is_featured")
+    list_filter = ("audience", "publication_status", "verification_status", "is_featured")
     list_editable = ("publication_status", "verification_status", "is_featured")
     search_fields = ("title", "slug", "summary")
     prepopulated_fields = {"slug": ("title",)}
@@ -283,6 +303,7 @@ class ParticipantAliasInline(admin.TabularInline):
 
 
 class ParticipantPlatformAccountInline(admin.TabularInline):
+    readonly_fields = ("rating_date",)
     model = ParticipantPlatformAccount
     extra = 0
     fields = (
@@ -290,6 +311,9 @@ class ParticipantPlatformAccountInline(admin.TabularInline):
         "handle",
         "url",
         "title",
+        "max_rating",
+        "max_rating_title",
+        "rating_date",
         "is_verified",
         "is_public",
         "order",
@@ -298,13 +322,23 @@ class ParticipantPlatformAccountInline(admin.TabularInline):
 
 @admin.register(Participant)
 class ParticipantAdmin(admin.ModelAdmin):
-    list_display = ("full_name", "country_code", "region", "school", "handle", "is_active")
-    list_filter = ("country_code", "is_active")
-    list_editable = ("is_active",)
+    list_display = (
+        "full_name",
+        "country_code",
+        "region",
+        "school",
+        "directory_order",
+        "in_directory",
+        "hidden_from_ranking",
+        "is_active",
+    )
+    list_filter = ("country_code", "in_directory", "hidden_from_ranking", "is_active")
+    list_editable = ("directory_order", "hidden_from_ranking", "is_active")
     search_fields = ("full_name", "aliases__name", "school", "handle")
     prepopulated_fields = {"slug": ("full_name",)}
     fieldsets = (
-        (None, {"fields": ("full_name", "slug", "country_code", "is_active")}),
+        (None, {"fields": ("full_name", "slug", "country_code", "is_active", "in_directory")}),
+        ("Insonlar", {"fields": ("directory_order", "hidden_from_ranking", "highlight")}),
         ("Profil", {"fields": ("photo_url", "bio", "region", "school", "handle")}),
     )
     inlines = (ParticipantAliasInline, ParticipantPlatformAccountInline)

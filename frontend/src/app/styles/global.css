@@ -8,9 +8,57 @@
 *************************************** */
 html {
   height: 100%;
+  /* Keep the viewport width steady while routes load. MUI locks this scroller for dialogs. */
+  overflow-y: scroll;
   scroll-behavior: smooth;
   scroll-padding-top: 96px;
   -webkit-overflow-scrolling: touch;
+}
+
+/* Keep the native page scroller for anchors, reading progress and scroll restoration. */
+html:has(#main-content) {
+  --scroll-start: 64px;
+}
+
+@media (min-width: 900px) {
+  html:has(#main-content) {
+    --scroll-start: 72px;
+  }
+}
+
+/* Keep the same 4px thumb and 8px hit area in pages, panels and dialogs. */
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+  margin: 3px;
+}
+
+html::-webkit-scrollbar-track:vertical {
+  margin-top: calc(var(--scroll-start, 0px) + 3px);
+}
+
+*::-webkit-scrollbar-thumb {
+  min-height: 36px;
+  min-width: 36px;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  background-color: rgb(128 146 166 / 45%);
+  background-clip: padding-box;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background-color: rgb(128 146 166 / 75%);
+}
+
+@supports not selector(::-webkit-scrollbar) {
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: rgb(128 146 166 / 50%) transparent;
+  }
 }
 
 body,
@@ -280,6 +328,11 @@ kbd,
   }
 }
 
+:where(a, button):focus-visible {
+  outline: 2px solid var(--palette-primary-main);
+  outline-offset: 3px;
+}
+
 /** **************************************
 * Brand
 *************************************** */
@@ -300,11 +353,18 @@ kbd,
 }
 
 .brand__word {
+  white-space: nowrap;
   color: var(--palette-text-primary);
   font-family: inherit;
   font-size: 20px;
   font-weight: 700;
   letter-spacing: 0;
+}
+
+@media (max-width: 359px) {
+  header .brand__image {
+    display: none;
+  }
 }
 
 /** **************************************

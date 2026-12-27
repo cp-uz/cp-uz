@@ -1,0 +1,85 @@
+{
+  "code": "ICPC-EUC",
+  "slug": "icpc-euc-2024",
+  "title": "ICPC 2024 — Yevropa chempionati",
+  "short_title": "EUC",
+  "summary": "Asadullo Ganiev jamoasi ilk ICPC Yevropa chempionatida 22-o‘rinni oldi.",
+  "description": "Saarland universiteti nomidan Asadullo Ganiev, Egor Gorbachev va Janine Lohse qatnashdi. Jamoa 11 ta masaladan 7 tasini yechdi va 1226 daqiqa jarima bilan 22-o‘rinni egalladi.",
+  "type": "international",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "day",
+  "start_date": "2024-03-24",
+  "timezone": "Europe/Prague",
+  "location": "Praga, Chexiya",
+  "mode": "onsite",
+  "organizer": "ICPC Europe",
+  "is_featured": false,
+  "order": 35,
+  "route_memberships": [
+    {
+      "route_code": "icpc-europe",
+      "order": 35,
+      "label": "EUC",
+      "node_style": "final"
+    }
+  ],
+  "resources": [
+    {
+      "type": "results",
+      "title": "Natijalar jadvali",
+      "url": "https://www.domjudge.org/scoreboard/euc2024/",
+      "is_official": true,
+      "order": 10
+    },
+    {
+      "type": "official_page",
+      "title": "Yevropa chempionati",
+      "url": "https://icpc.global/regionals/finder/EUC-2024/standings",
+      "is_official": true,
+      "order": 20
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "Yakuniy natijalar",
+      "url": "https://www.domjudge.org/scoreboard/euc2024/",
+      "publisher": "ICPC Europe",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "Jamoa tarkibi",
+      "url": "https://icpc.global/regionals/finder/EUC-2024/standings",
+      "publisher": "ICPC",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    }
+  ],
+  "results": [
+    {
+      "key": "icpc-euc-2024:team:1",
+      "team": {
+        "name": "<(OvO)>",
+        "school": "Saarland University",
+        "country_code": "DEU",
+        "roster": "Asadullo Ganiev, Egor Gorbachev, Janine Lohse",
+        "roster_slugs": [
+          "icpc-asadullo-ganiev",
+          null,
+          null
+        ]
+      },
+      "rank": 22,
+      "score": 7,
+      "penalty_seconds": 73560,
+      "problem_results": ". + + +2 -3 +1 +2 . +5 -5 +6",
+      "is_local": false,
+      "result_url": "https://www.domjudge.org/scoreboard/euc2024/",
+      "order": 1
+    }
+  ]
+}

@@ -1,0 +1,972 @@
+{
+  "code": "ICPC-UZ",
+  "slug": "icpc-uzbekistan-2013",
+  "title": "ICPC Uzbekistan 2013",
+  "short_title": "O‘zbekiston bosqichi",
+  "summary": "«MSU Tashkent 2» jamoasi 7 ta masalani yechib, birinchi o‘rinni egalladi.",
+  "description": "O‘zbekiston bosqichida jamoalarga 12 ta masala va besh soat vaqt berildi. Eng ko‘p masala yechgan jamoa g‘olib bo‘ladi. Yechimlar soni teng bo‘lsa, jarimasi kamroq jamoa yuqoriroq o‘rin oladi.",
+  "type": "stage",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "day",
+  "start_date": "2013-10-26",
+  "timezone": "Asia/Tashkent",
+  "location": "Toshkent",
+  "venue": "Toshkent axborot texnologiyalari universiteti",
+  "mode": "tba",
+  "platform": "",
+  "organizer": "ICPC Uzbekistan",
+  "eligibility": "Bir universitet nomidan qatnashadigan uch nafar talabadan iborat jamoalar.",
+  "is_featured": true,
+  "order": 20,
+  "route_memberships": [
+    {
+      "route_code": "icpc",
+      "order": 20,
+      "label": "O‘zbekiston bosqichi",
+      "node_style": "default"
+    }
+  ],
+  "resources": [
+    {
+      "type": "scoreboard",
+      "title": "Rasmiy natijalar jadvali",
+      "url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "is_official": true,
+      "order": 10
+    },
+    {
+      "type": "tasks",
+      "title": "Masalalar (PDF)",
+      "url": "https://neerc.ifmo.ru/archive/2013/northern/north-2013-statements.pdf",
+      "is_official": true,
+      "order": 20
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "Rasmiy natijalar jadvali",
+      "url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "publisher": "NERC",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    },
+    {
+      "type": "organizer_archive",
+      "title": "Musobaqa sanasi va mezboni",
+      "url": "https://web.archive.org/web/201404062117/http://neerc.ifmo.ru/subregions/uzbekistan.html",
+      "publisher": "NEERC · Internet Archive",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "Musobaqa va masalalar arxivi",
+      "url": "https://icpc-contest-archive.github.io/contests/contest/uzbekistan-2013.html",
+      "publisher": "ICPC Contest Archive",
+      "accessed_on": "2026-12-27",
+      "is_primary": false
+    },
+    {
+      "type": "organizer_archive",
+      "title": "O‘zbekiston musobaqalari arxivi",
+      "url": "https://uzicpc.uz/results/",
+      "publisher": "ICPC Uzbekistan",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    },
+    {
+      "type": "official",
+      "title": "ICPC taqvimi",
+      "url": "https://icpc.global/regionals/finder/Uzbekistan-Subregional-2014",
+      "publisher": "ICPC Global",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    }
+  ],
+  "results": [
+    {
+      "key": "2013:team:720c8a13f4119123",
+      "team": {
+        "name": "MSU Tashkent 2",
+        "country_code": "UZB",
+        "roster": "Bistrigova, Sitdikov, Soliev",
+        "roster_slugs": [
+          "icpc-anastasiya-bistrigova",
+          "icpc-sitdikov-timur",
+          null
+        ]
+      },
+      "rank": 1,
+      "score": 7,
+      "penalty_seconds": 29400,
+      "problem_results": "+ +1 . +1 + + + . . -11 + .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 1
+    },
+    {
+      "key": "2013:team:2c7635671821462b",
+      "team": {
+        "name": "Tashkent U of IT 14",
+        "country_code": "UZB",
+        "roster": "Ubaydullaev, Hojiyev, Matchanov",
+        "roster_slugs": [
+          null,
+          "icpc-sunatullo-hojiyev",
+          null
+        ],
+        "school": "Tashkent University of Information Technologies"
+      },
+      "rank": 2,
+      "score": 7,
+      "penalty_seconds": 55020,
+      "problem_results": "+4 + . + + . + . . . +6 +",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 2
+    },
+    {
+      "key": "2013:team:2c71f87ac2263c32",
+      "team": {
+        "name": "Tashkent U of IT Urgench 2",
+        "country_code": "UZB",
+        "roster": "Sadullayev, Yusupov, Otajonov"
+      },
+      "rank": 3,
+      "score": 6,
+      "penalty_seconds": 24240,
+      "problem_results": "+ + . +1 + +1 +1 . . . -10 .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 3
+    },
+    {
+      "key": "2013:team:81102c284f51afaf",
+      "team": {
+        "name": "MSU Tashkent 4",
+        "country_code": "UZB",
+        "roster": "Minchuk, Mirolimjonov, Teryokhina"
+      },
+      "rank": 4,
+      "score": 5,
+      "penalty_seconds": 19260,
+      "problem_results": "+1 + . + +1 -7 + . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 4
+    },
+    {
+      "key": "2013:team:c69a113b7abba0e1",
+      "team": {
+        "name": "Tashkent U of IT 7",
+        "country_code": "UZB",
+        "roster": "Boqijonov, Abdukarimov, Qorabekova"
+      },
+      "rank": 5,
+      "score": 5,
+      "penalty_seconds": 28200,
+      "problem_results": "+2 + . +2 +1 . + . . . -2 .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 5
+    },
+    {
+      "key": "2013:team:0fb90b5a630c631e",
+      "team": {
+        "name": "Samarkand IES 1",
+        "country_code": "UZB",
+        "roster": "Abdullayev, Ismoilov, Abdullayev"
+      },
+      "rank": 6,
+      "score": 5,
+      "penalty_seconds": 45060,
+      "problem_results": "+ +4 . +2 +1 . +2 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 6
+    },
+    {
+      "key": "2013:team:7babaa75cfdbf6b2",
+      "team": {
+        "name": "National UUz 3",
+        "country_code": "UZB",
+        "roster": "Mattiev, Ostonov, Li"
+      },
+      "rank": 7,
+      "score": 5,
+      "penalty_seconds": 45300,
+      "problem_results": "+3 +1 . +1 + . +1 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 7
+    },
+    {
+      "key": "2013:team:21c96c87595693e9",
+      "team": {
+        "name": "MSU Tashkent 3",
+        "country_code": "UZB",
+        "roster": "Don, Bogomolov, Usmonov"
+      },
+      "rank": 8,
+      "score": 5,
+      "penalty_seconds": 48540,
+      "problem_results": "+1 +2 . + +1 . + . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 8
+    },
+    {
+      "key": "2013:team:9a0c4accc96ccfc6",
+      "team": {
+        "name": "Tashkent U of IT 8",
+        "country_code": "UZB",
+        "roster": "Samadov, Toshkanov, Bozorboyev"
+      },
+      "rank": 9,
+      "score": 5,
+      "penalty_seconds": 65220,
+      "problem_results": "+ +1 . +5 + . + . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 9
+    },
+    {
+      "key": "2013:team:3e796d1992ccbd03",
+      "team": {
+        "name": "MSU Tashkent 6",
+        "country_code": "UZB",
+        "roster": "Sagatov, Yasnopolskiy, Kodirov"
+      },
+      "rank": 10,
+      "score": 4,
+      "penalty_seconds": 31200,
+      "problem_results": "+ +1 . . +1 . + . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 10
+    },
+    {
+      "key": "2013:team:21731eaaea92dbd1",
+      "team": {
+        "name": "Tashkent U of IT Karshi 2",
+        "country_code": "UZB",
+        "roster": "Begmatov, Djumaev, Saidmurodov"
+      },
+      "rank": 11,
+      "score": 4,
+      "penalty_seconds": 33240,
+      "problem_results": "+1 + . -10 +1 . + . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 11
+    },
+    {
+      "key": "2013:team:5116760e20bca380",
+      "team": {
+        "name": "Turin PolU in Tashkent 2",
+        "country_code": "UZB",
+        "roster": "Ismoilov, Nuriddinov, Shoxujaev"
+      },
+      "rank": 12,
+      "score": 4,
+      "penalty_seconds": 36660,
+      "problem_results": "+1 +1 . -16 + . +6 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 12
+    },
+    {
+      "key": "2013:team:7b92a21bce83abde",
+      "team": {
+        "name": "Tashkent U of IT Urgench 3",
+        "country_code": "UZB",
+        "roster": "Kutliboyev, Yusupova, Sultonov"
+      },
+      "rank": 13,
+      "score": 4,
+      "penalty_seconds": 39060,
+      "problem_results": "+ +3 . . +1 . +1 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 13
+    },
+    {
+      "key": "2013:team:b3dc3d3316aff94f",
+      "team": {
+        "name": "MSU Tashkent 1",
+        "country_code": "UZB",
+        "roster": "Mikryukov, Gorojanin, Yuldashev"
+      },
+      "rank": 14,
+      "score": 4,
+      "penalty_seconds": 49980,
+      "problem_results": "+7 + . . +2 . +2 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 14
+    },
+    {
+      "key": "2013:team:1aaff807dd75f92b",
+      "team": {
+        "name": "Tashkent Chem TI 1",
+        "country_code": "UZB",
+        "roster": "Shomansurov, Alimova, Azamatov"
+      },
+      "rank": 15,
+      "score": 3,
+      "penalty_seconds": 29220,
+      "problem_results": "+3 +2 . -2 -3 . +1 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 15
+    },
+    {
+      "key": "2013:team:4d42db8b56431080",
+      "team": {
+        "name": "MSU Tashkent 5",
+        "country_code": "UZB",
+        "roster": "Khusainov, Baratov, Yalyukhov"
+      },
+      "rank": 16,
+      "score": 3,
+      "penalty_seconds": 34860,
+      "problem_results": "+1 +3 . . +2 . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 16
+    },
+    {
+      "key": "2013:team:e2e0dfb7a8d1419b",
+      "team": {
+        "name": "Tashkent U of IT CIT",
+        "country_code": "UZB",
+        "roster": "Yaxshiboyev, Kuryazov, Javlonbek"
+      },
+      "rank": 17,
+      "score": 3,
+      "penalty_seconds": 35400,
+      "problem_results": "+ +2 . . -2 . +4 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 17
+    },
+    {
+      "key": "2013:team:e6487545e55db9c5",
+      "team": {
+        "name": "National UUz 2",
+        "country_code": "UZB",
+        "roster": "Jasurbek, Shopo`latov, Qulboyev"
+      },
+      "rank": 18,
+      "score": 3,
+      "penalty_seconds": 39600,
+      "problem_results": "+1 +4 . . . . +1 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 18
+    },
+    {
+      "key": "2013:team:3967155c9a859be9",
+      "team": {
+        "name": "Urgench SU 2",
+        "country_code": "UZB",
+        "roster": "Yuldashev, Matlatipov, Habibullayev"
+      },
+      "rank": 19,
+      "score": 3,
+      "penalty_seconds": 40320,
+      "problem_results": "+4 + . . . . + . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 19
+    },
+    {
+      "key": "2013:team:c7dd3cab8f6b7fce",
+      "team": {
+        "name": "Tashkent U of IT Urgench 4",
+        "country_code": "UZB",
+        "roster": "Hasanov, Khojibaev, Jumaniyozov"
+      },
+      "rank": 20,
+      "score": 3,
+      "penalty_seconds": 49320,
+      "problem_results": "+8 +3 . . . . +3 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 20
+    },
+    {
+      "key": "2013:team:3f269b9deaeb3178",
+      "team": {
+        "name": "Tashkent U of IT Samarkand 2",
+        "country_code": "UZB",
+        "roster": "Ramatov, Shexroz, Babayan"
+      },
+      "rank": 21,
+      "score": 3,
+      "penalty_seconds": 67020,
+      "problem_results": "+11 . . +1 . . +10 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 21
+    },
+    {
+      "key": "2013:team:ed20294b540e67bc",
+      "team": {
+        "name": "Tashkent U of IT Nukus",
+        "country_code": "UZB",
+        "roster": "Turganbaev, Fayzullayev, Kadirov"
+      },
+      "rank": 22,
+      "score": 2,
+      "penalty_seconds": 9180,
+      "problem_results": "+ +2 . . . . -11 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 22
+    },
+    {
+      "key": "2013:team:60f20577a2abcb12",
+      "team": {
+        "name": "Namangan SU 1",
+        "country_code": "UZB",
+        "roster": "Xasanov, Botiraliyev, Bahromova"
+      },
+      "rank": 23,
+      "score": 2,
+      "penalty_seconds": 23820,
+      "problem_results": "+4 +3 . . . . -11 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 23
+    },
+    {
+      "key": "2013:team:63a53839dc311e81",
+      "team": {
+        "name": "Bukhara SU 1",
+        "country_code": "UZB",
+        "roster": "Umid, Mirjalol, Arabov"
+      },
+      "rank": 24,
+      "score": 2,
+      "penalty_seconds": 24780,
+      "problem_results": "+ -10 . . . . +2 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 24
+    },
+    {
+      "key": "2013:team:7f8e266cc4118bce",
+      "team": {
+        "name": "Tashkent U of IT Samarkand 1",
+        "country_code": "UZB",
+        "roster": "Raupov, Nakhalov, Xodjiyev"
+      },
+      "rank": 25,
+      "score": 2,
+      "penalty_seconds": 31320,
+      "problem_results": "+3 +6 . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 25
+    },
+    {
+      "key": "2013:team:fae2e778291b91f6",
+      "team": {
+        "name": "Turin PolU in Tashkent 1",
+        "country_code": "UZB",
+        "roster": "Davlyatshin, Axrorov, Erkiniy"
+      },
+      "rank": 26,
+      "score": 2,
+      "penalty_seconds": 32520,
+      "problem_results": "+8 + . -3 . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 26
+    },
+    {
+      "key": "2013:team:6aa4ac3613e633b3",
+      "team": {
+        "name": "Tashkent U of IT 16",
+        "country_code": "UZB",
+        "roster": "Muhamedjanov, Lysenko, Yakshimbetova"
+      },
+      "rank": 27,
+      "score": 2,
+      "penalty_seconds": 34080,
+      "problem_results": "+7 + . . -3 . -7 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 27
+    },
+    {
+      "key": "2013:team:658bcafb31406ac9",
+      "team": {
+        "name": "Tashkent U of IT 13",
+        "country_code": "UZB",
+        "roster": "Shoxrux, Akbar, Davron"
+      },
+      "rank": 28,
+      "score": 2,
+      "penalty_seconds": 63600,
+      "problem_results": "+20 -5 . . . . +8 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 28
+    },
+    {
+      "key": "2013:team:7400c711d3bd0578",
+      "team": {
+        "name": "Samarkand SU 2",
+        "country_code": "UZB",
+        "roster": "Nazarov, Ibragimov, Rabbimov"
+      },
+      "rank": 29,
+      "score": 1,
+      "penalty_seconds": 3420,
+      "problem_results": "+ -6 . -4 . . -3 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 29
+    },
+    {
+      "key": "2013:team:e4f81ea0cd295dc6",
+      "team": {
+        "name": "Tashkent I of ARCI 1",
+        "country_code": "UZB",
+        "roster": "Kutovoy, Butunbayev, Aliev"
+      },
+      "rank": 30,
+      "score": 1,
+      "penalty_seconds": 11340,
+      "problem_results": "-6 . . . . . +2 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 30
+    },
+    {
+      "key": "2013:team:be6e9cf84fe4833f",
+      "team": {
+        "name": "Tashkent U of IT Urgench 1",
+        "country_code": "UZB",
+        "roster": "Odilov, Husinov, Ahmedov"
+      },
+      "rank": 31,
+      "score": 1,
+      "penalty_seconds": 12060,
+      "problem_results": "-9 + . . . . -2 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 31
+    },
+    {
+      "key": "2013:team:f947da549be7f282",
+      "team": {
+        "name": "Samarkand SU 1",
+        "country_code": "UZB",
+        "roster": "Bobonazarov, Axmadova, Norboyev"
+      },
+      "rank": 32,
+      "score": 1,
+      "penalty_seconds": 14400,
+      "problem_results": "-7 +1 . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 32
+    },
+    {
+      "key": "2013:team:a53f0f7035b6f463",
+      "team": {
+        "name": "Urgench SU 1",
+        "country_code": "UZB",
+        "roster": "Abdurasulov, Quriyozov, Matlatipov"
+      },
+      "rank": 33,
+      "score": 1,
+      "penalty_seconds": 15480,
+      "problem_results": "-5 +2 . . . . -2 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 33
+    },
+    {
+      "key": "2013:team:14f906d695d57e20",
+      "team": {
+        "name": "National UUz 1",
+        "country_code": "UZB",
+        "roster": "Abdukamalov, Nikolay, Kasimov"
+      },
+      "rank": 34,
+      "score": 1,
+      "penalty_seconds": 19980,
+      "problem_results": "-8 +4 . -4 -1 . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 34
+    },
+    {
+      "key": "2013:team:8e1b6edb82bd91ab",
+      "team": {
+        "name": "Tashkent SU Nizami 1",
+        "country_code": "UZB",
+        "roster": "Tursoatov, Dilsora, Kamoliddin"
+      },
+      "rank": 35,
+      "score": 1,
+      "penalty_seconds": 20340,
+      "problem_results": "-7 +6 . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 35
+    },
+    {
+      "key": "2013:team:fcd9da8e4d0bbeda",
+      "team": {
+        "name": "Bukhara TI 2",
+        "country_code": "UZB",
+        "roster": "Alisher, Anzar, Salimov"
+      },
+      "rank": 36,
+      "score": 1,
+      "penalty_seconds": 23940,
+      "problem_results": "+8 . . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 36
+    },
+    {
+      "key": "2013:team:27f12781c081cea1",
+      "team": {
+        "name": "Tashkent U of IT 9",
+        "country_code": "UZB",
+        "roster": "Odilov, Isroilov, Sultonov"
+      },
+      "rank": 37,
+      "score": 1,
+      "penalty_seconds": 24780,
+      "problem_results": "-9 -4 . . . . +6 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 37
+    },
+    {
+      "key": "2013:team:6e69998c48d1b469",
+      "team": {
+        "name": "Tashkent U of IT 6",
+        "country_code": "UZB",
+        "roster": "Mumin, Talgat, Zarbiev"
+      },
+      "rank": 38,
+      "score": 1,
+      "penalty_seconds": 24900,
+      "problem_results": "-4 +10 . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 38
+    },
+    {
+      "key": "2013:team:e392ab85948bba31",
+      "team": {
+        "name": "Gulistan SU 1",
+        "country_code": "UZB",
+        "roster": "Nuriddinov, Badalov, Rabbimqulov"
+      },
+      "rank": 39,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-8 . . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 39
+    },
+    {
+      "key": "2013:team:7e010ff078d9c7be",
+      "team": {
+        "name": "Karakalpak SU 1",
+        "country_code": "UZB",
+        "roster": "Rakhim, Mukhiyatdinov, Sultanov"
+      },
+      "rank": 39,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-6 -2 . . . . -3 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 40
+    },
+    {
+      "key": "2013:team:bc1b970d1d7a26d7",
+      "team": {
+        "name": "Karshi SU 1",
+        "country_code": "UZB",
+        "roster": "Bozorov, Musurmonova, Jurayev"
+      },
+      "rank": 39,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-2 -1 -1 . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 41
+    },
+    {
+      "key": "2013:team:e4dae5480e5b00f3",
+      "team": {
+        "name": "Karshi SU 2",
+        "country_code": "UZB",
+        "roster": "Asqarova, Begulov, Tursunmurotov"
+      },
+      "rank": 39,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-3 . . . . . -7 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 42
+    },
+    {
+      "key": "2013:team:5912853a64e41d71",
+      "team": {
+        "name": "Namangan EPI 1",
+        "country_code": "UZB",
+        "roster": "Xalilov, Akbarov, Rasulov"
+      },
+      "rank": 39,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-1 . -1 . . -2 -11 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 43
+    },
+    {
+      "key": "2013:team:231c00feed95680f",
+      "team": {
+        "name": "Tashkent I of Railway Engineers 1",
+        "country_code": "UZB",
+        "roster": "Abdumanonov, Saltrukovich, Kamalov"
+      },
+      "rank": 39,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-8 . . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 44
+    },
+    {
+      "key": "2013:team:c72748fc8649deb9",
+      "team": {
+        "name": "Tashkent I of Textiles and Light Industry 1",
+        "country_code": "UZB",
+        "roster": "Kurbanova, Savinova, Boltaev"
+      },
+      "rank": 39,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-7 . . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 45
+    },
+    {
+      "key": "2013:team:8bf2eb8cbf4bfa97",
+      "team": {
+        "name": "Tashkent STU 1",
+        "country_code": "UZB",
+        "roster": "Buronboyev, Usmonov, Soliyev"
+      },
+      "rank": 39,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . -8 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 46
+    },
+    {
+      "key": "2013:team:330b29db60cd4a92",
+      "team": {
+        "name": "Tashkent SU of Economics 1",
+        "country_code": "UZB",
+        "roster": "Maslikov, Mahkamov, Abdullaev"
+      },
+      "rank": 39,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-3 . . -1 . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 47
+    },
+    {
+      "key": "2013:team:29a4b15a7aa626fb",
+      "team": {
+        "name": "Tashkent U of IT 1",
+        "country_code": "UZB",
+        "roster": "Xaydarov, Solijonov, Abduganiyev"
+      },
+      "rank": 39,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-1 . . -3 . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 48
+    },
+    {
+      "key": "2013:team:01765538eed5e368",
+      "team": {
+        "name": "Tashkent U of IT 2",
+        "country_code": "UZB",
+        "roster": "Qorabekova, Yuldashova, Muzaffarova"
+      },
+      "rank": 39,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 49
+    },
+    {
+      "key": "2013:team:5cff93b037f8b573",
+      "team": {
+        "name": "Tashkent U of IT 3",
+        "country_code": "UZB",
+        "roster": "Esonaliev, Meliev, Baratov"
+      },
+      "rank": 39,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-15 . . -1 . . . -1 -1 . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 50
+    },
+    {
+      "key": "2013:team:13eec604aee9fa79",
+      "team": {
+        "name": "Tashkent U of IT 4",
+        "country_code": "UZB",
+        "roster": "Zinnatillayeva, Ibragimov, Zaripov"
+      },
+      "rank": 39,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-12 -1 . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 51
+    },
+    {
+      "key": "2013:team:d86a39e15841f263",
+      "team": {
+        "name": "Tashkent U of IT 5",
+        "country_code": "UZB",
+        "roster": "Umarov, Buranov, Jabborov"
+      },
+      "rank": 39,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-16 . . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 52
+    },
+    {
+      "key": "2013:team:abc4ae4ad9afe52b",
+      "team": {
+        "name": "Tashkent U of IT 10",
+        "country_code": "UZB",
+        "roster": "Gafurov, Hamidov, Saparov"
+      },
+      "rank": 39,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-2 -1 -1 . . . -3 . . -1 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 53
+    },
+    {
+      "key": "2013:team:375baa545edec29c",
+      "team": {
+        "name": "Tashkent U of IT Fergana 1",
+        "country_code": "UZB",
+        "roster": "Khaydarov, Abduqodirov, Hasanov"
+      },
+      "rank": 39,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-2 . . . . . -4 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 54
+    },
+    {
+      "key": "2013:team:96a6854ec4660e1e",
+      "team": {
+        "name": "Tashkent U of IT Fergana 2",
+        "country_code": "UZB",
+        "roster": "Ravshan, Abdulla, Ravshan"
+      },
+      "rank": 39,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-6 . . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 55
+    },
+    {
+      "key": "2013:team:4a30fd1b8c7bdd33",
+      "team": {
+        "name": "Tashkent U of IT Karshi 1",
+        "country_code": "UZB",
+        "roster": "Qorayev, Ochilov, Xurramov"
+      },
+      "rank": 39,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-8 . . . . . -2 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 56
+    },
+    {
+      "key": "2013:team:5666b796e7aeac81",
+      "team": {
+        "name": "U of World Econ and Dipl 1",
+        "country_code": "UZB",
+        "roster": "Berdikobilov, Khamroev, Khasanov"
+      },
+      "rank": 39,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-1 . . -1 . . -6 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 57
+    },
+    {
+      "key": "2013:team:b04e133ce155436e",
+      "team": {
+        "name": "Tashkent Pharma I",
+        "country_code": "UZB",
+        "roster": "Mamajonov, Sharapova, Zayniddinov"
+      },
+      "rank": 39,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-1 . -1 . . . . -1 . -2 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2013/uzbekistan/standings.html",
+      "order": 58
+    }
+  ]
+}

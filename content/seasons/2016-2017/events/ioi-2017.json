@@ -1,0 +1,105 @@
+{
+  "code": "IOI17",
+  "slug": "ioi-2017",
+  "title": "Xalqaro informatika olimpiadasi — IOI 2017",
+  "short_title": "IOI 2017",
+  "summary": "O‘zbekiston nomidan 4 nafar o‘quvchi qatnashdi.",
+  "description": "Terma jamoada Abdurasul Rakhimov, Temurbek Khujaev, Nusratulla Ne'matullayev va Husayn Hasanov ishtirok etdi. IOI shu yili Rossiyada ham alohida musobaqa maydonini tashkil qilgan.",
+  "type": "international",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "range",
+  "start_date": "2017-07-28",
+  "end_date": "2017-08-04",
+  "timezone": "Asia/Tehran",
+  "location": "Tehron, Eron",
+  "mode": "onsite",
+  "organizer": "IOI 2017 tashkiliy qo‘mitasi",
+  "is_featured": true,
+  "order": 200,
+  "route_memberships": [
+    {
+      "route_code": "main",
+      "order": 20,
+      "node_style": "final",
+      "label": "IOI"
+    }
+  ],
+  "resources": [
+    {
+      "type": "official_page",
+      "title": "IOI 2017 arxivi",
+      "url": "https://stats.ioinformatics.org/olympiads/2017",
+      "is_official": true,
+      "order": 10
+    },
+    {
+      "type": "results",
+      "title": "O‘zbekiston natijalari",
+      "url": "https://stats.ioinformatics.org/results/UZB",
+      "is_official": true,
+      "order": 20
+    }
+  ],
+  "sources": [
+    {
+      "type": "archive",
+      "title": "IOI 2017 rasmiy arxivi",
+      "url": "https://stats.ioinformatics.org/olympiads/2017",
+      "publisher": "IOI Statistics",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "official_results",
+      "title": "O‘zbekiston terma jamoasi natijalari",
+      "url": "https://stats.ioinformatics.org/results/UZB",
+      "publisher": "IOI Statistics",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    }
+  ],
+  "results": [
+    {
+      "key": "IOI17:participant:abdurasul-rakhimov",
+      "participant": "abdurasul-rakhimov",
+      "rank": 170,
+      "score": "122.01",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://stats.ioinformatics.org/results/UZB",
+      "order": 1
+    },
+    {
+      "key": "IOI17:participant:temurbek-khujaev",
+      "participant": "temurbek-khujaev",
+      "rank": 237,
+      "score": 63,
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://stats.ioinformatics.org/results/UZB",
+      "order": 2
+    },
+    {
+      "key": "IOI17:participant:nusratulla-nematullayev",
+      "participant": "nusratulla-nematullayev",
+      "rank": 266,
+      "score": 46,
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://stats.ioinformatics.org/results/UZB",
+      "order": 3
+    },
+    {
+      "key": "IOI17:participant:icpc-husayn-hasanov-tuit",
+      "participant": "icpc-husayn-hasanov-tuit",
+      "rank": 275,
+      "score": "39.66",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://stats.ioinformatics.org/results/UZB",
+      "order": 4
+    }
+  ]
+}

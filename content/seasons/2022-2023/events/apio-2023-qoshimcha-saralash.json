@@ -1,0 +1,94 @@
+{
+  "code": "APIO23Q",
+  "slug": "apio-2023-qoshimcha-saralash",
+  "title": "APIO 2023 — O‘zbekistonda qo‘shimcha ishtirokchilar saralashi",
+  "short_title": "APIO 2023 · Qo‘shimcha saralash",
+  "summary": "Dilyorbek Valijonov yettita masalaning barchasini yechib, onlayn saralash jadvalida birinchi bo‘ldi.",
+  "description": "16-aprel kuni RoboContest’da uch soatlik saralash o‘tkazildi. APIO uchun ariza topshirgan maktab va litsey o‘quvchilari bilan birga boshqa foydalanuvchilar ham reyting uchun qatnasha oldi. Bu yerda ochiq jadvaldagi dastlabki uchta natija berilgan. APIO xalqaro bosqichi natijalari alohida ko‘rsatilgan.",
+  "type": "selection",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "day",
+  "start_date": "2023-04-16",
+  "end_date": "2023-04-16",
+  "date_label": "16-aprel, 2023",
+  "timezone": "Asia/Tashkent",
+  "location": "O‘zbekiston",
+  "mode": "online",
+  "platform": "RoboContest",
+  "organizer": "RoboContest",
+  "eligibility": "APIOga nomzod bo‘lish uchun O‘zbekistondagi maktab yoki litseyda o‘qish va oldindan ariza topshirish talab etilgan.",
+  "is_featured": false,
+  "order": 90,
+  "route_memberships": [
+    {
+      "route_code": "apio",
+      "order": 5,
+      "node_style": "default",
+      "label": "Saralash"
+    }
+  ],
+  "resources": [
+    {
+      "type": "results",
+      "title": "RoboContest · To‘liq natijalar",
+      "url": "https://robocontest.uz/contests/451?tab=standings",
+      "is_official": true,
+      "order": 10
+    },
+    {
+      "type": "official_page",
+      "title": "Qo‘shimcha saralash shartlari",
+      "url": "https://robocontest.uz/contests/451",
+      "is_official": true,
+      "order": 20
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "APIO 2023 qo‘shimcha saralash jadvali",
+      "url": "https://robocontest.uz/contests/451?tab=standings",
+      "publisher": "RoboContest",
+      "accessed_on": "2026-12-28",
+      "is_primary": true,
+      "notes": "Ochiq jadvalda o‘rin, ball va yechilgan masalalar soni berilgan. Ushbu o‘rinlar xalqaro bosqichga yo‘llanma sifatida talqin qilinmadi."
+    }
+  ],
+  "results": [
+    {
+      "key": "APIO23Q:participant:dilyorbek-valijonov",
+      "participant": "dilyorbek-valijonov",
+      "rank": 1,
+      "score": 70,
+      "score_label": "70 ball · 7/7",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://robocontest.uz/contests/451?tab=standings",
+      "order": 10
+    },
+    {
+      "key": "APIO23Q:participant:javohir-toshtemirov",
+      "participant": "javohir-toshtemirov",
+      "rank": 2,
+      "score": 50,
+      "score_label": "50 ball · 5/7",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://robocontest.uz/contests/451?tab=standings",
+      "order": 20
+    },
+    {
+      "key": "APIO23Q:participant:mardon-hazratov",
+      "participant": "mardon-hazratov",
+      "rank": 3,
+      "score": 50,
+      "score_label": "50 ball · 5/7",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://robocontest.uz/contests/451?tab=standings",
+      "order": 30
+    }
+  ]
+}

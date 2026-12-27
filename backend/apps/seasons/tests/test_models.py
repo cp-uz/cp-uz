@@ -9,6 +9,7 @@ from apps.seasons.models import (
     ResultEntry,
     Route,
     Season,
+    Team,
 )
 
 
@@ -65,6 +66,15 @@ class SeasonModelValidationTests(TestCase):
         )
         with self.assertRaises(ValidationError):
             edge.full_clean()
+
+    def test_result_checks_attempts_and_solved_count(self):
+        team = Team.objects.create(event=self.event, name="Test")
+        result = ResultEntry(event=self.event, team=team, score=1, problem_results="+1 . -2")
+        result.full_clean()
+        for invalid in ("+ +2 -1", "+ 2 .", ". -1 ."):
+            result.problem_results = invalid
+            with self.subTest(invalid=invalid), self.assertRaises(ValidationError):
+                result.full_clean()
 
     def test_result_requires_exactly_one_subject(self):
         participant = Participant.objects.create(full_name="A A", slug="a-a")

@@ -15,6 +15,11 @@ import { MobileNavigation } from '../src/app/layouts/learning/MobileNavigation';
 import { AccountMenu } from '../src/app/layouts/learning/AccountMenu';
 import { ReadingSettingsPanel } from '../src/app/layouts/learning/ReadingSettingsPanel';
 import { HomeHero } from '../src/modules/landing/ui/pages/HomePage/sections/HomeHero';
+import { HomeCategories } from '../src/modules/landing/ui/pages/HomePage/sections/HomeCategories';
+import { learningQueries } from '../src/modules/learning/application';
+import CatalogPage from '../src/modules/learning/ui/pages/CatalogPage/CatalogPage';
+import { HomeLearningPaths } from '../src/modules/landing/ui/pages/HomePage/sections/HomeLearningPaths';
+import type { LearningArticle } from '../src/modules/learning/domain';
 import { HomeTeam } from '../src/modules/landing/ui/pages/HomePage/sections/HomeTeam';
 import { DeferredViewport } from '../src/modules/landing/ui/pages/HomePage/sections/DeferredViewport';
 import { FeedbackSection } from '../src/modules/landing/ui/pages/HomePage/FeedbackSection';
@@ -51,6 +56,7 @@ beforeEach(() => {
 afterEach(() => {
   cleanup();
   localStorage.clear();
+  vi.restoreAllMocks();
   vi.unstubAllGlobals();
 });
 
@@ -181,7 +187,7 @@ describe('extracted layout interactions', () => {
     const view = render(<LayoutHarness />, { wrapper: Wrapper });
     const links = Array.from(view.container.querySelectorAll('a'));
     const hrefs = links.map((link) => link.getAttribute('href'));
-    expect(hrefs.indexOf('/algo')).toBeLessThan(hrefs.indexOf('/seasons'));
+    expect(hrefs.slice(1, 5)).toEqual(['/seasons', '/algo', '/tasks', '/people']);
     expect(hrefs.indexOf('/dict')).toBeLessThan(hrefs.indexOf('/saved'));
     expect(links.find((link) => link.getAttribute('href') === '/seasons')?.textContent).toBe(
       'Olimpiada mavsumi'
@@ -193,10 +199,10 @@ describe('extracted layout interactions', () => {
     );
     expect(mobileLinks).toEqual([
       '/',
-      '/algo',
       '/seasons',
+      '/algo',
       '/tasks',
-      '/roadmap',
+      '/people',
       '/dict',
       '/saved',
       '/profile',
@@ -217,6 +223,70 @@ describe('extracted layout interactions', () => {
 });
 
 describe('home sections and feedback use case', () => {
+  it('keeps concrete examples in the topic link even when the API supplies a general description', () => {
+    render(
+      <HomeCategories
+        rootCategories={[
+          {
+            id: 'graphs',
+            title: 'Graflar',
+            description: 'Graf algoritmlari',
+            icon: 'cp:graphs',
+            accent: '#036FDC',
+            articleCount: 12,
+          },
+        ]}
+      />,
+      { wrapper: Wrapper }
+    );
+    const topic = screen.getByRole('link', { name: /Graflar.*BFS, DFS/ });
+    expect(topic.getAttribute('href')).toBe('/algo/graphs');
+    expect(topic.textContent).toContain('12 maqola');
+  });
+
+  it('starts the article catalog with cards and lets the reader switch to compact rows', async () => {
+    vi.spyOn(learningQueries, 'listCategories').mockResolvedValue([]);
+    vi.spyOn(learningQueries, 'listArticles').mockResolvedValue([
+      {
+        slug: 'factorization',
+        title: 'Faktorlash',
+        route: 'algebra/factorization',
+        summary: 'Sonni tub ko‘paytuvchilarga ajratish',
+        category: 'Algebra',
+        categoryId: 'algebra',
+        difficulty: 'Boshlang‘ich',
+        readTime: 5,
+      } as LearningArticle,
+    ]);
+    render(<CatalogPage />, { wrapper: Wrapper });
+    const summary = 'Sonni tub ko‘paytuvchilarga ajratish';
+    expect(await screen.findByText(summary)).toBeTruthy();
+    const grid = screen.getByRole('button', { name: 'Katakli ko‘rinish' });
+    expect(grid.getAttribute('aria-pressed')).toBe('true');
+    fireEvent.click(screen.getByRole('button', { name: 'Ro‘yxat ko‘rinishi' }));
+    expect(screen.queryByText(summary)).toBeNull();
+    expect(screen.getByRole('heading', { name: 'Faktorlash' })).toBeTruthy();
+    fireEvent.click(grid);
+    expect(screen.getByText(summary)).toBeTruthy();
+  });
+
+  it('uses roadmap order for the selected stage even when the API order differs', () => {
+    const lessons = [
+      { sourceId: 'algebra--factorization', title: 'Faktorlash', route: 'algebra/factorization' },
+      { sourceId: 'algebra--bit-manipulation', title: 'Bitlar', route: 'algebra/bit-manipulation' },
+      {
+        sourceId: 'num_methods--binary_search',
+        title: 'Ikkilik qidiruv',
+        route: 'num_methods/binary_search',
+      },
+    ] as LearningArticle[];
+    render(<HomeLearningPaths liveArticles={lessons} />, { wrapper: Wrapper });
+    const titles = () => screen.getAllByRole('heading', { level: 3 }).map((el) => el.textContent);
+    expect(titles()).toEqual(['Ikkilik qidiruv', 'Bitlar']);
+    fireEvent.click(screen.getByRole('button', { name: /Sonlar nazariyasi/ }));
+    expect(titles()).toEqual(['Faktorlash']);
+  });
+
   it('submits hero search to the same encoded catalog route', () => {
     render(
       <>
@@ -234,6 +304,10 @@ describe('home sections and feedback use case', () => {
         <Location />
       </>,
       { wrapper: Wrapper }
+    );
+    expect(screen.queryByText(/cp\.uz musobaqa o‘tkazmaydi/)).toBeNull();
+    expect(screen.getByRole('link', { name: 'Kutubxonani ochish' }).getAttribute('href')).toBe(
+      '/algo'
     );
     fireEvent.change(screen.getByRole('textbox', { name: 'Maqolalarni qidirish' }), {
       target: { value: 'graf va BFS' },

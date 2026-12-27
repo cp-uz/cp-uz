@@ -1,0 +1,58 @@
+{
+  "slug": "talabalar-2023-2024",
+  "audience": "university",
+  "title": "2023–2024 talabalar mavsumi",
+  "summary": "ICPC O‘zbekiston bosqichlari va O‘zbekiston vakillarining xalqaro natijalari.",
+  "start_date": "2023-09-01",
+  "end_date": "2024-08-31",
+  "publication_status": "published",
+  "verification_status": "verified",
+  "is_featured": false,
+  "order": 20,
+  "routes": [
+    {
+      "code": "icpc",
+      "title": "ICPC Uzbekistan",
+      "description": "Universitet jamoalari o‘rtasidagi xalqaro dasturlash musobaqasi",
+      "kind": "official",
+      "color": "blue",
+      "icon": "solar:cup-star-linear",
+      "order": 10
+    },
+    {
+      "code": "icpc-europe",
+      "title": "ICPC Europe",
+      "description": "Saarland universiteti jamoasining Yevropadagi bosqichlari va jahon finali.",
+      "kind": "official",
+      "color": "blue",
+      "icon": "solar:cup-star-linear",
+      "order": 20
+    }
+  ],
+  "edges": [
+    {
+      "from_event_code": "ICPC-Q",
+      "to_event_code": "ICPC-UZ",
+      "route_code": "icpc",
+      "relation_type": "qualifies_to",
+      "line_style": "solid",
+      "order": 10
+    },
+    {
+      "from_event_code": "ICPC-NWERC",
+      "to_event_code": "ICPC-EUC",
+      "route_code": "icpc-europe",
+      "relation_type": "qualifies_to",
+      "line_style": "solid",
+      "order": 20
+    },
+    {
+      "from_event_code": "ICPC-NWERC",
+      "to_event_code": "ICPC-WF",
+      "route_code": "icpc-europe",
+      "relation_type": "qualifies_to",
+      "line_style": "solid",
+      "order": 30
+    }
+  ]
+}

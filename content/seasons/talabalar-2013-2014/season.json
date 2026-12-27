@@ -1,0 +1,24 @@
+{
+  "slug": "talabalar-2013-2014",
+  "audience": "university",
+  "title": "2013–2014 talabalar mavsumi",
+  "summary": "ICPC O‘zbekiston bosqichi va MSU Tashkent 1 jamoasining jahon finalidagi natijasi.",
+  "start_date": "2013-09-01",
+  "end_date": "2014-08-31",
+  "publication_status": "published",
+  "verification_status": "verified",
+  "is_featured": false,
+  "order": 10,
+  "routes": [
+    {
+      "code": "icpc",
+      "title": "ICPC",
+      "description": "Universitet jamoalari o‘rtasidagi xalqaro dasturlash musobaqasi",
+      "kind": "official",
+      "color": "blue",
+      "icon": "solar:cup-star-linear",
+      "order": 10
+    }
+  ],
+  "edges": []
+}

@@ -1,0 +1,84 @@
+{
+  "code": "ICPC-WF",
+  "slug": "icpc-world-finals-2020",
+  "title": "ICPC World Finals 2020 · Moskva",
+  "short_title": "Jahon finali",
+  "summary": "Ildar Yalalov Innopolis University safida ishtirok etdi. 2020-yilgi jahon finali 2021-yil 5-oktabrda o‘tkazildi.",
+  "description": "Moskvada jamoa 15 ta masaladan 6 tasini yechib, 907 daqiqa jarima bilan 35-o‘rinni oldi.",
+  "type": "international",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "day",
+  "start_date": "2021-10-05",
+  "timezone": "Europe/Moscow",
+  "location": "Moskva, Rossiya",
+  "mode": "onsite",
+  "organizer": "ICPC",
+  "is_featured": false,
+  "order": 40,
+  "route_memberships": [
+    {
+      "route_code": "icpc",
+      "order": 40,
+      "node_style": "final",
+      "label": "Jahon finali"
+    }
+  ],
+  "resources": [
+    {
+      "type": "results",
+      "title": "Jahon finalining to‘liq jadvali",
+      "url": "https://cphof.org/standings/icpc/2020",
+      "is_official": false,
+      "order": 10
+    },
+    {
+      "type": "participants",
+      "title": "Jamoalar tarkibi",
+      "url": "https://icpc.global/community/history/brochures/world-finals-2020-brochure.pdf#page=46",
+      "is_official": true,
+      "order": 20
+    }
+  ],
+  "sources": [
+    {
+      "type": "archive",
+      "title": "Jahon finali natijalari",
+      "url": "https://cphof.org/standings/icpc/2020",
+      "publisher": "Competitive Programming Hall of Fame",
+      "accessed_on": "2026-12-27",
+      "is_primary": false
+    },
+    {
+      "type": "official",
+      "title": "Jamoa tarkibi",
+      "url": "https://icpc.global/community/history/brochures/world-finals-2020-brochure.pdf#page=46",
+      "publisher": "ICPC",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    }
+  ],
+  "results": [
+    {
+      "key": "wf2020:team:1",
+      "team": {
+        "name": "Innopolis U 1",
+        "school": "Innopolis University",
+        "country_code": "RUS",
+        "roster": "Farhod Hakimiyon, Ildar Yalalov, Nikolay Gaivoronskiy",
+        "roster_slugs": [
+          null,
+          "icpc-ildar-yalalov",
+          null
+        ]
+      },
+      "rank": 35,
+      "score": 6,
+      "penalty_seconds": 54420,
+      "is_local": false,
+      "result_url": "https://cphof.org/standings/icpc/2020",
+      "order": 1
+    }
+  ]
+}

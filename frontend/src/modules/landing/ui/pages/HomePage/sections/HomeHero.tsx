@@ -50,13 +50,7 @@ export function HomeHero({
         }}
       >
         <Box sx={{ maxWidth: 760 }}>
-          <Stack direction="row" spacing={1} alignItems="center">
-            <Box sx={{ width: 8, height: 8, borderRadius: '50%', bgcolor: 'primary.main' }} />
-            <Typography component="span" variant="subtitle2" sx={{ color: 'primary.dark' }}>
-              Ochiq tekshiruv · O‘zbekcha bilim ombori
-            </Typography>
-          </Stack>
-          <Typography component="h1" variant="h2" sx={{ mt: 2.5, maxWidth: 780 }}>
+          <Typography component="h1" variant="h2" sx={{ maxWidth: 780 }}>
             cp uz; o‘zbek sport dasturchilari hamjamiyati
           </Typography>
           <Typography
@@ -71,10 +65,6 @@ export function HomeHero({
           >
             Algoritmlar, ma’lumotlar tuzilmalari, olimpiada masalalari, mavsumlar va O‘zbekiston
             ishtirokchilarining rasmiy natijalari — barchasi o‘zbek tilida.
-          </Typography>
-          <Typography variant="body2" sx={{ mt: 1.5, maxWidth: 720, color: 'text.secondary' }}>
-            cp.uz musobaqa o‘tkazmaydi, yechimlarni qabul qilmaydi va ishtirokchilar reytingini
-            yuritmaydi; masalalar tashqi judge platformalarda ishlanadi.
           </Typography>
 
           <Stack
@@ -101,7 +91,7 @@ export function HomeHero({
               fullWidth
               value={query}
               onChange={(event) => setQuery(event.target.value)}
-              placeholder="Masalan: segment daraxti, BFS yoki modul arifmetika"
+              placeholder="Masalan, BFS yoki EKUB"
               slotProps={{
                 htmlInput: { 'aria-label': 'Maqolalarni qidirish' },
                 input: {
@@ -125,10 +115,16 @@ export function HomeHero({
           <Stack
             direction="row"
             divider={<Divider orientation="vertical" flexItem />}
-            sx={{ mt: 4, flexWrap: 'wrap', rowGap: 2 }}
+            sx={{
+              mt: 4,
+              flexWrap: 'wrap',
+              rowGap: 2,
+              columnGap: 3,
+              '@media (max-width: 379px)': { columnGap: 1.25 },
+            }}
           >
             {metricItems.map((item) => (
-              <Box key={item.key} sx={{ pr: 3, '&:not(:first-of-type)': { px: 3 } }}>
+              <Box key={item.key}>
                 <Typography component="p" variant="h4">
                   {statsLoading || statsError ? '—' : stats[item.key]}
                 </Typography>

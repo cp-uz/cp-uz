@@ -52,6 +52,8 @@ export function LearningHeader({ controls }: { controls: LearningLayoutControls 
         ),
         centerArea: (
           <Stack
+            component="nav"
+            aria-label="Asosiy bo‘limlar"
             direction="row"
             spacing={0.5}
             sx={{ display: 'none', '@media (min-width: 1340px)': { display: 'flex' } }}
@@ -63,6 +65,7 @@ export function LearningHeader({ controls }: { controls: LearningLayoutControls 
                   key={item.to}
                   component={RouterLink}
                   to={item.to}
+                  aria-current={selected ? 'page' : undefined}
                   size="small"
                   color="inherit"
                   variant="text"
@@ -190,7 +193,9 @@ export function LearningHeader({ controls }: { controls: LearningLayoutControls 
                   '@media (min-width: 1340px)': { display: 'inline-flex' },
                 }}
               >
-                {identityLabel}
+                <Typography component="span" variant="subtitle2" noWrap sx={{ maxWidth: 110 }}>
+                  {identityLabel}
+                </Typography>
               </Button>
             ) : (
               <Button

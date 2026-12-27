@@ -5,6 +5,7 @@ import type {
   SeasonResult,
   SeasonSource,
   SeasonSummary,
+  PersonStanding,
   SeasonRelation,
   SeasonResource,
   SeasonParticipant,
@@ -20,6 +21,7 @@ export function normalizeSeasonSummary(
 ): SeasonSummary {
   return {
     id: dto.id,
+    audience: dto.audience ?? 'school',
     slug: dto.slug,
     title: dto.title,
     summary: dto.summary ?? '',
@@ -90,6 +92,24 @@ function normalizeSource(
 function normalizeResult(dto: ApiSchema<'ResultEntry'>): SeasonResult {
   const participant = dto.participant;
   const team = dto.team;
+  const members = team?.members ?? [];
+  const roster = team?.roster
+    ? team.roster
+        .split(',')
+        .map((item, index) => {
+          const linked = members.find((member) => member.order === index)?.participant;
+          return {
+            name: linked?.full_name ?? item.trim(),
+            slug: linked?.slug,
+            photo: linked?.photo_url || undefined,
+          };
+        })
+        .filter(({ name }) => name && !/^(?:\?|[-–]|NO COACH.*)$/i.test(name))
+    : members.map(({ participant: person }) => ({
+        name: person.full_name,
+        slug: person.slug,
+        photo: person.photo_url || undefined,
+      }));
   const award = dto.award_title || dto.medal;
   return {
     id: dto.id,
@@ -97,7 +117,11 @@ function normalizeResult(dto: ApiSchema<'ResultEntry'>): SeasonResult {
     participantSlug: participant?.slug,
     participantName: participant?.full_name ?? '',
     teamName: team?.name,
-    teamMembers: team?.members.map((member) => member.participant.full_name) ?? [],
+    teamMembers: roster.map((member) => member.name),
+    memberSlugs: roster.map((member) => member.slug),
+    memberPhotos: roster.map((member) => member.photo),
+    penaltySeconds: dto.penalty_seconds ?? undefined,
+    problemResults: dto.problem_results ? dto.problem_results.split(' ') : undefined,
     countryCode: participant?.country_code || team?.country_code || undefined,
     school: participant?.school || team?.school || undefined,
     region: participant?.region || undefined,
@@ -110,8 +134,28 @@ function normalizeResult(dto: ApiSchema<'ResultEntry'>): SeasonResult {
   };
 }
 
+export function normalizeStanding(dto: ApiSchema<'Standing'>): PersonStanding {
+  return {
+    slug: dto.slug,
+    name: dto.full_name,
+    photoUrl: dto.photo_url || undefined,
+    school: dto.school,
+    university: dto.university,
+    teamName: dto.team_name,
+    schoolCount: dto.school_count,
+    universityCount: dto.university_count,
+    medals: dto.medals,
+    cfHandle: dto.cf_handle,
+    cfMaxRating: dto.cf_max_rating ?? undefined,
+    cfMaxTitle: dto.cf_max_title || undefined,
+    cfDate: dto.cf_date ?? undefined,
+    highlight: dto.highlight,
+  };
+}
+
 export function normalizeSeasonParticipant(dto: ApiSchema<'ParticipantDetail'>): SeasonParticipant {
   return {
+    standing: dto.standing ? normalizeStanding(dto.standing) : undefined,
     id: dto.id,
     slug: dto.slug,
     fullName: dto.full_name,
@@ -126,6 +170,9 @@ export function normalizeSeasonParticipant(dto: ApiSchema<'ParticipantDetail'>):
         id: account.id,
         platform: account.platform,
         platformLabel: account.platform_label,
+        maxTitle: account.max_rating_title || undefined,
+        ratingDate: account.rating_date ?? undefined,
+        maxRating: account.max_rating ?? undefined,
         handle: account.handle,
         url: account.url,
         title: account.title || undefined,
@@ -138,6 +185,10 @@ export function normalizeSeasonParticipant(dto: ApiSchema<'ParticipantDetail'>):
       return {
         id: result.id,
         eventSlug: result.event_slug,
+        seasonSlug: result.season_slug,
+        audience: result.audience === 'university' ? 'university' : 'school',
+        teamName: result.team_name || undefined,
+        university: result.university || undefined,
         eventTitle: result.event_title,
         eventShortTitle: result.event_short_title || undefined,
         eventStartDate: result.event_start_date || undefined,
@@ -180,6 +231,7 @@ export function normalizeSeasonEvent(
     eligibility: dto.eligibility || undefined,
     gradeMin: dto.grade_min ?? undefined,
     gradeMax: dto.grade_max ?? undefined,
+    featured: dto.is_featured ?? false,
     verificationStatus: dto.verification_status ?? 'unverified',
     verifiedAt: dto.verified_at || undefined,
     order: dto.order ?? 0,

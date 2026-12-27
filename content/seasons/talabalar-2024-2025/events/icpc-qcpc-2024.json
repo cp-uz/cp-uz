@@ -1,0 +1,108 @@
+{
+  "code": "ICPC-QCPC",
+  "slug": "icpc-qcpc-2024",
+  "title": "ICPC 2024 — Qatar bosqichi",
+  "short_title": "QCPC",
+  "summary": "Dilshodbek Xo‘jayev jamoasi Qatar bosqichida 13 ta masaladan 11 tasini yechib, birinchi o‘rinni egalladi.",
+  "description": "Dilshodbek Xo‘jayev, George Chkhaidze va Thang Bui-Nguyen universitetlar o‘rtasidagi bahsda g‘olib chiqdi. Natijalar jadvalida 39 ta jamoa bor. Uchlik keyingi bosqichda Qatardan qatnashdi.",
+  "type": "international",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "day",
+  "start_date": "2024-09-28",
+  "timezone": "Asia/Qatar",
+  "location": "Doha, Qatar",
+  "mode": "onsite",
+  "organizer": "Carnegie Mellon University in Qatar",
+  "is_featured": false,
+  "order": 25,
+  "route_memberships": [
+    {
+      "route_code": "icpc-acpc",
+      "order": 25,
+      "label": "QCPC",
+      "node_style": "final"
+    }
+  ],
+  "resources": [
+    {
+      "type": "results",
+      "title": "Natijalar jadvali",
+      "url": "https://icpc.global/regionals/finder/QCPC-2025/standings",
+      "is_official": true,
+      "order": 10
+    },
+    {
+      "type": "participants",
+      "title": "Jamoa tarkibi",
+      "url": "https://www.qatar.cmu.edu/news/cmu-q-team-wins-bronze-medal-at-africa-and-arab-collegiate-programming-championship/",
+      "is_official": true,
+      "order": 20
+    },
+    {
+      "type": "results",
+      "title": "Jadvalning arxiv nusxasi",
+      "url": "https://icpc-contest-archive.github.io/replay-3/a/qatar/qatar-2024/standings/api-20260904/standings.html",
+      "is_official": false,
+      "order": 30
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "Yakuniy natijalar",
+      "url": "https://icpc.global/regionals/finder/QCPC-2025/standings",
+      "publisher": "ICPC",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "Jamoa tarkibi va natijasi",
+      "url": "https://www.qatar.cmu.edu/news/cmu-q-team-wins-bronze-medal-at-africa-and-arab-collegiate-programming-championship/",
+      "publisher": "Carnegie Mellon University in Qatar",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "Jadvalning arxiv nusxasi",
+      "url": "https://icpc-contest-archive.github.io/replay-3/a/qatar/qatar-2024/standings/api-20260904/standings.html",
+      "publisher": "ICPC Contest Archive",
+      "accessed_on": "2026-12-28",
+      "is_primary": false
+    },
+    {
+      "type": "archive",
+      "title": "Musobaqa sanasi",
+      "url": "https://www.qatar.cmu.edu/event/qatar-collegiate-programming-contest-2024/",
+      "publisher": "Carnegie Mellon University in Qatar",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    }
+  ],
+  "results": [
+    {
+      "key": "icpc-qcpc-2024:team:1",
+      "team": {
+        "name": "See, emm, you?",
+        "school": "Carnegie Mellon University in Qatar",
+        "country_code": "QAT",
+        "roster": "Dilshodbek Khujaev, George Chkhaidze, Thang Bui-Nguyen",
+        "roster_slugs": [
+          "dilshodbek-xojayev",
+          null,
+          null
+        ]
+      },
+      "rank": 1,
+      "score": 11,
+      "penalty_seconds": 82800,
+      "is_local": false,
+      "result_url": "https://icpc.global/regionals/finder/QCPC-2025/standings",
+      "order": 1,
+      "category": "ACPC 2024 musobaqasiga yo‘llanma"
+    }
+  ]
+}

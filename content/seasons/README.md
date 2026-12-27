@@ -34,6 +34,40 @@ content/seasons/
   slugiga reference bo‘ladi.
 - Katalog va fayl nomlari ichidagi slug bilan aynan teng bo‘lishi shart.
 
+## O‘quvchilar va talabalar
+
+`season.json` ichidagi `audience` maydoni taqvim kimga mo‘ljallanganini bildiradi.
+Eski fayllarda qiymat berilmasa, import `school` deb oladi. Talabalar uchun
+`university` va `talabalar-2026-2027` kabi alohida slug ishlatiladi. Bitta yilning
+ikkita taqvimi mustaqil yuklanadi. Sayt toifani almashtirganda boshlanish yilini
+saqlaydi. Mos yil bo‘lmasa, avval ajratib ko‘rsatilgan, so‘nggi tanlov sifatida
+eng yangi mavsum ochiladi. Talabalar taqvimida `is_featured: true` bo‘lgan tadbir
+birinchi ochiladi. Bosqichlarning tartibini `order` belgilaydi.
+
+Jamoa natijasida `team.school` universitetni, `team.roster` rasmiy jadvalda qanday
+berilgan bo‘lsa, shunday tarkibni saqlaydi. Alohida profillar tasdiqlansa,
+`team.members` ishlating. Sayt avval shu profillarni ko‘rsatadi. Shaxsiy profili
+bo‘lmagan mavsumda ham `participants/.gitkeep` saqlanadi.
+
+```json
+{
+  "key": "icpc:team:alpha",
+  "team": {"name": "Alpha", "school": "Universitet", "roster": "A, B, C"},
+  "rank": 1,
+  "score": 2,
+  "penalty_seconds": 3900,
+  "problem_results": "+ +2 -3 ."
+}
+```
+
+ICPC uchun `score` yechilgan masalalar sonini, `penalty_seconds` jami jarima
+vaqtini soniyalarda bildiradi. Daqiqada berilgan jarimani 60 ga ko‘paytiring.
+`problem_results`da A dan boshlab har bir masalaga bittadan belgi yoziladi.
+`+` yechimni, `+2` ikki xatodan keyingi yechimni, `-3` uchta muvaffaqiyatsiz
+urinishni, `.` bo‘sh katakni bildiradi. Import `+` bilan boshlangan kataklar
+sonini `score` bilan solishtiradi. Faqat yakuniy natija ma’lum bo‘lsa, masalalar
+taqsimotini kiritmang. Noma’lum qiymat va nol alohida saqlanadi.
+
 ## Import
 
 Buyruqlar `backend` katalogida bajariladi:
@@ -155,3 +189,30 @@ Hozir qo‘llab-quvvatlanadigan platformalar: `codeforces`, `atcoder`, `kepuz` v
 
 To‘liq validatsiya qoidalari [`schema/season-content.schema.json`](schema/season-content.schema.json)
 faylida. Manba va aniqlik izohlari [`DATA_NOTES.md`](DATA_NOTES.md) da saqlanadi.
+
+## Insonlar
+
+`people.json` ichidagi `order` ro‘yxati kartalarning qo‘lda belgilangan ketma-ketligidir.
+Profil o‘rnini o‘zgartirish uchun faqat uning slugini kerakli joyga ko‘chiring.
+Har bir slug ro‘yxatda aynan bir marta qatnashadi. Qidiruv va filtrlar tartibni saqlaydi.
+Profilning `highlight` matni eng muhim yutuqni, `photo_url` esa ommaviy portretni bildiradi.
+Maktab davridagi ishtirokchi mavjud bo‘lsa, aynan o‘sha slugdan foydalaning.
+
+Profilni vaqtincha yashirish uchun admin panelida **Reytingdan yashirish** belgisini
+yoqing. Belgini olib tashlasangiz, profil saqlangan o‘rniga qaytadi. Yashirilgan
+profil «Insonlar» ro‘yxatida, qidiruvda va Versus juftliklarida ko‘rinmaydi.
+Profil havolasi, musobaqa natijalari, jamoa tarkibi va avvalgi ovozlar saqlanadi.
+
+`people.json` ichida ham profilga `"hidden_from_ranking": true` yozish mumkin.
+Slug `order` ro‘yxatida qoladi. Import bu qiymat o‘zgargandagina admin tanlovini
+yangilaydi. Alohida mahalliy Versus skripti ko‘rinishni shu fayldan oladi.
+
+Jamoaning `roster_slugs` maydoni `roster` dagi ismlar bilan bir xil tartibda yoziladi.
+Ishonchli ma’lumot topilmagan o‘ringa `null` qo‘yiladi. Faqat familiyasi bir xil bo‘lgan
+odamlar avtomatik bog‘lanmaydi. Musobaqada qatnashgan har bir kishi katalogga kiritilmaydi.
+
+`accounts` ichida ochiq profilning platformasi, taxallusi, eng yuqori reytingi va shu
+paytdagi unvoni saqlanadi. `as_of` boshlang‘ich ma’lumot olingan kunni bildiradi.
+`python manage.py import_seasons` yangi rekordni eski nusxa bilan almashtirmaydi.
+`python manage.py sync_platform_ratings` faqat yangilanishi kerak bo‘lgan ochiq profillarni
+tekshiradi. `--force` bugun tekshirilgan profillarni ham qayta tekshiradi.

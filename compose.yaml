@@ -51,6 +51,26 @@ services:
     networks:
       - cpuz_internal
 
+  ratings:
+    image: cpuz-web:${CPUZ_RELEASE_TAG:-local}
+    entrypoint: ["python", "-u", "manage.py", "sync_platform_ratings", "--daily"]
+    restart: unless-stopped
+    init: true
+    logging: *default-logging
+    env_file:
+      - ${CPUZ_ENV_FILE:-.env}
+    environment:
+      DJANGO_SETTINGS_MODULE: core.settings.production
+      DATABASE_URL: ${DATABASE_URL:-sqlite:////app/data/db.sqlite3}
+      REDIS_URL: ${REDIS_URL:-redis://redis:6379/1}
+    depends_on:
+      web:
+        condition: service_healthy
+    volumes:
+      - sqlite_data:/app/data
+    networks:
+      - cpuz_internal
+
   frontend:
     image: cpuz-frontend:${CPUZ_RELEASE_TAG:-local}
     build:

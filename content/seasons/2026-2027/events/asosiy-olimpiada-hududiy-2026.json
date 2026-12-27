@@ -3,11 +3,11 @@
   "slug": "asosiy-olimpiada-hududiy-2026",
   "title": "Asosiy olimpiada — hududiy bosqich",
   "short_title": "Hududiy bosqich",
-  "summary": "Informatika sinovlari 24, 25 va 27-noyabr kunlari soat 10:00–14:00 da o‘tkaziladi.",
-  "description": "Yangilangan reja-grafik bo‘yicha 11-sinf (2-kurs) 24-noyabr, 10-sinf (1-kurs) 25-noyabr va 9-sinf 27-noyabr kuni qatnashadi. Har bir sinf uchun dasturlash sinovi 10:00–14:00 da (Toshkent vaqti) o‘tkaziladi. Hududlar bo‘yicha manzillar e’lon qilingan. 11-sinf hududiy sovrindorlari respublika bosqichiga yo‘l oladi.",
+  "summary": "Informatika sinovlari 24, 25 va 27-noyabr kunlari o‘tkazildi. Toshkent shahrida 11-sinflar orasida Muhammadqodir Muhammadov 455 ball bilan g‘olib bo‘ldi.",
+  "description": "11-sinf (2-kurs) 24-noyabr, 10-sinf (1-kurs) 25-noyabr va 9-sinf 27-noyabr kuni qatnashdi. Har bir sinfga 4 soat vaqt berildi. 11-sinf hududiy sovrindorlari respublika bosqichiga yo‘l oladi. Jadvalda Toshkent shahri bo‘yicha 11-sinfning dastlabki ikki o‘rni keltirilgan.",
   "type": "stage",
   "publication_status": "published",
-  "event_status": "scheduled",
+  "event_status": "completed",
   "verification_status": "verified",
   "date_precision": "range",
   "start_date": "2026-11-24",
@@ -89,7 +89,41 @@
       "accessed_on": "2026-11-23",
       "is_primary": true,
       "notes": "1-guruh fanlari 24–30-noyabr, 2-guruh fanlari 2–4-dekabr. Event sanasi faqat informatika sinovlarini qamrab oladi."
+    },
+    {
+      "type": "official_results",
+      "title": "Toshkent shahri · 11-sinf sovrindorlari",
+      "url": "https://t.me/ictschooluz/17824",
+      "publisher": "Muhammad al-Xorazmiy nomidagi ixtisoslashtirilgan maktab",
+      "accessed_on": "2026-12-27",
+      "is_primary": true,
+      "notes": "Maktab e’lon qilgan natijalar. Boshqa hudud va sinflar kiritilmagan."
     }
   ],
-  "results": []
+  "results": [
+    {
+      "key": "3:participant:muhammadqodir-muhammadov",
+      "participant": "muhammadqodir-muhammadov",
+      "rank": 1,
+      "score": 455,
+      "score_label": "455 ball",
+      "medal": "none",
+      "category": "Toshkent shahri · 11-sinf",
+      "is_local": true,
+      "result_url": "https://t.me/ictschooluz/17824",
+      "order": 10
+    },
+    {
+      "key": "3:participant:ozodbek-xaydaraliyev",
+      "participant": "ozodbek-xaydaraliyev",
+      "rank": 2,
+      "score": 278,
+      "score_label": "278 ball",
+      "medal": "none",
+      "category": "Toshkent shahri · 11-sinf",
+      "is_local": true,
+      "result_url": "https://t.me/ictschooluz/17824",
+      "order": 20
+    }
+  ]
 }

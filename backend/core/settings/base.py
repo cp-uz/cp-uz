@@ -135,6 +135,7 @@ REST_FRAMEWORK = {
         "guest_session": os.getenv("GUEST_SESSION_THROTTLE", "20/hour"),
         "guest_upgrade": os.getenv("GUEST_UPGRADE_THROTTLE", "5/hour"),
         "glossary_quiz": os.getenv("GLOSSARY_QUIZ_THROTTLE", "600/hour"),
+        "versus": os.getenv("VERSUS_THROTTLE", "600/hour"),
         "feedback": os.getenv("FEEDBACK_THROTTLE", "5/hour"),
     },
 }

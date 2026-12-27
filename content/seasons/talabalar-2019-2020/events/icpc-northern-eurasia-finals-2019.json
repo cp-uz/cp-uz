@@ -1,0 +1,188 @@
+{
+  "code": "ICPC-NEF",
+  "slug": "icpc-northern-eurasia-finals-2019",
+  "title": "ICPC 2019 — Shimoliy Yevrosiyo finali",
+  "short_title": "Shimoliy Yevrosiyo finali",
+  "summary": "Ildar Yalalov ishtirokidagi Innopolis jamoasi 6-o‘rin bilan jahon finaliga yo‘llanma oldi.",
+  "description": "Jadvalda O‘zbekiston vakillari qatnashgan jamoalardan tanlangan natijalar keltirilgan. O‘rinlar xalqaro jadvaldagi tartibda berilgan.",
+  "type": "international",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "day",
+  "start_date": "2019-12-01",
+  "timezone": "Asia/Almaty",
+  "location": "Olmaota va Sankt-Peterburg",
+  "mode": "onsite",
+  "organizer": "ICPC Northern Eurasia",
+  "is_featured": false,
+  "order": 30,
+  "route_memberships": [
+    {
+      "route_code": "icpc",
+      "order": 30,
+      "label": "Shimoliy Yevrosiyo finali",
+      "node_style": "final"
+    }
+  ],
+  "resources": [
+    {
+      "type": "results",
+      "title": "To‘liq natijalar jadvali",
+      "url": "https://neerc.ifmo.ru/archive/2019/standings.html",
+      "is_official": true,
+      "order": 10
+    },
+    {
+      "type": "tasks",
+      "title": "Final masalalari (PDF)",
+      "url": "https://neerc.ifmo.ru/archive/2019/nerc-2019-statement.pdf",
+      "is_official": true,
+      "order": 20
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "Mintaqaviy final natijalari",
+      "url": "https://neerc.ifmo.ru/archive/2019/standings.html",
+      "publisher": "ICPC Northern Eurasia",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "Musobaqa sanasi va masalalari",
+      "url": "https://neerc.ifmo.ru/archive/2019/nerc-2019-statement.pdf",
+      "publisher": "ICPC Northern Eurasia",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "O‘zbekiston bosqichidagi jamoalar tarkibi",
+      "url": "https://neerc.ifmo.ru/archive/2019/uzbekistan/standings.html",
+      "publisher": "ICPC",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "Revolution jamoasining Markaziy Osiyo chempionati diplomi",
+      "url": "https://cto.asaxiy.uz/storage/awards/secondawardca.jpg",
+      "publisher": "ICPC",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    }
+  ],
+  "results": [
+    {
+      "key": "nef2019:team:1",
+      "team": {
+        "name": "Innopolis: 1",
+        "school": "Innopolis University",
+        "country_code": "RUS",
+        "roster": "Gaivoronskiy, Khakimiyon, Yalalov",
+        "roster_slugs": [
+          null,
+          null,
+          "icpc-ildar-yalalov"
+        ]
+      },
+      "rank": 6,
+      "score": 9,
+      "penalty_seconds": 63480,
+      "problem_results": "+1 + . +2 + + . -3 +1 + + +1",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2019/standings.html",
+      "order": 1,
+      "medal": "silver",
+      "category": "ICPC World Finals 2020 musobaqasiga yo‘llanma"
+    },
+    {
+      "key": "nef2019:team:2",
+      "team": {
+        "name": "Revolution",
+        "school": "Tashkent U of Information Technologies",
+        "country_code": "UZB",
+        "roster": "Jamshidxon A'lam og'li Qodirov, Husayn Hasanov, Qudratxoja Musayev",
+        "roster_slugs": [
+          "icpc-jamshidxon-qodirov",
+          "icpc-husayn-hasanov-tuit",
+          null
+        ]
+      },
+      "rank": 116,
+      "score": 4,
+      "penalty_seconds": 26340,
+      "problem_results": ". + . . +1 . . . . +4 -3 +",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2019/standings.html",
+      "order": 2,
+      "award_title": "Markaziy Osiyo chempionati · II darajali diplom"
+    },
+    {
+      "key": "nef2019:team:5",
+      "team": {
+        "name": "Innopolis: 7",
+        "school": "Innopolis University",
+        "country_code": "RUS",
+        "roster": "Dwik, Khadra, Khujaev",
+        "roster_slugs": [
+          null,
+          null,
+          "temurbek-khujaev"
+        ]
+      },
+      "rank": 117,
+      "score": 4,
+      "penalty_seconds": 27000,
+      "problem_results": ". + . . + . . . . +5 -1 +2",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2019/standings.html",
+      "order": 3
+    },
+    {
+      "key": "nef2019:team:3",
+      "team": {
+        "name": "MSU Tashkent 1 Awesome Team",
+        "school": "Moscow SU - Tashkent",
+        "country_code": "UZB",
+        "roster": "Shaxzod Toshpulatov, Akmal Ashirmatov, Igor Dostavalov",
+        "roster_slugs": [
+          "icpc-shaxzod-toshpulatov",
+          "icpc-akmal-ashirmatov",
+          null
+        ]
+      },
+      "rank": 153,
+      "score": 3,
+      "penalty_seconds": 11400,
+      "problem_results": ". + . . +1 . . . . -7 . +",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2019/standings.html",
+      "order": 4
+    },
+    {
+      "key": "nef2019:team:4",
+      "team": {
+        "name": "Tuit Urgench br #1",
+        "school": "Urgench br of Tashkent UIT",
+        "country_code": "UZB",
+        "roster": "Muhammad Rahimov, Nazarbek Boltabayev, Doniyor Sayfullaev",
+        "roster_slugs": [
+          "icpc-muhammad-rahimov",
+          "icpc-nazarbek-boltabayev",
+          null
+        ]
+      },
+      "rank": 181,
+      "score": 3,
+      "penalty_seconds": 41220,
+      "problem_results": ". + . . +4 . . . . +12 . -19",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2019/standings.html",
+      "order": 5
+    }
+  ]
+}

@@ -24,6 +24,7 @@ export default defineConfig({
     }),
   ],
   resolve: {
+    dedupe: ['react', 'react-dom'],
     alias: {
       app: path.resolve(process.cwd(), 'src/app'),
       modules: path.resolve(process.cwd(), 'src/modules'),

@@ -1,0 +1,114 @@
+{
+  "code": "ICPC-NEF-ONSITE",
+  "slug": "icpc-northern-eurasia-finals-2020-onsite",
+  "title": "ICPC 2020 — Shimoliy Yevrosiyo finali (oflayn)",
+  "short_title": "Oflayn mintaqaviy final",
+  "summary": "Temurbek Xo‘jayev ishtirokidagi Innopolis jamoasi 3 ta masala yechib, 33-o‘rinni egalladi.",
+  "description": "2020-yil dekabrdagi onlayn bosqichdan so‘ng final 2021-yil 4-aprelda o‘tkazildi. «MathX» rasmiy jadvalda 49-o‘rinda ko‘rsatilgan. Jamoa uchun birorta ham urinish qayd etilmagan.",
+  "type": "international",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "day",
+  "start_date": "2021-04-04",
+  "timezone": "Europe/Moscow",
+  "location": "Sankt-Peterburg, Minsk, Tbilisi va Riga",
+  "mode": "onsite",
+  "organizer": "ICPC Northern Eurasia",
+  "is_featured": false,
+  "order": 35,
+  "route_memberships": [
+    {
+      "route_code": "icpc",
+      "order": 35,
+      "label": "Oflayn mintaqaviy final",
+      "node_style": "final"
+    }
+  ],
+  "resources": [
+    {
+      "type": "results",
+      "title": "To‘liq natijalar jadvali",
+      "url": "https://neerc.ifmo.ru/archive/2020/standings.html",
+      "is_official": true,
+      "order": 10
+    },
+    {
+      "type": "tasks",
+      "title": "Final masalalari (PDF)",
+      "url": "https://neerc.ifmo.ru/archive/2020/nerc-2020-offline-statement.pdf",
+      "is_official": true,
+      "order": 20
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "Oflayn final natijalari",
+      "url": "https://neerc.ifmo.ru/archive/2020/standings.html",
+      "publisher": "ICPC Northern Eurasia",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "Final sanasi va masalalari",
+      "url": "https://neerc.ifmo.ru/archive/2020/nerc-2020-offline-statement.pdf",
+      "publisher": "ICPC Northern Eurasia",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "official_results",
+      "title": "Onlayn bosqichdagi jamoalar tarkibi",
+      "url": "https://neerc.ifmo.ru/archive/2020/standings-online.html",
+      "publisher": "ICPC Northern Eurasia",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    }
+  ],
+  "results": [
+    {
+      "key": "nef2020-onsite:team:1",
+      "team": {
+        "name": "Innopolis U: V",
+        "school": "Innopolis University",
+        "country_code": "RUS",
+        "roster": "Khujaev, Kochekov, Ismaeel",
+        "roster_slugs": [
+          "temurbek-khujaev",
+          null,
+          null
+        ]
+      },
+      "rank": 33,
+      "score": 3,
+      "penalty_seconds": 14220,
+      "problem_results": ". -3 -2 + . . + . . -4 +1",
+      "is_local": false,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/standings.html",
+      "order": 1
+    },
+    {
+      "key": "nef2020-onsite:team:2",
+      "team": {
+        "name": "MathX",
+        "school": "Tashkent University of Information Technologies - Tashkent",
+        "country_code": "UZB",
+        "roster": "Husayn Hasanov, Jamshidxon A'lam og'li Qodirov, Nazarbek Boltabayev",
+        "roster_slugs": [
+          "icpc-husayn-hasanov-tuit",
+          "icpc-jamshidxon-qodirov",
+          null
+        ]
+      },
+      "rank": 49,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2020/standings.html",
+      "order": 2
+    }
+  ]
+}

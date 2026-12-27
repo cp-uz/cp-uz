@@ -65,6 +65,33 @@ Olimpiada mavsumlari har bir season, event va participant uchun alohida canonica
 
 Olimpiada masalalari har bir event, set va masala uchun tahrirlash oson bo‘lgan alohida JSON/Markdown fayllarda saqlanadi. Format va import qoidalari [masalalar content qo‘llanmasida](content/problems/README.md) berilgan.
 
+### Insonlar va Versus
+
+`/people` sahifasidagi **Versus** tugmasi `/people/versus` sahifasini ochadi.
+Masalan, `/people/versus?pair=27` orqali 27-juftlikni ulashish mumkin.
+Raqam berilmasa, sahifa hali ovoz berilmagan juftlikni tasodifiy tanlaydi.
+«Insonlar» ro‘yxatidagi 1–10-o‘rinlarga 3, 11–20-o‘rinlarga 2, qolganlarga 1
+og‘irlik beriladi. Juftlikning og‘irligi ikkala qiymatning o‘rtachasi.
+Imkon bo‘lsa, ketma-ket ikki juftlikda bir xil ishtirokchi chiqmaydi.
+O‘tkazib yuborilgan juftliklar qolganlari ko‘rib chiqilgach yana taklif qilinadi.
+«Oldingi» tugmasi joriy sessiyada ko‘rilgan juftlikka qaytaradi.
+Natijalari yaqin raqiblar qo‘lda tanlanadi. `archived: true` belgilangan juftlik
+yangi ovozga berilmaydi. U avval ovoz bergan foydalanuvchining tanlovlarida
+ko‘rinadi. Ommaviy havolalardagi raqamlar saqlanishi uchun yangi juftliklar
+ro‘yxat oxiriga qo‘shiladi.
+
+[Juftliklar va AI tavsiyalari](backend/apps/seasons/versus_pairs.json) oldindan
+tayyorlangan. Kartochkalardagi reytinglar profil bilan birga yangilanadi.
+Tavsiyalardagi raqamlarni shu faylda alohida yangilash mumkin. Akkaunt yoki
+mehmon tanlovlari `VersusChoice` jadvalida saqlanadi. Har bir juftlik uchun
+bitta joriy tanlov bor. Kartochkalar tartibi o‘zgarsa ham tanlov saqlanadi.
+Natijalarni Django admin panelida ko‘rish mumkin. Insonlar ro‘yxatidagi
+tartibni `content/seasons/people.json` faylidagi `order` belgilaydi.
+
+Mahalliy tahrir vositasi (`frontend/scripts/versus/serve.mjs`) shu juftliklardan
+foydalanadi. Undagi shaxsiy tanlovlar `tmp/icpc/versus-choices.json` faylida
+alohida saqlanadi.
+
 ## Tekshiruvlar
 
 Backend:

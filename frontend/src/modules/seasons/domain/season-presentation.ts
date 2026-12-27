@@ -2,6 +2,9 @@ import type {
   SeasonEvent,
   SeasonRoute,
   SeasonDetail,
+  SeasonResult,
+  SeasonSummary,
+  SeasonAudience,
   SeasonRouteColor,
   SeasonResourceType,
 } from './entities';
@@ -68,6 +71,16 @@ export const EVENT_TYPE_LABELS: Record<SeasonEvent['type'], string> = {
   unofficial: 'Muhim norasmiy musobaqa',
 };
 
+export function verificationLabel(status: SeasonEvent['verificationStatus']) {
+  const labels: Record<NonNullable<SeasonEvent['verificationStatus']>, string> = {
+    verified: 'Tekshirilgan ma’lumot',
+    pending: 'Tekshiruv kutilmoqda',
+    unverified: 'Hali tekshirilmagan',
+    disputed: 'Manbalarda tafovut bor',
+  };
+  return status ? labels[status] : '';
+}
+
 export const EVENT_STATUS_LABELS: Record<SeasonEvent['status'], string> = {
   tba: 'Sana hali noma’lum',
   scheduled: 'Rejalashtirilgan',
@@ -122,7 +135,7 @@ const SEASON_AWARD_PRESENTATION: Record<string, SeasonAwardPresentation> = {
   },
   honourable_mention: {
     label: 'Faxriy e’tirof',
-    icon: 'solar:star-bold-duotone',
+    icon: 'solar:diploma-bold-duotone',
     color: '#466B93',
     darkColor: '#82AAFF',
   },
@@ -133,6 +146,23 @@ const SEASON_AWARD_PRESENTATION: Record<string, SeasonAwardPresentation> = {
     darkColor: '#AAB7C5',
   },
 };
+
+export function participantHighlightPresentation(text: string) {
+  const highlight = text.toLowerCase();
+  if (highlight.includes('faxriy')) return SEASON_AWARD_PRESENTATION.honourable_mention;
+  if (highlight.includes('ishtirokchisi')) {
+    return { icon: 'solar:user-check-linear', color: 'primary.main' };
+  }
+  const medal = /kumush|bronza|oltin/.test(highlight);
+  return {
+    icon: medal ? 'solar:medal-ribbon-star-bold-duotone' : 'solar:cup-star-bold-duotone',
+    color: highlight.includes('kumush')
+      ? '#8393aa'
+      : highlight.includes('bronza')
+        ? '#bd6a38'
+        : '#c98a12',
+  };
+}
 
 export function seasonAwardPresentation(award?: string) {
   const value = award?.trim();
@@ -148,8 +178,71 @@ export function seasonAwardPresentation(award?: string) {
   return presentation ?? { ...SEASON_AWARD_PRESENTATION.other, label: value };
 }
 
+export type SeasonChoice = {
+  audience: SeasonAudience | 'independent';
+  slug: string;
+};
+
+export function seasonYear(slug: string) {
+  return slug.replace(/^talabalar-(\d{4}-\d{4})$/, '$1');
+}
+
 export function formatSeasonLabel(slug: string) {
-  return slug.replace(/^(\d{4})-(\d{4})$/, '$1–$2');
+  return seasonYear(slug).replace(/^(\d{4})-(\d{4})$/, '$1–$2');
+}
+
+export function seasonForAudience(
+  seasons: SeasonSummary[],
+  slug: string,
+  audience: SeasonAudience
+) {
+  const year = seasonYear(slug);
+  const choices = seasons.filter((item) => item.audience === audience);
+  return (
+    choices.find((item) => seasonYear(item.slug) === year) ??
+    choices.find((item) => item.featured) ??
+    choices.sort((a, b) => (b.startsOn ?? '').localeCompare(a.startsOn ?? ''))[0]
+  );
+}
+
+export function formatPenalty(seconds: number | undefined, withSeconds: boolean) {
+  if (seconds === undefined) return '—';
+  if (!withSeconds) return String(seconds / 60);
+  return [Math.floor(seconds / 3600), Math.floor(seconds / 60) % 60, seconds % 60]
+    .map((part) => String(part).padStart(2, '0'))
+    .join(':');
+}
+
+function normalizeTeamText(value: string) {
+  return value.toLowerCase().replace(/['‘’ʻʼ`]/g, '');
+}
+
+// The same university appears under Uzbek, English and abbreviated names across years.
+const universityAliases: [RegExp, string][] = [
+  [/\b(?:tuit|tatu|tashkent u(?:niversity)? of (?:it|information technologies))/, 'tatu tuit'],
+  [/\b(?:nuuz|ozmu|uzmu|national u(?:niversity)? of uzbekistan)/, 'ozmu uzmu nuuz'],
+  [/\b(?:msu|mdu|moscow (?:state university|su))\b/, 'mdu msu'],
+  [/\b(?:newuu|new uzbekistan university)\b/, 'newuu yangi ozbekiston'],
+  [/\b(?:samdu|samarkand (?:state university|su))\b/, 'samdu'],
+  [/\b(?:buxdu|bukhara (?:state university|su))\b/, 'buxdu'],
+  [/\b(?:namdu|namangan (?:state university|su))\b/, 'namdu'],
+  [/\b(?:urdu|urgench (?:state university|su))\b/, 'urdu'],
+  [/\b(?:westminster international university in tashkent|wiut)\b/, 'wiut'],
+  [/\b(?:inha university in tashkent|iut)\b/, 'iut'],
+];
+
+export function matchesTeam(result: SeasonResult, query: string) {
+  const search = normalizeTeamText(query.trim());
+  if (!search) return true;
+  const team = normalizeTeamText([result.teamName, result.school].join(' '));
+  const members = normalizeTeamText(
+    [result.participantName, ...(result.teamMembers ?? [])].join(' ')
+  );
+  const aliases = universityAliases
+    .filter(([pattern]) => pattern.test(team))
+    .map(([, names]) => names);
+  const text = [team, members, ...aliases].join(' ');
+  return search.split(/\s+/).every((word) => text.includes(word));
 }
 
 export function isFinalSeasonEvent(event: SeasonEvent) {
@@ -239,7 +332,11 @@ export function seasonTimelineSlotIndexes(events: SeasonEvent[]) {
   return { slotByEvent, slotCount: nextSlot };
 }
 
-export function seasonTimelineLaneCenter(routeIndex: number, routeCount: number, graphWidth: number) {
+export function seasonTimelineLaneCenter(
+  routeIndex: number,
+  routeCount: number,
+  graphWidth: number
+) {
   const laneWidth = graphWidth / Math.max(routeCount, 1);
   return routeIndex * laneWidth + laneWidth / 2;
 }

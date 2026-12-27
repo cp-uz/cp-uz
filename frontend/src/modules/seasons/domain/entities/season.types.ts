@@ -1,4 +1,5 @@
 export type SeasonStatus = 'draft' | 'published' | 'archived';
+export type SeasonAudience = 'school' | 'university';
 
 export type SeasonVerificationStatus = 'pending' | 'verified' | 'unverified' | 'disputed';
 
@@ -96,6 +97,10 @@ export type SeasonResult = {
   participantName: string;
   teamName?: string;
   teamMembers?: string[];
+  memberSlugs?: (string | undefined)[];
+  memberPhotos?: (string | undefined)[];
+  penaltySeconds?: number;
+  problemResults?: string[];
   countryCode?: string;
   school?: string;
   region?: string;
@@ -108,6 +113,9 @@ export type SeasonResult = {
 };
 
 export type SeasonParticipantPlatformAccount = {
+  maxRating?: number;
+  maxTitle?: string;
+  ratingDate?: string;
   id: number | string;
   platform: string;
   platformLabel: string;
@@ -119,6 +127,10 @@ export type SeasonParticipantPlatformAccount = {
 };
 
 export type SeasonParticipantResult = {
+  seasonSlug: string;
+  audience: SeasonAudience;
+  teamName?: string;
+  university?: string;
   id: number | string;
   eventSlug: string;
   eventTitle: string;
@@ -132,7 +144,25 @@ export type SeasonParticipantResult = {
   sourceUrl?: string;
 };
 
+export type PersonStanding = {
+  slug: string;
+  name: string;
+  photoUrl?: string;
+  school: string;
+  university: string;
+  teamName: string;
+  schoolCount: number;
+  universityCount: number;
+  medals: number;
+  cfHandle: string;
+  cfMaxRating?: number;
+  cfMaxTitle?: string;
+  cfDate?: string;
+  highlight: string;
+};
+
 export type SeasonParticipant = {
+  standing?: PersonStanding;
   id: number | string;
   slug: string;
   fullName: string;
@@ -170,6 +200,7 @@ export type SeasonEvent = {
   eligibility?: string;
   gradeMin?: number;
   gradeMax?: number;
+  featured?: boolean;
   verificationStatus?: SeasonVerificationStatus;
   verifiedAt?: string;
   order: number;
@@ -191,6 +222,7 @@ export type SeasonRelation = {
 
 export type SeasonSummary = {
   id: number | string;
+  audience: SeasonAudience;
   slug: string;
   title: string;
   summary: string;

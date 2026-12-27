@@ -1,0 +1,84 @@
+{
+  "code": "ICPC-WF",
+  "slug": "icpc-world-finals-2014",
+  "title": "ICPC World Finals 2014 · Yekaterinburg",
+  "short_title": "Jahon finali",
+  "summary": "Toshkentdagi MDU filiali jamoasi Yekaterinburgda O‘zbekiston nomidan qatnashdi.",
+  "description": "Jamoa 12 ta masaladan 3 tasini yechdi va 713 daqiqa jarima bilan 37-o‘rinni egalladi.",
+  "type": "international",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "day",
+  "start_date": "2014-06-25",
+  "timezone": "Asia/Yekaterinburg",
+  "location": "Yekaterinburg, Rossiya",
+  "mode": "onsite",
+  "organizer": "ICPC",
+  "is_featured": false,
+  "order": 40,
+  "route_memberships": [
+    {
+      "route_code": "icpc",
+      "order": 40,
+      "node_style": "final",
+      "label": "Jahon finali"
+    }
+  ],
+  "resources": [
+    {
+      "type": "results",
+      "title": "Jahon finalining to‘liq jadvali",
+      "url": "https://cphof.org/standings/icpc/2014",
+      "is_official": false,
+      "order": 10
+    },
+    {
+      "type": "participants",
+      "title": "Jamoalar tarkibi",
+      "url": "https://icpc2014.ru/en/competition/teams",
+      "is_official": true,
+      "order": 20
+    }
+  ],
+  "sources": [
+    {
+      "type": "archive",
+      "title": "Jahon finali natijalari",
+      "url": "https://cphof.org/standings/icpc/2014",
+      "publisher": "Competitive Programming Hall of Fame",
+      "accessed_on": "2026-12-27",
+      "is_primary": false
+    },
+    {
+      "type": "official",
+      "title": "Jamoa tarkibi",
+      "url": "https://icpc2014.ru/en/competition/teams",
+      "publisher": "ICPC",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    }
+  ],
+  "results": [
+    {
+      "key": "wf2014:team:1",
+      "team": {
+        "name": "MSU Tashkent 1",
+        "school": "Moscow State University – Tashkent",
+        "country_code": "UZB",
+        "roster": "Anastasiya Bistrigova, Timur Sitdikov, Bekhzod Soliev",
+        "roster_slugs": [
+          "icpc-anastasiya-bistrigova",
+          "icpc-sitdikov-timur",
+          null
+        ]
+      },
+      "rank": 37,
+      "score": 3,
+      "penalty_seconds": 42780,
+      "is_local": true,
+      "result_url": "https://cphof.org/standings/icpc/2014",
+      "order": 1
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "slug": "talabalar-2024-2025",
+  "audience": "university",
+  "title": "2024–2025 talabalar mavsumi",
+  "summary": "ICPC Uzbekistan, Qatar va Afrika–Arab mintaqasi bosqichlari hamda Dilshodbek Xo‘jayev qatnashgan Boku jahon finali.",
+  "start_date": "2024-09-01",
+  "end_date": "2025-09-04",
+  "publication_status": "published",
+  "verification_status": "verified",
+  "is_featured": false,
+  "order": 21,
+  "routes": [
+    {
+      "code": "icpc",
+      "title": "ICPC Uzbekistan",
+      "description": "Universitet jamoalari o‘rtasidagi xalqaro dasturlash musobaqasi",
+      "kind": "official",
+      "color": "blue",
+      "icon": "solar:cup-star-linear",
+      "order": 10
+    },
+    {
+      "code": "icpc-acpc",
+      "title": "Qatar va ACPC",
+      "description": "Qatardagi Carnegie Mellon universiteti jamoasining jahon finaligacha bo‘lgan yo‘li.",
+      "kind": "official",
+      "color": "blue",
+      "icon": "solar:cup-star-linear",
+      "order": 20
+    }
+  ],
+  "edges": [
+    {
+      "from_event_code": "ICPC-Q",
+      "to_event_code": "ICPC-UZ",
+      "route_code": "icpc",
+      "relation_type": "qualifies_to",
+      "line_style": "solid",
+      "order": 10
+    },
+    {
+      "from_event_code": "ICPC-QCPC",
+      "to_event_code": "ICPC-ACPC",
+      "route_code": "icpc-acpc",
+      "relation_type": "qualifies_to",
+      "line_style": "solid",
+      "order": 20
+    },
+    {
+      "from_event_code": "ICPC-ACPC",
+      "to_event_code": "ICPC-WF",
+      "route_code": "icpc-acpc",
+      "relation_type": "qualifies_to",
+      "line_style": "solid",
+      "order": 30
+    }
+  ]
+}

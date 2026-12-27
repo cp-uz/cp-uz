@@ -1,0 +1,1133 @@
+{
+  "code": "ICPC-UZ",
+  "slug": "icpc-uzbekistan-2006",
+  "title": "ICPC Uzbekistan 2006",
+  "short_title": "O‘zbekiston bosqichi",
+  "summary": "«Tashkent U of IT 1» jamoasi 4 ta masalani yechib, birinchi o‘rinni egalladi.",
+  "description": "O‘zbekiston bosqichida jamoalarga 11 ta masala va besh soat vaqt berildi. Eng ko‘p masala yechgan jamoa g‘olib bo‘ladi. Yechimlar soni teng bo‘lsa, jarimasi kamroq jamoa yuqoriroq o‘rin oladi.",
+  "type": "stage",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "day",
+  "start_date": "2006-11-05",
+  "timezone": "Asia/Tashkent",
+  "location": "Toshkent",
+  "venue": "Toshkent axborot texnologiyalari universiteti",
+  "mode": "tba",
+  "platform": "",
+  "organizer": "ICPC Uzbekistan",
+  "eligibility": "Bir universitet nomidan qatnashadigan uch nafar talabadan iborat jamoalar.",
+  "is_featured": true,
+  "order": 20,
+  "route_memberships": [
+    {
+      "route_code": "icpc",
+      "order": 20,
+      "label": "O‘zbekiston bosqichi",
+      "node_style": "default"
+    }
+  ],
+  "resources": [
+    {
+      "type": "scoreboard",
+      "title": "Rasmiy natijalar jadvali",
+      "url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "is_official": true,
+      "order": 10
+    },
+    {
+      "type": "tasks",
+      "title": "Masalalar (PDF)",
+      "url": "https://neerc.ifmo.ru/archive/2006/northern/problems.pdf",
+      "is_official": true,
+      "order": 20
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "Rasmiy natijalar jadvali",
+      "url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "publisher": "NERC",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    },
+    {
+      "type": "organizer_archive",
+      "title": "Musobaqa sanasi va mezboni",
+      "url": "https://web.archive.org/web/20070121102353/http://neerc.ifmo.ru/subregions/uzbekistan.html",
+      "publisher": "NEERC · Internet Archive",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "Musobaqa va masalalar arxivi",
+      "url": "https://icpc-contest-archive.github.io/contests/contest/uzbekistan-2006.html",
+      "publisher": "ICPC Contest Archive",
+      "accessed_on": "2026-12-27",
+      "is_primary": false
+    },
+    {
+      "type": "organizer_archive",
+      "title": "O‘zbekiston musobaqalari arxivi",
+      "url": "https://uzicpc.uz/results/",
+      "publisher": "ICPC Uzbekistan",
+      "accessed_on": "2026-12-27",
+      "is_primary": true
+    }
+  ],
+  "results": [
+    {
+      "key": "2006:team:29a4b15a7aa626fb",
+      "team": {
+        "name": "Tashkent U of IT 1",
+        "country_code": "UZB"
+      },
+      "rank": 1,
+      "score": 4,
+      "penalty_seconds": 29640,
+      "problem_results": ". +7 . -1 . . + + . + .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 1
+    },
+    {
+      "key": "2006:team:f9414a4ee9e5a72d",
+      "team": {
+        "name": "The U of World Econ and Diplomacy 1",
+        "country_code": "UZB"
+      },
+      "rank": 2,
+      "score": 3,
+      "penalty_seconds": 17580,
+      "problem_results": ". . . . . -4 +1 +1 . +1 .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 2
+    },
+    {
+      "key": "2006:team:5cff93b037f8b573",
+      "team": {
+        "name": "Tashkent U of IT 3",
+        "country_code": "UZB"
+      },
+      "rank": 3,
+      "score": 2,
+      "penalty_seconds": 3420,
+      "problem_results": "-2 . . . . . + + . -8 .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 3
+    },
+    {
+      "key": "2006:team:01765538eed5e368",
+      "team": {
+        "name": "Tashkent U of IT 2",
+        "country_code": "UZB"
+      },
+      "rank": 4,
+      "score": 2,
+      "penalty_seconds": 4680,
+      "problem_results": ". . . . . . + + . -7 -3",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 4
+    },
+    {
+      "key": "2006:team:6b7b2af9ddadb64a",
+      "team": {
+        "name": "Fergana Polytech I 1",
+        "country_code": "UZB"
+      },
+      "rank": 5,
+      "score": 2,
+      "penalty_seconds": 9480,
+      "problem_results": "-4 . . . . . +2 + . -3 .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 5
+    },
+    {
+      "key": "2006:team:a263fe09a1cf0ce7",
+      "team": {
+        "name": "National U of Uzbekistan 2",
+        "country_code": "UZB"
+      },
+      "rank": 6,
+      "score": 2,
+      "penalty_seconds": 11340,
+      "problem_results": ". . . . . . + +3 . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 6
+    },
+    {
+      "key": "2006:team:f03440813387604f",
+      "team": {
+        "name": "Tashkent U of IT 15",
+        "country_code": "UZB"
+      },
+      "rank": 7,
+      "score": 2,
+      "penalty_seconds": 13440,
+      "problem_results": "-1 . . . . . +3 + . -2 .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 7
+    },
+    {
+      "key": "2006:team:f8133cb2b00fae1c",
+      "team": {
+        "name": "Tashkent I of Arch and Constr 1",
+        "country_code": "UZB"
+      },
+      "rank": 8,
+      "score": 2,
+      "penalty_seconds": 20400,
+      "problem_results": "-2 . . . . . +7 + . -5 .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 8
+    },
+    {
+      "key": "2006:team:27f12781c081cea1",
+      "team": {
+        "name": "Tashkent U of IT 9",
+        "country_code": "UZB"
+      },
+      "rank": 9,
+      "score": 2,
+      "penalty_seconds": 21600,
+      "problem_results": ". . . . . . +2 +4 . -1 .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 9
+    },
+    {
+      "key": "2006:team:7bffd5ce329e8452",
+      "team": {
+        "name": "National U of Uzbekistan 1",
+        "country_code": "UZB"
+      },
+      "rank": 10,
+      "score": 2,
+      "penalty_seconds": 21840,
+      "problem_results": ". . . . . . + +6 . -5 .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 10
+    },
+    {
+      "key": "2006:team:f947da549be7f282",
+      "team": {
+        "name": "Samarkand SU 1",
+        "country_code": "UZB"
+      },
+      "rank": 11,
+      "score": 2,
+      "penalty_seconds": 22920,
+      "problem_results": "-2 . . . . . +1 +5 . -2 .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 11
+    },
+    {
+      "key": "2006:team:7854a352c5a02643",
+      "team": {
+        "name": "Westminster Int U in Tashkent 2",
+        "country_code": "UZB"
+      },
+      "rank": 12,
+      "score": 2,
+      "penalty_seconds": 23340,
+      "problem_results": ". . . . . . + +3 . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 12
+    },
+    {
+      "key": "2006:team:bc1b970d1d7a26d7",
+      "team": {
+        "name": "Karshi SU 1",
+        "country_code": "UZB"
+      },
+      "rank": 13,
+      "score": 2,
+      "penalty_seconds": 25260,
+      "problem_results": ". . . . . . +4 + . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 13
+    },
+    {
+      "key": "2006:team:d6214f30aaca6644",
+      "team": {
+        "name": "Qarshi branch of TUIT",
+        "country_code": "UZB"
+      },
+      "rank": 14,
+      "score": 2,
+      "penalty_seconds": 31560,
+      "problem_results": "-2 . . . . . +7 + . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 14
+    },
+    {
+      "key": "2006:team:db47176cb990d75f",
+      "team": {
+        "name": "Westminster Int U in Tashkent 1",
+        "country_code": "UZB"
+      },
+      "rank": 15,
+      "score": 2,
+      "penalty_seconds": 33600,
+      "problem_results": ". . . . . . +6 +4 . -7 .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 15
+    },
+    {
+      "key": "2006:team:ed691cb6fbeece75",
+      "team": {
+        "name": "Samarkand branch of TUIT 3",
+        "country_code": "UZB"
+      },
+      "rank": 16,
+      "score": 2,
+      "penalty_seconds": 36480,
+      "problem_results": "-13 . . . . . + +3 . -6 .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 16
+    },
+    {
+      "key": "2006:team:6dea3f61fab3f8fb",
+      "team": {
+        "name": "Samarkand branch of TUIT 4",
+        "country_code": "UZB"
+      },
+      "rank": 17,
+      "score": 2,
+      "penalty_seconds": 55140,
+      "problem_results": ". . . . . . + +19 . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 17
+    },
+    {
+      "key": "2006:team:51cb9675831e31e8",
+      "team": {
+        "name": "Samarkand Campus of TUIT 1",
+        "country_code": "UZB"
+      },
+      "rank": 18,
+      "score": 1,
+      "penalty_seconds": 5220,
+      "problem_results": "-11 . . . . . . +2 . -2 .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 18
+    },
+    {
+      "key": "2006:team:3670bd613e359353",
+      "team": {
+        "name": "Ferghana Branch of TUIT 1",
+        "country_code": "UZB"
+      },
+      "rank": 18,
+      "score": 1,
+      "penalty_seconds": 5220,
+      "problem_results": "-4 . . . . . . + . -4 .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 19
+    },
+    {
+      "key": "2006:team:d0b471ce71f30f69",
+      "team": {
+        "name": "Tashkent S I Of Oriental Stuies 1",
+        "country_code": "UZB"
+      },
+      "rank": 20,
+      "score": 1,
+      "penalty_seconds": 6900,
+      "problem_results": "-2 . . . . . -1 +2 . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 20
+    },
+    {
+      "key": "2006:team:52c8415562e81275",
+      "team": {
+        "name": "Tashkent U of IT 11",
+        "country_code": "UZB"
+      },
+      "rank": 20,
+      "score": 1,
+      "penalty_seconds": 6900,
+      "problem_results": "-2 . . . . . . +1 . -1 .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 21
+    },
+    {
+      "key": "2006:team:f28f4c90191d9527",
+      "team": {
+        "name": "Fergana politech I 2",
+        "country_code": "UZB"
+      },
+      "rank": 22,
+      "score": 1,
+      "penalty_seconds": 7980,
+      "problem_results": "-4 . . . . . . +1 . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 22
+    },
+    {
+      "key": "2006:team:6fbf9fc781763f0b",
+      "team": {
+        "name": "Ferghana Branch of TUIT 2",
+        "country_code": "UZB"
+      },
+      "rank": 23,
+      "score": 1,
+      "penalty_seconds": 8160,
+      "problem_results": "-2 . . . . . . + . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 23
+    },
+    {
+      "key": "2006:team:28a55b34e9a1566c",
+      "team": {
+        "name": "Samarkand Campus of TUIT 2",
+        "country_code": "UZB"
+      },
+      "rank": 24,
+      "score": 1,
+      "penalty_seconds": 10800,
+      "problem_results": ". . . . . . . +3 . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 24
+    },
+    {
+      "key": "2006:team:c5a79297feffd271",
+      "team": {
+        "name": "Buxoro SU 1",
+        "country_code": "UZB"
+      },
+      "rank": 25,
+      "score": 1,
+      "penalty_seconds": 10980,
+      "problem_results": "-5 . . . . . . +2 . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 25
+    },
+    {
+      "key": "2006:team:1a9812446b3b4dcd",
+      "team": {
+        "name": "National U of Uzbekistan 3",
+        "country_code": "UZB"
+      },
+      "rank": 26,
+      "score": 1,
+      "penalty_seconds": 11400,
+      "problem_results": ". . . . . . . +3 . -3 -4",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 26
+    },
+    {
+      "key": "2006:team:07a951438b80cb2b",
+      "team": {
+        "name": "Urgench branch of TUIT 2",
+        "country_code": "UZB"
+      },
+      "rank": 27,
+      "score": 1,
+      "penalty_seconds": 11520,
+      "problem_results": ". . . . . . . +4 . -3 .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 27
+    },
+    {
+      "key": "2006:team:91b013e2fdac4e51",
+      "team": {
+        "name": "Urgench branch of TUIT 1",
+        "country_code": "UZB"
+      },
+      "rank": 28,
+      "score": 1,
+      "penalty_seconds": 14340,
+      "problem_results": "-1 . . . . . -2 +7 . -5 .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 28
+    },
+    {
+      "key": "2006:team:c81397c783108588",
+      "team": {
+        "name": "Karakalpak SU 2",
+        "country_code": "UZB"
+      },
+      "rank": 29,
+      "score": 1,
+      "penalty_seconds": 16320,
+      "problem_results": "-2 . . . . . . + . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 29
+    },
+    {
+      "key": "2006:team:b6e6fc5df3979e82",
+      "team": {
+        "name": "Guliston SU 2",
+        "country_code": "UZB"
+      },
+      "rank": 29,
+      "score": 1,
+      "penalty_seconds": 16320,
+      "problem_results": "-2 . . . . . . + . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 30
+    },
+    {
+      "key": "2006:team:7e010ff078d9c7be",
+      "team": {
+        "name": "Karakalpak SU 1",
+        "country_code": "UZB"
+      },
+      "rank": 31,
+      "score": 1,
+      "penalty_seconds": 16380,
+      "problem_results": "-1 . . . . . -2 +4 . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 31
+    },
+    {
+      "key": "2006:team:e0ba5607bdca33b1",
+      "team": {
+        "name": "The U of World Econ and Diplomacy 2",
+        "country_code": "UZB"
+      },
+      "rank": 32,
+      "score": 1,
+      "penalty_seconds": 16560,
+      "problem_results": "-1 . . . . . + -4 . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 32
+    },
+    {
+      "key": "2006:team:0a06c6c04a58f115",
+      "team": {
+        "name": "Ferghana SU 1",
+        "country_code": "UZB"
+      },
+      "rank": 33,
+      "score": 1,
+      "penalty_seconds": 18960,
+      "problem_results": "-3 . . . . . . +4 . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 33
+    },
+    {
+      "key": "2006:team:16a83b94ac3f1fd5",
+      "team": {
+        "name": "Urganch SU 1",
+        "country_code": "UZB"
+      },
+      "rank": 34,
+      "score": 1,
+      "penalty_seconds": 22560,
+      "problem_results": ". . . . . . -4 +10 . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 34
+    },
+    {
+      "key": "2006:team:0b730e77bd012aae",
+      "team": {
+        "name": "Namangan Eng Ped I 1",
+        "country_code": "UZB"
+      },
+      "rank": 35,
+      "score": 1,
+      "penalty_seconds": 22740,
+      "problem_results": ". . . . . . . +8 . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 35
+    },
+    {
+      "key": "2006:team:9a0c4accc96ccfc6",
+      "team": {
+        "name": "Tashkent U of IT 8",
+        "country_code": "UZB"
+      },
+      "rank": 36,
+      "score": 1,
+      "penalty_seconds": 24060,
+      "problem_results": "-5 . . . . . . +10 . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 36
+    },
+    {
+      "key": "2006:team:658bcafb31406ac9",
+      "team": {
+        "name": "Tashkent U of IT 13",
+        "country_code": "UZB"
+      },
+      "rank": 37,
+      "score": 1,
+      "penalty_seconds": 24240,
+      "problem_results": ". . . . . . . +11 . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 37
+    },
+    {
+      "key": "2006:team:0f51be6378fe8d4c",
+      "team": {
+        "name": "Samarkand SU 3",
+        "country_code": "UZB"
+      },
+      "rank": 38,
+      "score": 1,
+      "penalty_seconds": 30720,
+      "problem_results": "-1 . . . . . . +11 . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 38
+    },
+    {
+      "key": "2006:team:e2f5b2552a0b7e4a",
+      "team": {
+        "name": "Tashkent SU of Economics 4",
+        "country_code": "UZB"
+      },
+      "rank": 39,
+      "score": 1,
+      "penalty_seconds": 31320,
+      "problem_results": "-9 . . . . . . +13 . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 39
+    },
+    {
+      "key": "2006:team:1f0c7888c680b214",
+      "team": {
+        "name": "Tashkent SU of Econ 1",
+        "country_code": "UZB"
+      },
+      "rank": 40,
+      "score": 1,
+      "penalty_seconds": 32940,
+      "problem_results": "-3 . . . . . . +14 . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 40
+    },
+    {
+      "key": "2006:team:df94939ddf456e45",
+      "team": {
+        "name": "Guliston SU 1",
+        "country_code": "UZB"
+      },
+      "rank": 41,
+      "score": 1,
+      "penalty_seconds": 37800,
+      "problem_results": "-11 -5 . . . . . +18 . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 41
+    },
+    {
+      "key": "2006:team:7b9d121aca1f13a1",
+      "team": {
+        "name": "Andijan I of Eng and Econ 1",
+        "country_code": "UZB"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-1 -1 . . . . -2 -1 . . -1",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 42
+    },
+    {
+      "key": "2006:team:760bbd820b74dbf8",
+      "team": {
+        "name": "Andijan I of Eng and Econ 2",
+        "country_code": "UZB"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-2 . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 43
+    },
+    {
+      "key": "2006:team:f3a1c1d4e0501a8d",
+      "team": {
+        "name": "Bukhara food and light industry 1",
+        "country_code": "UZB"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-1 -2 . . . . . -13 -1 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 44
+    },
+    {
+      "key": "2006:team:28adba830dc0b5bd",
+      "team": {
+        "name": "Bukhara food and light industry 2",
+        "country_code": "UZB"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . . -1 . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 45
+    },
+    {
+      "key": "2006:team:6930a12487e557b2",
+      "team": {
+        "name": "Buxoro SU 2",
+        "country_code": "UZB"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-2 . . -1 . . . -1 . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 46
+    },
+    {
+      "key": "2006:team:12226b562e62128f",
+      "team": {
+        "name": "Djizak S Ped I 2",
+        "country_code": "UZB"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-4 . . . . . . -2 . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 47
+    },
+    {
+      "key": "2006:team:3de7fe9330f0704a",
+      "team": {
+        "name": "Djizak S Ped I 1",
+        "country_code": "UZB"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-3 . . . . . . -30 . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 48
+    },
+    {
+      "key": "2006:team:1ae8c9e1a9d2b04f",
+      "team": {
+        "name": "Ferghana SU 2",
+        "country_code": "UZB"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . . -1 . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 49
+    },
+    {
+      "key": "2006:team:e4dae5480e5b00f3",
+      "team": {
+        "name": "Karshi SU 2",
+        "country_code": "UZB"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . . -1 . -1 .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 50
+    },
+    {
+      "key": "2006:team:afd1735edf9a9b4a",
+      "team": {
+        "name": "Namangan Eng Ped I 2",
+        "country_code": "UZB"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-5 . . . . . . -8 . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 51
+    },
+    {
+      "key": "2006:team:60f20577a2abcb12",
+      "team": {
+        "name": "Namangan SU 1",
+        "country_code": "UZB"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-1 . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 52
+    },
+    {
+      "key": "2006:team:597587ccd08ec71c",
+      "team": {
+        "name": "Nukus branch of TUIT",
+        "country_code": "UZB"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-11 . . . . . . -6 . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 53
+    },
+    {
+      "key": "2006:team:18df121d816dc131",
+      "team": {
+        "name": "Samarkand I of Econ and service 2",
+        "country_code": "UZB"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . -3 -9 . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 54
+    },
+    {
+      "key": "2006:team:5b788dacf1d606d9",
+      "team": {
+        "name": "Samarkand I of Econ and service 1",
+        "country_code": "UZB"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-1 . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 55
+    },
+    {
+      "key": "2006:team:7400c711d3bd0578",
+      "team": {
+        "name": "Samarkand SU 2",
+        "country_code": "UZB"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-3 -1 . . . -2 . -32 . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 56
+    },
+    {
+      "key": "2006:team:0aa2518157cd54fb",
+      "team": {
+        "name": "Tashkent I of Arch and Constr 2",
+        "country_code": "UZB"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-2 . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 57
+    },
+    {
+      "key": "2006:team:ea1a2d60595eeec8",
+      "team": {
+        "name": "Tashkent Islamic U",
+        "country_code": "UZB"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-3 . . . . . . -3 . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 58
+    },
+    {
+      "key": "2006:team:c08813c6b70cdf0c",
+      "team": {
+        "name": "Tashkent Pharmaceutical I",
+        "country_code": "UZB"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-1 . -1 . . . . -1 . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 59
+    },
+    {
+      "key": "2006:team:72983676dd47df40",
+      "team": {
+        "name": "Tashkent S Aviation I",
+        "country_code": "UZB"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-1 . . . . -2 . -9 . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 60
+    },
+    {
+      "key": "2006:team:c2e5e32ba4b1b946",
+      "team": {
+        "name": "Tashkent S I Of Oriental Stuies 2",
+        "country_code": "UZB"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . . -6 . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 61
+    },
+    {
+      "key": "2006:team:9dc52454cd42b268",
+      "team": {
+        "name": "Tashkent S Ped U 1",
+        "country_code": "UZB"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . . -1 . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 62
+    },
+    {
+      "key": "2006:team:8bf2eb8cbf4bfa97",
+      "team": {
+        "name": "Tashkent STU 1",
+        "country_code": "UZB"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-4 -1 . . . . . -4 . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 63
+    },
+    {
+      "key": "2006:team:4c1afcf67f492098",
+      "team": {
+        "name": "Tashkent STU 2",
+        "country_code": "UZB"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-3 . . . . . . -9 . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 64
+    },
+    {
+      "key": "2006:team:b68faecc79a7af38",
+      "team": {
+        "name": "Tashkent STU 3",
+        "country_code": "UZB"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . . -4 . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 65
+    },
+    {
+      "key": "2006:team:b587e8ce28372a2a",
+      "team": {
+        "name": "Tashkent SU of Econ 2",
+        "country_code": "UZB"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-4 . . -1 . . -2 -9 . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 66
+    },
+    {
+      "key": "2006:team:247489c06bc24dfc",
+      "team": {
+        "name": "Tashkent SU of Econ 3",
+        "country_code": "UZB"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-7 . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 67
+    },
+    {
+      "key": "2006:team:0367898b0ffc430f",
+      "team": {
+        "name": "Tashkent U of IT 12",
+        "country_code": "UZB"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . . -12 . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 68
+    },
+    {
+      "key": "2006:team:2c7635671821462b",
+      "team": {
+        "name": "Tashkent U of IT 14",
+        "country_code": "UZB"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-1 . . . . . -1 -7 . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 69
+    },
+    {
+      "key": "2006:team:d86a39e15841f263",
+      "team": {
+        "name": "Tashkent U of IT 5",
+        "country_code": "UZB"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-2 -1 -1 . . . -1 -10 . -1 .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 70
+    },
+    {
+      "key": "2006:team:6e69998c48d1b469",
+      "team": {
+        "name": "Tashkent U of IT 6",
+        "country_code": "UZB"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-2 . . . . . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 71
+    },
+    {
+      "key": "2006:team:c69a113b7abba0e1",
+      "team": {
+        "name": "Tashkent U of IT 7",
+        "country_code": "UZB"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-3 . . . . . . -13 . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 72
+    },
+    {
+      "key": "2006:team:abb56c32bfd26566",
+      "team": {
+        "name": "Urgench branch of TUIT 3",
+        "country_code": "UZB"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . . . -18 . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 73
+    },
+    {
+      "key": "2006:team:a30735c84b79b752",
+      "team": {
+        "name": "JizzahPI",
+        "country_code": "UZB"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-1 -1 -2 . . . . -1 . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 74
+    },
+    {
+      "key": "2006:team:093f8e3bdcbaa3a5",
+      "team": {
+        "name": "Samarkand IFL",
+        "country_code": "UZB"
+      },
+      "rank": 42,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-1 -1 . . . . -1 . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2006/uzbekistan/standings.html",
+      "order": 75
+    }
+  ]
+}
