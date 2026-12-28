@@ -13,6 +13,21 @@ def load_event(year: int, slug: str) -> dict:
 
 
 class IcpcArchiveTests(unittest.TestCase):
+    def test_qatar_and_acpc_are_only_linked_from_profiles(self):
+        for year in (2024, 2026):
+            with self.subTest(year=year):
+                path = SEASONS / f"talabalar-{year}-{year + 1}" / "season.json"
+                season = json.loads(path.read_text("utf-8"))
+                visible = [r["code"] for r in season["routes"] if r.get("is_visible", True)]
+                self.assertEqual(visible, ["icpc"])
+                self.assertNotRegex(season["summary"], "Qatar|ACPC")
+                for stage in ("qcpc", "acpc"):
+                    event = load_event(year, f"icpc-{stage}-{year}")
+                    self.assertEqual(event["publication_status"], "published")
+                    self.assertEqual(
+                        [m["route_code"] for m in event["route_memberships"]], ["icpc-acpc"]
+                    )
+
     def test_shanghai_keeps_hkust_result_on_an_unlisted_route(self):
         season = json.loads((SEASONS / "talabalar-2026-2027/season.json").read_text("utf-8"))
         asia = next(r for r in season["routes"] if r["code"] == "icpc-asia")
