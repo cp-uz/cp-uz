@@ -5,6 +5,7 @@ import {
   contestSeason,
   independentYears,
   independentSchedule,
+  independentStanding,
   independentSeasonForTarget,
   independentResults,
   independentSummary,
@@ -752,6 +753,23 @@ test('VKOShP 2026 uses ministry medals with NERC ranks and diplomas', () => {
   assert.equal(show.award_title, 'III darajali diplom');
   assert.match(show.category, /Maktab.*bronza medal/);
   assert.equal(results(2017)[0].award_title, 'III darajali diplom');
+});
+
+test('standings separate prizes from scores without repeating profile-only labels', () => {
+  const revo = independentContests.find((item) => item.id === 'revo-cup-2026');
+  const winner = independentStanding(revo.results[0]);
+  assert.equal(winner.solved, '11 ta masala');
+  assert.equal(winner.penalty, '487 daq.');
+  assert.equal(winner.prize, '30 mln so‘m');
+  assert.equal(winner.nomination, 'First Blood');
+  assert.equal(winner.notes, '');
+  const team = independentContests.find((item) => item.id === 'it-marafon-2022');
+  assert.equal(independentStanding(team.results[0]).prize, '15 mln so‘m');
+  assert.equal(independentSummary(team, team.results[0]).prize, 'Jamoaga 15 mln so‘m');
+  const other = independentStanding({ name: 'A', detail: 'TATU · 7 ta masala' });
+  assert.equal(other.notes, 'TATU');
+  assert.equal(other.penalty, undefined);
+  assert.equal(other.prize, undefined);
 });
 
 test('IZhO 2022 uses overall ranks and keeps tied scores together', () => {

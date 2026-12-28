@@ -22,17 +22,23 @@ export function contestDate({ startDate, endDate }: IndependentContest) {
   return `${formatUzbekDate(startDate)} – ${formatUzbekDate(endDate)}`;
 }
 
-type LinksProps = ReturnType<typeof independentSchedule> & { year: string };
+type LinksProps = ReturnType<typeof independentSchedule> & {
+  year: string;
+  activeId?: string;
+  sidebar?: boolean;
+};
 
-export function IndependentLinks({ year, contests, calendar }: LinksProps) {
+export function IndependentLinks({ year, contests, calendar, activeId, sidebar }: LinksProps) {
   const entries = [
     ...contests.map((contest) => ({
+      active: activeId === contest.id,
       title: contest.name,
       date: contestDate(contest),
       link: appRoutes.independentSeason(year, contest.id),
       icon: 'solar:cup-star-linear',
     })),
     ...calendar.map((event) => ({
+      active: false,
       title: event.shortTitle,
       date:
         event.datePrecision === 'tba'
@@ -61,44 +67,64 @@ export function IndependentLinks({ year, contests, calendar }: LinksProps) {
   }
   return (
     <Box>
-      {entries.map(({ title, date, link, icon }) => (
+      {entries.map(({ title, date, link, icon, active }) => (
         <ButtonBase
           key={link}
           component={RouterLink}
           to={link}
+          aria-current={active ? 'location' : undefined}
           sx={{
             display: 'flex',
             gap: 1.5,
             textAlign: 'left',
             width: '100%',
-            px: { xs: 2, sm: 2.5 },
-            py: 1.75,
-            '& + &': { borderTop: 1, borderColor: 'divider' },
+            px: sidebar ? 1.75 : { xs: 2, sm: 2.5 },
+            py: sidebar ? 1.375 : 1.75,
+            ...(sidebar
+              ? { borderRadius: '10px', mb: 0.25 }
+              : { '& + &': { borderTop: 1, borderColor: 'divider' } }),
+            ...(active && {
+              bgcolor: 'rgba(var(--palette-primary-mainChannel) / 0.1)',
+              color: 'primary.main',
+            }),
             '&:hover, &.Mui-focusVisible': { bgcolor: 'action.hover', color: 'primary.main' },
             '& > svg': { flexShrink: 0 },
           }}
         >
-          <Box
-            sx={{
-              display: 'grid',
-              placeItems: 'center',
-              width: 38,
-              height: 38,
-              borderRadius: 1.25,
-              flexShrink: 0,
-              color: 'primary.main',
-              bgcolor: 'background.neutral',
-            }}
-          >
-            <UiIcon icon={icon} width={21} />
-          </Box>
-          <Box sx={{ flex: 1 }}>
+          {!sidebar && (
+            <Box
+              sx={{
+                display: 'grid',
+                placeItems: 'center',
+                width: 38,
+                height: 38,
+                borderRadius: 1.25,
+                flexShrink: 0,
+                color: 'primary.main',
+                bgcolor: 'background.neutral',
+              }}
+            >
+              <UiIcon icon={icon} width={21} />
+            </Box>
+          )}
+          <Box sx={{ flex: 1, minWidth: 0 }}>
             <Typography variant="subtitle2">{title}</Typography>
-            <Typography variant="body2" color="text.secondary">
+            <Typography
+              variant="body2"
+              color="text.secondary"
+              sx={sidebar ? { fontSize: 13, mt: 0.25 } : undefined}
+            >
               {date}
             </Typography>
           </Box>
-          <UiIcon icon="solar:alt-arrow-right-linear" width={16} />
+          <UiIcon
+            icon={
+              sidebar && !contests.length
+                ? 'solar:arrow-right-up-linear'
+                : 'solar:alt-arrow-right-linear'
+            }
+            width={16}
+          />
         </ButtonBase>
       ))}
     </Box>

@@ -1448,27 +1448,35 @@ export function independentResults(slug: string) {
   );
 }
 
-// The archive keeps the published detail line. Separate its score fields for
-// compact profiles while retaining any contest-specific wording.
-export function independentSummary(contest: IndependentContest, result: IndependentResult) {
+// Split the published detail line once for both the standings and profile history.
+export function independentStanding(result: IndependentResult) {
   const details = result.detail?.split(' · ') ?? [];
   const take = (pattern: RegExp) => {
     const index = details.findIndex((part) => pattern.test(part));
     return index === -1 ? undefined : details.splice(index, 1)[0];
   };
   const overall = take(/^Umumiy \d+-o‘rin$/);
-  const overallOnly = !result.place && !!overall;
   const solved = take(/^\d+ ta masala$/);
   const penalty = take(/^\d+ daq\.$/);
   const prize = result.prize ?? take(/(?:so‘m|AQSH dollari)$/);
   const special = result.division === 'Maxsus nominatsiyalar';
   const nomination = result.nomination ?? (special ? details.shift() : undefined);
+  return { overall, nomination, notes: details.join(' · '), solved, penalty, prize };
+}
+
+export function independentSummary(contest: IndependentContest, result: IndependentResult) {
+  const { overall, nomination, notes, solved, penalty, prize } = independentStanding(result);
+  const overallOnly = !result.place && !!overall;
   return {
     rank: result.place ?? overall?.match(/\d+/)?.[0],
     overallOnly,
     team: contest.team ? result.name : undefined,
     nomination,
-    context: [!special && result.division, !overallOnly && overall, ...details]
+    context: [
+      result.division !== 'Maxsus nominatsiyalar' && result.division,
+      !overallOnly && overall,
+      notes,
+    ]
       .filter(Boolean)
       .join(' · '),
     solved,

@@ -1,24 +1,26 @@
 import type { IndependentContest } from '../../domain/independent-contests';
 
+import { useEffect } from 'react';
 import { Seo } from 'shared/ui/Seo';
 import { appRoutes } from 'shared/config';
 import { UiIcon } from 'shared/ui/UiIcon';
-import { useState, useEffect } from 'react';
 import { useAsyncData } from 'shared/hooks';
-import { Navigate, useParams, useLocation, Link as RouterLink } from 'react-router';
+import { getPageScrollElement } from 'shared/lib/page-scroll';
+import { Navigate, useParams, useLocation, useNavigate, Link as RouterLink } from 'react-router';
 
 import Box from '@mui/material/Box';
-import Link from '@mui/material/Link';
 import Stack from '@mui/material/Stack';
 import Button from '@mui/material/Button';
+import Select from '@mui/material/Select';
+import MenuItem from '@mui/material/MenuItem';
 import Skeleton from '@mui/material/Skeleton';
 import Container from '@mui/material/Container';
 import Typography from '@mui/material/Typography';
 
 import { seasonQueries } from '../../application';
-import { StandingPlace } from '../shared/StandingPlace';
 import { SeasonSelector } from '../shared/SeasonSelector';
 import { seasonYear, formatSeasonLabel } from '../../domain';
+import { IndependentStandings } from '../shared/IndependentStandings';
 import { contestDate, IndependentLinks } from '../shared/IndependentLinks';
 import {
   independentYears,
@@ -26,130 +28,149 @@ import {
   independentSeasonForTarget,
 } from '../../domain/independent-contests';
 
-function ParticipantLink({ name, slug }: { name: string; slug?: string }) {
-  if (!slug) return <>{name}</>;
+function ContestResults({
+  year,
+  contest,
+  contests,
+}: {
+  year: string;
+  contest: IndependentContest;
+  contests: IndependentContest[];
+}) {
+  const navigate = useNavigate();
+  const multiple = contests.length > 1;
   return (
-    <Link
-      component={RouterLink}
-      underline="hover"
-      color="inherit"
-      sx={{ '&:hover': { color: 'primary.main' } }}
-      to={`${appRoutes.people}?person=${slug}`}
-    >
-      {name}
-    </Link>
-  );
-}
-
-function Standings({ contest, selected }: { contest: IndependentContest; selected: boolean }) {
-  const [showAll, setShowAll] = useState(selected);
-  const divisions = [...new Set(contest.results.map((row) => row.division))];
-  const expandable = divisions.length === 1 && contest.results.length > 3;
-  const rows = expandable && !showAll ? contest.results.slice(0, 3) : contest.results;
-  return (
-    <Box sx={{ my: 2 }}>
-      <Box
-        sx={{
-          display: 'grid',
-          gridTemplateColumns: {
-            xs: 'minmax(0,1fr)',
-            md: `repeat(${divisions.length === 4 ? 2 : divisions.length}, minmax(0,1fr))`,
-          },
-          gap: 2.5,
-        }}
+    <Box component="article" data-contest-id={contest.id} sx={{ minWidth: 0 }}>
+      <Stack
+        component="header"
+        direction={{ xs: 'column', sm: 'row' }}
+        alignItems={{ xs: 'stretch', sm: 'center' }}
+        justifyContent="space-between"
+        spacing={{ xs: 1, sm: 2 }}
+        sx={{ mb: 2.25 }}
       >
-        {divisions.map((division) => (
-          <Box key={division ?? 'all'}>
-            {division && (
-              <Typography component="h3" variant="subtitle2" sx={{ mb: 1 }}>
-                {division}
-              </Typography>
-            )}
-            <Stack component="ol" sx={{ listStyle: 'none', m: 0, p: 0 }}>
-              {rows
-                .filter((row) => row.division === division)
-                .map((row) => (
-                  <Stack
-                    component="li"
-                    key={row.name}
-                    direction="row"
-                    alignItems="center"
-                    spacing={1.5}
-                    sx={{ borderTop: 1, borderColor: 'divider', py: 1.25 }}
-                  >
-                    {row.place ? (
-                      <StandingPlace rank={row.place} />
-                    ) : (
-                      <Box
-                        sx={{
-                          width: 32,
-                          flexShrink: 0,
-                          display: 'grid',
-                          placeItems: 'center',
-                          color: 'warning.dark',
-                        }}
-                      >
-                        <UiIcon icon="solar:star-bold-duotone" width={20} />
-                      </Box>
-                    )}
-                    <Box sx={{ minWidth: 0, overflowWrap: 'anywhere' }}>
-                      <Typography component="div" variant="subtitle2">
-                        <ParticipantLink
-                          name={row.name}
-                          slug={contest.team ? undefined : row.people?.[0]}
-                        />
-                      </Typography>
-                      {row.members && (
-                        <Typography variant="body2" color="text.secondary">
-                          {row.members.map((name, index) => (
-                            <span key={name}>
-                              {index > 0 && ', '}
-                              <ParticipantLink name={name} slug={row.people?.[index]} />
-                            </span>
-                          ))}
-                        </Typography>
-                      )}
-                      {row.nomination && (
-                        <Typography
-                          variant="body2"
-                          sx={{ display: 'flex', alignItems: 'center', gap: 0.5, fontWeight: 550 }}
-                        >
-                          <UiIcon
-                            icon="solar:medal-ribbon-star-linear"
-                            color="var(--palette-warning-dark)"
-                            width={17}
-                          />
-                          {row.nomination}
-                        </Typography>
-                      )}
-                      {row.prize && (
-                        <Typography
-                          variant="body2"
-                          sx={(theme) => ({
-                            fontWeight: 650,
-                            color: 'success.dark',
-                            ...theme.applyStyles('dark', { color: 'success.light' }),
-                          })}
-                        >
-                          {row.prize}
-                        </Typography>
-                      )}
-                      {row.detail && (
-                        <Typography variant="body2" color="text.secondary">
-                          {row.detail}
-                        </Typography>
-                      )}
-                    </Box>
-                  </Stack>
-                ))}
+        <Box sx={{ minWidth: 0 }}>
+          <Typography
+            component="h2"
+            variant="h5"
+            sx={{ display: multiple ? { xs: 'none', md: 'block' } : 'block' }}
+          >
+            {contest.name}
+          </Typography>
+          {multiple && (
+            <Select
+              fullWidth
+              variant="standard"
+              disableUnderline
+              value={contest.id}
+              inputProps={{ 'aria-label': 'Musobaqani tanlash' }}
+              onChange={(e) => navigate(appRoutes.independentSeason(year, e.target.value))}
+              renderValue={() => contest.name}
+              sx={{
+                display: { md: 'none' },
+                typography: 'h5',
+                '& .MuiSelect-select': { whiteSpace: 'normal', pr: 3.5 },
+              }}
+            >
+              {contests.map((item) => (
+                <MenuItem key={item.id} value={item.id} sx={{ whiteSpace: 'normal' }}>
+                  <Box>
+                    <Typography variant="subtitle2">{item.name}</Typography>
+                    <Typography variant="caption" color="text.secondary">
+                      {contestDate(item)}
+                    </Typography>
+                  </Box>
+                </MenuItem>
+              ))}
+            </Select>
+          )}
+          <Stack
+            direction="row"
+            useFlexGap
+            flexWrap="wrap"
+            sx={{ color: 'text.secondary', mt: 0.625, gap: '4px 20px', typography: 'body2' }}
+          >
+            <Stack
+              component="time"
+              dateTime={contest.startDate}
+              direction="row"
+              alignItems="center"
+              spacing={0.75}
+            >
+              <UiIcon icon="solar:calendar-mark-linear" width={17} />
+              <span>{contestDate(contest)}</span>
             </Stack>
-          </Box>
-        ))}
-      </Box>
-      {expandable && (
-        <Button size="small" aria-expanded={showAll} onClick={() => setShowAll(!showAll)}>
-          {showAll ? 'Yig‘ish' : `Yana ${contest.results.length - 3} ta natija`}
-        </Button>
+            <Stack component="span" direction="row" alignItems="center" spacing={0.75}>
+              <UiIcon icon="solar:map-point-linear" width={17} />
+              <span>{contest.location}</span>
+            </Stack>
+          </Stack>
+        </Box>
+        <Stack direction="row" alignItems="center" spacing={1} sx={{ flexShrink: 0 }}>
+          {contest.standings && (
+            <Button
+              size="small"
+              variant="outlined"
+              color="inherit"
+              href={contest.standings}
+              target="_blank"
+              rel="noreferrer"
+              sx={{
+                px: 1.5,
+                minHeight: 36,
+              }}
+              endIcon={<UiIcon icon="solar:arrow-right-up-linear" width={16} />}
+            >
+              To‘liq jadval
+            </Button>
+          )}
+          <Button
+            href={contest.source}
+            target="_blank"
+            rel="noreferrer"
+            color="inherit"
+            size="small"
+            sx={{ color: 'text.secondary', minHeight: 36 }}
+            endIcon={<UiIcon icon="solar:arrow-right-up-linear" width={15} />}
+          >
+            {contest.sourceLabel ?? 'Manba'}
+          </Button>
+        </Stack>
+      </Stack>
+      <IndependentStandings contest={contest} />
+      {(contest.additionalSources?.length || contest.id === 'it-park-cup-2021') && (
+        <Stack
+          component="footer"
+          direction="row"
+          useFlexGap
+          flexWrap="wrap"
+          spacing={1}
+          sx={{ mt: 1.75, alignItems: 'center', color: 'text.secondary' }}
+        >
+          {contest.id === 'it-park-cup-2021' && (
+            <Button
+              size="small"
+              variant="soft"
+              component={RouterLink}
+              to={appRoutes.seasonEvent(`talabalar-${year}`, 'icpc-uzbekistan-2021')}
+            >
+              ICPC natijalari
+            </Button>
+          )}
+          {contest.additionalSources?.map((source) => (
+            <Button
+              key={source.url}
+              href={source.url}
+              target="_blank"
+              rel="noreferrer"
+              size="small"
+              color="inherit"
+              endIcon={<UiIcon icon="solar:arrow-right-up-linear" width={15} />}
+            >
+              {source.label}
+            </Button>
+          ))}
+        </Stack>
       )}
     </Box>
   );
@@ -177,13 +198,14 @@ export default function IndependentPage() {
   );
   const { contests, calendar } = independentSchedule(year, graph?.events);
   const pending = loading || Boolean(school && fetching);
+  const active = contests.find((contest) => contest.id === target) ?? contests[0];
+  const showSidebar = contests.length > 1 || calendar.length > 0;
+
   useEffect(() => {
-    if (!target || pending || requested !== year) return undefined;
-    const id = requestAnimationFrame(() =>
-      document.getElementById(target)?.scrollIntoView({ block: 'start' })
-    );
-    return () => cancelAnimationFrame(id);
-  }, [target, pending, requested, year]);
+    // Hash navigation switches the standings in place, including browser Back/Forward.
+    const scroller = getPageScrollElement() ?? window;
+    scroller.scrollTo({ top: 0, behavior: 'instant' });
+  }, [target]);
 
   if (!loading && requested !== year) {
     return <Navigate replace to={appRoutes.independentSeason(year, target)} />;
@@ -203,148 +225,64 @@ export default function IndependentPage() {
       />
       {pending ? (
         <Skeleton variant="rounded" height={320} />
+      ) : !active && !calendar.length ? (
+        <IndependentLinks year={year} calendar={calendar} contests={contests} />
       ) : (
         <Box
           sx={{
             display: 'grid',
             alignItems: 'start',
-            gap: { xs: 2, md: 3 },
+            gap: { xs: 2.5, md: 3.5, lg: 4.5 },
             gridTemplateColumns: {
               xs: 'minmax(0,1fr)',
-              md:
-                calendar.length && contests.length
-                  ? 'minmax(0, 1.4fr) minmax(300px, 1fr)'
-                  : 'minmax(0, 1fr)',
+              md: active && showSidebar ? 'minmax(0,1fr) minmax(264px, 28%)' : 'minmax(0,1fr)',
             },
           }}
         >
-          {contests.length > 0 && (
-            <Box
+          {active && <ContestResults year={year} contest={active} contests={contests} />}
+          {showSidebar && (
+            <Stack
+              component="aside"
+              spacing={2.5}
               sx={{
-                display: 'grid',
-                gap: 2,
-                gridTemplateColumns: {
-                  xs: 'minmax(0,1fr)',
-                  md:
-                    calendar.length || contests.length === 1
-                      ? 'minmax(0,1fr)'
-                      : 'repeat(2,minmax(0,1fr))',
-                },
-                ...(contests.length === 1 &&
-                  !calendar.length &&
-                  !contests[0].results.some((row) => row.division) && { maxWidth: 760 }),
+                display: { xs: calendar.length ? 'flex' : 'none', md: 'flex' },
+                position: { md: 'sticky' },
+                top: 18,
+                minWidth: 0,
               }}
             >
-              {contests.map((contest) => (
+              {contests.length > 1 && (
                 <Box
-                  component="article"
-                  key={contest.id}
-                  id={contest.id}
+                  component="nav"
+                  aria-label="Norasmiy musobaqalar"
                   sx={{
-                    gridColumn: contest.results.some((row) => row.division) ? '1 / -1' : undefined,
-                    display: 'flex',
-                    flexDirection: 'column',
-                    border: 1,
-                    borderColor: 'divider',
-                    borderRadius: '16px',
-                    bgcolor: 'background.paper',
-                    p: { xs: 2, sm: 3 },
-                    '&:target': { borderColor: 'primary.main' },
+                    display: { xs: 'none', md: 'block' },
+                    borderRadius: '14px',
+                    p: 1.25,
+                    bgcolor: 'background.neutral',
                   }}
                 >
-                  <Typography variant="caption" sx={{ color: 'primary.main', fontWeight: 650 }}>
-                    <time dateTime={contest.startDate}>{contestDate(contest)}</time>
+                  <Typography component="h2" variant="subtitle1" sx={{ px: 1.75, py: 1 }}>
+                    Mavsum musobaqalari
                   </Typography>
-                  <Typography component="h2" variant="h5" sx={{ mt: 0.5 }}>
-                    {contest.name}
-                  </Typography>
-                  <Typography variant="body2" color="text.secondary">
-                    {contest.location}
-                  </Typography>
-                  <Standings
-                    key={String(target === contest.id)}
-                    selected={target === contest.id}
-                    contest={contest}
+                  <IndependentLinks
+                    year={year}
+                    calendar={[]}
+                    contests={contests}
+                    activeId={active.id}
+                    sidebar
                   />
-                  <Stack
-                    direction="row"
-                    useFlexGap
-                    flexWrap="wrap"
-                    spacing={1.5}
-                    sx={{ mt: 'auto', alignItems: 'center' }}
-                  >
-                    {contest.standings && (
-                      <Button
-                        size="small"
-                        variant="soft"
-                        href={contest.standings}
-                        target="_blank"
-                        rel="noreferrer"
-                      >
-                        Barcha natijalar
-                      </Button>
-                    )}
-                    {contest.id === 'it-park-cup-2021' && (
-                      <Button
-                        size="small"
-                        variant="soft"
-                        component={RouterLink}
-                        to={appRoutes.seasonEvent(`talabalar-${year}`, 'icpc-uzbekistan-2021')}
-                      >
-                        ICPC natijalari
-                      </Button>
-                    )}
-                    <Button
-                      href={contest.source}
-                      target="_blank"
-                      rel="noreferrer"
-                      size="small"
-                      color="inherit"
-                      endIcon={<UiIcon icon="solar:arrow-right-up-linear" width={16} />}
-                    >
-                      {contest.sourceLabel ?? 'Manba'}
-                    </Button>
-                    {contest.additionalSources?.map((source) => (
-                      <Button
-                        key={source.url}
-                        href={source.url}
-                        target="_blank"
-                        rel="noreferrer"
-                        size="small"
-                        color="inherit"
-                        endIcon={<UiIcon icon="solar:arrow-right-up-linear" width={16} />}
-                      >
-                        {source.label}
-                      </Button>
-                    ))}
-                  </Stack>
                 </Box>
-              ))}
-            </Box>
-          )}
-          {calendar.length > 0 && (
-            <Box
-              component="section"
-              sx={{
-                border: 1,
-                borderColor: 'divider',
-                borderRadius: '16px',
-                overflow: 'hidden',
-                bgcolor: 'background.paper',
-              }}
-            >
-              <Typography
-                component="h2"
-                variant="subtitle1"
-                sx={{ px: { xs: 2, sm: 2.5 }, py: 1.75, bgcolor: 'background.neutral' }}
-              >
-                Maktabchilar taqvimida
-              </Typography>
-              <IndependentLinks year={year} calendar={calendar} contests={[]} />
-            </Box>
-          )}
-          {!calendar.length && !contests.length && (
-            <IndependentLinks year={year} calendar={calendar} contests={contests} />
+              )}
+              {calendar.length > 0 && (
+                <Box component="nav" aria-label="Maktabchilar taqvimi" sx={{ px: { md: 1.25 } }}>
+                  <Typography component="h2" variant="subtitle1" sx={{ px: 1.75, pb: 1 }}>
+                    Maktabchilar taqvimi
+                  </Typography>
+                  <IndependentLinks year={year} calendar={calendar} contests={[]} sidebar />
+                </Box>
+              )}
+            </Stack>
           )}
         </Box>
       )}
