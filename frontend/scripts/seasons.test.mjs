@@ -754,6 +754,26 @@ test('VKOShP 2026 uses ministry medals with NERC ranks and diplomas', () => {
   assert.equal(results(2017)[0].award_title, 'III darajali diplom');
 });
 
+test('IZhO 2022 uses overall ranks and keeps tied scores together', () => {
+  const { results } = JSON.parse(
+    readFileSync(new URL('../../content/seasons/2021-2022/events/izho-2022.json', import.meta.url), 'utf8')
+  );
+  assert.equal(results.length, 18);
+  assert.deepEqual(
+    results.slice(0, 5).map((r) => [r.participant, r.rank, r.score]),
+    [
+      ['dilshodbek-xojayev', 75, 165],
+      ['icpc-svyatoslav-kim', 192, 77],
+      ['husanboy-mansuraliyev', 226, 53],
+      ['azamat-rustamov', 255, 37],
+      ['asilbek-sunnatov', 256, 35],
+    ]
+  );
+  assert.equal(results[0].medal, 'silver');
+  assert.equal(results.filter((row) => row.medal !== 'none').length, 1);
+  assert.deepEqual(results.filter((r) => r.score === 9).map((r) => r.rank), [282, 282]);
+});
+
 test('InfO(1)Cup ranks are published and Khayyam awards have no inferred scores', () => {
   const results = (season, slug) => JSON.parse(
     readFileSync(new URL(`../../content/seasons/${season}/events/${slug}.json`, import.meta.url), 'utf8')
@@ -787,9 +807,14 @@ test('MSITF programming results link only named winners to profiles', () => {
   for (const slug of ['asilbek-sunnatov', 'javohir-toshtemirov']) {
     assert.ok(independentResults(slug).some(({ contest }) => contest.id === festival.id));
   }
-  const [tatu, adu] = festival.results.filter((row) => row.division === 'Talabalar');
+  const [tatu, newuu, adu] = festival.results.filter((row) => row.division === 'Talabalar');
   assert.equal(tatu.place, '2');
   assert.equal(tatu.people, undefined);
+  assert.equal(newuu.place, '3');
+  assert.equal(newuu.prize, '10 mln so‘mlik vaucher');
+  assert.deepEqual(newuu.people, ['azamat-rustamov']);
+  const victory = independentResults('azamat-rustamov').find((r) => r.contest.id === 'newuu-2022');
+  assert.equal(victory.result.place, '1');
   assert.ok(adu.nomination);
   assert.equal(adu.place, undefined);
 });

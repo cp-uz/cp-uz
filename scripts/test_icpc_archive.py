@@ -13,7 +13,10 @@ def load_event(year: int, slug: str) -> dict:
 
 
 class IcpcArchiveTests(unittest.TestCase):
-    def test_shanghai_keeps_hkust_overall_rank_and_separate_regional_route(self):
+    def test_shanghai_keeps_hkust_result_on_an_unlisted_route(self):
+        season = json.loads((SEASONS / "talabalar-2026-2027/season.json").read_text("utf-8"))
+        asia = next(r for r in season["routes"] if r["code"] == "icpc-asia")
+        self.assertFalse(asia["is_visible"])
         event = load_event(2026, "icpc-shanghai-2026")
         self.assertEqual(event["route_memberships"][0]["route_code"], "icpc-asia")
         (row,) = event["results"]
@@ -24,6 +27,37 @@ class IcpcArchiveTests(unittest.TestCase):
         self.assertIn("A09-6", row["category"])
         self.assertEqual((row["score"], row["penalty_seconds"]), (5, 904 * 60))
         self.assertEqual(row["problem_results"].count("+"), row["score"])
+
+    def test_ocamel_squad_uses_final_standings_and_keeps_both_stages(self):
+        for stage, rank, solved in (("qcpc", 1, 12), ("acpc", 2, 9)):
+            event = load_event(2026, f"icpc-{stage}-2026")
+            self.assertEqual(event["route_memberships"][0]["route_code"], "icpc-acpc")
+            (row,) = event["results"]
+            self.assertEqual(row["team"]["name"], "Ocamel squad")
+            self.assertEqual(row["team"]["roster_slugs"][0], "dilshodbek-xojayev")
+            self.assertEqual((row["rank"], row["score"]), (rank, solved))
+            if stage == "acpc":
+                self.assertEqual((row["medal"], row["penalty_seconds"]), ("gold", 865 * 60))
+
+    def test_rustamov_results_match_the_correct_newuu_rosters(self):
+        for year, regional, final in (
+            (2022, 12, 210),
+            (2023, 5, 150),
+            (2024, 5, 177),
+            (2025, 5, 116),
+            (2026, 9, 191),
+        ):
+            for stage, rank in (("uzbekistan", regional), ("northern-eurasia-finals", final)):
+                event = load_event(year, f"icpc-{stage}-{year}")
+                (result,) = [
+                    row
+                    for row in event["results"]
+                    if "azamat-rustamov" in row["team"].get("roster_slugs", [])
+                ]
+                team = result["team"]
+                index = team["roster_slugs"].index("azamat-rustamov")
+                self.assertIn("Rustamov", team["roster"].split(",")[index])
+                self.assertEqual(result["rank"], rank)
 
     def test_baxriddinov_matches_the_member_order_at_each_stage(self):
         results = {}

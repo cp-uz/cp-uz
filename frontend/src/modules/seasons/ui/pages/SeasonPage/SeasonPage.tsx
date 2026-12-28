@@ -79,6 +79,11 @@ export default function SeasonPage() {
     () => season?.events.find((event) => event.slug === eventSlug),
     [eventSlug, season]
   );
+  // Results on hidden regional routes can still be opened from a participant profile.
+  const listedEvents =
+    university && season.routes.length
+      ? season.events.filter((event) => event.routeMemberships.length > 0)
+      : season?.events;
   const monthGroups = season && !university ? seasonMonthGroups(season) : [];
   const navigableMonthGroups = monthGroups.filter((group) => group.key !== 'tba');
   const hashMonth = hash.startsWith('#season-month-')
@@ -87,7 +92,7 @@ export default function SeasonPage() {
   const defaultMonthGroup =
     navigableMonthGroups.find((group) => group.anchorKey === hashMonth) ?? navigableMonthGroups[0];
   const defaultEvent = university
-    ? (season.events.find((event) => event.featured) ?? season.events[0])
+    ? (listedEvents?.find((event) => event.featured) ?? listedEvents?.[0])
     : defaultMonthGroup?.events[0];
   const matchingFetchedEvent = fetchedEvent?.slug === eventSlug ? fetchedEvent : undefined;
   const selectedEvent: SeasonEvent | undefined = eventSlug
@@ -138,7 +143,7 @@ export default function SeasonPage() {
         <SeasonSelector
           seasons={seasons}
           value={season}
-          count={season.eventCount || season.events.length}
+          count={university ? listedEvents?.length : season.eventCount || season.events.length}
         />
 
         {invalidEvent && (

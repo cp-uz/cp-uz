@@ -298,7 +298,12 @@
         "name": "Import magic",
         "country_code": "UZB",
         "school": "New Uzbekistan University",
-        "roster": "Bobosher Musurmonov, Azamat Rustamov, Bilolbek Normuminov"
+        "roster": "Bobosher Musurmonov, Azamat Rustamov, Bilolbek Normuminov",
+        "roster_slugs": [
+          null,
+          "azamat-rustamov",
+          null
+        ]
       },
       "rank": 12,
       "score": 6,

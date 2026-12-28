@@ -1,0 +1,100 @@
+{
+  "code": "ICPC-QCPC",
+  "slug": "icpc-qcpc-2026",
+  "title": "ICPC 2026 — Qatar milliy bosqichi",
+  "short_title": "QCPC",
+  "summary": "Dilshodbek Xo‘jayevning «Ocamel squad» jamoasi barcha 12 masalani yechib, Qatar chempioni bo‘ldi.",
+  "description": "Qatardagi Carnegie Mellon universitetining «Ocamel squad» jamoasi 12 ta masalani yechdi. Ikkinchi o‘rindagi «Edging Our Cases» 8 ta, uchinchi o‘rindagi «ankara messi» esa 7 ta masalani yechdi.",
+  "type": "international",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "range",
+  "start_date": "2026-10-09",
+  "timezone": "Asia/Qatar",
+  "location": "Doha, Qatar",
+  "mode": "onsite",
+  "organizer": "Carnegie Mellon University in Qatar",
+  "is_featured": false,
+  "order": 15,
+  "route_memberships": [
+    {
+      "route_code": "icpc-acpc",
+      "order": 15,
+      "label": "QCPC",
+      "node_style": "final"
+    }
+  ],
+  "resources": [
+    {
+      "type": "results",
+      "title": "QCPC natijalari",
+      "url": "https://www.schoolandcollegelistings.com/QA/Doha/168255699887644/Computer-Science-at-CMU-Qatar",
+      "is_official": false,
+      "order": 10
+    },
+    {
+      "type": "participants",
+      "title": "Jamoalar",
+      "url": "https://icpc.global/regionals/finder/QCPC-2027/teams",
+      "is_official": true,
+      "order": 20
+    },
+    {
+      "type": "results",
+      "title": "Musobaqa sahifasi",
+      "url": "https://www.qatar.cmu.edu/event/qatar-collegiate-programming-contest-2026/",
+      "is_official": true,
+      "order": 30
+    }
+  ],
+  "sources": [
+    {
+      "type": "archive",
+      "title": "Qatar milliy bosqichi",
+      "url": "https://www.qatar.cmu.edu/event/qatar-collegiate-programming-contest-2026/",
+      "publisher": "Carnegie Mellon University in Qatar",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "Qatnashgan jamoalar",
+      "url": "https://icpc.global/regionals/finder/QCPC-2027/teams",
+      "publisher": "ICPC",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "QCPC 2026 natijalari va jamoa tarkibi",
+      "url": "https://www.schoolandcollegelistings.com/QA/Doha/168255699887644/Computer-Science-at-CMU-Qatar",
+      "publisher": "Computer Science at CMU-Qatar, 13-oktabr 2026",
+      "accessed_on": "2026-12-28",
+      "is_primary": false
+    }
+  ],
+  "results": [
+    {
+      "key": "icpc-qcpc-2026:team:1",
+      "team": {
+        "name": "Ocamel squad",
+        "school": "Carnegie Mellon University in Qatar",
+        "country_code": "QAT",
+        "roster": "Dilshodbek Khujaev, George, Minh",
+        "roster_slugs": [
+          "dilshodbek-xojayev",
+          null,
+          null
+        ]
+      },
+      "rank": 1,
+      "score": 12,
+      "is_local": false,
+      "result_url": "https://www.schoolandcollegelistings.com/QA/Doha/168255699887644/Computer-Science-at-CMU-Qatar",
+      "order": 1,
+      "category": "ACPC 2026 musobaqasiga yo‘llanma"
+    }
+  ],
+  "end_date": "2026-10-10"
+}

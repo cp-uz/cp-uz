@@ -191,7 +191,12 @@
         "name": "pick any",
         "country_code": "UZB",
         "school": "New Uzbekistan University",
-        "roster": "Baxtiyorov, Rustamov, Yo'ldashev"
+        "roster": "Baxtiyorov, Rustamov, Yo'ldashev",
+        "roster_slugs": [
+          null,
+          "azamat-rustamov",
+          null
+        ]
       },
       "rank": 5,
       "score": 6,

@@ -1,0 +1,283 @@
+{
+  "code": "IZHO22",
+  "slug": "izho-2022",
+  "title": "XVIII Xalqaro Jautikov olimpiadasi — IZhO 2022",
+  "short_title": "IZhO 2022",
+  "summary": "O‘zbekistondan informatika yo‘nalishida 18 o‘quvchi qatnashdi. Dilshodbek Xo‘jayev kumush medal oldi.",
+  "description": "Dilshodbek Xo‘jayev olti masaladan 165 ball to‘plab, 75-o‘rinni bo‘lishdi. Rasmiy jadvalda o‘rinlar alohida berilmagan. Har bir ishtirokchining o‘rni undan yuqori ball olganlar soniga bir qo‘shib hisoblandi. Teng ball olganlar bir o‘rinni bo‘lishadi.",
+  "type": "international",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "range",
+  "start_date": "2022-02-15",
+  "end_date": "2022-02-23",
+  "date_label": "15–23-fevral, 2022",
+  "timezone": "Asia/Almaty",
+  "location": "Olmaota, Qozog‘iston",
+  "mode": "online",
+  "organizer": "Respublika fizika-matematika maktabi va Daryn markazi",
+  "is_featured": true,
+  "order": 20,
+  "route_memberships": [
+    {
+      "route_code": "izho",
+      "order": 10,
+      "node_style": "final",
+      "label": "IZhO"
+    }
+  ],
+  "resources": [
+    {
+      "type": "results",
+      "title": "Informatika natijalari",
+      "url": "https://izho.kz/contest/results-izho-2022/",
+      "is_official": true,
+      "order": 10
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "Informatika bo‘yicha yakuniy jadval",
+      "url": "https://izho.kz/contest/results-izho-2022/",
+      "publisher": "IZhO",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "O‘zbekiston olimpiadachilarining natijalari",
+      "url": "https://yuz.uz/oz/news/sardobalik-oquvchi-xalqaro-olimpiadada-bronza-medalni-qolga-kiritdi?strict=1",
+      "publisher": "Yangi O‘zbekiston",
+      "accessed_on": "2026-12-28",
+      "is_primary": false
+    },
+    {
+      "type": "archive",
+      "title": "Dilshodbek Xo‘jayevning olimpiada natijalari",
+      "url": "https://www.contrib.andrew.cmu.edu/~dzk/cv.pdf",
+      "publisher": "Dilshodbek Khujaev",
+      "accessed_on": "2026-12-28",
+      "is_primary": false
+    }
+  ],
+  "results": [
+    {
+      "key": "IZHO22:participant:dilshodbek-xojayev",
+      "participant": "dilshodbek-xojayev",
+      "rank": 75,
+      "score": 165,
+      "medal": "silver",
+      "category": "Informatika",
+      "is_local": true,
+      "result_url": "https://izho.kz/contest/results-izho-2022/",
+      "notes": "Rasmiy jadvaldagi kod 39UZB31. O‘rin ballar asosida hisoblangan. Shu ballni olganlar soni 2.",
+      "order": 1
+    },
+    {
+      "key": "IZHO22:participant:icpc-svyatoslav-kim",
+      "participant": "icpc-svyatoslav-kim",
+      "rank": 192,
+      "score": 77,
+      "medal": "none",
+      "category": "Informatika",
+      "is_local": true,
+      "result_url": "https://izho.kz/contest/results-izho-2022/",
+      "notes": "Rasmiy jadvaldagi kod 39UZB32. O‘rin ballar asosida hisoblangan. Shu ballni olganlar soni 1.",
+      "order": 2
+    },
+    {
+      "key": "IZHO22:participant:husanboy-mansuraliyev",
+      "participant": "husanboy-mansuraliyev",
+      "rank": 226,
+      "score": 53,
+      "medal": "none",
+      "category": "Informatika",
+      "is_local": true,
+      "result_url": "https://izho.kz/contest/results-izho-2022/",
+      "notes": "Rasmiy jadvaldagi kod 17UZB31. O‘rin ballar asosida hisoblangan. Shu ballni olganlar soni 5.",
+      "order": 3
+    },
+    {
+      "key": "IZHO22:participant:azamat-rustamov",
+      "participant": "azamat-rustamov",
+      "rank": 255,
+      "score": 37,
+      "medal": "none",
+      "category": "Informatika",
+      "is_local": true,
+      "result_url": "https://izho.kz/contest/results-izho-2022/",
+      "notes": "Rasmiy jadvaldagi kod 31UZB31. O‘rin ballar asosida hisoblangan. Shu ballni olganlar soni 1.",
+      "order": 4
+    },
+    {
+      "key": "IZHO22:participant:asilbek-sunnatov",
+      "participant": "asilbek-sunnatov",
+      "rank": 256,
+      "score": 35,
+      "medal": "none",
+      "category": "Informatika",
+      "is_local": true,
+      "result_url": "https://izho.kz/contest/results-izho-2022/",
+      "notes": "Rasmiy jadvaldagi kod 46UZB31. O‘rin ballar asosida hisoblangan. Shu ballni olganlar soni 1.",
+      "order": 5
+    },
+    {
+      "key": "IZHO22:participant:bilolbek-normuminov",
+      "participant": "bilolbek-normuminov",
+      "rank": 264,
+      "score": 25,
+      "medal": "none",
+      "category": "Informatika",
+      "is_local": true,
+      "result_url": "https://izho.kz/contest/results-izho-2022/",
+      "notes": "Rasmiy jadvaldagi kod 8UZB31. O‘rin ballar asosida hisoblangan. Shu ballni olganlar soni 1.",
+      "order": 6
+    },
+    {
+      "key": "IZHO22:participant:timur-polyakov",
+      "participant": "timur-polyakov",
+      "rank": 270,
+      "score": 19,
+      "medal": "none",
+      "category": "Informatika",
+      "is_local": true,
+      "result_url": "https://izho.kz/contest/results-izho-2022/",
+      "notes": "Rasmiy jadvaldagi kod 9UZB31. O‘rin ballar asosida hisoblangan. Shu ballni olganlar soni 1.",
+      "order": 7
+    },
+    {
+      "key": "IZHO22:participant:shavkatjon-qodirov",
+      "participant": "shavkatjon-qodirov",
+      "rank": 282,
+      "score": 9,
+      "medal": "none",
+      "category": "Informatika",
+      "is_local": true,
+      "result_url": "https://izho.kz/contest/results-izho-2022/",
+      "notes": "Rasmiy jadvaldagi kod 9UZB32. O‘rin ballar asosida hisoblangan. Shu ballni olganlar soni 5.",
+      "order": 8
+    },
+    {
+      "key": "IZHO22:participant:azamat-xusnitdinov",
+      "participant": "azamat-xusnitdinov",
+      "rank": 282,
+      "score": 9,
+      "medal": "none",
+      "category": "Informatika",
+      "is_local": true,
+      "result_url": "https://izho.kz/contest/results-izho-2022/",
+      "notes": "Rasmiy jadvaldagi kod 32UZB32. O‘rin ballar asosida hisoblangan. Shu ballni olganlar soni 5.",
+      "order": 9
+    },
+    {
+      "key": "IZHO22:participant:komil-tokhirov",
+      "participant": "komil-tokhirov",
+      "rank": 291,
+      "score": 6,
+      "medal": "none",
+      "category": "Informatika",
+      "is_local": true,
+      "result_url": "https://izho.kz/contest/results-izho-2022/",
+      "notes": "Rasmiy jadvaldagi kod 8UZB32. O‘rin ballar asosida hisoblangan. Shu ballni olganlar soni 3.",
+      "order": 10
+    },
+    {
+      "key": "IZHO22:participant:ulugbek-baxtiyorov",
+      "participant": "ulugbek-baxtiyorov",
+      "rank": 291,
+      "score": 6,
+      "medal": "none",
+      "category": "Informatika",
+      "is_local": true,
+      "result_url": "https://izho.kz/contest/results-izho-2022/",
+      "notes": "Rasmiy jadvaldagi kod 31UZB32. O‘rin ballar asosida hisoblangan. Shu ballni olganlar soni 3.",
+      "order": 11
+    },
+    {
+      "key": "IZHO22:participant:samandar-komilov",
+      "participant": "samandar-komilov",
+      "rank": 294,
+      "score": 0,
+      "medal": "none",
+      "category": "Informatika",
+      "is_local": true,
+      "result_url": "https://izho.kz/contest/results-izho-2022/",
+      "notes": "Rasmiy jadvaldagi kod 21UZB31. O‘rin ballar asosida hisoblangan. Shu ballni olganlar soni 13.",
+      "order": 12
+    },
+    {
+      "key": "IZHO22:participant:jaloliddin-valiyev",
+      "participant": "jaloliddin-valiyev",
+      "rank": 294,
+      "score": 0,
+      "medal": "none",
+      "category": "Informatika",
+      "is_local": true,
+      "result_url": "https://izho.kz/contest/results-izho-2022/",
+      "notes": "Rasmiy jadvaldagi kod 21UZB32. O‘rin ballar asosida hisoblangan. Shu ballni olganlar soni 13.",
+      "order": 13
+    },
+    {
+      "key": "IZHO22:participant:muxammad-matchonov",
+      "participant": "muxammad-matchonov",
+      "rank": 294,
+      "score": 0,
+      "medal": "none",
+      "category": "Informatika",
+      "is_local": true,
+      "result_url": "https://izho.kz/contest/results-izho-2022/",
+      "notes": "Rasmiy jadvaldagi kod 32UZB31. O‘rin ballar asosida hisoblangan. Shu ballni olganlar soni 13.",
+      "order": 14
+    },
+    {
+      "key": "IZHO22:participant:abdurashid-xudoyberdiyev",
+      "participant": "abdurashid-xudoyberdiyev",
+      "rank": 294,
+      "score": 0,
+      "medal": "none",
+      "category": "Informatika",
+      "is_local": true,
+      "result_url": "https://izho.kz/contest/results-izho-2022/",
+      "notes": "Rasmiy jadvaldagi kod 34UZB31. O‘rin ballar asosida hisoblangan. Shu ballni olganlar soni 13.",
+      "order": 15
+    },
+    {
+      "key": "IZHO22:participant:ilyos-togayev",
+      "participant": "ilyos-togayev",
+      "rank": 294,
+      "score": 0,
+      "medal": "none",
+      "category": "Informatika",
+      "is_local": true,
+      "result_url": "https://izho.kz/contest/results-izho-2022/",
+      "notes": "Rasmiy jadvaldagi kod 34UZB32. O‘rin ballar asosida hisoblangan. Shu ballni olganlar soni 13.",
+      "order": 16
+    },
+    {
+      "key": "IZHO22:participant:dilbek-alimurodov",
+      "participant": "dilbek-alimurodov",
+      "rank": 294,
+      "score": 0,
+      "medal": "none",
+      "category": "Informatika",
+      "is_local": true,
+      "result_url": "https://izho.kz/contest/results-izho-2022/",
+      "notes": "Rasmiy jadvaldagi kod 46UB32. O‘rin ballar asosida hisoblangan. Shu ballni olganlar soni 13.",
+      "order": 17
+    },
+    {
+      "key": "IZHO22:participant:yaxyo-abdunazarov",
+      "participant": "yaxyo-abdunazarov",
+      "rank": 294,
+      "score": 0,
+      "medal": "none",
+      "category": "Informatika",
+      "is_local": true,
+      "result_url": "https://izho.kz/contest/results-izho-2022/",
+      "notes": "Rasmiy jadvaldagi kod 46UZB33. O‘rin ballar asosida hisoblangan. Shu ballni olganlar soni 13.",
+      "order": 18
+    }
+  ]
+}

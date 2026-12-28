@@ -1,7 +1,7 @@
 {
   "slug": "2021-2022",
   "title": "2021–2022 sport dasturlash mavsumi",
-  "summary": "IOI 2022 xalqaro informatika olimpiadasida O‘zbekiston terma jamoasining natijalari.",
+  "summary": "IZhO 2022 va IOI 2022 xalqaro olimpiadalarida O‘zbekiston vakillarining informatika bo‘yicha natijalari.",
   "start_date": "2021-09-01",
   "end_date": "2022-08-31",
   "publication_status": "published",
@@ -17,6 +17,17 @@
       "color": "blue",
       "icon": "solar:diploma-linear",
       "order": 10,
+      "is_visible": true
+    },
+    {
+      "code": "izho",
+      "title": "IZhO yo‘li",
+      "description": "Olmaotada tashkil etilgan XVIII xalqaro Jautikov olimpiadasi.",
+      "kind": "official",
+      "color": "brown",
+      "line_style": "solid",
+      "icon": "solar:cup-star-linear",
+      "order": 20,
       "is_visible": true
     }
   ],

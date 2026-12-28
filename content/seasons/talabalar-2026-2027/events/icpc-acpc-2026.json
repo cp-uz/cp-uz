@@ -1,0 +1,124 @@
+{
+  "code": "ICPC-ACPC",
+  "slug": "icpc-acpc-2026",
+  "title": "ICPC 2026 — Afrika va Arab mamlakatlari mintaqaviy bosqichi",
+  "short_title": "ACPC",
+  "summary": "Dilshodbek Xo‘jayev qatnashgan «Ocamel squad» jamoasi 2-o‘rinni egallab, oltin medal oldi.",
+  "description": "Qatardagi Carnegie Mellon universitetining «Ocamel squad» jamoasi 129 jamoa orasida ikkinchi bo‘ldi. «Ocamel squad» va «Greek yogurt» 9 tadan masalani yechdi. Jarima vaqtidagi 11 daqiqalik farq ikkinchi o‘rinni hal qildi. ACPC qoidalariga ko‘ra dastlabki to‘rt jamoaga oltin medal beriladi.",
+  "type": "international",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "day",
+  "start_date": "2026-12-13",
+  "timezone": "Africa/Cairo",
+  "location": "Luksor, Misr",
+  "mode": "onsite",
+  "organizer": "Africa and Arab Collegiate Programming Championship",
+  "is_featured": false,
+  "order": 35,
+  "route_memberships": [
+    {
+      "route_code": "icpc-acpc",
+      "order": 35,
+      "label": "ACPC",
+      "node_style": "final"
+    }
+  ],
+  "resources": [
+    {
+      "type": "results",
+      "title": "ICPC yakuniy jadvali",
+      "url": "https://icpc.global/regionals/finder/ACPC-2027/standings",
+      "is_official": true,
+      "order": 10
+    },
+    {
+      "type": "participants",
+      "title": "Mintaqaviy bosqich jamoalari",
+      "url": "https://icpc.global/regionals/finder/ACPC-2027/teams",
+      "is_official": true,
+      "order": 20
+    },
+    {
+      "type": "results",
+      "title": "ACPC qoidalari",
+      "url": "https://acpc.global/contests/rules",
+      "is_official": true,
+      "order": 30
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "Yakuniy jadval",
+      "url": "https://icpc.global/regionals/finder/ACPC-2027/standings",
+      "publisher": "ICPC",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "Medal olish qoidalari",
+      "url": "https://acpc.global/contests/rules",
+      "publisher": "ACPC",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "Musobaqa dasturi",
+      "url": "https://acpc.global/acpc-2026/",
+      "publisher": "ACPC",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "Gulf guruhidagi jamoalar",
+      "url": "https://icpc.global/regionals/finder/ACPC-2027/teams",
+      "publisher": "ICPC",
+      "accessed_on": "2026-12-28",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "QCPC 2026 natijalari va jamoa tarkibi",
+      "url": "https://www.schoolandcollegelistings.com/QA/Doha/168255699887644/Computer-Science-at-CMU-Qatar",
+      "publisher": "Computer Science at CMU-Qatar, 13-oktabr 2026",
+      "accessed_on": "2026-12-28",
+      "is_primary": false
+    },
+    {
+      "type": "archive",
+      "title": "Luksordagi musobaqa yakunlari",
+      "url": "https://sana.sy/en/education/2368619/",
+      "publisher": "SANA",
+      "accessed_on": "2026-12-28",
+      "is_primary": false
+    }
+  ],
+  "results": [
+    {
+      "key": "icpc-acpc-2026:team:1",
+      "team": {
+        "name": "Ocamel squad",
+        "school": "Carnegie Mellon University in Qatar",
+        "country_code": "QAT",
+        "roster": "Dilshodbek Khujaev, George, Minh",
+        "roster_slugs": [
+          "dilshodbek-xojayev",
+          null,
+          null
+        ]
+      },
+      "rank": 2,
+      "score": 9,
+      "is_local": false,
+      "result_url": "https://icpc.global/regionals/finder/ACPC-2027/standings",
+      "order": 1,
+      "medal": "gold",
+      "penalty_seconds": 51900
+    }
+  ]
+}

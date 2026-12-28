@@ -1,5 +1,8 @@
 // Keep one source image per published photo and frame it consistently at every avatar size.
 export function portraitStyle(url?: string) {
+  if (url?.endsWith('/azamat-rustamov-msitf-2024.jpg')) {
+    return { objectPosition: 'center top', transform: 'scale(3.3) translate(-1.5%, -1.5%)' };
+  }
   if (url?.endsWith('/it-park-cup-jamoa.png#jamshidxon')) {
     return { objectPosition: 'right center', transform: 'scale(4.7) translate(7.8%, -2.5%)' };
   }

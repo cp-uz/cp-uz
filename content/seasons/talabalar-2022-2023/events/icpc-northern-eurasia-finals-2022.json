@@ -130,6 +130,27 @@
       "is_local": true,
       "result_url": "https://neerc.ifmo.ru/archive/2022/standings.html",
       "order": 3
+    },
+    {
+      "key": "nef2022:team:newuu-azamat",
+      "team": {
+        "name": "Import magic",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University",
+        "roster": "Normuminov, Musurmonov, Rustamov",
+        "roster_slugs": [
+          null,
+          null,
+          "azamat-rustamov"
+        ]
+      },
+      "rank": 210,
+      "score": 2,
+      "penalty_seconds": 12540,
+      "problem_results": "-3 . . . + +1 -1 . . . -3 .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2022/standings.html",
+      "order": 4
     }
   ]
 }

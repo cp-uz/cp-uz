@@ -132,6 +132,27 @@
       "is_local": true,
       "result_url": "https://neerc.ifmo.ru/archive/2024/standings.html",
       "order": 3
+    },
+    {
+      "key": "nef2024:team:newuu-azamat",
+      "team": {
+        "name": "*B-Force;",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University",
+        "roster": "Rustamov, Muhibbillayev, Musurmonov",
+        "roster_slugs": [
+          "azamat-rustamov",
+          null,
+          null
+        ]
+      },
+      "rank": 177,
+      "score": 3,
+      "penalty_seconds": 37740,
+      "problem_results": "+ . . . +2 +4 . . . -1 . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2024/standings.html",
+      "order": 4
     }
   ]
 }

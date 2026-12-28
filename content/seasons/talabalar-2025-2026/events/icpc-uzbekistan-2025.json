@@ -185,7 +185,7 @@
         "school": "New Uzbekistan U",
         "roster": "Azamat Rustamov, Javohir Toshtemirov, Ismoilmirzo Inoyatov",
         "roster_slugs": [
-          null,
+          "azamat-rustamov",
           "javohir-toshtemirov",
           null
         ]

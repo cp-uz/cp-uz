@@ -36,7 +36,7 @@ function CompetitionStages({ season, event }: { season: SeasonDetail; event: Sea
     }))
     .filter((route) => route.events.length > 0);
   const activeRoute = routes.find((route) => route.events.some((item) => item.id === event.id));
-  const stages = activeRoute?.events ?? events;
+  const stages = activeRoute?.events ?? (routes.length ? [event] : events);
   const multiple = stages.length > 1;
   const icpc = season.routes.some((item) => item.code === 'icpc');
   return (

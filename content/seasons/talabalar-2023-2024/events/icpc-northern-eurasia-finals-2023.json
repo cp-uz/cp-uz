@@ -112,6 +112,27 @@
       "order": 2
     },
     {
+      "key": "nef2023:team:newuu-azamat",
+      "team": {
+        "name": "B-Force",
+        "country_code": "UZB",
+        "school": "New Uzbekistan University",
+        "roster": "Rustamov, Musurmonov, Olimov",
+        "roster_slugs": [
+          "azamat-rustamov",
+          null,
+          null
+        ]
+      },
+      "rank": 150,
+      "score": 3,
+      "penalty_seconds": 18240,
+      "problem_results": "+2 . . + -1 . . . . . . +",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2023/standings.html",
+      "order": 3
+    },
+    {
       "key": "nef2023:team:samtuit-maqsud",
       "team": {
         "name": "DP... What's DP?",
@@ -130,7 +151,7 @@
       "problem_results": "-3 . . . . . . . . . . +",
       "is_local": true,
       "result_url": "https://neerc.ifmo.ru/archive/2023/standings.html",
-      "order": 3
+      "order": 4
     },
     {
       "key": "nef2023:team:3",
@@ -151,7 +172,7 @@
       "problem_results": "-8 . . . . . . . . . . +",
       "is_local": true,
       "result_url": "https://neerc.ifmo.ru/archive/2023/standings.html",
-      "order": 4
+      "order": 5
     },
     {
       "key": "nef2023:team:4",
@@ -172,7 +193,7 @@
       "problem_results": "-10 . . . . . . . . . . +1",
       "is_local": true,
       "result_url": "https://neerc.ifmo.ru/archive/2023/standings.html",
-      "order": 5
+      "order": 6
     }
   ]
 }

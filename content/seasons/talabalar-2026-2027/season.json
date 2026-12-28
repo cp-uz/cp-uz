@@ -2,7 +2,7 @@
   "slug": "talabalar-2026-2027",
   "audience": "university",
   "title": "2026–2027 talabalar mavsumi",
-  "summary": "ICPC O‘zbekiston saralashi va milliy bosqichi, Shimoliy Yevrosiyo finali hamda O‘zbekiston vakili qatnashgan Shanxay regionali.",
+  "summary": "ICPC O‘zbekiston saralashi va milliy bosqichi, Shimoliy Yevrosiyo finali hamda Qatar va ACPC musobaqalarida O‘zbekiston vakillarining natijalari.",
   "start_date": "2026-09-01",
   "end_date": "2027-08-31",
   "publication_status": "published",
@@ -21,12 +21,22 @@
     },
     {
       "code": "icpc-asia",
+      "is_visible": false,
       "title": "ICPC Asia",
       "description": "HKUST jamoasining Shanxay mintaqaviy bosqichidagi natijasi.",
       "kind": "official",
       "color": "blue",
       "icon": "solar:cup-star-linear",
       "order": 20
+    },
+    {
+      "code": "icpc-acpc",
+      "title": "Qatar va ACPC",
+      "description": "Dilshodbek Xo‘jayevning Ocamel squad jamoasi bilan Qatar va Luksorda erishgan natijalari.",
+      "kind": "official",
+      "color": "blue",
+      "icon": "solar:cup-star-linear",
+      "order": 30
     }
   ],
   "edges": [
@@ -45,6 +55,14 @@
       "relation_type": "qualifies_to",
       "line_style": "solid",
       "order": 20
+    },
+    {
+      "from_event_code": "ICPC-QCPC",
+      "to_event_code": "ICPC-ACPC",
+      "route_code": "icpc-acpc",
+      "relation_type": "qualifies_to",
+      "line_style": "solid",
+      "order": 30
     }
   ]
 }

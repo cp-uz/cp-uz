@@ -47,6 +47,7 @@
     "otabek-jurabekov",
     "icpc-evgeniy-pak",
     "maqsud-baxriddinov",
+    "azamat-rustamov",
     "ravshan-rahmiddinov",
     "muhammadqodir-muhammadov",
     "malika-xojamuratova",
@@ -110,7 +111,7 @@
       ]
     },
     "dilshodbek-xojayev": {
-      "highlight": "IOI 2023 · Bronza medal • ICPC World Finals 2025 • IZhO 2023 · Bronza medal • APIO 2023 · Bronza medal",
+      "highlight": "IOI 2023 · Bronza medal • ICPC World Finals 2025 • ACPC 2026 · 2-o‘rin, oltin medal • IZhO 2022 · Kumush medal • IZhO 2023 · Bronza medal • APIO 2023 · Bronza medal",
       "photo_url": "/assets/team/dilshodbek-khujaev.webp",
       "accounts": [
         {
@@ -118,6 +119,12 @@
           "handle": "DilshodbekX",
           "max_rating": 2258,
           "max_title": "Master"
+        },
+        {
+          "platform": "atcoder",
+          "handle": "dxz05",
+          "max_rating": 2006,
+          "max_title": "1 Dan"
         }
       ]
     },
@@ -1128,6 +1135,24 @@
           "platform": "codeforces",
           "handle": "xTemur",
           "max_rating": 2221,
+          "max_title": "Master"
+        }
+      ]
+    },
+    "azamat-rustamov": {
+      "highlight": "ICPC Uzbekistan · 2023–2025-yillarda uch marta 5-o‘rin • MSITF 2024 · Dasturlash bo‘yicha 3-o‘rin",
+      "photo_url": "/assets/seasons/participants/azamat-rustamov-msitf-2024.jpg",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "-Azamat-",
+          "max_rating": 1618,
+          "max_title": "Expert"
+        },
+        {
+          "platform": "robocontest",
+          "handle": "rustamovazamat",
+          "max_rating": 2001,
           "max_title": "Master"
         }
       ]

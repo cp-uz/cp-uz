@@ -165,7 +165,12 @@
         "name": "*B-Force;",
         "country_code": "UZB",
         "school": "New Uzbekistan University",
-        "roster": "Azamat Rustamov, Abduraxmon Muhibbillayev, Bobosher Musurmonov"
+        "roster": "Azamat Rustamov, Abduraxmon Muhibbillayev, Bobosher Musurmonov",
+        "roster_slugs": [
+          "azamat-rustamov",
+          null,
+          null
+        ]
       },
       "rank": 5,
       "score": 7,

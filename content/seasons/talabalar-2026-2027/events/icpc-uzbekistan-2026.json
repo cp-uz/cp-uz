@@ -284,7 +284,12 @@
         "name": "pick any",
         "country_code": "UZB",
         "school": "New Uzbekistan University",
-        "roster": "Ulugbek Baxtiyorov, Azamat Rustamov, Shahriyor Yo'ldashev"
+        "roster": "Ulugbek Baxtiyorov, Azamat Rustamov, Shahriyor Yo'ldashev",
+        "roster_slugs": [
+          null,
+          "azamat-rustamov",
+          null
+        ]
       },
       "rank": 9,
       "score": 3,

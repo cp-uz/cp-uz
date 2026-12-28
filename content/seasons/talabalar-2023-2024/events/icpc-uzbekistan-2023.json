@@ -174,7 +174,12 @@
         "name": "B-Force",
         "country_code": "UZB",
         "school": "New Uzbekistan University",
-        "roster": "Bobosher Musurmonov, Olimjon Olimov, Azamat Rustamov"
+        "roster": "Bobosher Musurmonov, Olimjon Olimov, Azamat Rustamov",
+        "roster_slugs": [
+          null,
+          null,
+          "azamat-rustamov"
+        ]
       },
       "rank": 5,
       "score": 6,

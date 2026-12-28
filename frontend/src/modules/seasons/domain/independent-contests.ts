@@ -437,6 +437,7 @@ export const independentContests: IndependentContest[] = [
       { url: 'https://t.me/ictschooluz/12359', label: 'Al-Xorazmiy maktabi' },
       { url: 'https://t.me/muimiuz/5268', label: 'Vaucher' },
       { url: 'https://t.me/tuituz_official/20301', label: 'TATU xabari' },
+      { url: 'https://t.me/newuzbekistanuniversity/2882', label: 'NewUU xabari' },
       { url: 'https://t.me/adu_uz/34213', label: 'ADU xabari' },
     ],
     results: [
@@ -459,6 +460,13 @@ export const independentContests: IndependentContest[] = [
         place: '2',
         name: 'TATU vakili',
         detail: 'Universitet xabarida ismi berilmagan',
+      },
+      {
+        division: 'Talabalar',
+        place: '3',
+        name: 'Azamat Rustamov',
+        people: ['azamat-rustamov'],
+        prize: '10 mln so‘mlik vaucher',
       },
       {
         division: 'Talabalar',
@@ -731,6 +739,22 @@ export const independentContests: IndependentContest[] = [
         ...awesomePottosin2020To2022,
         place: '20',
         detail: 'III darajali diplom · 5 ta masala · 1165 daq.',
+      },
+    ],
+  },
+  {
+    id: 'newuu-2022',
+    name: 'NewUU dasturlash musobaqasi 2022',
+    startDate: '2022-11-04',
+    location: 'Toshkent · Yangi O‘zbekiston universiteti',
+    source: 'https://t.me/newuzbekistanuniversity/1504',
+    sourceLabel: 'Universitet xabari',
+    results: [
+      {
+        place: '1',
+        name: 'Azamat Rustamov',
+        people: ['azamat-rustamov'],
+        detail: 'Barcha masalalarni xatosiz yechgan',
       },
     ],
   },
