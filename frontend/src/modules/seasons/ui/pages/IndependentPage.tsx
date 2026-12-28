@@ -69,7 +69,7 @@ function ContestResults({
               sx={{
                 display: { md: 'none' },
                 typography: 'h5',
-                '& .MuiSelect-select': { whiteSpace: 'normal', pr: 3.5 },
+                '&& .MuiSelect-select': { whiteSpace: 'normal', pr: 3.5 },
               }}
             >
               {contests.map((item) => (
@@ -101,7 +101,7 @@ function ContestResults({
               <span>{contestDate(contest)}</span>
             </Stack>
             <Stack component="span" direction="row" alignItems="center" spacing={0.75}>
-              <UiIcon icon="solar:map-point-linear" width={17} />
+              <UiIcon icon="solar:map-point-linear" width={17} style={{ flexShrink: 0 }} />
               <span>{contest.location}</span>
             </Stack>
           </Stack>
