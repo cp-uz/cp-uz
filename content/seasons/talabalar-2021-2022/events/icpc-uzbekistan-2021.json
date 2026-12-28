@@ -423,7 +423,12 @@
         "name": "RUNTIME tERROR",
         "country_code": "UZB",
         "school": "Samarkand branch of Tashkent University of Information Technologies",
-        "roster": "Maqsud Baxriddinov, Akbar Abdullayev, Jaloliddin Murodullayev"
+        "roster": "Maqsud Baxriddinov, Akbar Abdullayev, Jaloliddin Murodullayev",
+        "roster_slugs": [
+          "maqsud-baxriddinov",
+          null,
+          null
+        ]
       },
       "rank": 21,
       "score": 3,

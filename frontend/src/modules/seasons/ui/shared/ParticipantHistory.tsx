@@ -119,7 +119,7 @@ function ResultLink({
   detail,
   summary,
   award,
-  overallMedal,
+  teamMedal,
   external,
   onClose,
 }: {
@@ -130,7 +130,7 @@ function ResultLink({
   detail?: string;
   summary?: IndependentSummary;
   award?: string;
-  overallMedal?: boolean;
+  teamMedal?: boolean;
   external?: boolean;
   onClose?: () => void;
 }) {
@@ -192,6 +192,7 @@ function ResultLink({
                   display: 'inline-flex',
                   alignItems: 'center',
                   gap: 0.375,
+                  order: teamMedal ? -1 : 0,
                   fontWeight: 550,
                   color: 'text.primary',
                 }}
@@ -199,7 +200,6 @@ function ResultLink({
                 <Box component="span" aria-hidden sx={{ display: 'inline-flex' }}>
                   <SeasonAwardIcon award={award} size={18} focusable={false} />
                 </Box>
-                {overallMedal && 'Umumiy hisob · '}
                 {medal.label}
               </Box>
             )}
@@ -412,7 +412,7 @@ export function ParticipantHistory({ participant, seasonSlug, onClose }: History
                     .filter(Boolean)
                     .join(' · ')}
                   award={row.award}
-                  overallMedal={audience === 'school' && !!team && isMedal(row.award)}
+                  teamMedal={!!team && isMedal(row.award)}
                 />
               );
             })}

@@ -720,7 +720,7 @@ test('participant history groups only results with the same season, team and aud
   assert.equal(groups[3].slug, '2026-2027');
 });
 
-test('VKOShP keeps the NERC medal distinct from diplomas and local announcements', () => {
+test('VKOShP 2026 uses ministry medals with NERC ranks and diplomas', () => {
   function results(year, suffix = '') {
     const path = `../../content/seasons/${year}-${year + 1}/events/vkoshp-${year}${suffix}.json`;
     return JSON.parse(readFileSync(new URL(path, import.meta.url), 'utf8')).results;
@@ -732,11 +732,11 @@ test('VKOShP keeps the NERC medal distinct from diplomas and local announcements
     [65, 6, 471],
     [97, 6, 650],
   ]);
-  assert.deepEqual(final.map((row) => row.medal ?? 'none'), ['bronze', 'none', 'none']);
-  assert.match(final[0].category, /I darajali diplom.*Vazirlik.*oltin medal/);
+  assert.deepEqual(final.map((row) => row.medal), ['gold', 'silver', 'silver']);
+  assert.ok(final.every((row) => !row.award_title));
+  assert.equal(final[0].category, 'NERC · I darajali diplom');
   for (const row of final.slice(1)) {
-    assert.equal(row.award_title, 'III darajali diplom');
-    assert.match(row.category, /Vazirlik.*kumush medal/);
+    assert.equal(row.category, 'NERC · III darajali diplom');
   }
   const members = (row) => row.team.members.map((member) => member.participant).sort();
   assert.equal(new Set(final.flatMap(members)).size, 9);
@@ -752,6 +752,23 @@ test('VKOShP keeps the NERC medal distinct from diplomas and local announcements
   assert.equal(show.award_title, 'III darajali diplom');
   assert.match(show.category, /Maktab.*bronza medal/);
   assert.equal(results(2017)[0].award_title, 'III darajali diplom');
+});
+
+test('InfO(1)Cup ranks are published and Khayyam awards have no inferred scores', () => {
+  const results = (season, slug) => JSON.parse(
+    readFileSync(new URL(`../../content/seasons/${season}/events/${slug}.json`, import.meta.url), 'utf8')
+  ).results;
+  const cup = results('2024-2025', 'info1cup-2025');
+  assert.deepEqual(cup.map((row) => [row.rank, row.score, row.medal]), [
+    [27, 231, 'silver'], [32, 221, 'silver'], [85, 137, 'bronze'], [88, 135, 'bronze'],
+  ]);
+  const khayyam = results('2025-2026', 'khimio-tj-2025');
+  assert.deepEqual(khayyam.map((row) => row.medal), ['gold', 'gold', 'silver', 'honourable_mention']);
+  assert.ok(khayyam.every((row) => row.rank == null && row.score == null));
+  const maqsud = independentResults('maqsud-baxriddinov');
+  assert.equal(maqsud.find(({ contest }) => contest.id === 'dg-contest-2023').result.place, '3');
+  assert.equal(maqsud.find(({ contest }) => contest.id === 'it-marafon-2021').result.place, '2');
+  assert.equal(maqsud.find(({ contest }) => contest.id === 'respublika-onlayn-2020').result.place, '1');
 });
 
 test('MSITF programming results link only named winners to profiles', () => {

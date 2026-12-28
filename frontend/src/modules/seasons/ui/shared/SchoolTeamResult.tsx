@@ -11,7 +11,7 @@ import Typography from '@mui/material/Typography';
 import { TeamProblems } from './TeamProblems';
 import { StandingPlace } from './StandingPlace';
 import { SeasonAwardIcon } from './SeasonAwardIcon';
-import { isMedal, seasonAwardPresentation } from '../../domain';
+import { seasonAwardPresentation } from '../../domain';
 
 export function SchoolTeamResult({
   result,
@@ -75,12 +75,15 @@ export function SchoolTeamResult({
         <Stack direction="row" alignItems="center" spacing={0.5}>
           <SeasonAwardIcon award={result.award} size={18} />
           <Typography variant="body2" fontWeight={600}>
-            {isMedal(result.award) && 'Umumiy hisob · '}
             {award.label}
           </Typography>
         </Stack>
       )}
-      {result.category && <Typography variant="body2">{result.category}</Typography>}
+      {result.category && (
+        <Typography variant="body2" color="text.secondary">
+          {result.category}
+        </Typography>
+      )}
       {result.problemResults?.length ? (
         <Box component="details">
           <Typography

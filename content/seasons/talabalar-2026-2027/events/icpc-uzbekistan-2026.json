@@ -243,7 +243,12 @@
         "name": "Asteroids",
         "country_code": "UZB",
         "school": "New Uzbekistan University",
-        "roster": "Eldor Anvarov, Ismoilmirzo Inoyatov, Maqsud Baxriddinov"
+        "roster": "Eldor Anvarov, Ismoilmirzo Inoyatov, Maqsud Baxriddinov",
+        "roster_slugs": [
+          null,
+          null,
+          "maqsud-baxriddinov"
+        ]
       },
       "rank": 7,
       "score": 4,

@@ -46,6 +46,7 @@
     "shahruz-erkinov",
     "otabek-jurabekov",
     "icpc-evgeniy-pak",
+    "maqsud-baxriddinov",
     "ravshan-rahmiddinov",
     "muhammadqodir-muhammadov",
     "malika-xojamuratova",
@@ -151,7 +152,7 @@
       ]
     },
     "humoyun-abduraufov": {
-      "highlight": "KhIMIO 2025 va 2026 · Ikkita oltin medal • IZhO 2026 · Bronza medal",
+      "highlight": "KhIMIO 2025 va 2026 · Ikkita oltin medal • IZhO 2026 · Bronza medal • KhIMIO TJ 2025 · Oltin medal",
       "accounts": [
         {
           "platform": "codeforces",
@@ -597,7 +598,7 @@
     },
     "jahonali-xaydaraliyev": {
       "photo_url": "/assets/seasons/participants/ioi-2026-natijalar.jpg#jahonali",
-      "highlight": "IOI 2026 · Kumush medal • IZhO 2026 · Oltin medal • KhIMIO 2025 va 2026 · Ikkita oltin medal • InfO(1)Cup 2026 · Oltin medal • IZhO 2025 · Kumush medal • APIO 2026 · Bronza medal",
+      "highlight": "IOI 2026 · Kumush medal • IZhO 2026 · Oltin medal • KhIMIO 2025 va 2026 · Ikkita oltin medal • InfO(1)Cup 2026 · Oltin medal • IZhO 2025 · Kumush medal • APIO 2026 · Bronza medal • InfO(1)Cup va KhIMIO TJ 2025 · Ikkita kumush medal",
       "accounts": [
         {
           "platform": "codeforces",
@@ -665,6 +666,36 @@
         }
       ],
       "photo_url": "/assets/seasons/participants/javohir-toshtemirov.jpg"
+    },
+    "maqsud-baxriddinov": {
+      "highlight": "IOI 2020 ishtirokchisi • ICPC Uzbekistan 2022 · 6-o‘rin • IT Marafon 2021 · 2-o‘rin • Davlat inspeksiyasining onlayn musobaqasi 2020 · O‘quvchilar g‘olibi",
+      "photo_url": "/assets/seasons/participants/maqsud-baxriddinov.jpg",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "mbi",
+          "max_rating": 1748,
+          "max_title": "Expert"
+        },
+        {
+          "platform": "atcoder",
+          "handle": "mbi",
+          "max_rating": 1083,
+          "max_title": "5 Kyu"
+        },
+        {
+          "platform": "kepuz",
+          "handle": "mbi",
+          "max_rating": 1542,
+          "max_title": "Liktor"
+        },
+        {
+          "platform": "robocontest",
+          "handle": "mbi",
+          "max_rating": 2376,
+          "max_title": "International Master"
+        }
+      ]
     },
     "malika-xojamuratova": {
       "highlight": "EGOI 2025 va 2026 · Ikkita bronza medal",
@@ -810,10 +841,11 @@
           "max_rating": 3,
           "max_title": "18 Kyu"
         }
-      ]
+      ],
+      "photo_url": ""
     },
     "sardor-salimov": {
-      "highlight": "IOI 2026 · Faxriy yorliq • IZhO 2025 · Bronza medal",
+      "highlight": "IOI 2026 · Faxriy yorliq • IZhO 2025 · Bronza medal • InfO(1)Cup 2025 · Kumush medal",
       "accounts": [
         {
           "platform": "codeforces",
@@ -824,7 +856,7 @@
       ]
     },
     "shahruz-erkinov": {
-      "highlight": "KhIMIO 2026 · Oltin medal",
+      "highlight": "KhIMIO 2026 · Oltin medal • KhIMIO TJ 2025 · Oltin medal",
       "accounts": [
         {
           "platform": "codeforces",
@@ -907,7 +939,7 @@
       "photo_url": ""
     },
     "timur-kadirbergenov": {
-      "highlight": "IOI 2026 · Bronza medal • IZhO 2025 va 2026 · Ikkita kumush medal • APIO 2025 va 2026 · Ikkita bronza medal",
+      "highlight": "IOI 2026 · Bronza medal • IZhO 2025 va 2026 · Ikkita kumush medal • APIO 2025 va 2026 · Ikkita bronza medal • ICPC Shanghai 2026 · Kumush medal",
       "accounts": [
         {
           "platform": "codeforces",

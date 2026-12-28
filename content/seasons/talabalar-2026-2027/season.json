@@ -2,7 +2,7 @@
   "slug": "talabalar-2026-2027",
   "audience": "university",
   "title": "2026–2027 talabalar mavsumi",
-  "summary": "ICPC saralashi, O‘zbekiston bosqichi va Shimoliy Yevrosiyo finalidagi jamoalar natijalari.",
+  "summary": "ICPC O‘zbekiston saralashi va milliy bosqichi, Shimoliy Yevrosiyo finali hamda O‘zbekiston vakili qatnashgan Shanxay regionali.",
   "start_date": "2026-09-01",
   "end_date": "2027-08-31",
   "publication_status": "published",
@@ -12,12 +12,21 @@
   "routes": [
     {
       "code": "icpc",
-      "title": "ICPC",
+      "title": "ICPC Uzbekistan",
       "description": "Universitet jamoalari o‘rtasidagi xalqaro dasturlash musobaqasi",
       "kind": "official",
       "color": "blue",
       "icon": "solar:cup-star-linear",
       "order": 10
+    },
+    {
+      "code": "icpc-asia",
+      "title": "ICPC Asia",
+      "description": "HKUST jamoasining Shanxay mintaqaviy bosqichidagi natijasi.",
+      "kind": "official",
+      "color": "blue",
+      "icon": "solar:cup-star-linear",
+      "order": 20
     }
   ],
   "edges": [

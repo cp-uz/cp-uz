@@ -3,8 +3,8 @@
   "slug": "vkoshp-2026",
   "title": "VKOShP 2026 — maktab o‘quvchilari o‘rtasida jamoaviy dasturlash olimpiadasi",
   "short_title": "VKOShP 2026 finali",
-  "summary": "288 jamoa orasida O‘zbekiston jamoalari 20-, 65- va 97-o‘rinlarni egalladi.",
-  "description": "11–12-dekabr kunlari O‘zbekistonning uch jamoasi Almatida qatnashdi. Besh soatlik finalda 12 ta masala berildi. NERC umumiy hisobida «Bitaro, JOI-kun and IOI-chan» bronza medal va I darajali diplom oldi. «Abyss» hamda «bitset» III darajali diplom oldi.\n\nRaqamli texnologiyalar vazirligi xabarida «Bitaro, JOI-kun and IOI-chan» uchun uchta oltin, qolgan ikki jamoa uchun jami oltita kumush medal qayd etilgan.",
+  "summary": "O‘zbekiston jamoalari 3 ta oltin va 6 ta kumush medal oldi. Uch jamoa yakuniy jadvalda 20-, 65- va 97-o‘rinlarni egalladi.",
+  "description": "11–12-dekabr kunlari Almatida O‘zbekistonning uchta jamoasi qatnashdi. Raqamli texnologiyalar vazirligi ma’lumotiga ko‘ra, «Bitaro, JOI-kun and IOI-chan» jamoasining uch a’zosi oltin medal, «Abyss» va «bitset» jamoalarining olti a’zosi kumush medal oldi. Ishtirokchilar profillaridagi medallar shu manbaga asoslangan.\n\nNERC umumiy jadvalida 288 ta jamoa bor. Tashkilotchining umumiy hisobida «Bitaro, JOI-kun and IOI-chan» bronza medal va I darajali diplom, «Abyss» hamda «bitset» III darajali diplom olgan.",
   "type": "unofficial",
   "publication_status": "published",
   "event_status": "completed",
@@ -78,7 +78,7 @@
       "title": "Vazirlikning medallar haqidagi xabari",
       "url": "https://gov.uz/oz/digital/news/view/264065",
       "is_official": true,
-      "order": 70
+      "order": 1
     }
   ],
   "sources": [
@@ -147,12 +147,12 @@
     },
     {
       "type": "official_results",
-      "title": "Bronza medal sohiblari",
+      "title": "NERC umumiy hisobidagi bronza medallar",
       "url": "https://t.me/nercnews/3312",
       "publisher": "NERCNews",
       "accessed_on": "2026-12-28",
       "is_primary": true,
-      "notes": "20-o‘rin — Bitaro, JOI-kun and IOI-chan."
+      "notes": "NERC taqdirlash ro‘yxatida 20-o‘rindagi Bitaro jamoasi bronza medal olgan."
     },
     {
       "type": "official_results",
@@ -174,12 +174,12 @@
     },
     {
       "type": "government_news",
-      "title": "O‘zbekiston jamoalarining mukofotlari",
+      "title": "O‘zbekiston jamoalarining medallari",
       "url": "https://gov.uz/oz/digital/news/view/264065",
       "publisher": "Raqamli texnologiyalar vazirligi",
       "accessed_on": "2026-12-28",
       "is_primary": true,
-      "notes": "15-dekabrdagi xabarda 3 ta oltin va 6 ta kumush medal keltirilgan. Umumiy hisob o‘rinlari NERC jadvaliga mos."
+      "notes": "Profil va natijalardagi asosiy mukofotlar vazirlikning 15-dekabrdagi xabaridan olindi."
     }
   ],
   "results": [
@@ -208,13 +208,13 @@
       "rank": 20,
       "score": 8,
       "score_label": "8 ta masala",
-      "category": "I darajali diplom · Vazirlik xabarida oltin medal",
+      "category": "NERC · I darajali diplom",
       "is_local": true,
       "result_url": "https://nerc.itmo.ru/school/archive/2026-2027/ru-olymp-team-russia-2026-standings.html",
       "order": 20,
       "penalty_seconds": 79740,
       "problem_results": "+ . . +4 + + . + +19 . + +1",
-      "medal": "bronze"
+      "medal": "gold"
     },
     {
       "key": "U1:team:abyss",
@@ -241,13 +241,13 @@
       "rank": 65,
       "score": 6,
       "score_label": "6 ta masala",
-      "category": "Vazirlik xabarida kumush medal",
+      "category": "NERC · III darajali diplom",
       "is_local": true,
       "result_url": "https://nerc.itmo.ru/school/archive/2026-2027/ru-olymp-team-russia-2026-standings.html",
       "order": 65,
       "penalty_seconds": 28260,
       "problem_results": "+ -1 . . +3 + . + -6 . +1 +1",
-      "award_title": "III darajali diplom"
+      "medal": "silver"
     },
     {
       "key": "U1:team:bitset",
@@ -274,13 +274,13 @@
       "rank": 97,
       "score": 6,
       "score_label": "6 ta masala",
-      "category": "Vazirlik xabarida kumush medal",
+      "category": "NERC · III darajali diplom",
       "is_local": true,
       "result_url": "https://nerc.itmo.ru/school/archive/2026-2027/ru-olymp-team-russia-2026-standings.html",
       "order": 97,
       "penalty_seconds": 39000,
       "problem_results": "+ . . . +4 +1 . + -2 . + +2",
-      "award_title": "III darajali diplom"
+      "medal": "silver"
     }
   ]
 }

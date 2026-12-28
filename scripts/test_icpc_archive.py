@@ -13,6 +13,40 @@ def load_event(year: int, slug: str) -> dict:
 
 
 class IcpcArchiveTests(unittest.TestCase):
+    def test_shanghai_keeps_hkust_overall_rank_and_separate_regional_route(self):
+        event = load_event(2026, "icpc-shanghai-2026")
+        self.assertEqual(event["route_memberships"][0]["route_code"], "icpc-asia")
+        (row,) = event["results"]
+        self.assertEqual(row["team"]["roster_slugs"], ["timur-kadirbergenov", None, None])
+        self.assertEqual(row["team"]["country_code"], "HKG")
+        self.assertEqual((row["rank"], row["medal"]), (99, "silver"))
+        self.assertIn("83-o‘rin", row["category"])
+        self.assertIn("A09-6", row["category"])
+        self.assertEqual((row["score"], row["penalty_seconds"]), (5, 904 * 60))
+        self.assertEqual(row["problem_results"].count("+"), row["score"])
+
+    def test_baxriddinov_matches_the_member_order_at_each_stage(self):
+        results = {}
+        for path in SEASONS.glob("talabalar-*/events/*.json"):
+            for row in json.loads(path.read_text(encoding="utf-8"))["results"]:
+                team = row["team"]
+                slugs = team.get("roster_slugs", [])
+                if "maqsud-baxriddinov" in slugs:
+                    name = team["roster"].split(",")[slugs.index("maqsud-baxriddinov")]
+                    self.assertIn("Baxriddinov", name)
+                    results[path.stem] = row["rank"]
+        for year, domestic, final in (
+            (2020, 22, 192),
+            (2021, 21, 124),
+            (2022, 6, 124),
+            (2023, 9, 216),
+            (2026, 7, 177),
+        ):
+            self.assertEqual(results[f"icpc-uzbekistan-{year}"], domestic)
+            self.assertEqual(results[f"icpc-northern-eurasia-finals-{year}"], final)
+        self.assertEqual(results["icpc-uzbekistan-2026-saralash"], 4)
+        self.assertNotIn("icpc-uzbekistan-2025", results)
+
     def test_regional_tables_are_complete_and_keep_source_order(self):
         # Published rows include ties, guest teams and the 2025 ICPC Global supplement.
         counts = {

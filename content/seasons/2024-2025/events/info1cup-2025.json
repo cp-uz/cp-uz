@@ -1,0 +1,118 @@
+{
+  "code": "U2",
+  "slug": "info1cup-2025",
+  "title": "InfO(1)Cup 2025",
+  "short_title": "InfO(1)Cup",
+  "summary": "O‘zbekiston jamoasining to‘rt a’zosi ikki kumush va ikki bronza medal oldi.",
+  "description": "Ruminiya tashkil etgan xalqaro onlayn olimpiadada ishtirokchilar ikki kunda oltita masala ustida ishladi. Jahonali Xaydaraliyev 231 ball bilan 27-o‘rinni, Sardor Salimov 221 ball bilan 32-o‘rinni egalladi. Ozodbek Xaydaraliyev va Muhammadali Ubaydullayev bronza medal oldi.",
+  "type": "unofficial",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "range",
+  "start_date": "2025-02-07",
+  "end_date": "2025-02-09",
+  "date_label": "7–9-fevral, 2025",
+  "timezone": "Europe/Bucharest",
+  "location": "Onlayn, xalqaro",
+  "venue": "",
+  "mode": "online",
+  "platform": "InfO(1)Cup onlayn baholash tizimi",
+  "organizer": "InfO(1)Cup",
+  "eligibility": "Tashkilotchilar ro‘yxatiga kiritilgan milliy va maktab jamoalari.",
+  "is_featured": false,
+  "order": 30,
+  "route_memberships": [
+    {
+      "route_code": "unofficial",
+      "order": 20,
+      "node_style": "default",
+      "label": "U2"
+    }
+  ],
+  "resources": [
+    {
+      "type": "results",
+      "title": "O‘rinlar va medallar (PDF)",
+      "url": "https://info1cup.com/archive/2025/MEDALS%20DISTRIBUTION%20INFO1CUP_2025.pdf",
+      "is_official": true,
+      "order": 10
+    },
+    {
+      "type": "tasks",
+      "title": "Masalalar va yechimlar arxivi",
+      "url": "https://info1cup.com/files",
+      "is_official": true,
+      "order": 20
+    },
+    {
+      "type": "results",
+      "title": "Har bir masala bo‘yicha ballar (PDF)",
+      "url": "https://infos.infosbg.com/files/Contests/infO%281%29Cup/2025/info1cup_Ranking_2025_Day1_2.pdf",
+      "is_official": false,
+      "order": 30
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "InfO(1)Cup 2025 yakuniy jadvali",
+      "url": "https://info1cup.com/archive/2025/MEDALS%20DISTRIBUTION%20INFO1CUP_2025.pdf",
+      "publisher": "InfO(1)Cup",
+      "accessed_on": "2026-12-28",
+      "is_primary": true,
+      "notes": "O‘zbekiston jamoasining natijalari 1- va 3-betlarda. Teng ball to‘plaganlarga bir xil o‘rin berilgan."
+    },
+    {
+      "type": "organizer",
+      "title": "InfO(1)Cup arxivi",
+      "url": "https://info1cup.com/files",
+      "publisher": "InfO(1)Cup",
+      "accessed_on": "2026-12-28",
+      "is_primary": true,
+      "notes": "2025-yilgi masalalar, yechimlar va medallar jadvali."
+    }
+  ],
+  "results": [
+    {
+      "key": "U2:participant:jahonali-xaydaraliyev",
+      "participant": "jahonali-xaydaraliyev",
+      "rank": 27,
+      "score": 231,
+      "medal": "silver",
+      "is_local": true,
+      "result_url": "https://info1cup.com/archive/2025/MEDALS%20DISTRIBUTION%20INFO1CUP_2025.pdf",
+      "order": 1
+    },
+    {
+      "key": "U2:participant:sardor-salimov",
+      "participant": "sardor-salimov",
+      "rank": 32,
+      "score": 221,
+      "medal": "silver",
+      "is_local": true,
+      "result_url": "https://info1cup.com/archive/2025/MEDALS%20DISTRIBUTION%20INFO1CUP_2025.pdf",
+      "order": 2
+    },
+    {
+      "key": "U2:participant:ozodbek-xaydaraliyev",
+      "participant": "ozodbek-xaydaraliyev",
+      "rank": 85,
+      "score": 137,
+      "medal": "bronze",
+      "is_local": true,
+      "result_url": "https://info1cup.com/archive/2025/MEDALS%20DISTRIBUTION%20INFO1CUP_2025.pdf",
+      "order": 3
+    },
+    {
+      "key": "U2:participant:muhammadali-ubaydullayev",
+      "participant": "muhammadali-ubaydullayev",
+      "rank": 88,
+      "score": 135,
+      "medal": "bronze",
+      "is_local": true,
+      "result_url": "https://info1cup.com/archive/2025/MEDALS%20DISTRIBUTION%20INFO1CUP_2025.pdf",
+      "order": 4
+    }
+  ]
+}

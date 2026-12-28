@@ -90,6 +90,27 @@
       "order": 1
     },
     {
+      "key": "nef2022:team:samtuit-maqsud",
+      "team": {
+        "name": "MAAc",
+        "school": "Samarkand Branch of the Tashkent University of Information Technologies",
+        "country_code": "UZB",
+        "roster": "Akbar Abdullayev, Azimjon Yusufov, Maqsud Baxriddinov",
+        "roster_slugs": [
+          null,
+          null,
+          "maqsud-baxriddinov"
+        ]
+      },
+      "rank": 124,
+      "score": 3,
+      "penalty_seconds": 18480,
+      "problem_results": "-2 . . . +2 +1 . . . . +2 .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/archive/2022/standings.html",
+      "order": 2
+    },
+    {
       "key": "nef2022:team:2",
       "team": {
         "name": "Code of Duty",
@@ -108,7 +129,7 @@
       "problem_results": ". . . . + +1 . . . . -10 .",
       "is_local": true,
       "result_url": "https://neerc.ifmo.ru/archive/2022/standings.html",
-      "order": 2
+      "order": 3
     }
   ]
 }

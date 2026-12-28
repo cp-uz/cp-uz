@@ -595,10 +595,11 @@ hisoblanmaydi. Asosiy manbalar [IOI natijalari](https://stats.ioinformatics.org/
   yetarli bo‘lgan. «Нейтрино-1» jamoasining jarimasi 650 daqiqa.
 - [2026-yilgi umumiy jadval](https://nerc.itmo.ru/school/archive/2026-2027/ru-olymp-team-russia-2026-standings.html)
   va [NERC taqdirlash ro‘yxati](https://t.me/nercnews/3312) bo‘yicha 20-o‘rindagi
-  jamoa bronza medal olgan. [Vazirlik xabaridagi](https://gov.uz/oz/digital/news/view/264065)
-  oltin va kumush medallar alohida izoh sifatida berildi. 2022-yilda 77-o‘rinni
-  egallagan jamoa uchun ham [maktab bildirgan bronza](https://t.me/ictschooluz/7524)
-  shu tarzda qayd etildi. Umumiy medal hisobida faqat NERC medali sanaladi.
+  jamoaga bronza berilgan. Bu tafovut musobaqa tavsifida qayd etilgan.
+  2026-yilda profillar va medal hisobida [Raqamli texnologiyalar vazirligi](https://gov.uz/oz/digital/news/view/264065)
+  e’lon qilgan uchta oltin va oltita kumush asos qilib olindi. NERC o‘rinlari va
+  diplomlari saqlanadi. 2022-yilda 77-o‘rinni egallagan jamoaning III darajali
+  diplomi yonida [maktab xabaridagi bronza](https://t.me/ictschooluz/7524) ko‘rsatiladi.
 - [IOI](https://sites.google.com/view/informsaralash) va
   [EGOI](https://sites.google.com/view/egoii-saralashnatijalari) 2027 birinchi
   saralashlari uchun keyingi bosqichga o‘tgan 25 nafardan ishtirokchi kiritildi.
@@ -611,3 +612,27 @@ hisoblanmaydi. Asosiy manbalar [IOI natijalari](https://stats.ioinformatics.org/
   [Mirzo Ulug‘bek](https://t.me/muimiuz/5269) va [Muhammad al-Xorazmiy](https://t.me/ictschooluz/12359)
   maktablari tasdiqlagan o‘quvchilar natijalari talabalar natijalaridan alohida berildi.
   [20 mln so‘mlik vaucher](https://t.me/muimiuz/5268) Javohir Toshtemirovga berilgan.
+
+## 2026-12-28 — InfO(1)Cup, Umar Xayyom olimpiadasi va ICPC Asia
+
+- [InfO(1)Cup 2025 yakuniy jadvali](https://info1cup.com/archive/2025/MEDALS%20DISTRIBUTION%20INFO1CUP_2025.pdf)
+  1- va 3-betlarda O‘zbekistonning to‘rt natijasini ko‘rsatadi. Teng ballar uchun
+  tashkilotchi bergan umumiy o‘rin saqlandi.
+- Dushanbedagi KhIMIO TJ Umar Xayyom nomi bilan ataladi. Al-Xorazmiy olimpiadasi
+  arxivda o‘z yo‘nalishida qoladi. [Agentlik](https://gov.uz/oz/ima/news/view/103770)
+  va [Fan olimpiadalari markazi](https://t.me/olympcenteruz/7910) e’lon qilgan
+  informatika mukofotlari kiritildi. Ularda o‘rin va ball berilmagan.
+- [HKUST](https://wuwuz.github.io/ICPC/index.html) keltirgan 99/390 o‘rin
+  [Shanxay umumiy jadvali](https://board.xcpcio.com/icpc/51st/shanghai) bilan mos.
+  [Rasmiy jamoalar hisobida](https://board.xcpcio.com/icpc/51st/shanghai?group=official)
+  A09-6 jamoasi 83/361. [Jamoalar](https://board-data.xcpcio.com/data/icpc/51st/shanghai/team.json)
+  va [urinishlar](https://board-data.xcpcio.com/data/icpc/51st/shanghai/run.json)
+  jamoa identifikatori orqali solishtirildi.
+- Maqsud Baxriddinovning [IOI profili va surati](https://stats.ioinformatics.org/people/7328),
+  [RoboContest](https://robocontest.uz/profile/mbi), [KEP](https://kep.uz/users/mbi),
+  [AtCoder](https://atcoder.jp/users/mbi) va [Codeforces](https://codeforces.com/profile/mbi)
+  profillari tekshirildi. RoboContest va [CPHOF](https://cphof.org/profile/codeforces%3AMBI)
+  bir xil Codeforces taxallusini ko‘rsatgan. 2020–2023-yillarda SamTUIT, 2026-yilda
+  NewUU tarkibi bosqichlar bo‘yicha moslashtirildi. 2025-yilgi «Asteroids» tarkibi
+  boshqacha. [DG Contest 2023](https://t.me/digitalgeneration_uz/2077) 29-iyuldagi
+  musobaqa bo‘lib, sovrindorlar ro‘yxati 2-avgustda e’lon qilingan.

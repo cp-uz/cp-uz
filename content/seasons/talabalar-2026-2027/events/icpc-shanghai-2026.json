@@ -1,0 +1,107 @@
+{
+  "code": "ICPC-SH",
+  "slug": "icpc-shanghai-2026",
+  "title": "ICPC Asia Shanghai 2026",
+  "short_title": "Shanxay regionali",
+  "summary": "Timur Kadirbergenov qatnashgan HKUST jamoasi 5 ta masala yechib, kumush medal oldi.",
+  "description": "HKUST talabalari Timur Kadirbergenov, Vladislav Possin va Sakhipov Amir «Mi prishli ne za medaliyu» jamoasida qatnashdi. Jamoa 13 ta masaladan 5 tasini yechdi. Jarima vaqti 904 daqiqa.\n\nUniversitet xabarida barcha 390 jamoa hisobga olingan. Bu jadvalda HKUST jamoasi 99-o‘rinda. Faqat rasmiy 361 jamoa hisobida esa 83-o‘rinda.",
+  "type": "international",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "range",
+  "start_date": "2026-12-05",
+  "end_date": "2026-12-06",
+  "date_label": "5–6-dekabr, 2026",
+  "timezone": "Asia/Shanghai",
+  "location": "Shanxay, Xitoy",
+  "mode": "onsite",
+  "organizer": "ICPC Asia Shanghai",
+  "is_featured": false,
+  "order": 25,
+  "route_memberships": [
+    {
+      "route_code": "icpc-asia",
+      "order": 10,
+      "label": "Shanxay regionali",
+      "node_style": "final"
+    }
+  ],
+  "resources": [
+    {
+      "type": "results",
+      "title": "Umumiy jadval",
+      "url": "https://board.xcpcio.com/icpc/51st/shanghai",
+      "is_official": true,
+      "order": 10
+    },
+    {
+      "type": "results",
+      "title": "Rasmiy jamoalar jadvali",
+      "url": "https://board.xcpcio.com/icpc/51st/shanghai?group=official",
+      "is_official": true,
+      "order": 20
+    },
+    {
+      "type": "participants",
+      "title": "HKUST jamoasi va mukofoti",
+      "url": "https://wuwuz.github.io/ICPC/index.html",
+      "is_official": true,
+      "order": 30
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "Shanxay regionalining yakuniy jadvali",
+      "url": "https://board.xcpcio.com/icpc/51st/shanghai",
+      "publisher": "XCPCIO",
+      "accessed_on": "2026-12-28",
+      "is_primary": true,
+      "notes": "A09-6 o‘rindig‘idagi jamoa umumiy hisobda 99-o‘rin oldi."
+    },
+    {
+      "type": "archive",
+      "title": "Jamoa tarkibi va kumush medal",
+      "url": "https://wuwuz.github.io/ICPC/index.html",
+      "publisher": "HKUST ICPC Team",
+      "accessed_on": "2026-12-28",
+      "is_primary": true,
+      "notes": "Universitet vakillari 99/390 natijani e’lon qilgan."
+    },
+    {
+      "type": "official_results",
+      "title": "Rasmiy jamoalar hisobi",
+      "url": "https://board.xcpcio.com/icpc/51st/shanghai?group=official",
+      "publisher": "XCPCIO",
+      "accessed_on": "2026-12-28",
+      "is_primary": true,
+      "notes": "Musobaqadan tashqari qatnashgan 29 ta jamoa chiqarilganda 83-o‘rin."
+    }
+  ],
+  "results": [
+    {
+      "key": "icpc-shanghai-2026:team:1185815",
+      "team": {
+        "name": "Mi prishli ne za medaliyu",
+        "school": "Hong Kong University of Science and Technology",
+        "country_code": "HKG",
+        "roster": "Timur Kadirbergenov, Vladislav Possin, Sakhipov Amir",
+        "roster_slugs": [
+          "timur-kadirbergenov",
+          null,
+          null
+        ]
+      },
+      "rank": 99,
+      "score": 5,
+      "penalty_seconds": 54240,
+      "problem_results": ". . +1 + . . . +6 . . +12 +3 .",
+      "medal": "silver",
+      "category": "Rasmiy jamoalar orasida 83-o‘rin · A09-6",
+      "is_local": false,
+      "result_url": "https://board.xcpcio.com/icpc/51st/shanghai",
+      "order": 1
+    }
+  ]
+}

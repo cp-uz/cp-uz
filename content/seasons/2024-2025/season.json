@@ -1,7 +1,7 @@
 {
   "slug": "2024-2025",
   "title": "2024–2025 sport dasturlash mavsumi",
-  "summary": "IOI va EGOI saralashlari, shuningdek O‘zbekiston qatnashgan IZhO 2025, KhIMIO 2025, APIO 2025, EGOI 2025 va IOI 2025 xalqaro finallarining tekshirilgan arxivi.",
+  "summary": "O‘zbekiston qatnashgan InfO(1)Cup, IZhO, KhIMIO, APIO, EGOI va IOI 2025 natijalari hamda terma jamoa saralashlari.",
   "start_date": "2024-09-01",
   "end_date": "2025-08-31",
   "publication_status": "published",
@@ -62,6 +62,17 @@
       "line_style": "solid",
       "icon": "solar:code-square-linear",
       "order": 50,
+      "is_visible": true
+    },
+    {
+      "code": "unofficial",
+      "title": "Muhim norasmiy musobaqalar",
+      "description": "Davlat saralash tizimiga kirmaydigan, ammo sport dasturlash rivoji uchun muhim musobaqalar.",
+      "kind": "unofficial",
+      "color": "purple",
+      "line_style": "dashed",
+      "icon": "solar:star-ring-linear",
+      "order": 60,
       "is_visible": true
     }
   ],

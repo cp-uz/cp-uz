@@ -242,7 +242,12 @@
         "name": "DP... What's DP?",
         "country_code": "UZB",
         "school": "Samarkand Branch of the Tashkent University of Information Technologies",
-        "roster": "Maqsud Baxriddinov, Fakhriddin Makhmadiyorov, Azimjon Yusufov"
+        "roster": "Maqsud Baxriddinov, Fakhriddin Makhmadiyorov, Azimjon Yusufov",
+        "roster_slugs": [
+          "maqsud-baxriddinov",
+          null,
+          null
+        ]
       },
       "rank": 9,
       "score": 4,

@@ -437,7 +437,12 @@
         "name": "Cloud",
         "country_code": "UZB",
         "school": "Samarkand Branch of the Tashkent University of Information Technologies",
-        "roster": "Azimjon Yusufov, Maqsud Baxriddinov, Shekhroz Nurliev"
+        "roster": "Azimjon Yusufov, Maqsud Baxriddinov, Shekhroz Nurliev",
+        "roster_slugs": [
+          null,
+          "maqsud-baxriddinov",
+          null
+        ]
       },
       "rank": 22,
       "score": 6,

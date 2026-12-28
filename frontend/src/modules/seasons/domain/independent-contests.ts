@@ -692,6 +692,32 @@ export const independentContests: IndependentContest[] = [
     ],
   },
   {
+    id: 'dg-contest-2023',
+    name: 'DG Contest 2023',
+    startDate: '2023-07-29',
+    location: 'Raqamli avlod · Onlayn',
+    source: 'https://t.me/digitalgeneration_uz/2077',
+    sourceLabel: 'G‘oliblar',
+    additionalSources: [
+      { url: 'https://t.me/digitalgeneration_uz/2074', label: 'Musobaqa e’loni' },
+    ],
+    results: [
+      { place: '1', name: 'Ilhombek Yusufov', prize: 'Mi Robot Vacuum-Mop 2 Lite' },
+      {
+        place: '2',
+        name: 'Davlatbek Mirokilov',
+        prize: 'Redragon MITRA klaviaturasi',
+        people: ['icpc-davlatbek-mirokilov'],
+      },
+      {
+        place: '3',
+        name: 'Maqsud Baxriddinov',
+        prize: 'Redragon Theseus quloqchini',
+        people: ['maqsud-baxriddinov'],
+      },
+    ],
+  },
+  {
     id: 'pottosin-2022',
     name: 'Pottosin olimpiadasi 2022 · Final',
     startDate: '2022-11-19',
@@ -822,6 +848,7 @@ export const independentContests: IndependentContest[] = [
       {
         place: '2',
         name: 'Maqsud Baxriddinov',
+        people: ['maqsud-baxriddinov'],
         detail: '6 ta masala · 60 ball',
       },
       {
@@ -954,6 +981,7 @@ export const independentContests: IndependentContest[] = [
       {
         place: '1',
         name: 'Maqsud Baxriddinov',
+        people: ['maqsud-baxriddinov'],
         division: 'O‘quvchilar',
         detail: 'Umumiy 10-o‘rin · 5 ta masala · 677 daq.',
       },

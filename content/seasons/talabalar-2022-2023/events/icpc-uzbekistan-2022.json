@@ -186,7 +186,12 @@
         "name": "MAAc",
         "country_code": "UZB",
         "school": "Samarkand Branch of the Tashkent University of Information Technologies",
-        "roster": "Azimjon Yusufov, Akbar Abdullayev, Maqsud Baxriddinov"
+        "roster": "Azimjon Yusufov, Akbar Abdullayev, Maqsud Baxriddinov",
+        "roster_slugs": [
+          null,
+          null,
+          "maqsud-baxriddinov"
+        ]
       },
       "rank": 6,
       "score": 8,

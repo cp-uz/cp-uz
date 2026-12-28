@@ -1,0 +1,112 @@
+{
+  "code": "KHIMIO-TJ",
+  "slug": "khimio-tj-2025",
+  "title": "KhIMIO TJ 2025 — Umar Xayyom xalqaro olimpiadasi",
+  "short_title": "KhIMIO TJ 2025",
+  "summary": "Dushanbeda O‘zbekiston informatika jamoasi ikkita oltin, bitta kumush medal va bitta faxriy yorliq oldi.",
+  "description": "Tojikistonda ilk bor Umar Xayyom nomidagi xalqaro matematika va informatika olimpiadasi o‘tkazildi. Informatikadan Humoyun Abduraupov va Shahruz Erkinov oltin, Jahonali Xaydaraliyev kumush medal oldi. Ozodbek Xaydaraliyev faxriy yorliq bilan taqdirlandi.\n\nO‘zbekiston terma jamoasi e’lonida ishtirokchilarning o‘rinlari va ballari keltirilmagan.",
+  "type": "unofficial",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "range",
+  "start_date": "2025-11-05",
+  "end_date": "2025-11-10",
+  "date_label": "5–10-noyabr, 2025",
+  "timezone": "Asia/Dushanbe",
+  "location": "Dushanbe, Tojikiston",
+  "venue": "",
+  "mode": "onsite",
+  "platform": "",
+  "organizer": "Tojikiston Respublikasi Ta’lim va fan vazirligi",
+  "eligibility": "Ishtirokchi mamlakatlarning maktab o‘quvchilaridan tuzilgan terma jamoalari.",
+  "is_featured": false,
+  "order": 22,
+  "route_memberships": [
+    {
+      "route_code": "unofficial",
+      "order": 5,
+      "label": "KhIMIO TJ",
+      "node_style": "default"
+    }
+  ],
+  "resources": [
+    {
+      "type": "results",
+      "title": "Informatika bo‘yicha sovrindorlar",
+      "url": "https://gov.uz/oz/ima/news/view/103770",
+      "is_official": true,
+      "order": 10
+    },
+    {
+      "type": "official_page",
+      "title": "Terma jamoa natijalari",
+      "url": "https://t.me/olympcenteruz/7910",
+      "is_official": true,
+      "order": 20
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "Umar Xayyom olimpiadasi sovrindorlari",
+      "url": "https://gov.uz/oz/ima/news/view/103770",
+      "publisher": "Ixtisoslashtirilgan ta’lim muassasalari agentligi",
+      "accessed_on": "2026-12-28",
+      "is_primary": true,
+      "notes": "Faqat informatika yo‘nalishidagi mukofotlar olindi."
+    },
+    {
+      "type": "official_results",
+      "title": "O‘zbekiston terma jamoasi natijalari",
+      "url": "https://t.me/olympcenteruz/7910",
+      "publisher": "Fan olimpiadalari markazi",
+      "accessed_on": "2026-12-28",
+      "is_primary": true,
+      "notes": "Informatika bo‘yicha uchta medal va bitta faxriy yorliq."
+    },
+    {
+      "type": "organizer",
+      "title": "Terma jamoaning Dushanbega jo‘nashi",
+      "url": "https://t.me/olympcenteruz/7903",
+      "publisher": "Fan olimpiadalari markazi",
+      "accessed_on": "2026-12-28",
+      "is_primary": true,
+      "notes": "Olimpiada 5–10-noyabr kunlari bo‘lib o‘tdi."
+    }
+  ],
+  "results": [
+    {
+      "key": "KHIMIO-TJ:participant:humoyun-abduraufov",
+      "participant": "humoyun-abduraufov",
+      "medal": "gold",
+      "is_local": true,
+      "result_url": "https://gov.uz/oz/ima/news/view/103770",
+      "order": 1
+    },
+    {
+      "key": "KHIMIO-TJ:participant:shahruz-erkinov",
+      "participant": "shahruz-erkinov",
+      "medal": "gold",
+      "is_local": true,
+      "result_url": "https://gov.uz/oz/ima/news/view/103770",
+      "order": 2
+    },
+    {
+      "key": "KHIMIO-TJ:participant:jahonali-xaydaraliyev",
+      "participant": "jahonali-xaydaraliyev",
+      "medal": "silver",
+      "is_local": true,
+      "result_url": "https://gov.uz/oz/ima/news/view/103770",
+      "order": 3
+    },
+    {
+      "key": "KHIMIO-TJ:participant:ozodbek-xaydaraliyev",
+      "participant": "ozodbek-xaydaraliyev",
+      "medal": "honourable_mention",
+      "is_local": true,
+      "result_url": "https://gov.uz/oz/ima/news/view/103770",
+      "order": 4
+    }
+  ]
+}

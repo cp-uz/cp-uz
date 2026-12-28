@@ -205,7 +205,12 @@
         "name": "Asteroids",
         "country_code": "UZB",
         "school": "NewUU",
-        "roster": "Anvarov, Baxriddinov, Inoyatov"
+        "roster": "Anvarov, Baxriddinov, Inoyatov",
+        "roster_slugs": [
+          null,
+          "maqsud-baxriddinov",
+          null
+        ]
       },
       "rank": 177,
       "score": 3,
