@@ -378,7 +378,7 @@ export default function ProblemPage() {
             component="aside"
             variant="outlined"
             sx={{
-              top: 88,
+              top: 16,
               p: 2.5,
               display: { xs: 'none', xl: 'block' },
               maxHeight: 'calc(100vh - 112px)',

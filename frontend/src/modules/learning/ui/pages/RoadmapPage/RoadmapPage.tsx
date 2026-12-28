@@ -137,7 +137,7 @@ export default function RoadmapPage() {
               sx={{
                 display: { xs: 'none', md: 'block' },
                 position: 'sticky',
-                top: 96,
+                top: 24,
                 maxHeight: 'calc(100vh - 115px)',
                 overflowY: 'auto',
                 pr: 3,

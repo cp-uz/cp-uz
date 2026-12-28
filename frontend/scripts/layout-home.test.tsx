@@ -157,6 +157,15 @@ describe('extracted layout interactions', () => {
     expect(screen.getByTestId('settings').textContent).toBe('light:18');
   });
 
+  it('keeps the header outside the scrolling region shared by the main content and footer', () => {
+    render(<LearningLayout>Content</LearningLayout>, { wrapper: Wrapper });
+    const page = screen.getByRole('region', { name: 'Sahifa mazmuni' });
+    expect(page.tabIndex).toBe(0);
+    expect(page.contains(screen.getByRole('banner'))).toBe(false);
+    expect(page.contains(screen.getByRole('main'))).toBe(true);
+    expect(page.contains(screen.getByRole('contentinfo'))).toBe(true);
+  });
+
   it('preserves the active page action while an anonymous visitor becomes a guest', () => {
     function Page() {
       const [started, setStarted] = React.useState(false);

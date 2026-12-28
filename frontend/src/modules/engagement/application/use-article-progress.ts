@@ -1,6 +1,7 @@
 import type { EngagementStore } from './engagement-store';
 
 import { useState, useEffect, useCallback } from 'react';
+import { getPageScrollElement } from 'shared/lib/page-scroll';
 
 import { engagementStore } from './engagement-service';
 import { useEngagementState } from './use-local-storage-list';
@@ -23,14 +24,15 @@ export function useArticleProgress(
 
   useEffect(() => {
     let frame = 0;
+    const page = getPageScrollElement();
+    const target = page ?? window;
     const measure = (save: boolean) => {
       const main = document.getElementById('reader-content');
       if (!main) return;
-      const top = main.getBoundingClientRect().top + window.scrollY;
-      const available = Math.max(1, main.offsetHeight - window.innerHeight);
-      const percent = Math.round(
-        Math.max(0, Math.min(100, ((window.scrollY - top) / available) * 100))
-      );
+      const viewportTop = page?.getBoundingClientRect().top ?? 0;
+      const distance = viewportTop - main.getBoundingClientRect().top;
+      const available = Math.max(1, main.offsetHeight - (page?.clientHeight ?? window.innerHeight));
+      const percent = Math.round(Math.max(0, Math.min(100, (distance / available) * 100)));
       let heading = headings[0]?.id ?? '';
       headings.forEach((item) => {
         const element = document.getElementById(item.id);
@@ -57,10 +59,10 @@ export function useArticleProgress(
       });
     };
     measure(false);
-    window.addEventListener('scroll', onScroll, { passive: true });
+    target.addEventListener('scroll', onScroll, { passive: true });
     return () => {
       window.cancelAnimationFrame(frame);
-      window.removeEventListener('scroll', onScroll);
+      target.removeEventListener('scroll', onScroll);
     };
   }, [
     articleKey,

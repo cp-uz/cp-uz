@@ -1,19 +1,22 @@
-import { useRef, useState, useEffect, useCallback } from 'react';
+import { useRef, useState, useEffect } from 'react';
+
+import { getPageScrollElement } from '../lib/page-scroll';
 
 export function useScrollOffsetTop(offset = 0) {
   const elementRef = useRef<HTMLElement | null>(null);
   const [offsetTop, setOffsetTop] = useState(false);
 
-  const update = useCallback(() => {
-    const threshold = elementRef.current ? elementRef.current.offsetTop - offset : offset;
-    setOffsetTop(window.scrollY > threshold);
-  }, [offset]);
-
   useEffect(() => {
+    const page = getPageScrollElement();
+    const target = page ?? window;
+    const update = () => {
+      const threshold = elementRef.current ? elementRef.current.offsetTop - offset : offset;
+      setOffsetTop((page?.scrollTop ?? window.scrollY) > threshold);
+    };
     update();
-    window.addEventListener('scroll', update, { passive: true });
-    return () => window.removeEventListener('scroll', update);
-  }, [update]);
+    target.addEventListener('scroll', update, { passive: true });
+    return () => target.removeEventListener('scroll', update);
+  }, [offset]);
 
   return { elementRef, offsetTop };
 }

@@ -135,7 +135,7 @@ export default function GlossaryPage() {
             aria-label="Inglizcha bosh harflar"
             sx={{
               position: { md: 'sticky' },
-              top: 'var(--layout-header-desktop-height)',
+              top: 0,
               zIndex: 1,
               bgcolor: 'background.default',
               mt: { xs: 2, md: 3 },

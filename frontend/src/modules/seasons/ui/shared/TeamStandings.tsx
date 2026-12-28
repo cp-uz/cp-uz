@@ -232,13 +232,7 @@ export function TeamStandings({ event, selected, onSelect, onMember }: Standings
         }}
       >
         <Box>
-          <Typography
-            component="h2"
-            variant="h5"
-            ref={header}
-            tabIndex={-1}
-            sx={{ scrollMarginTop: 96 }}
-          >
+          <Typography component="h2" variant="h5" ref={header} tabIndex={-1}>
             {event.code === 'ICPC-WF' ? 'Jahon finalidagi natija' : 'Jamoalar natijalari'}
             {event.code !== 'ICPC-WF' && (
               <Box

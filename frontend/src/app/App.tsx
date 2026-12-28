@@ -4,6 +4,7 @@ import { ProgressBar } from 'shared/ui/ProgressBar';
 import { matchPath, useLocation } from 'react-router';
 import { themeConfig, ThemeProvider } from 'app/theme';
 import { appRoutes, appRoutePatterns } from 'shared/config';
+import { getPageScrollElement } from 'shared/lib/page-scroll';
 import { useRef, useState, useEffect, useLayoutEffect } from 'react';
 import { defaultSettings, SettingsProvider } from 'app/providers/settings';
 import { LoadingScreen, readBootLoadingFactIndex } from 'shared/ui/LoadingScreen';
@@ -37,7 +38,7 @@ export default function App({ children }: AppProps) {
     : pathname;
 
   useLayoutEffect(() => {
-    window.scrollTo({ top: 0, behavior: 'instant' });
+    (getPageScrollElement() ?? window).scrollTo({ top: 0, behavior: 'instant' });
   }, [scrollKey]);
 
   return (

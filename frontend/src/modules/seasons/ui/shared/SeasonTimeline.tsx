@@ -117,7 +117,7 @@ export function SeasonMonthRail({ groups, selectedMonth }: SeasonMonthRailProps)
     <Box
       component="nav"
       aria-label="Mavsum oylari"
-      sx={{ position: 'sticky', top: 96, alignSelf: 'start' }}
+      sx={{ position: 'sticky', top: 24, alignSelf: 'start' }}
     >
       <Typography variant="subtitle2">Oylar</Typography>
       <Stack spacing={0.25} sx={{ mt: 1.25 }}>
@@ -327,7 +327,7 @@ export function SeasonTimeline({ season, selectedMonth, selectedEventSlug }: Sea
 
       <Box
         sx={{
-          top: { xs: 64, md: 72 },
+          top: 0,
           zIndex: 3,
           mx: { xs: -2, md: 0 },
           position: 'sticky',
@@ -438,7 +438,7 @@ export function SeasonTimeline({ season, selectedMonth, selectedEventSlug }: Sea
                   zIndex: 1,
                   height: 30,
                   position: 'absolute',
-                  scrollMarginTop: 148,
+                  scrollMarginTop: 76,
                   pointerEvents: 'none',
                 }}
               >

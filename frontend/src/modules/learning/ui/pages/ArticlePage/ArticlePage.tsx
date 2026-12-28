@@ -454,7 +454,7 @@ function ArticleReader({
             component="aside"
             sx={{
               position: 'sticky',
-              top: 88,
+              top: 16,
               alignSelf: 'start',
               maxHeight: 'calc(100vh - 112px)',
               display: { xs: 'none', md: 'flex' },
@@ -783,7 +783,7 @@ function ArticleReader({
             component="aside"
             sx={{
               position: 'sticky',
-              top: 88,
+              top: 16,
               alignSelf: 'start',
               display: { xs: 'none', md: 'block' },
             }}

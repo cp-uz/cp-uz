@@ -1,4 +1,5 @@
 import { lazy, Suspense } from 'react';
+import { pageScrollId } from 'shared/lib/page-scroll';
 import { AlgorithmBackdrop } from 'shared/ui/AlgorithmVisual';
 import { EngagementSyncStatus } from 'modules/engagement/sync-status';
 
@@ -28,16 +29,15 @@ const GuestUpgradeDialog = lazy(() =>
 export function LearningLayout({ children }: { children: React.ReactNode }) {
   const controls = useLearningLayout();
   return (
-    <LayoutSection
-      headerSection={<LearningHeader controls={controls} />}
-      footerSection={<LearningFooter />}
-      sx={{ minHeight: '100vh' }}
-    >
-      <MainSection id="main-content" sx={{ position: 'relative', isolation: 'isolate' }}>
-        <AlgorithmBackdrop />
-        <EngagementSyncStatus />
-        {children}
-      </MainSection>
+    <LayoutSection headerSection={<LearningHeader controls={controls} />} sx={{ height: '100dvh' }}>
+      <div id={pageScrollId} role="region" aria-label="Sahifa mazmuni" tabIndex={0}>
+        <MainSection id="main-content" sx={{ position: 'relative', isolation: 'isolate' }}>
+          <AlgorithmBackdrop />
+          <EngagementSyncStatus />
+          {children}
+        </MainSection>
+        <LearningFooter />
+      </div>
       <Suspense fallback={null}>
         {controls.mobileOpen && <MobileNavigation controls={controls} />}
         {controls.identityAnchorEl && <AccountMenu controls={controls} />}

@@ -242,7 +242,6 @@ export default function IndependentPage() {
                   id={contest.id}
                   sx={{
                     gridColumn: contest.results.some((row) => row.division) ? '1 / -1' : undefined,
-                    scrollMarginTop: 96,
                     display: 'flex',
                     flexDirection: 'column',
                     border: 1,

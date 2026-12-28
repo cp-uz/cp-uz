@@ -181,7 +181,7 @@ export default function SeasonPage() {
               component="aside"
               aria-label="Tanlangan musobaqa tafsilotlari"
               sx={{
-                top: 92,
+                top: 20,
                 p: 2.5,
                 maxHeight: 'calc(100vh - 116px)',
                 display: { xs: 'none', md: 'block' },

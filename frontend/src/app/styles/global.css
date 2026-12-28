@@ -8,22 +8,29 @@
 *************************************** */
 html {
   height: 100%;
-  /* Keep the viewport width steady while routes load. MUI locks this scroller for dialogs. */
-  overflow-y: scroll;
   scroll-behavior: smooth;
-  scroll-padding-top: 96px;
+  scroll-padding-top: 24px;
   -webkit-overflow-scrolling: touch;
 }
 
-/* Keep the native page scroller for anchors, reading progress and scroll restoration. */
-html:has(#main-content) {
-  --scroll-start: 64px;
+/* The header is outside the scrollport, including on browsers with overlay scrollbars. */
+html:has(#page-scroll) {
+  overflow: hidden;
 }
 
-@media (min-width: 900px) {
-  html:has(#main-content) {
-    --scroll-start: 72px;
-  }
+#page-scroll {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  overflow-y: auto;
+  scrollbar-gutter: stable;
+  scroll-padding-top: 24px;
+  scroll-behavior: smooth;
+}
+
+#root[aria-hidden='true'] #page-scroll {
+  overflow-y: hidden;
 }
 
 /* Keep the same 4px thumb and 8px hit area in pages, panels and dialogs. */
@@ -35,10 +42,6 @@ html:has(#main-content) {
 *::-webkit-scrollbar-track {
   background: transparent;
   margin: 3px;
-}
-
-html::-webkit-scrollbar-track:vertical {
-  margin-top: calc(var(--scroll-start, 0px) + 3px);
 }
 
 *::-webkit-scrollbar-thumb {
@@ -301,7 +304,8 @@ kbd,
 }
 
 @media (prefers-reduced-motion: reduce) {
-  html {
+  html,
+  #page-scroll {
     scroll-behavior: auto;
   }
 

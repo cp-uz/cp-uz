@@ -345,7 +345,7 @@ export function StudentSeason({ season, event }: Props) {
             aria-live="polite"
             sx={{
               p: selected ? 0 : 2.5,
-              top: 88,
+              top: 16,
               position: 'sticky',
               maxHeight: 'calc(100dvh - 104px)',
               overflowY: selected ? 'hidden' : 'auto',
