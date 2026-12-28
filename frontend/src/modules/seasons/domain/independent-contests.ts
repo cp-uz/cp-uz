@@ -19,7 +19,7 @@ export type IndependentContest = {
   location: string;
   source: string;
   sourceLabel?: string;
-  additionalSource?: { url: string; label: string };
+  additionalSources?: { url: string; label: string }[];
   standings?: string;
   team?: boolean;
   results: IndependentResult[];
@@ -431,12 +431,37 @@ export const independentContests: IndependentContest[] = [
     startDate: '2024-05-02',
     endDate: '2024-05-04',
     location: 'Toshkent · G‘alaba bog‘i · Mudofaa sohasida innovatsion texnologiyalar festivali',
-    source: 'https://t.me/tuituz_official/20301',
-    sourceLabel: 'TATU xabari',
-    additionalSource: { url: 'https://t.me/adu_uz/34213', label: 'ADU xabari' },
+    source: 'https://t.me/muimiuz/5269',
+    sourceLabel: 'O‘quvchilar natijalari',
+    additionalSources: [
+      { url: 'https://t.me/ictschooluz/12359', label: 'Al-Xorazmiy maktabi' },
+      { url: 'https://t.me/muimiuz/5268', label: 'Vaucher' },
+      { url: 'https://t.me/tuituz_official/20301', label: 'TATU xabari' },
+      { url: 'https://t.me/adu_uz/34213', label: 'ADU xabari' },
+    ],
     results: [
-      { place: '2', name: 'TATU vakili', detail: 'Universitet xabarida ismi berilmagan' },
       {
+        division: 'O‘quvchilar',
+        place: '1',
+        name: 'Asilbek Sunnatov',
+        people: ['asilbek-sunnatov'],
+      },
+      {
+        division: 'O‘quvchilar',
+        place: '2',
+        name: 'Javohir Toshtemirov',
+        people: ['javohir-toshtemirov'],
+        prize: '20 mln so‘mlik vaucher',
+      },
+      { division: 'O‘quvchilar', place: '3', name: 'Anasxon Komilov' },
+      {
+        division: 'Talabalar',
+        place: '2',
+        name: 'TATU vakili',
+        detail: 'Universitet xabarida ismi berilmagan',
+      },
+      {
+        division: 'Talabalar',
         name: 'Xusanboy Sobirjonov',
         nomination: 'Dasturlash bo‘yicha faol ishtirokchi',
         detail: 'Andijon davlat universiteti',

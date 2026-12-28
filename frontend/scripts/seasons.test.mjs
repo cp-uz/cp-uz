@@ -760,7 +760,17 @@ test('MSITF programming results link only named winners to profiles', () => {
   assert.equal(winner('shohruh-rahmatillayev').place, '1');
   assert.equal(winner('icpc-davlatbek-mirokilov').place, '2');
   const festival = independentSchedule('2023-2024').contests.find((c) => c.id === 'msitf-2024');
-  const [tatu, adu] = festival.results;
+  const school = festival.results.filter((row) => row.division === 'O‘quvchilar');
+  assert.deepEqual(school.map((row) => [row.place, row.name]), [
+    ['1', 'Asilbek Sunnatov'],
+    ['2', 'Javohir Toshtemirov'],
+    ['3', 'Anasxon Komilov'],
+  ]);
+  assert.equal(school[1].prize, '20 mln so‘mlik vaucher');
+  for (const slug of ['asilbek-sunnatov', 'javohir-toshtemirov']) {
+    assert.ok(independentResults(slug).some(({ contest }) => contest.id === festival.id));
+  }
+  const [tatu, adu] = festival.results.filter((row) => row.division === 'Talabalar');
   assert.equal(tatu.place, '2');
   assert.equal(tatu.people, undefined);
   assert.ok(adu.nomination);

@@ -304,18 +304,19 @@ export default function IndependentPage() {
                     >
                       {contest.sourceLabel ?? 'Manba'}
                     </Button>
-                    {contest.additionalSource && (
+                    {contest.additionalSources?.map((source) => (
                       <Button
-                        href={contest.additionalSource.url}
+                        key={source.url}
+                        href={source.url}
                         target="_blank"
                         rel="noreferrer"
                         size="small"
                         color="inherit"
                         endIcon={<UiIcon icon="solar:arrow-right-up-linear" width={16} />}
                       >
-                        {contest.additionalSource.label}
+                        {source.label}
                       </Button>
-                    )}
+                    ))}
                   </Stack>
                 </Box>
               ))}

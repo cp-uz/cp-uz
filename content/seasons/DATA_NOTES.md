@@ -607,4 +607,7 @@ hisoblanmaydi. Asosiy manbalar [IOI natijalari](https://stats.ioinformatics.org/
   [TATU 2025-yilgi xabarda](https://tuit.uz/en/post/tatu-talabalari-msitf-2025-da-rekord-natijalarni-qayd-etdi)
   1- va 2-o‘rin sohiblarini ko‘rsatgan. [2024-yilgi xabarda](https://t.me/tuituz_official/20301)
   2-o‘rin egasining ismi keltirilmagani sababli natija profilga bog‘lanmadi.
-  [ADU talabasining nominatsiyasi](https://t.me/adu_uz/34213) o‘rinsiz berildi.
+  [ADU talabasining nominatsiyasi](https://t.me/adu_uz/34213) uchun o‘rin ko‘rsatilmagan.
+  [Mirzo Ulug‘bek](https://t.me/muimiuz/5269) va [Muhammad al-Xorazmiy](https://t.me/ictschooluz/12359)
+  maktablari tasdiqlagan o‘quvchilar natijalari talabalar natijalaridan alohida berildi.
+  [20 mln so‘mlik vaucher](https://t.me/muimiuz/5268) Javohir Toshtemirovga berilgan.
