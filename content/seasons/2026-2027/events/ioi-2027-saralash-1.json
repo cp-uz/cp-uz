@@ -3,11 +3,11 @@
   "slug": "ioi-2027-saralash-1",
   "title": "IOI 2027 saralashi — I bosqich",
   "short_title": "IOI saralash I",
-  "summary": "IOI 2027 uchun birinchi saralash 1-dekabr kuni 10:00–15:00 da o‘tkaziladi.",
-  "description": "Xalqaro olimpiadalarga nomzodlarni saralashning informatika bo‘yicha birinchi bosqichi 2026-yil 1-dekabr kuni 10:00–15:00 da (Toshkent vaqti) o‘tkaziladi. Jadvalda 9–11-sinflar uchun besh soat ajratilgan.",
+  "summary": "258 nafar o‘quvchidan 25 nafari II bosqichga o‘tdi. To‘rt ishtirokchi 700 ball to‘pladi.",
+  "description": "1-dekabr kuni o‘quvchilar besh soatda yettita masala ustida ishladi. Jahonali Xaydaraliyev, Humoyun Abduraupov, Jahongirshoh Avazxonov va Sardor Salimov barcha masalalarni to‘liq yechdi. Keyingi bosqichga o‘tganlar orasida eng past natija 437 ball bo‘ldi. Quyida II bosqichga o‘tganlar rasmiy jadval tartibida berilgan.",
   "type": "selection",
   "publication_status": "published",
-  "event_status": "scheduled",
+  "event_status": "completed",
   "verification_status": "verified",
   "date_precision": "day",
   "start_date": "2026-12-01",
@@ -15,8 +15,8 @@
   "timezone": "Asia/Tashkent",
   "location": "O‘zbekiston hududlari",
   "venue": "",
-  "mode": "tba",
-  "platform": "",
+  "mode": "onsite",
+  "platform": "RoboContest",
   "organizer": "Fan olimpiadalari markazi",
   "eligibility": "Saralash talablariga mos 9–11-sinf o‘quvchilari.",
   "grade_min": 9,
@@ -32,6 +32,48 @@
     }
   ],
   "resources": [
+    {
+      "type": "results",
+      "title": "Yakuniy natijalar va masalalar bo‘yicha ballar",
+      "url": "https://sites.google.com/view/informsaralash",
+      "is_official": true,
+      "order": 1
+    },
+    {
+      "type": "scoreboard",
+      "title": "RoboContest jadvali",
+      "url": "https://robocontest.uz/olympiads/4261/public-results",
+      "is_official": true,
+      "order": 2
+    },
+    {
+      "type": "results",
+      "title": "Yakuniy natijalar va masalalar bo‘yicha ballar",
+      "url": "https://sites.google.com/view/informsaralash",
+      "is_official": true,
+      "order": 1
+    },
+    {
+      "type": "scoreboard",
+      "title": "RoboContest jadvali",
+      "url": "https://robocontest.uz/olympiads/4261/public-results",
+      "is_official": true,
+      "order": 2
+    },
+    {
+      "type": "results",
+      "title": "Yakuniy natijalar va masalalar bo‘yicha ballar",
+      "url": "https://sites.google.com/view/informsaralash",
+      "is_official": true,
+      "order": 1
+    },
+    {
+      "type": "scoreboard",
+      "title": "RoboContest jadvali",
+      "url": "https://robocontest.uz/olympiads/4261/public-results",
+      "is_official": true,
+      "order": 2
+    },
     {
       "type": "schedule",
       "title": "IOI I saralashi — rasmiy reja-grafik",
@@ -65,7 +107,389 @@
       "accessed_on": "2026-11-23",
       "is_primary": true,
       "notes": "E’lon birinchi saralash bosqichini 2026–2027 o‘quv yilidagi terma jamoalar sikliga bog‘laydi."
+    },
+    {
+      "type": "official_announcement",
+      "title": "IOI 2027 saralashining I bosqichi",
+      "url": "https://t.me/olympcenteruz/11921",
+      "publisher": "Fan olimpiadalari markazi",
+      "accessed_on": "2026-12-28",
+      "is_primary": true,
+      "notes": "Sinov kuni va RoboContest natijalar jadvali."
+    },
+    {
+      "type": "official_results",
+      "title": "Yakuniy natijalar e’loni",
+      "url": "https://t.me/olympcenteruz/12205",
+      "publisher": "Fan olimpiadalari markazi",
+      "accessed_on": "2026-12-28",
+      "is_primary": true,
+      "notes": "Markaz e’lon qilgan yakuniy jadvalga havola."
+    },
+    {
+      "type": "official_results",
+      "title": "I bosqichning yakuniy jadvali",
+      "url": "https://sites.google.com/view/informsaralash",
+      "publisher": "Fan olimpiadalari markazi",
+      "accessed_on": "2026-12-28",
+      "is_primary": true,
+      "notes": "258 ishtirokchidan keyingi bosqichga o‘tgan 25 nafar o‘quvchi. O‘rinlar rasmiy jadvaldagi tartib raqamiga mos."
+    },
+    {
+      "type": "official_announcement",
+      "title": "IOI 2027 saralashining I bosqichi",
+      "url": "https://t.me/olympcenteruz/11921",
+      "publisher": "Fan olimpiadalari markazi",
+      "accessed_on": "2026-12-28",
+      "is_primary": true,
+      "notes": "Sinov kuni va RoboContest natijalar jadvali."
+    },
+    {
+      "type": "official_results",
+      "title": "Yakuniy natijalar e’loni",
+      "url": "https://t.me/olympcenteruz/12205",
+      "publisher": "Fan olimpiadalari markazi",
+      "accessed_on": "2026-12-28",
+      "is_primary": true,
+      "notes": "Markaz e’lon qilgan yakuniy jadvalga havola."
+    },
+    {
+      "type": "official_results",
+      "title": "I bosqichning yakuniy jadvali",
+      "url": "https://sites.google.com/view/informsaralash",
+      "publisher": "Fan olimpiadalari markazi",
+      "accessed_on": "2026-12-28",
+      "is_primary": true,
+      "notes": "258 ishtirokchidan keyingi bosqichga o‘tgan 25 nafar o‘quvchi. O‘rinlar rasmiy jadvaldagi tartib raqamiga mos."
+    },
+    {
+      "type": "official_announcement",
+      "title": "IOI 2027 saralashining I bosqichi",
+      "url": "https://t.me/olympcenteruz/11921",
+      "publisher": "Fan olimpiadalari markazi",
+      "accessed_on": "2026-12-28",
+      "is_primary": true,
+      "notes": "Sinov kuni va RoboContest natijalar jadvali."
+    },
+    {
+      "type": "official_results",
+      "title": "Yakuniy natijalar e’loni",
+      "url": "https://t.me/olympcenteruz/12205",
+      "publisher": "Fan olimpiadalari markazi",
+      "accessed_on": "2026-12-28",
+      "is_primary": true,
+      "notes": "Markaz e’lon qilgan yakuniy jadvalga havola."
+    },
+    {
+      "type": "official_results",
+      "title": "I bosqichning yakuniy jadvali",
+      "url": "https://sites.google.com/view/informsaralash",
+      "publisher": "Fan olimpiadalari markazi",
+      "accessed_on": "2026-12-28",
+      "is_primary": true,
+      "notes": "258 ishtirokchidan keyingi bosqichga o‘tgan 25 nafar o‘quvchi. O‘rinlar rasmiy jadvaldagi tartib raqamiga mos."
     }
   ],
-  "results": []
+  "results": [
+    {
+      "key": "4:participant:jahonali-xaydaraliyev",
+      "participant": "jahonali-xaydaraliyev",
+      "rank": 1,
+      "score": 700,
+      "score_label": "700 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/informsaralash",
+      "order": 10,
+      "award_title": "IOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "4:participant:humoyun-abduraufov",
+      "participant": "humoyun-abduraufov",
+      "rank": 2,
+      "score": 700,
+      "score_label": "700 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/informsaralash",
+      "order": 20,
+      "award_title": "IOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "4:participant:jahongirshoh-avazxonov",
+      "participant": "jahongirshoh-avazxonov",
+      "rank": 3,
+      "score": 700,
+      "score_label": "700 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/informsaralash",
+      "order": 30,
+      "award_title": "IOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "4:participant:sardor-salimov",
+      "participant": "sardor-salimov",
+      "rank": 4,
+      "score": 700,
+      "score_label": "700 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/informsaralash",
+      "order": 40,
+      "award_title": "IOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "4:participant:shahruz-erkinov",
+      "participant": "shahruz-erkinov",
+      "rank": 5,
+      "score": 657,
+      "score_label": "657 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/informsaralash",
+      "order": 50,
+      "award_title": "IOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "4:participant:isamatdin-baybolov",
+      "participant": "isamatdin-baybolov",
+      "rank": 6,
+      "score": 657,
+      "score_label": "657 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/informsaralash",
+      "order": 60,
+      "award_title": "IOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "4:participant:muhammadqodir-muhammadov",
+      "participant": "muhammadqodir-muhammadov",
+      "rank": 7,
+      "score": 657,
+      "score_label": "657 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/informsaralash",
+      "order": 70,
+      "award_title": "IOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "4:participant:muhammadaziz-usmonov",
+      "participant": "muhammadaziz-usmonov",
+      "rank": 8,
+      "score": 609,
+      "score_label": "609 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/informsaralash",
+      "order": 80,
+      "award_title": "IOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "4:participant:asilbek-akhmatov",
+      "participant": "asilbek-akhmatov",
+      "rank": 9,
+      "score": 575,
+      "score_label": "575 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/informsaralash",
+      "order": 90,
+      "award_title": "IOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "4:participant:shahriyor-bakhtiyorov",
+      "participant": "shahriyor-bakhtiyorov",
+      "rank": 10,
+      "score": 542,
+      "score_label": "542 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/informsaralash",
+      "order": 100,
+      "award_title": "IOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "4:participant:gozal-nurilloyeva",
+      "participant": "gozal-nurilloyeva",
+      "rank": 11,
+      "score": 540,
+      "score_label": "540 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/informsaralash",
+      "order": 110,
+      "award_title": "IOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "4:participant:hojiakbar-obidjonov",
+      "participant": "hojiakbar-obidjonov",
+      "rank": 12,
+      "score": 518,
+      "score_label": "518 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/informsaralash",
+      "order": 120,
+      "award_title": "IOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "4:participant:behruzbek-rahimboev",
+      "participant": "behruzbek-rahimboev",
+      "rank": 13,
+      "score": 486,
+      "score_label": "486 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/informsaralash",
+      "order": 130,
+      "award_title": "IOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "4:participant:oysha-mirzatillayeva",
+      "participant": "oysha-mirzatillayeva",
+      "rank": 14,
+      "score": 483,
+      "score_label": "483 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/informsaralash",
+      "order": 140,
+      "award_title": "IOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "4:participant:umidjon-qobiljonov",
+      "participant": "umidjon-qobiljonov",
+      "rank": 15,
+      "score": 476,
+      "score_label": "476 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/informsaralash",
+      "order": 150,
+      "award_title": "IOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "4:participant:temurbek-ubaydullayev",
+      "participant": "temurbek-ubaydullayev",
+      "rank": 16,
+      "score": 463,
+      "score_label": "463 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/informsaralash",
+      "order": 160,
+      "award_title": "IOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "4:participant:rayxona-sanakulova",
+      "participant": "rayxona-sanakulova",
+      "rank": 17,
+      "score": 455,
+      "score_label": "455 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/informsaralash",
+      "order": 170,
+      "award_title": "IOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "4:participant:erkin-karimov",
+      "participant": "erkin-karimov",
+      "rank": 18,
+      "score": 455,
+      "score_label": "455 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/informsaralash",
+      "order": 180,
+      "award_title": "IOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "4:participant:dilmurod-olimov",
+      "participant": "dilmurod-olimov",
+      "rank": 19,
+      "score": 454,
+      "score_label": "454 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/informsaralash",
+      "order": 190,
+      "award_title": "IOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "4:participant:farhodjon-ergashov",
+      "participant": "farhodjon-ergashov",
+      "rank": 20,
+      "score": 447,
+      "score_label": "447 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/informsaralash",
+      "order": 200,
+      "award_title": "IOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "4:participant:nafisa-arslanova",
+      "participant": "nafisa-arslanova",
+      "rank": 21,
+      "score": 446,
+      "score_label": "446 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/informsaralash",
+      "order": 210,
+      "award_title": "IOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "4:participant:shohjahon-bazarov",
+      "participant": "shohjahon-bazarov",
+      "rank": 22,
+      "score": 446,
+      "score_label": "446 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/informsaralash",
+      "order": 220,
+      "award_title": "IOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "4:participant:timur-jalgasbaev",
+      "participant": "timur-jalgasbaev",
+      "rank": 23,
+      "score": 446,
+      "score_label": "446 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/informsaralash",
+      "order": 230,
+      "award_title": "IOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "4:participant:jamshidbek-rustamjonov",
+      "participant": "jamshidbek-rustamjonov",
+      "rank": 24,
+      "score": 440,
+      "score_label": "440 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/informsaralash",
+      "order": 240,
+      "award_title": "IOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "4:participant:akhmadjon-rustamov",
+      "participant": "akhmadjon-rustamov",
+      "rank": 25,
+      "score": 437,
+      "score_label": "437 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/informsaralash",
+      "order": 250,
+      "award_title": "IOI saralashining II bosqichiga o‘tgan"
+    }
+  ]
 }

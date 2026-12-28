@@ -3,8 +3,8 @@
   "slug": "asosiy-olimpiada-hududiy-2026",
   "title": "Asosiy olimpiada — hududiy bosqich",
   "short_title": "Hududiy bosqich",
-  "summary": "Informatika sinovlari 24, 25 va 27-noyabr kunlari o‘tkazildi. Toshkent shahrida 11-sinflar orasida Muhammadqodir Muhammadov 455 ball bilan g‘olib bo‘ldi.",
-  "description": "11-sinf (2-kurs) 24-noyabr, 10-sinf (1-kurs) 25-noyabr va 9-sinf 27-noyabr kuni qatnashdi. Har bir sinfga 4 soat vaqt berildi. 11-sinf hududiy sovrindorlari respublika bosqichiga yo‘l oladi. Jadvalda Toshkent shahri bo‘yicha 11-sinfning dastlabki ikki o‘rni keltirilgan.",
+  "summary": "2 303 nafar o‘quvchi ishtirok etdi. Navoiy va Namangan viloyatlaridan ikki o‘quvchi 500 ball to‘pladi.",
+  "description": "11-sinflar 24-noyabr, 10-sinflar 25-noyabr, 9-sinflar 27-noyabrda to‘rt soatlik sinovda qatnashdi. Respublika bo‘yicha o‘rtacha natija 45,6 ball bo‘ldi. Quyida Toshkent shahri sovrindorlari va maksimal ball olgan Sardor Salimov hamda Jahongirshoh Avazxonovning natijalari berilgan.",
   "type": "stage",
   "publication_status": "published",
   "event_status": "completed",
@@ -60,6 +60,13 @@
       "url": "https://robocontest.uz/olympiads/4204",
       "is_official": false,
       "order": 40
+    },
+    {
+      "type": "results",
+      "title": "Hududiy bosqich natijalari tahlili",
+      "url": "https://t.me/olympcenteruz/12195",
+      "is_official": true,
+      "order": 5
     }
   ],
   "sources": [
@@ -98,6 +105,51 @@
       "accessed_on": "2026-12-27",
       "is_primary": true,
       "notes": "Maktab e’lon qilgan natijalar. Boshqa hudud va sinflar kiritilmagan."
+    },
+    {
+      "type": "official_results",
+      "title": "Toshkent shahri · 10-sinf sovrindorlari",
+      "url": "https://t.me/ictschooluz/17823",
+      "publisher": "Muhammad al-Xorazmiy nomidagi ixtisoslashtirilgan maktab",
+      "accessed_on": "2026-12-28",
+      "is_primary": true,
+      "notes": "Dastlabki uch o‘rin va ballar."
+    },
+    {
+      "type": "official_results",
+      "title": "Toshkent shahri · 9-sinf sovrindorlari",
+      "url": "https://t.me/ictschooluz/17835",
+      "publisher": "Muhammad al-Xorazmiy nomidagi ixtisoslashtirilgan maktab",
+      "accessed_on": "2026-12-28",
+      "is_primary": true,
+      "notes": "Dastlabki uch o‘rin va ballar."
+    },
+    {
+      "type": "official_results",
+      "title": "Namangan · 11-sinf",
+      "url": "https://t.me/olympcenteruz/11804",
+      "publisher": "Fan olimpiadalari markazi",
+      "accessed_on": "2026-12-28",
+      "is_primary": true,
+      "notes": "Jahongirshoh Avazxonov 500 balldan 500 ball oldi."
+    },
+    {
+      "type": "official_results",
+      "title": "Informatika natijalari tahlili",
+      "url": "https://t.me/olympcenteruz/12195",
+      "publisher": "Fan olimpiadalari markazi",
+      "accessed_on": "2026-12-28",
+      "is_primary": true,
+      "notes": "2 443 nafar o‘quvchi ro‘yxatdan o‘tgan, 2 303 nafari qatnashgan. Ikki hududda maksimal natija qayd etilgan."
+    },
+    {
+      "type": "official_results",
+      "title": "Navoiy · 11-sinf",
+      "url": "https://t.me/navoiy_viloyat_mmtb/84376",
+      "publisher": "Navoiy viloyati ta’lim va ilm-fan boshqarmasi",
+      "accessed_on": "2026-12-28",
+      "is_primary": true,
+      "notes": "Sardor Salimov 500 balldan 500 ball oldi."
     }
   ],
   "results": [
@@ -124,6 +176,102 @@
       "is_local": true,
       "result_url": "https://t.me/ictschooluz/17824",
       "order": 20
+    },
+    {
+      "key": "3:participant:jahonali-xaydaraliyev",
+      "participant": "jahonali-xaydaraliyev",
+      "rank": 1,
+      "score": 423,
+      "score_label": "423 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://t.me/ictschooluz/17823",
+      "order": 30,
+      "category": "Toshkent shahri · 10-sinf"
+    },
+    {
+      "key": "3:participant:behruzbek-rahimboev",
+      "participant": "behruzbek-rahimboev",
+      "rank": 2,
+      "score": 415,
+      "score_label": "415 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://t.me/ictschooluz/17823",
+      "order": 40,
+      "category": "Toshkent shahri · 10-sinf"
+    },
+    {
+      "key": "3:participant:isamatdin-baybolov",
+      "participant": "isamatdin-baybolov",
+      "rank": 3,
+      "score": 355,
+      "score_label": "355 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://t.me/ictschooluz/17823",
+      "order": 50,
+      "category": "Toshkent shahri · 10-sinf"
+    },
+    {
+      "key": "3:participant:humoyun-abduraufov",
+      "participant": "humoyun-abduraufov",
+      "rank": 1,
+      "score": 467,
+      "score_label": "467 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://t.me/ictschooluz/17835",
+      "order": 60,
+      "category": "Toshkent shahri · 9-sinf"
+    },
+    {
+      "key": "3:participant:shahruz-erkinov",
+      "participant": "shahruz-erkinov",
+      "rank": 2,
+      "score": 429,
+      "score_label": "429 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://t.me/ictschooluz/17835",
+      "order": 70,
+      "category": "Toshkent shahri · 9-sinf"
+    },
+    {
+      "key": "3:participant:muhammadaziz-usmonov",
+      "participant": "muhammadaziz-usmonov",
+      "rank": 3,
+      "score": 276,
+      "score_label": "276 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://t.me/ictschooluz/17835",
+      "order": 80,
+      "category": "Toshkent shahri · 9-sinf"
+    },
+    {
+      "key": "3:participant:jahongirshoh-avazxonov",
+      "participant": "jahongirshoh-avazxonov",
+      "rank": 1,
+      "score": 500,
+      "score_label": "500 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://t.me/olympcenteruz/11804",
+      "order": 90,
+      "category": "Namangan viloyati · 11-sinf"
+    },
+    {
+      "key": "3:participant:sardor-salimov",
+      "participant": "sardor-salimov",
+      "rank": 1,
+      "score": 500,
+      "score_label": "500 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://t.me/navoiy_viloyat_mmtb/84376",
+      "order": 100,
+      "category": "Navoiy viloyati · 11-sinf"
     }
   ]
 }

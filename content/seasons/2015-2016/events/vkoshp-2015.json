@@ -1,0 +1,279 @@
+{
+  "code": "U1",
+  "slug": "vkoshp-2015",
+  "title": "VKOShP 2015 — maktab o‘quvchilari o‘rtasida jamoaviy dasturlash olimpiadasi",
+  "short_title": "VKOShP 2015 finali",
+  "summary": "O‘zbekistonning 12 ta jamoasi orasida eng yaxshi natija — 75-o‘rin.",
+  "description": "Umumiy jadvaldagi eng yuqori mahalliy natijani «WIUT akademik litseyi #1» qayd etdi. Jamoa 5 ta masalani yechib, 75-o‘rinni egalladi.",
+  "type": "unofficial",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "day",
+  "start_date": "2015-12-13",
+  "date_label": "13-dekabr, 2015",
+  "timezone": "Europe/Moscow",
+  "location": "Toshkent",
+  "mode": "onsite",
+  "organizer": "NERC / ITMO",
+  "eligibility": "Uch nafar maktab o‘quvchisidan iborat jamoalar.",
+  "is_featured": false,
+  "order": 46,
+  "route_memberships": [
+    {
+      "route_code": "unofficial",
+      "order": 10,
+      "node_style": "default",
+      "label": "U1"
+    }
+  ],
+  "resources": [
+    {
+      "type": "scoreboard",
+      "title": "Umumiy yakuniy jadval",
+      "url": "https://neerc.ifmo.ru/school/archive/2015-2016/ru-olymp-team-russia-2015-standings.html",
+      "is_official": true,
+      "order": 10
+    },
+    {
+      "type": "official_page",
+      "title": "Musobaqa materiallari",
+      "url": "https://neerc.ifmo.ru/school/archive/2015-2016.html#team-rus",
+      "is_official": true,
+      "order": 20
+    },
+    {
+      "type": "tasks",
+      "title": "Final masalalari (PDF)",
+      "url": "https://neerc.ifmo.ru/school/archive/2015-2016/ru-olymp-team-russia-2015-statements.pdf",
+      "is_official": true,
+      "order": 30
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "VKOShP 2015 yakuniy natijalari",
+      "url": "https://neerc.ifmo.ru/school/archive/2015-2016/ru-olymp-team-russia-2015-standings.html",
+      "publisher": "NERC / ITMO",
+      "accessed_on": "2026-12-28",
+      "is_primary": true,
+      "notes": "Jamoalar, o‘rinlar, masalalar va jarima vaqti rasmiy jadvaldan olindi."
+    },
+    {
+      "type": "organizer_archive",
+      "title": "VKOShP 2015 arxivi",
+      "url": "https://neerc.ifmo.ru/school/archive/2015-2016.html#team-rus",
+      "publisher": "NERC / ITMO",
+      "accessed_on": "2026-12-28",
+      "is_primary": true,
+      "notes": "Final sanasi va rasmiy materiallar."
+    }
+  ],
+  "results": [
+    {
+      "key": "U1:team:95d2ab35464e6aa4",
+      "team": {
+        "name": "WIUT akademik litseyi #1",
+        "country_code": "UZB",
+        "school": "Ташкент, АЛ при МВУТ #1",
+        "roster": "Рузиев, Ялалов, Бадалян"
+      },
+      "rank": 75,
+      "score": 5,
+      "penalty_seconds": 39960,
+      "problem_results": "+1 . . . . +1 +1 + +1 -19 -1",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/school/archive/2015-2016/ru-olymp-team-russia-2015-standings.html",
+      "order": 10,
+      "score_label": "5 ta masala"
+    },
+    {
+      "key": "U1:team:38c6ef83981d60bd",
+      "team": {
+        "name": "WIUT akademik litseyi #2",
+        "country_code": "UZB",
+        "school": "Ташкент, АЛ при МВУТ #2",
+        "roster": "Саидходжаев, Гармидер, Абдувалиев"
+      },
+      "rank": 103,
+      "score": 4,
+      "penalty_seconds": 37920,
+      "problem_results": "+ . . . . + +8 . +1 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/school/archive/2015-2016/ru-olymp-team-russia-2015-standings.html",
+      "order": 20,
+      "score_label": "4 ta masala"
+    },
+    {
+      "key": "U1:team:9e4c9929e4a29a59",
+      "team": {
+        "name": "Toshkent IT kasb-hunar kolleji",
+        "country_code": "UZB",
+        "school": "Ташкент, Профессиональный колледж ИТ",
+        "roster": "Валидов, Рахимов, Пак"
+      },
+      "rank": 120,
+      "score": 3,
+      "penalty_seconds": 17340,
+      "problem_results": "+ . . . . +2 +2 . -7 . -3",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/school/archive/2015-2016/ru-olymp-team-russia-2015-standings.html",
+      "order": 30,
+      "score_label": "3 ta masala"
+    },
+    {
+      "key": "U1:team:5c2850d73f692c9d",
+      "team": {
+        "name": "Toshkent IT kolleji #2",
+        "country_code": "UZB",
+        "school": "Ташкент, ТПКИТ #2",
+        "roster": "Кудратуллаев, Алиев, Нурмухамедова"
+      },
+      "rank": 138,
+      "score": 3,
+      "penalty_seconds": 29880,
+      "problem_results": "+1 . . . . +1 . . +4 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/school/archive/2015-2016/ru-olymp-team-russia-2015-standings.html",
+      "order": 40,
+      "score_label": "3 ta masala"
+    },
+    {
+      "key": "U1:team:ed323e46028f53ad",
+      "team": {
+        "name": "Navoiy konchilik kolleji",
+        "country_code": "UZB",
+        "school": "Навоий, Горный колледж",
+        "roster": "Васильев, Ковыляев, Мансуров"
+      },
+      "rank": 148,
+      "score": 3,
+      "penalty_seconds": 72780,
+      "problem_results": "+10 . . . . +13 +1 . -18 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/school/archive/2015-2016/ru-olymp-team-russia-2015-standings.html",
+      "order": 50,
+      "score_label": "3 ta masala"
+    },
+    {
+      "key": "U1:team:e9a7a4f356783714",
+      "team": {
+        "name": "WIUT akademik litseyi #4",
+        "country_code": "UZB",
+        "school": "Ташкент, АЛ при МВУТ #4",
+        "roster": "Салиев, Менаджиев, Саидов"
+      },
+      "rank": 162,
+      "score": 2,
+      "penalty_seconds": 13560,
+      "problem_results": "+3 . . . . +1 -3 . -8 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/school/archive/2015-2016/ru-olymp-team-russia-2015-standings.html",
+      "order": 60,
+      "score_label": "2 ta masala"
+    },
+    {
+      "key": "U1:team:3f667c998e6f05ea",
+      "team": {
+        "name": "SamISI 1-akademik litseyi",
+        "country_code": "UZB",
+        "school": "Самарканд, 1 АЛ при СамИЭС",
+        "roster": "Абдуллаев, Бахтиёров, Гуломов"
+      },
+      "rank": 171,
+      "score": 2,
+      "penalty_seconds": 16380,
+      "problem_results": "+4 . . . . + -6 . -3 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/school/archive/2015-2016/ru-olymp-team-russia-2015-standings.html",
+      "order": 70,
+      "score_label": "2 ta masala"
+    },
+    {
+      "key": "U1:team:298ed817124d6922",
+      "team": {
+        "name": "WIUT akademik litseyi #3",
+        "country_code": "UZB",
+        "school": "Ташкент, АЛ при МВУТ #3",
+        "roster": "Холматов, Тен, Пак"
+      },
+      "rank": 180,
+      "score": 2,
+      "penalty_seconds": 20040,
+      "problem_results": "+3 . . . -5 +2 -1 . -10 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/school/archive/2015-2016/ru-olymp-team-russia-2015-standings.html",
+      "order": 80,
+      "score_label": "2 ta masala"
+    },
+    {
+      "key": "U1:team:2e06c6ff944ef6e2",
+      "team": {
+        "name": "SamISI 2-akademik litseyi",
+        "country_code": "UZB",
+        "school": "Самарканд, 2 АЛ при СамИЭС",
+        "roster": "Мухамедов, Аллаёров, Шодиев"
+      },
+      "rank": 186,
+      "score": 2,
+      "penalty_seconds": 34680,
+      "problem_results": "+9 . . . . +5 . . -6 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/school/archive/2015-2016/ru-olymp-team-russia-2015-standings.html",
+      "order": 90,
+      "score_label": "2 ta masala"
+    },
+    {
+      "key": "U1:team:30eb8dba1b0175a5",
+      "team": {
+        "name": "Toshkent IT kolleji #4",
+        "country_code": "UZB",
+        "school": "Ташкент, ТПКИТ #4",
+        "roster": "Исламов, Моршнев, Вахабов"
+      },
+      "rank": 190,
+      "score": 1,
+      "penalty_seconds": 4860,
+      "problem_results": "-2 . . . . +1 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/school/archive/2015-2016/ru-olymp-team-russia-2015-standings.html",
+      "order": 100,
+      "score_label": "1 ta masala"
+    },
+    {
+      "key": "U1:team:6ee398c2369aabe0",
+      "team": {
+        "name": "Toshkent IT kolleji #3",
+        "country_code": "UZB",
+        "school": "Ташкент, ТПКИТ #3",
+        "roster": "Сапаев, Шоумаров, Ким"
+      },
+      "rank": 196,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": ". . . . . -4 -5 . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/school/archive/2015-2016/ru-olymp-team-russia-2015-standings.html",
+      "order": 110,
+      "score_label": "0 ta masala"
+    },
+    {
+      "key": "U1:team:3e07ddfc2e144259",
+      "team": {
+        "name": "O‘zDJTU 2-akademik litseyi",
+        "country_code": "UZB",
+        "school": "Ташкент, УзГУМЯ, АЛ 2",
+        "roster": "Аширматов, Хакимов, Мавлян-Ходжаев"
+      },
+      "rank": 196,
+      "score": 0,
+      "penalty_seconds": 0,
+      "problem_results": "-1 . . . . -9 . . -2 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/school/archive/2015-2016/ru-olymp-team-russia-2015-standings.html",
+      "order": 120,
+      "score_label": "0 ta masala"
+    }
+  ]
+}

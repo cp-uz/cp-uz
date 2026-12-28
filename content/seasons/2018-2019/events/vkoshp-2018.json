@@ -1,0 +1,93 @@
+{
+  "code": "U1",
+  "slug": "vkoshp-2018",
+  "title": "VKOShP 2018 — maktab o‘quvchilari o‘rtasida jamoaviy dasturlash olimpiadasi",
+  "short_title": "VKOShP 2018 finali",
+  "summary": "«random_shuffle()» 4 ta masala yechib, 155-o‘rinni egalladi.",
+  "description": "Toshkentdagi Xalqaro Vestminster universiteti akademik litseyi jamoasi O‘zbekiston nomidan ishtirok etdi.",
+  "type": "unofficial",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "range",
+  "start_date": "2018-12-08",
+  "date_label": "8–9-dekabr, 2018",
+  "timezone": "Europe/Moscow",
+  "location": "Xalqaro final",
+  "mode": "onsite",
+  "organizer": "NERC / ITMO",
+  "eligibility": "Uch nafar maktab o‘quvchisidan iborat jamoalar.",
+  "is_featured": false,
+  "order": 46,
+  "route_memberships": [
+    {
+      "route_code": "unofficial",
+      "order": 10,
+      "node_style": "default",
+      "label": "U1"
+    }
+  ],
+  "resources": [
+    {
+      "type": "scoreboard",
+      "title": "Umumiy yakuniy jadval",
+      "url": "https://neerc.ifmo.ru/school/archive/2018-2019/ru-olymp-team-russia-2018-standings.html",
+      "is_official": true,
+      "order": 10
+    },
+    {
+      "type": "official_page",
+      "title": "Musobaqa materiallari",
+      "url": "https://neerc.ifmo.ru/school/archive/2018-2019.html#team-rus",
+      "is_official": true,
+      "order": 20
+    },
+    {
+      "type": "tasks",
+      "title": "Final masalalari (PDF)",
+      "url": "https://neerc.ifmo.ru/school/archive/2018-2019/ru-olymp-team-russia-2018-problems.pdf",
+      "is_official": true,
+      "order": 30
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "VKOShP 2018 yakuniy natijalari",
+      "url": "https://neerc.ifmo.ru/school/archive/2018-2019/ru-olymp-team-russia-2018-standings.html",
+      "publisher": "NERC / ITMO",
+      "accessed_on": "2026-12-28",
+      "is_primary": true,
+      "notes": "Jamoalar, o‘rinlar, masalalar va jarima vaqti rasmiy jadvaldan olindi."
+    },
+    {
+      "type": "organizer_archive",
+      "title": "VKOShP 2018 arxivi",
+      "url": "https://neerc.ifmo.ru/school/archive/2018-2019.html#team-rus",
+      "publisher": "NERC / ITMO",
+      "accessed_on": "2026-12-28",
+      "is_primary": true,
+      "notes": "Final sanasi va rasmiy materiallar."
+    }
+  ],
+  "results": [
+    {
+      "key": "U1:team:f8a39a6ca441156a",
+      "team": {
+        "name": "random_shuffle()",
+        "country_code": "UZB",
+        "school": "Ташкент, АЛ при МВУТ",
+        "roster": "Данько, Аъзам, Касымов"
+      },
+      "rank": 155,
+      "score": 4,
+      "penalty_seconds": 30000,
+      "problem_results": "+ . . +2 . . . . -8 . +1 -6 +",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/school/archive/2018-2019/ru-olymp-team-russia-2018-standings.html",
+      "order": 10,
+      "score_label": "4 ta masala"
+    }
+  ],
+  "end_date": "2018-12-09"
+}

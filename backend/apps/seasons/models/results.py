@@ -11,6 +11,7 @@ from common.models import TimeStampedModel
 
 from .events import Event
 from .participants import Participant, Team
+from .seasons import Season
 
 
 class ResultEntry(TimeStampedModel):
@@ -87,6 +88,12 @@ class ResultEntry(TimeStampedModel):
             errors["team"] = "Jamoa natija tadbiriga tegishli emas."
         if errors:
             raise ValidationError(errors)
+
+    @property
+    def university_name(self) -> str:
+        if self.team_id and self.event.season.audience == Season.Audience.UNIVERSITY:
+            return self.team.school
+        return ""
 
     @property
     def subject_name(self) -> str:

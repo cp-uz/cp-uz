@@ -3,8 +3,8 @@
   "slug": "ioi-2027-saralash-2",
   "title": "IOI 2027 saralashi — II bosqich",
   "short_title": "IOI saralash II",
-  "summary": "IOI 2027 terma jamoasi saralashining ikkinchi bosqichi.",
-  "description": "2026-yildagi 100→50 kvotasi 2027 uchun avtomatik qabul qilinmaydi; rasmiy e’lon TBA.",
+  "summary": "I bosqichdan o‘tgan 25 nafar ishtirokchi o‘zaro bellashadi.",
+  "description": "Fan olimpiadalari markazi e’lon qilgan ro‘yxatda birinchi bosqichda 437 va undan yuqori ball olganlar bor. Ikkinchi bosqich sanasi va dasturi hozircha e’lon qilinmagan.",
   "type": "selection",
   "publication_status": "published",
   "event_status": "tba",
@@ -17,7 +17,7 @@
   "mode": "tba",
   "platform": "",
   "organizer": "Fan olimpiadalari markazi",
-  "eligibility": "Rasmiy nizom va saralash natijalariga muvofiq.",
+  "eligibility": "IOI 2027 birinchi saralashida II bosqichga yo‘llanma olgan 25 nafar ishtirokchi.",
   "is_featured": false,
   "order": 130,
   "route_memberships": [
@@ -28,16 +28,24 @@
       "label": "5"
     }
   ],
-  "resources": [],
+  "resources": [
+    {
+      "type": "participants",
+      "title": "II bosqichga o‘tganlar ro‘yxati",
+      "url": "https://sites.google.com/view/informsaralash",
+      "is_official": true,
+      "order": 10
+    }
+  ],
   "sources": [
     {
-      "type": "official",
-      "title": "Fan olimpiadalari markazi rasmiy kanali",
-      "url": "https://t.me/s/Fan_olimpiadalari_M",
+      "type": "official_results",
+      "title": "I bosqichning yakuniy natijalari",
+      "url": "https://t.me/olympcenteruz/12205",
       "publisher": "Fan olimpiadalari markazi",
-      "accessed_on": "2026-09-01",
+      "accessed_on": "2026-12-28",
       "is_primary": true,
-      "notes": "IOI 2027 saralash II e’loni kutilmoqda."
+      "notes": "Yakuniy jadvalda II bosqichga yo‘llanma olganlar ajratilgan."
     }
   ],
   "results": []

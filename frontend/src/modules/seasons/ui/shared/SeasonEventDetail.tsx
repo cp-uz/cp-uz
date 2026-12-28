@@ -13,6 +13,7 @@ import ButtonBase from '@mui/material/ButtonBase';
 import Typography from '@mui/material/Typography';
 
 import { SeasonAwardIcon } from './SeasonAwardIcon';
+import { SchoolTeamResult } from './SchoolTeamResult';
 import { SeasonParticipantDialog } from './SeasonParticipantDialog';
 import {
   verificationLabel,
@@ -216,108 +217,120 @@ export function SeasonEventDetail({
         <>
           <Divider sx={{ my: 3 }} />
           <Typography variant="subtitle2">
-            {localResults.length ? 'O‘zbekistonlik ishtirokchilar' : 'Natijalar'}
+            {localResults.length
+              ? localResults.every((item) => item.teamName && !item.participantName)
+                ? 'O‘zbekiston jamoalari'
+                : 'O‘zbekistonlik ishtirokchilar'
+              : 'Natijalar'}
           </Typography>
           <Stack divider={<Divider flexItem />} sx={{ mt: 1 }}>
-            {visibleResults.map((result) => (
-              <Box key={result.id} sx={{ py: 1.5 }}>
-                <Box
-                  sx={{
-                    display: 'grid',
-                    alignItems: 'center',
-                    columnGap: { xs: 0.75, sm: 1 },
-                    gridTemplateColumns: {
-                      xs: '34px minmax(0, 1fr) 22px 58px 18px',
-                      sm: '38px minmax(0, 1fr) 24px 72px 20px',
-                    },
-                  }}
-                >
-                  <Typography
-                    variant="subtitle2"
-                    sx={{ color: 'primary.main', fontVariantNumeric: 'tabular-nums' }}
-                  >
-                    {result.rank || '—'}
-                  </Typography>
-                  <Box sx={{ minWidth: 0 }}>
-                    {result.participantSlug ? (
-                      <ButtonBase
-                        onClick={() => setParticipantSlug(result.participantSlug || '')}
-                        sx={{
-                          maxWidth: '100%',
-                          display: 'flex',
-                          borderRadius: 0.5,
-                          textAlign: 'left',
-                          justifyContent: 'flex-start',
-                          '&:hover': { color: 'primary.main' },
-                          '&:focus-visible': {
-                            outline: '2px solid',
-                            outlineColor: 'primary.main',
-                            outlineOffset: 2,
-                          },
-                        }}
-                      >
-                        <Typography variant="subtitle2">{result.participantName}</Typography>
-                      </ButtonBase>
-                    ) : (
-                      <Typography variant="subtitle2">
-                        {result.participantName || result.teamName}
-                      </Typography>
-                    )}
-                    {result.teamName && result.participantName && (
-                      <Typography variant="caption" sx={{ color: 'text.secondary' }}>
-                        {result.teamName}
-                      </Typography>
-                    )}
-                    {result.teamMembers && result.teamMembers.length > 0 && (
-                      <Typography
-                        variant="caption"
-                        sx={{ display: 'block', color: 'text.secondary' }}
-                      >
-                        {result.teamMembers.join(', ')}
-                      </Typography>
-                    )}
-                    {result.category && (
-                      <Typography
-                        variant="caption"
-                        sx={{ display: 'block', color: 'text.secondary' }}
-                      >
-                        {result.category}
-                      </Typography>
-                    )}
-                  </Box>
-                  <SeasonAwardIcon award={result.award} size={18} reserveSpace />
-                  <Typography
-                    variant="caption"
+            {visibleResults.map((result) =>
+              result.teamName && !result.participantName ? (
+                <SchoolTeamResult
+                  key={result.id}
+                  result={result}
+                  onParticipant={setParticipantSlug}
+                />
+              ) : (
+                <Box key={result.id} sx={{ py: 1.5 }}>
+                  <Box
                     sx={{
-                      color: 'text.secondary',
-                      textAlign: 'right',
-                      whiteSpace: 'nowrap',
-                      fontVariantNumeric: 'tabular-nums',
+                      display: 'grid',
+                      alignItems: 'center',
+                      columnGap: { xs: 0.75, sm: 1 },
+                      gridTemplateColumns: {
+                        xs: '34px minmax(0, 1fr) 22px 58px 18px',
+                        sm: '38px minmax(0, 1fr) 24px 72px 20px',
+                      },
                     }}
                   >
-                    {result.score || ''}
-                  </Typography>
-                  {result.sourceUrl ? (
-                    <Link
-                      href={result.sourceUrl}
-                      target="_blank"
-                      rel="noreferrer"
-                      aria-label={`${result.participantName || result.teamName} natijasi manbasi`}
+                    <Typography
+                      variant="subtitle2"
+                      sx={{ color: 'primary.main', fontVariantNumeric: 'tabular-nums' }}
+                    >
+                      {result.rank || '—'}
+                    </Typography>
+                    <Box sx={{ minWidth: 0 }}>
+                      {result.participantSlug ? (
+                        <ButtonBase
+                          onClick={() => setParticipantSlug(result.participantSlug || '')}
+                          sx={{
+                            maxWidth: '100%',
+                            display: 'flex',
+                            borderRadius: 0.5,
+                            textAlign: 'left',
+                            justifyContent: 'flex-start',
+                            '&:hover': { color: 'primary.main' },
+                            '&:focus-visible': {
+                              outline: '2px solid',
+                              outlineColor: 'primary.main',
+                              outlineOffset: 2,
+                            },
+                          }}
+                        >
+                          <Typography variant="subtitle2">{result.participantName}</Typography>
+                        </ButtonBase>
+                      ) : (
+                        <Typography variant="subtitle2">
+                          {result.participantName || result.teamName}
+                        </Typography>
+                      )}
+                      {result.teamName && result.participantName && (
+                        <Typography variant="caption" sx={{ color: 'text.secondary' }}>
+                          {result.teamName}
+                        </Typography>
+                      )}
+                      {result.teamMembers && result.teamMembers.length > 0 && (
+                        <Typography
+                          variant="caption"
+                          sx={{ display: 'block', color: 'text.secondary' }}
+                        >
+                          {result.teamMembers.join(', ')}
+                        </Typography>
+                      )}
+                      {result.category && (
+                        <Typography
+                          variant="caption"
+                          sx={{ display: 'block', color: 'text.secondary' }}
+                        >
+                          {result.category}
+                        </Typography>
+                      )}
+                    </Box>
+                    <SeasonAwardIcon award={result.award} size={18} reserveSpace />
+                    <Typography
+                      variant="caption"
                       sx={{
-                        display: 'inline-flex',
-                        alignItems: 'center',
-                        justifyContent: 'flex-end',
-                        flexShrink: 0,
+                        color: 'text.secondary',
+                        textAlign: 'right',
+                        whiteSpace: 'nowrap',
+                        fontVariantNumeric: 'tabular-nums',
                       }}
                     >
-                      <UiIcon icon="solar:arrow-right-up-linear" width={16} />
-                    </Link>
-                  ) : (
-                    <Box />
-                  )}
+                      {result.score || ''}
+                    </Typography>
+                    {result.sourceUrl ? (
+                      <Link
+                        href={result.sourceUrl}
+                        target="_blank"
+                        rel="noreferrer"
+                        aria-label={`${result.participantName || result.teamName} natijasi manbasi`}
+                        sx={{
+                          display: 'inline-flex',
+                          alignItems: 'center',
+                          justifyContent: 'flex-end',
+                          flexShrink: 0,
+                        }}
+                      >
+                        <UiIcon icon="solar:arrow-right-up-linear" width={16} />
+                      </Link>
+                    ) : (
+                      <Box />
+                    )}
+                  </Box>
                 </Box>
-              </Box>
-            ))}
+              )
+            )}
           </Stack>
         </>
       )}

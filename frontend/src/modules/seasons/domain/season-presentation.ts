@@ -164,6 +164,10 @@ export function participantHighlightPresentation(text: string) {
   };
 }
 
+export function isMedal(award?: string) {
+  return award === 'gold' || award === 'silver' || award === 'bronze';
+}
+
 export function seasonAwardPresentation(award?: string) {
   const value = award?.trim();
   if (!value) return undefined;
@@ -172,6 +176,9 @@ export function seasonAwardPresentation(award?: string) {
   const canonical = normalized === 'honorable_mention' ? 'honourable_mention' : normalized;
   if (['participation', 'participant', 'contestant', 'ishtirokchi', 'none'].includes(canonical)) {
     return undefined;
+  }
+  if (canonical.endsWith('darajali_diplom')) {
+    return { ...SEASON_AWARD_PRESENTATION.honourable_mention, label: value };
   }
   const presentation = SEASON_AWARD_PRESENTATION[canonical];
 

@@ -720,6 +720,53 @@ test('participant history groups only results with the same season, team and aud
   assert.equal(groups[3].slug, '2026-2027');
 });
 
+test('VKOShP keeps the NERC medal distinct from diplomas and local announcements', () => {
+  function results(year, suffix = '') {
+    const path = `../../content/seasons/${year}-${year + 1}/events/vkoshp-${year}${suffix}.json`;
+    return JSON.parse(readFileSync(new URL(path, import.meta.url), 'utf8')).results;
+  }
+  const final = results(2026);
+  const qualified = results(2026, '-internet-saralashi').slice(0, 3);
+  assert.deepEqual(final.map((row) => [row.rank, row.score, row.penalty_seconds / 60]), [
+    [20, 8, 1329],
+    [65, 6, 471],
+    [97, 6, 650],
+  ]);
+  assert.deepEqual(final.map((row) => row.medal ?? 'none'), ['bronze', 'none', 'none']);
+  assert.match(final[0].category, /I darajali diplom.*Vazirlik.*oltin medal/);
+  for (const row of final.slice(1)) {
+    assert.equal(row.award_title, 'III darajali diplom');
+    assert.match(row.category, /Vazirlik.*kumush medal/);
+  }
+  const members = (row) => row.team.members.map((member) => member.participant).sort();
+  assert.equal(new Set(final.flatMap(members)).size, 9);
+  for (const row of final) {
+    assert.ok(qualified.some((entry) => members(entry).join() === members(row).join()));
+    const marks = row.problem_results.split(' ');
+    assert.equal(marks.length, 12);
+    assert.equal(marks.filter((mark) => mark.startsWith('+')).length, row.score);
+  }
+  const [show] = results(2022);
+  assert.equal(show.rank, 77);
+  assert.ok(members(show).includes('asilbek-sunnatov'));
+  assert.equal(show.award_title, 'III darajali diplom');
+  assert.match(show.category, /Maktab.*bronza medal/);
+  assert.equal(results(2017)[0].award_title, 'III darajali diplom');
+});
+
+test('MSITF programming results link only named winners to profiles', () => {
+  const winner = (slug) =>
+    independentResults(slug).find(({ contest }) => contest.id === 'msitf-2025')?.result;
+  assert.equal(winner('shohruh-rahmatillayev').place, '1');
+  assert.equal(winner('icpc-davlatbek-mirokilov').place, '2');
+  const festival = independentSchedule('2023-2024').contests.find((c) => c.id === 'msitf-2024');
+  const [tatu, adu] = festival.results;
+  assert.equal(tatu.place, '2');
+  assert.equal(tatu.people, undefined);
+  assert.ok(adu.nomination);
+  assert.equal(adu.place, undefined);
+});
+
 test('archive links use selected profiles and each division keeps its own podium', () => {
   const directory = JSON.parse(
     readFileSync(new URL('../../content/seasons/people.json', import.meta.url), 'utf8')

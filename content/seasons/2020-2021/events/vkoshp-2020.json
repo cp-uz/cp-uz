@@ -1,0 +1,116 @@
+{
+  "code": "U1",
+  "slug": "vkoshp-2020",
+  "title": "VKOShP 2020 — maktab o‘quvchilari o‘rtasida jamoaviy dasturlash olimpiadasi",
+  "short_title": "VKOShP 2020 finali",
+  "summary": "O‘zbekistonning 2 ta jamoasi orasida eng yaxshi natija — 213-o‘rin.",
+  "description": "Umumiy jadvaldagi eng yuqori mahalliy natijani «АФИДУМ» qayd etdi. Jamoa 3 ta masalani yechib, 213-o‘rinni egalladi.",
+  "type": "unofficial",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "day",
+  "start_date": "2020-12-12",
+  "date_label": "12-dekabr, 2020",
+  "timezone": "Europe/Moscow",
+  "location": "Onlayn",
+  "mode": "online",
+  "organizer": "NERC / ITMO",
+  "eligibility": "Uch nafar maktab o‘quvchisidan iborat jamoalar.",
+  "is_featured": false,
+  "order": 46,
+  "route_memberships": [
+    {
+      "route_code": "unofficial",
+      "order": 10,
+      "node_style": "default",
+      "label": "U1"
+    }
+  ],
+  "resources": [
+    {
+      "type": "scoreboard",
+      "title": "Umumiy yakuniy jadval",
+      "url": "https://neerc.ifmo.ru/school/archive/2020-2021/ru-olymp-team-russia-2020-standings.html",
+      "is_official": true,
+      "order": 10
+    },
+    {
+      "type": "official_page",
+      "title": "Musobaqa materiallari",
+      "url": "https://neerc.ifmo.ru/school/archive/2020-2021.html#team-rus",
+      "is_official": true,
+      "order": 20
+    },
+    {
+      "type": "tasks",
+      "title": "Final masalalari (PDF)",
+      "url": "https://neerc.ifmo.ru/school/archive/2020-2021/ru-olymp-team-russia-2020-statements.pdf",
+      "is_official": true,
+      "order": 30
+    },
+    {
+      "type": "editorial",
+      "title": "Masalalar tahlili (PDF)",
+      "url": "https://neerc.ifmo.ru/school/archive/2020-2021/ru-olymp-team-russia-2020-tutorial.pdf",
+      "is_official": true,
+      "order": 40
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "VKOShP 2020 yakuniy natijalari",
+      "url": "https://neerc.ifmo.ru/school/archive/2020-2021/ru-olymp-team-russia-2020-standings.html",
+      "publisher": "NERC / ITMO",
+      "accessed_on": "2026-12-28",
+      "is_primary": true,
+      "notes": "Jamoalar, o‘rinlar, masalalar va jarima vaqti rasmiy jadvaldan olindi."
+    },
+    {
+      "type": "organizer_archive",
+      "title": "VKOShP 2020 arxivi",
+      "url": "https://neerc.ifmo.ru/school/archive/2020-2021.html#team-rus",
+      "publisher": "NERC / ITMO",
+      "accessed_on": "2026-12-28",
+      "is_primary": true,
+      "notes": "Final sanasi va rasmiy materiallar."
+    }
+  ],
+  "results": [
+    {
+      "key": "U1:team:9f1c2e5fb5c0ca49",
+      "team": {
+        "name": "АФИДУМ",
+        "country_code": "UZB",
+        "school": "Ташкент, АФИДУМ",
+        "roster": "Хужакулов, Холматов, Собиров"
+      },
+      "rank": 213,
+      "score": 3,
+      "penalty_seconds": 6660,
+      "problem_results": "+ -7 -2 + . + . . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/school/archive/2020-2021/ru-olymp-team-russia-2020-standings.html",
+      "order": 10,
+      "score_label": "3 ta masala"
+    },
+    {
+      "key": "U1:team:53649d18a8a83db8",
+      "team": {
+        "name": "PS-codings",
+        "country_code": "UZB",
+        "school": "Наманган, Президентская школа Наманган",
+        "roster": "Уринов , Исмоилов, Алижанов"
+      },
+      "rank": 230,
+      "score": 3,
+      "penalty_seconds": 15780,
+      "problem_results": "+2 -6 -4 +2 . +1 . . . -2 . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/school/archive/2020-2021/ru-olymp-team-russia-2020-standings.html",
+      "order": 20,
+      "score_label": "3 ta masala"
+    }
+  ]
+}

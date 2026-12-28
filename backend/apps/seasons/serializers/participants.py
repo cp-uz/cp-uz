@@ -72,7 +72,7 @@ class ParticipantSeasonResultSerializer(serializers.ModelSerializer):
     season_slug = serializers.CharField(source="event.season.slug", read_only=True)
     audience = serializers.CharField(source="event.season.audience", read_only=True)
     team_name = serializers.CharField(source="team.name", read_only=True, default="")
-    university = serializers.CharField(source="team.school", read_only=True, default="")
+    university = serializers.CharField(source="university_name", read_only=True, default="")
     event_slug = serializers.CharField(source="event.slug", read_only=True)
     event_title = serializers.CharField(source="event.title", read_only=True)
     event_short_title = serializers.CharField(source="event.short_title", read_only=True)

@@ -28,7 +28,7 @@ def summarize(person, results, accounts):
         "full_name": person.full_name,
         "photo_url": person.photo_url,
         "school": person.school,
-        "university": next((r.team.school for r in results if r.team_id and r.team.school), ""),
+        "university": next((r.university_name for r in results if r.university_name), ""),
         "team_name": next((r.team.name for r in results if r.team_id), ""),
         "school_count": sum(r.event.season.audience == "school" for r in results),
         "university_count": sum(r.event.season.audience == "university" for r in results),

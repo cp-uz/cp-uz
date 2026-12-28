@@ -1,0 +1,128 @@
+{
+  "code": "U1",
+  "slug": "vkoshp-2022",
+  "title": "VKOShP 2022 — maktab o‘quvchilari o‘rtasida jamoaviy dasturlash olimpiadasi",
+  "short_title": "VKOShP 2022 finali",
+  "summary": "«The Show Must Go On» 5 ta masala yechib, 77-o‘rinni egalladi.",
+  "description": "Almatida qatnashgan «The Show Must Go On» umumiy jadvalda 5 ta masala va 798 daqiqa jarima bilan 77-o‘rinni egalladi. NERC bu natija uchun III darajali diplom berdi. Al-Xorazmiy maktabi jamoa bronza medal ham olganini xabar qildi.",
+  "type": "unofficial",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "range",
+  "start_date": "2022-12-04",
+  "date_label": "4–5-dekabr, 2022",
+  "timezone": "Europe/Moscow",
+  "location": "Almati",
+  "mode": "onsite",
+  "organizer": "NERC / ITMO",
+  "eligibility": "Uch nafar maktab o‘quvchisidan iborat jamoalar.",
+  "is_featured": false,
+  "order": 46,
+  "route_memberships": [
+    {
+      "route_code": "unofficial",
+      "order": 10,
+      "node_style": "default",
+      "label": "U1"
+    }
+  ],
+  "resources": [
+    {
+      "type": "scoreboard",
+      "title": "Umumiy yakuniy jadval",
+      "url": "https://neerc.ifmo.ru/school/archive/2022-2023/ru-olymp-team-russia-2022-standings.html",
+      "is_official": true,
+      "order": 10
+    },
+    {
+      "type": "official_page",
+      "title": "Musobaqa materiallari",
+      "url": "https://neerc.ifmo.ru/school/archive/2022-2023.html#team-rus",
+      "is_official": true,
+      "order": 20
+    },
+    {
+      "type": "tasks",
+      "title": "Final masalalari (PDF)",
+      "url": "https://neerc.ifmo.ru/school/archive/2022-2023/ru-olymp-team-russia-2022-statements-russian.pdf",
+      "is_official": true,
+      "order": 30
+    },
+    {
+      "type": "editorial",
+      "title": "Masalalar tahlili (PDF)",
+      "url": "https://neerc.ifmo.ru/school/archive/2022-2023/ru-olymp-team-russia-2022-tutorial.pdf",
+      "is_official": true,
+      "order": 40
+    },
+    {
+      "type": "announcement",
+      "title": "Maktabning taqdirlash haqidagi xabari",
+      "url": "https://t.me/ictschooluz/7524",
+      "is_official": true,
+      "order": 50
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "VKOShP 2022 yakuniy natijalari",
+      "url": "https://neerc.ifmo.ru/school/archive/2022-2023/ru-olymp-team-russia-2022-standings.html",
+      "publisher": "NERC / ITMO",
+      "accessed_on": "2026-12-28",
+      "is_primary": true,
+      "notes": "Jamoalar, o‘rinlar, masalalar va jarima vaqti rasmiy jadvaldan olindi."
+    },
+    {
+      "type": "organizer_archive",
+      "title": "VKOShP 2022 arxivi",
+      "url": "https://neerc.ifmo.ru/school/archive/2022-2023.html#team-rus",
+      "publisher": "NERC / ITMO",
+      "accessed_on": "2026-12-28",
+      "is_primary": true,
+      "notes": "Final sanasi va rasmiy materiallar."
+    },
+    {
+      "type": "official_announcement",
+      "title": "Almatidagi jamoa natijasi",
+      "url": "https://t.me/ictschooluz/7524",
+      "publisher": "Muhammad al-Xorazmiy nomidagi ixtisoslashtirilgan maktab",
+      "accessed_on": "2026-12-28",
+      "is_primary": true,
+      "notes": "Xabarda Dilshodbek Xo‘jayev, Asilbek Sunnatov, bronza medal va III darajali diplom qayd etilgan. Rasmiy jadvalda uchinchi ishtirokchi faqat familiyasi bilan berilgan."
+    }
+  ],
+  "results": [
+    {
+      "key": "U1:team:421c6e596a1ce1ef",
+      "team": {
+        "name": "The Show Must Go On",
+        "country_code": "UZB",
+        "school": "PIIMA va Profi School",
+        "roster": "Dilshodbek Xo‘jayev, Asilbek Sunnatov, Jurabekov",
+        "members": [
+          {
+            "participant": "dilshodbek-xojayev",
+            "order": 0
+          },
+          {
+            "participant": "asilbek-sunnatov",
+            "order": 1
+          }
+        ]
+      },
+      "rank": 77,
+      "score": 5,
+      "penalty_seconds": 47880,
+      "problem_results": "+ +4 +1 +6 + . -1 . . . . .",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/school/archive/2022-2023/ru-olymp-team-russia-2022-standings.html",
+      "order": 10,
+      "score_label": "5 ta masala",
+      "award_title": "III darajali diplom",
+      "category": "Maktab xabarida bronza medal"
+    }
+  ],
+  "end_date": "2022-12-05"
+}

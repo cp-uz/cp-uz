@@ -302,8 +302,20 @@ export default function IndependentPage() {
                       color="inherit"
                       endIcon={<UiIcon icon="solar:arrow-right-up-linear" width={16} />}
                     >
-                      Manba
+                      {contest.sourceLabel ?? 'Manba'}
                     </Button>
+                    {contest.additionalSource && (
+                      <Button
+                        href={contest.additionalSource.url}
+                        target="_blank"
+                        rel="noreferrer"
+                        size="small"
+                        color="inherit"
+                        endIcon={<UiIcon icon="solar:arrow-right-up-linear" width={16} />}
+                      >
+                        {contest.additionalSource.label}
+                      </Button>
+                    )}
                   </Stack>
                 </Box>
               ))}

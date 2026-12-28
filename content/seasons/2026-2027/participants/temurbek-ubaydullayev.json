@@ -1,0 +1,24 @@
+{
+  "full_name": "Temurbek Ubaydullayev",
+  "slug": "temurbek-ubaydullayev",
+  "country_code": "UZB",
+  "region": "Navoiy viloyati",
+  "school": "Navoiy shahridagi Prezident maktabi",
+  "platform_accounts": [
+    {
+      "platform": "kepuz",
+      "handle": "temurbekubaydullayev700",
+      "url": "https://kep.uz/users/user/temurbekubaydullayev700",
+      "is_verified": true
+    },
+    {
+      "platform": "robocontest",
+      "handle": "temurbek_0912",
+      "url": "https://robocontest.uz/profile/temurbek_0912",
+      "is_verified": true
+    }
+  ],
+  "aliases": [
+    "Temurbek Ubaydullaev"
+  ]
+}

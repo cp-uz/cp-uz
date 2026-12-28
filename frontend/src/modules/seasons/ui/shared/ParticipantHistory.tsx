@@ -13,17 +13,18 @@ import Typography from '@mui/material/Typography';
 import { StandingPlace } from './StandingPlace';
 import { SeasonAwardIcon } from './SeasonAwardIcon';
 import {
-  formatSeasonLabel,
-  otherAchievements,
-  groupSeasonResults,
-  seasonAwardPresentation,
-} from '../../domain';
-import {
   guestEntries,
   contestSeason,
   independentResults,
   independentSummary,
 } from '../../domain/independent-contests';
+import {
+  isMedal,
+  formatSeasonLabel,
+  otherAchievements,
+  groupSeasonResults,
+  seasonAwardPresentation,
+} from '../../domain';
 
 type IndependentSummary = ReturnType<typeof independentSummary>;
 
@@ -118,6 +119,7 @@ function ResultLink({
   detail,
   summary,
   award,
+  overallMedal,
   external,
   onClose,
 }: {
@@ -128,6 +130,7 @@ function ResultLink({
   detail?: string;
   summary?: IndependentSummary;
   award?: string;
+  overallMedal?: boolean;
   external?: boolean;
   onClose?: () => void;
 }) {
@@ -196,6 +199,7 @@ function ResultLink({
                 <Box component="span" aria-hidden sx={{ display: 'inline-flex' }}>
                   <SeasonAwardIcon award={award} size={18} focusable={false} />
                 </Box>
+                {overallMedal && 'Umumiy hisob · '}
                 {medal.label}
               </Box>
             )}
@@ -381,7 +385,11 @@ export function ParticipantHistory({ participant, seasonSlug, onClose }: History
               return (
                 <ResultLink
                   key={row.id}
-                  to={team ? `${path}?team=${encodeURIComponent(team)}` : path}
+                  to={
+                    team && audience === 'university'
+                      ? `${path}?team=${encodeURIComponent(team)}`
+                      : path
+                  }
                   onClose={closeOnNavigate}
                   title={
                     audience === 'university'
@@ -396,12 +404,15 @@ export function ParticipantHistory({ participant, seasonSlug, onClose }: History
                   }
                   detail={[
                     row.score != null &&
-                      `${row.score} ${audience === 'university' ? 'ta masala' : 'ball'}`,
-                    row.category?.includes('onlayn') && 'Onlayn',
+                      `${row.score} ${team || audience === 'university' ? 'ta masala' : 'ball'}`,
+                    audience === 'school'
+                      ? row.category
+                      : row.category?.includes('onlayn') && 'Onlayn',
                   ]
                     .filter(Boolean)
                     .join(' · ')}
                   award={row.award}
+                  overallMedal={audience === 'school' && !!team && isMedal(row.award)}
                 />
               );
             })}

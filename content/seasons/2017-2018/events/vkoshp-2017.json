@@ -1,0 +1,135 @@
+{
+  "code": "U1",
+  "slug": "vkoshp-2017",
+  "title": "VKOShP 2017 — maktab o‘quvchilari o‘rtasida jamoaviy dasturlash olimpiadasi",
+  "short_title": "VKOShP 2017 finali",
+  "summary": "O‘zbekistonning 3 ta jamoasi orasida eng yaxshi natija — 69-o‘rin.",
+  "description": "TATU akademik litseyining «Нейтрино-1» jamoasi 6 ta masala yechib, III darajali diplom oldi. Jamoaning jarima vaqti 650 daqiqa bo‘ldi. Oltita masala yechgan jamoalar uchun diplom chegarasi 668 daqiqa edi.",
+  "type": "unofficial",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "range",
+  "start_date": "2017-12-09",
+  "date_label": "9–10-dekabr, 2017",
+  "timezone": "Europe/Moscow",
+  "location": "Xalqaro final",
+  "mode": "onsite",
+  "organizer": "NERC / ITMO",
+  "eligibility": "Uch nafar maktab o‘quvchisidan iborat jamoalar.",
+  "is_featured": false,
+  "order": 46,
+  "route_memberships": [
+    {
+      "route_code": "unofficial",
+      "order": 10,
+      "node_style": "default",
+      "label": "U1"
+    }
+  ],
+  "resources": [
+    {
+      "type": "scoreboard",
+      "title": "Umumiy yakuniy jadval",
+      "url": "https://neerc.ifmo.ru/school/archive/2017-2018/ru-olymp-team-russia-2017-standings.html",
+      "is_official": true,
+      "order": 10
+    },
+    {
+      "type": "official_page",
+      "title": "Musobaqa materiallari",
+      "url": "https://neerc.ifmo.ru/school/archive/2017-2018.html#team-rus",
+      "is_official": true,
+      "order": 20
+    },
+    {
+      "type": "tasks",
+      "title": "Final masalalari (PDF)",
+      "url": "https://neerc.ifmo.ru/school/archive/2017-2018/ru-olymp-team-russia-2017-problems.pdf",
+      "is_official": true,
+      "order": 30
+    },
+    {
+      "type": "editorial",
+      "title": "Masalalar tahlili (PDF)",
+      "url": "https://neerc.ifmo.ru/school/archive/2017-2018/ru-olymp-team-russia-2017-tutorial.pdf",
+      "is_official": true,
+      "order": 40
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "VKOShP 2017 yakuniy natijalari",
+      "url": "https://neerc.ifmo.ru/school/archive/2017-2018/ru-olymp-team-russia-2017-standings.html",
+      "publisher": "NERC / ITMO",
+      "accessed_on": "2026-12-28",
+      "is_primary": true,
+      "notes": "Jamoalar, o‘rinlar, masalalar va jarima vaqti rasmiy jadvaldan olindi."
+    },
+    {
+      "type": "organizer_archive",
+      "title": "VKOShP 2017 arxivi",
+      "url": "https://neerc.ifmo.ru/school/archive/2017-2018.html#team-rus",
+      "publisher": "NERC / ITMO",
+      "accessed_on": "2026-12-28",
+      "is_primary": true,
+      "notes": "Final sanasi va rasmiy materiallar."
+    }
+  ],
+  "results": [
+    {
+      "key": "U1:team:cb4481d8cad69114",
+      "team": {
+        "name": "Нейтрино-1",
+        "country_code": "UZB",
+        "school": "Ташкент, АЛ при ТУИТ",
+        "roster": "Хужаев, Абдиманабов, Собиров"
+      },
+      "rank": 69,
+      "score": 6,
+      "penalty_seconds": 39000,
+      "problem_results": "+ . +1 . -3 . +3 . . . + + +",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/school/archive/2017-2018/ru-olymp-team-russia-2017-standings.html",
+      "order": 10,
+      "score_label": "6 ta masala",
+      "award_title": "III darajali diplom"
+    },
+    {
+      "key": "U1:team:e2b8ff61a18d2d8d",
+      "team": {
+        "name": "SPIDER",
+        "country_code": "UZB",
+        "school": "Ташкент, ALWIUT",
+        "roster": "Байков, Гулямов, Данько"
+      },
+      "rank": 77,
+      "score": 6,
+      "penalty_seconds": 43560,
+      "problem_results": "+2 . + . -4 . + . . . +3 +1 +",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/school/archive/2017-2018/ru-olymp-team-russia-2017-standings.html",
+      "order": 20,
+      "score_label": "6 ta masala"
+    },
+    {
+      "key": "U1:team:67812a7a70e86fd2",
+      "team": {
+        "name": "GeeksParty",
+        "country_code": "UZB",
+        "school": "Ташкент, ALWIUT",
+        "roster": "Сим, Аъзам, Ермаков"
+      },
+      "rank": 112,
+      "score": 5,
+      "penalty_seconds": 34380,
+      "problem_results": "+1 . +3 . . . -5 . . . +1 +1 +",
+      "is_local": true,
+      "result_url": "https://neerc.ifmo.ru/school/archive/2017-2018/ru-olymp-team-russia-2017-standings.html",
+      "order": 30,
+      "score_label": "5 ta masala"
+    }
+  ],
+  "end_date": "2017-12-10"
+}

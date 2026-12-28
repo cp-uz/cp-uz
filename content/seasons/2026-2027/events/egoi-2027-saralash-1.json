@@ -3,11 +3,11 @@
   "slug": "egoi-2027-saralash-1",
   "title": "EGOI 2027 saralashi — I bosqich",
   "short_title": "EGOI saralash I",
-  "summary": "EGOI 2027 uchun birinchi saralash 28-noyabr kuni 13:00–15:00 da o‘tkaziladi.",
-  "description": "EGOI 2027 terma jamoasiga nomzodlarni saralashning birinchi bosqichi 2026-yil 28-noyabr kuni 13:00–15:00 da (Toshkent vaqti) bo‘ladi. 9–11-sinf o‘quvchi qizlari ikki soatlik dasturlash sinovida qatnashadi.",
+  "summary": "14 hududdan 202 nafar qiz qatnashdi. Rayxona Sanakulova 610 ball bilan birinchi bo‘ldi.",
+  "description": "28-noyabrdagi hududiy sinovda o‘quvchi qizlar yettita masala ustida ishladi. Oysha Mirzatillayeva 542 ball, Go‘zal Nurilloyeva 540 ball to‘pladi. 235 va undan yuqori ball olgan 25 nafar ishtirokchi II bosqichga o‘tdi. Quyida II bosqichga o‘tganlar rasmiy jadval tartibida berilgan.",
   "type": "selection",
   "publication_status": "published",
-  "event_status": "scheduled",
+  "event_status": "completed",
   "verification_status": "verified",
   "date_precision": "day",
   "start_date": "2026-11-28",
@@ -15,8 +15,8 @@
   "timezone": "Asia/Tashkent",
   "location": "O‘zbekiston hududlari",
   "venue": "",
-  "mode": "tba",
-  "platform": "",
+  "mode": "onsite",
+  "platform": "RoboContest",
   "organizer": "Fan olimpiadalari markazi",
   "eligibility": "Saralash talablariga mos 9–11-sinf o‘quvchi qizlari.",
   "grade_min": 9,
@@ -32,6 +32,48 @@
     }
   ],
   "resources": [
+    {
+      "type": "results",
+      "title": "Yakuniy natijalar va masalalar bo‘yicha ballar",
+      "url": "https://sites.google.com/view/egoii-saralashnatijalari",
+      "is_official": true,
+      "order": 1
+    },
+    {
+      "type": "scoreboard",
+      "title": "RoboContest jadvali",
+      "url": "https://robocontest.uz/olympiads/4245/public-results",
+      "is_official": true,
+      "order": 2
+    },
+    {
+      "type": "results",
+      "title": "Yakuniy natijalar va masalalar bo‘yicha ballar",
+      "url": "https://sites.google.com/view/egoii-saralashnatijalari",
+      "is_official": true,
+      "order": 1
+    },
+    {
+      "type": "scoreboard",
+      "title": "RoboContest jadvali",
+      "url": "https://robocontest.uz/olympiads/4245/public-results",
+      "is_official": true,
+      "order": 2
+    },
+    {
+      "type": "results",
+      "title": "Yakuniy natijalar va masalalar bo‘yicha ballar",
+      "url": "https://sites.google.com/view/egoii-saralashnatijalari",
+      "is_official": true,
+      "order": 1
+    },
+    {
+      "type": "scoreboard",
+      "title": "RoboContest jadvali",
+      "url": "https://robocontest.uz/olympiads/4245/public-results",
+      "is_official": true,
+      "order": 2
+    },
     {
       "type": "schedule",
       "title": "EGOI I saralashi — rasmiy reja-grafik",
@@ -49,7 +91,416 @@
       "accessed_on": "2026-11-23",
       "is_primary": true,
       "notes": "Jadvalda EGOI terma jamoasiga birinchi saralash sifatida berilgan: 9–11-sinf, 28-noyabr 13:00–15:00, dasturlash."
+    },
+    {
+      "type": "official_results",
+      "title": "EGOI 2027 birinchi saralashi statistikasi",
+      "url": "https://t.me/olympcenteruz/12279",
+      "publisher": "Fan olimpiadalari markazi",
+      "accessed_on": "2026-12-28",
+      "is_primary": true,
+      "notes": "14 hudud, 202 ishtirokchi, 25 ta yo‘llanma. Maksimal ball 700, o‘rtacha natija 90,1 ball."
+    },
+    {
+      "type": "official_announcement",
+      "title": "EGOI 2027 saralashining I bosqichi",
+      "url": "https://t.me/olympcenteruz/11821",
+      "publisher": "Fan olimpiadalari markazi",
+      "accessed_on": "2026-12-28",
+      "is_primary": true,
+      "notes": "Sinov kuni va RoboContest natijalar jadvali."
+    },
+    {
+      "type": "official_results",
+      "title": "Yakuniy natijalar e’loni",
+      "url": "https://t.me/olympcenteruz/12278",
+      "publisher": "Fan olimpiadalari markazi",
+      "accessed_on": "2026-12-28",
+      "is_primary": true,
+      "notes": "Markaz e’lon qilgan yakuniy jadvalga havola."
+    },
+    {
+      "type": "official_results",
+      "title": "I bosqichning yakuniy jadvali",
+      "url": "https://sites.google.com/view/egoii-saralashnatijalari",
+      "publisher": "Fan olimpiadalari markazi",
+      "accessed_on": "2026-12-28",
+      "is_primary": true,
+      "notes": "202 ishtirokchidan keyingi bosqichga o‘tgan 25 nafar o‘quvchi. O‘rinlar rasmiy jadvaldagi tartib raqamiga mos."
+    },
+    {
+      "type": "official_results",
+      "title": "EGOI 2027 birinchi saralashi statistikasi",
+      "url": "https://t.me/olympcenteruz/12279",
+      "publisher": "Fan olimpiadalari markazi",
+      "accessed_on": "2026-12-28",
+      "is_primary": true,
+      "notes": "14 hudud, 202 ishtirokchi, 25 ta yo‘llanma. Maksimal ball 700, o‘rtacha natija 90,1 ball."
+    },
+    {
+      "type": "official_announcement",
+      "title": "EGOI 2027 saralashining I bosqichi",
+      "url": "https://t.me/olympcenteruz/11821",
+      "publisher": "Fan olimpiadalari markazi",
+      "accessed_on": "2026-12-28",
+      "is_primary": true,
+      "notes": "Sinov kuni va RoboContest natijalar jadvali."
+    },
+    {
+      "type": "official_results",
+      "title": "Yakuniy natijalar e’loni",
+      "url": "https://t.me/olympcenteruz/12278",
+      "publisher": "Fan olimpiadalari markazi",
+      "accessed_on": "2026-12-28",
+      "is_primary": true,
+      "notes": "Markaz e’lon qilgan yakuniy jadvalga havola."
+    },
+    {
+      "type": "official_results",
+      "title": "I bosqichning yakuniy jadvali",
+      "url": "https://sites.google.com/view/egoii-saralashnatijalari",
+      "publisher": "Fan olimpiadalari markazi",
+      "accessed_on": "2026-12-28",
+      "is_primary": true,
+      "notes": "202 ishtirokchidan keyingi bosqichga o‘tgan 25 nafar o‘quvchi. O‘rinlar rasmiy jadvaldagi tartib raqamiga mos."
+    },
+    {
+      "type": "official_results",
+      "title": "EGOI 2027 birinchi saralashi statistikasi",
+      "url": "https://t.me/olympcenteruz/12279",
+      "publisher": "Fan olimpiadalari markazi",
+      "accessed_on": "2026-12-28",
+      "is_primary": true,
+      "notes": "14 hudud, 202 ishtirokchi, 25 ta yo‘llanma. Maksimal ball 700, o‘rtacha natija 90,1 ball."
+    },
+    {
+      "type": "official_announcement",
+      "title": "EGOI 2027 saralashining I bosqichi",
+      "url": "https://t.me/olympcenteruz/11821",
+      "publisher": "Fan olimpiadalari markazi",
+      "accessed_on": "2026-12-28",
+      "is_primary": true,
+      "notes": "Sinov kuni va RoboContest natijalar jadvali."
+    },
+    {
+      "type": "official_results",
+      "title": "Yakuniy natijalar e’loni",
+      "url": "https://t.me/olympcenteruz/12278",
+      "publisher": "Fan olimpiadalari markazi",
+      "accessed_on": "2026-12-28",
+      "is_primary": true,
+      "notes": "Markaz e’lon qilgan yakuniy jadvalga havola."
+    },
+    {
+      "type": "official_results",
+      "title": "I bosqichning yakuniy jadvali",
+      "url": "https://sites.google.com/view/egoii-saralashnatijalari",
+      "publisher": "Fan olimpiadalari markazi",
+      "accessed_on": "2026-12-28",
+      "is_primary": true,
+      "notes": "202 ishtirokchidan keyingi bosqichga o‘tgan 25 nafar o‘quvchi. O‘rinlar rasmiy jadvaldagi tartib raqamiga mos."
     }
   ],
-  "results": []
+  "results": [
+    {
+      "key": "11:participant:rayxona-sanakulova",
+      "participant": "rayxona-sanakulova",
+      "rank": 1,
+      "score": 610,
+      "score_label": "610 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/egoii-saralashnatijalari",
+      "order": 10,
+      "award_title": "EGOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "11:participant:oysha-mirzatillayeva",
+      "participant": "oysha-mirzatillayeva",
+      "rank": 2,
+      "score": 542,
+      "score_label": "542 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/egoii-saralashnatijalari",
+      "order": 20,
+      "award_title": "EGOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "11:participant:gozal-nurilloyeva",
+      "participant": "gozal-nurilloyeva",
+      "rank": 3,
+      "score": 540,
+      "score_label": "540 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/egoii-saralashnatijalari",
+      "order": 30,
+      "award_title": "EGOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "11:participant:diyora-babadjanova",
+      "participant": "diyora-babadjanova",
+      "rank": 4,
+      "score": 516,
+      "score_label": "516 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/egoii-saralashnatijalari",
+      "order": 40,
+      "award_title": "EGOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "11:participant:aydana-narxozova",
+      "participant": "aydana-narxozova",
+      "rank": 5,
+      "score": 408,
+      "score_label": "408 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/egoii-saralashnatijalari",
+      "order": 50,
+      "award_title": "EGOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "11:participant:mushtariy-xusnidinova",
+      "participant": "mushtariy-xusnidinova",
+      "rank": 6,
+      "score": 346,
+      "score_label": "346 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/egoii-saralashnatijalari",
+      "order": 60,
+      "award_title": "EGOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "11:participant:durdona-abdusattorova",
+      "participant": "durdona-abdusattorova",
+      "rank": 7,
+      "score": 339,
+      "score_label": "339 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/egoii-saralashnatijalari",
+      "order": 70,
+      "award_title": "EGOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "11:participant:nafisa-arslanova",
+      "participant": "nafisa-arslanova",
+      "rank": 8,
+      "score": 331,
+      "score_label": "331 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/egoii-saralashnatijalari",
+      "order": 80,
+      "award_title": "EGOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "11:participant:baxora-xayrullayeva",
+      "participant": "baxora-xayrullayeva",
+      "rank": 9,
+      "score": 321,
+      "score_label": "321 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/egoii-saralashnatijalari",
+      "order": 90,
+      "award_title": "EGOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "11:participant:gulchiroy-raxmatulloyeva",
+      "participant": "gulchiroy-raxmatulloyeva",
+      "rank": 10,
+      "score": 298,
+      "score_label": "298 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/egoii-saralashnatijalari",
+      "order": 100,
+      "award_title": "EGOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "11:participant:shaxinabegim-baxtiyorova",
+      "participant": "shaxinabegim-baxtiyorova",
+      "rank": 11,
+      "score": 285,
+      "score_label": "285 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/egoii-saralashnatijalari",
+      "order": 110,
+      "award_title": "EGOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "11:participant:munisaxon-murodova",
+      "participant": "munisaxon-murodova",
+      "rank": 12,
+      "score": 285,
+      "score_label": "285 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/egoii-saralashnatijalari",
+      "order": 120,
+      "award_title": "EGOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "11:participant:hidoyat-davlataliyeva",
+      "participant": "hidoyat-davlataliyeva",
+      "rank": 13,
+      "score": 277,
+      "score_label": "277 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/egoii-saralashnatijalari",
+      "order": 130,
+      "award_title": "EGOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "11:participant:zuxro-jumayeva",
+      "participant": "zuxro-jumayeva",
+      "rank": 14,
+      "score": 266,
+      "score_label": "266 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/egoii-saralashnatijalari",
+      "order": 140,
+      "award_title": "EGOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "11:participant:parvina-nurulloyeva",
+      "participant": "parvina-nurulloyeva",
+      "rank": 15,
+      "score": 266,
+      "score_label": "266 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/egoii-saralashnatijalari",
+      "order": 150,
+      "award_title": "EGOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "11:participant:anastasiya-shin",
+      "participant": "anastasiya-shin",
+      "rank": 16,
+      "score": 264,
+      "score_label": "264 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/egoii-saralashnatijalari",
+      "order": 160,
+      "award_title": "EGOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "11:participant:kumushoy-yusupova",
+      "participant": "kumushoy-yusupova",
+      "rank": 17,
+      "score": 258,
+      "score_label": "258 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/egoii-saralashnatijalari",
+      "order": 170,
+      "award_title": "EGOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "11:participant:gulyor-rozmetova",
+      "participant": "gulyor-rozmetova",
+      "rank": 18,
+      "score": 258,
+      "score_label": "258 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/egoii-saralashnatijalari",
+      "order": 180,
+      "award_title": "EGOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "11:participant:dilshoda-orziyeva",
+      "participant": "dilshoda-orziyeva",
+      "rank": 19,
+      "score": 258,
+      "score_label": "258 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/egoii-saralashnatijalari",
+      "order": 190,
+      "award_title": "EGOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "11:participant:gulsanam-mammatova",
+      "participant": "gulsanam-mammatova",
+      "rank": 20,
+      "score": 258,
+      "score_label": "258 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/egoii-saralashnatijalari",
+      "order": 200,
+      "award_title": "EGOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "11:participant:gulbar-ergashaliyeva",
+      "participant": "gulbar-ergashaliyeva",
+      "rank": 21,
+      "score": 258,
+      "score_label": "258 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/egoii-saralashnatijalari",
+      "order": 210,
+      "award_title": "EGOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "11:participant:durdonaxon-toxtaqoziyeva",
+      "participant": "durdonaxon-toxtaqoziyeva",
+      "rank": 22,
+      "score": 252,
+      "score_label": "252 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/egoii-saralashnatijalari",
+      "order": 220,
+      "award_title": "EGOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "11:participant:zuhra-yuldosheva",
+      "participant": "zuhra-yuldosheva",
+      "rank": 23,
+      "score": 243,
+      "score_label": "243 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/egoii-saralashnatijalari",
+      "order": 230,
+      "award_title": "EGOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "11:participant:mushtariybegim-muxiddinova",
+      "participant": "mushtariybegim-muxiddinova",
+      "rank": 24,
+      "score": 243,
+      "score_label": "243 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/egoii-saralashnatijalari",
+      "order": 240,
+      "award_title": "EGOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "11:participant:robiyaxon-baxodirxojayeva",
+      "participant": "robiyaxon-baxodirxojayeva",
+      "rank": 25,
+      "score": 235,
+      "score_label": "235 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/egoii-saralashnatijalari",
+      "order": 250,
+      "award_title": "EGOI saralashining II bosqichiga o‘tgan"
+    }
+  ]
 }

@@ -1,10 +1,10 @@
 {
   "code": "U1A",
   "slug": "vkoshp-2026-internet-saralashi",
-  "title": "VKOSHP 2026 — internet saralashi",
-  "short_title": "VKOSHP saralashi",
+  "title": "VKOShP 2026 — internet saralashi",
+  "short_title": "VKOShP 2026 saralashi",
   "summary": "15-noyabrgi saralashda reytingga kirgan O‘zbekistonning 11 jamoasi.",
-  "description": "Saralash 15-noyabr kuni 14:00–19:00 da Toshkent vaqti bilan o‘tkazildi. Uch kishilik jamoalar besh soatda 12 ta masala ustida ishladi. Tashkilotchining dastlabki jadvalida O‘zbekistonning 11 jamoasi o‘rin olgan. Bitaro, JOI-kun and IOI-chan, Abyss va bitset jamoalari Almati finaliga taklif qilingan.",
+  "description": "15-noyabr kuni O‘zbekistonning 11 jamoasi reytingga kirdi. Besh soatda 12 ta masala berildi. «Bitaro, JOI-kun and IOI-chan», «Abyss» va «bitset» Almatidagi finalga yo‘l oldi.",
   "type": "unofficial",
   "publication_status": "published",
   "event_status": "completed",
@@ -31,29 +31,29 @@
   "resources": [
     {
       "type": "scoreboard",
-      "title": "Internet saralashining dastlabki reytingi",
-      "url": "https://neerc.ifmo.ru/school/archive/2026-2027/ru-olymp-team-internet-2026-standings.html",
+      "title": "Saralash jadvali",
+      "url": "https://nerc.itmo.ru/school/archive/2026-2027/ru-olymp-team-internet-2026-standings.html",
       "is_official": true,
       "order": 10
     },
     {
       "type": "tasks",
-      "title": "Saralashning 12 ta masalasi (PDF, ruscha)",
-      "url": "https://neerc.ifmo.ru/school/archive/2026-2027/ru-olymp-team-spb-2026-statements.pdf",
+      "title": "Masalalar (PDF, inglizcha)",
+      "url": "https://nerc.itmo.ru/school/archive/2026-2027/ru-olymp-team-internet-2026-statements-en.pdf",
       "is_official": true,
       "order": 20
     },
     {
       "type": "editorial",
-      "title": "Saralash masalalarining tahlili (PDF, ruscha)",
-      "url": "https://neerc.ifmo.ru/school/archive/2026-2027/ru-olymp-team-spb-2026-tutorial.pdf",
+      "title": "Masalalar tahlili (PDF, inglizcha)",
+      "url": "https://nerc.itmo.ru/school/archive/2026-2027/ru-olymp-team-internet-2026-tutorial-en.pdf",
       "is_official": true,
       "order": 30
     },
     {
-      "type": "other",
-      "title": "Saralashning hakamlar arxivi (ZIP)",
-      "url": "https://neerc.ifmo.ru/school/archive/2026-2027/ru-olymp-team-spb-2026-archive.zip",
+      "type": "official_page",
+      "title": "Internet saralashi materiallari",
+      "url": "https://nerc.itmo.ru/school/archive/2026-2027.html#team-internet",
       "is_official": true,
       "order": 40
     },
@@ -87,9 +87,9 @@
       "title": "Internet saralashiga ariza bergan jamoalar",
       "url": "https://neerc.ifmo.ru/school/russia-team/listTeams.jsp",
       "publisher": "VKOSHP tashkiliy qo‘mitasi",
-      "accessed_on": "2026-11-23",
+      "accessed_on": "2026-12-28",
       "is_primary": true,
-      "notes": "Reytingdagi jamoalar O‘zbekiston deb ko‘rsatilgan arizalar bilan solishtirildi."
+      "notes": "Maktab va jamoa nomlari, ro‘yxatda ko‘rsatilgan ishtirokchilar. Aniq tasdiqlanmagan ismlar profillarga bog‘lanmadi."
     },
     {
       "type": "organizer",
@@ -108,6 +108,15 @@
       "accessed_on": "2026-11-23",
       "is_primary": true,
       "notes": "Almati markazi takliflarida O‘zbekistonning 3-, 6- va 8-o‘rindagi jamoalari ko‘rsatilgan."
+    },
+    {
+      "type": "organizer_archive",
+      "title": "VKOShP 2026 internet saralashi materiallari",
+      "url": "https://nerc.itmo.ru/school/archive/2026-2027.html#team-internet",
+      "publisher": "NERC / ITMO",
+      "accessed_on": "2026-12-28",
+      "is_primary": true,
+      "notes": "Masalalar, tahlillar va dastlabki jadval."
     }
   ],
   "results": [
@@ -116,153 +125,249 @@
       "team": {
         "name": "Bitaro, JOI-kun and IOI-chan",
         "country_code": "UZB",
-        "school": "Muhammad al-Xorazmiy nomidagi ixtisoslashtirilgan maktab"
+        "school": "Muhammad al-Xorazmiy nomidagi ixtisoslashtirilgan maktab",
+        "roster": "Behruzbek Rahimboev, Jahonali Xaydaraliyev, Diyora Babadjanova",
+        "members": [
+          {
+            "participant": "behruzbek-rahimboev",
+            "order": 0
+          },
+          {
+            "participant": "jahonali-xaydaraliyev",
+            "order": 1
+          },
+          {
+            "participant": "diyora-babadjanova",
+            "order": 2
+          }
+        ]
       },
       "rank": 3,
-      "score": "9",
+      "score": 9,
       "score_label": "9 ta masala",
       "category": "Almati finaliga taklif qilingan",
       "is_local": true,
-      "result_url": "https://neerc.ifmo.ru/school/archive/2026-2027/ru-olymp-team-internet-2026-standings.html",
-      "notes": "Jarima vaqti 1143 daqiqa.",
-      "order": 3
+      "result_url": "https://nerc.itmo.ru/school/archive/2026-2027/ru-olymp-team-internet-2026-standings.html",
+      "order": 3,
+      "penalty_seconds": 68580,
+      "problem_results": "+ + . +4 + . -3 +7 + + + +3"
     },
     {
       "key": "U1A:team:abyss",
       "team": {
         "name": "Abyss",
         "country_code": "UZB",
-        "school": "Muhammad al-Xorazmiy nomidagi ixtisoslashtirilgan maktab"
+        "school": "Muhammad al-Xorazmiy nomidagi ixtisoslashtirilgan maktab",
+        "roster": "Humoyun Abduraupov, Isamatdin Baybolov, Shahruz Erkinov",
+        "members": [
+          {
+            "participant": "humoyun-abduraufov",
+            "order": 0
+          },
+          {
+            "participant": "isamatdin-baybolov",
+            "order": 1
+          },
+          {
+            "participant": "shahruz-erkinov",
+            "order": 2
+          }
+        ]
       },
       "rank": 6,
-      "score": "8",
+      "score": 8,
       "score_label": "8 ta masala",
       "category": "Almati finaliga taklif qilingan",
       "is_local": true,
-      "result_url": "https://neerc.ifmo.ru/school/archive/2026-2027/ru-olymp-team-internet-2026-standings.html",
-      "notes": "Jarima vaqti 831 daqiqa.",
-      "order": 6
+      "result_url": "https://nerc.itmo.ru/school/archive/2026-2027/ru-olymp-team-internet-2026-standings.html",
+      "order": 6,
+      "penalty_seconds": 49860,
+      "problem_results": "+ +1 . + +1 . . +2 + + + ."
     },
     {
       "key": "U1A:team:bitset",
       "team": {
         "name": "bitset",
         "country_code": "UZB",
-        "school": "Muhammad al-Xorazmiy maktabi, Samarqand Prezident maktabi va Olmazor ixtisoslashtirilgan maktabi"
+        "school": "Muhammad al-Xorazmiy maktabi, Samarqand Prezident maktabi va Olmazor ixtisoslashtirilgan maktabi",
+        "roster": "Muhammadqodir Muhammadov, Shohjahon Bazarov, Oysha Mirzatillayeva",
+        "members": [
+          {
+            "participant": "muhammadqodir-muhammadov",
+            "order": 0
+          },
+          {
+            "participant": "shohjahon-bazarov",
+            "order": 1
+          },
+          {
+            "participant": "oysha-mirzatillayeva",
+            "order": 2
+          }
+        ]
       },
       "rank": 8,
-      "score": "8",
+      "score": 8,
       "score_label": "8 ta masala",
       "category": "Almati finaliga taklif qilingan",
       "is_local": true,
-      "result_url": "https://neerc.ifmo.ru/school/archive/2026-2027/ru-olymp-team-internet-2026-standings.html",
-      "notes": "Jarima vaqti 988 daqiqa.",
-      "order": 8
+      "result_url": "https://nerc.itmo.ru/school/archive/2026-2027/ru-olymp-team-internet-2026-standings.html",
+      "order": 8,
+      "penalty_seconds": 59280,
+      "problem_results": "+ +2 -1 +1 +1 . . +3 + + + ."
     },
     {
       "key": "U1A:team:i-hate-rain",
       "team": {
         "name": "i hate rain",
         "country_code": "UZB",
-        "school": "Muhammad al-Xorazmiy maktabi va Nurafshon Prezident maktabi"
+        "school": "Muhammad al-Xorazmiy maktabi va Nurafshon Prezident maktabi",
+        "roster": "Erkin Karimov, Muhammadaziz Usmonov, Durdona Abdusattorova",
+        "members": [
+          {
+            "participant": "erkin-karimov",
+            "order": 0
+          },
+          {
+            "participant": "muhammadaziz-usmonov",
+            "order": 1
+          },
+          {
+            "participant": "durdona-abdusattorova",
+            "order": 2
+          }
+        ]
       },
       "rank": 137,
-      "score": "4",
+      "score": 4,
       "score_label": "4 ta masala",
       "is_local": true,
-      "result_url": "https://neerc.ifmo.ru/school/archive/2026-2027/ru-olymp-team-internet-2026-standings.html",
-      "notes": "Jarima vaqti 114 daqiqa.",
-      "order": 137
+      "result_url": "https://nerc.itmo.ru/school/archive/2026-2027/ru-olymp-team-internet-2026-standings.html",
+      "order": 137,
+      "penalty_seconds": 6840,
+      "problem_results": "+ -10 . -14 . . . . + + +1 ."
     },
     {
       "key": "U1A:team:namangan-team-1",
       "team": {
         "name": "Namangan Prezident maktabi — Team 1",
         "country_code": "UZB",
-        "school": "Namangan Prezident maktabi"
+        "school": "Namangan Prezident maktabi",
+        "roster": "Hojiakbar Obidjonov, Jamshidbek Rustamanov, Yahyobek Rasuljonov",
+        "members": [
+          {
+            "participant": "hojiakbar-obidjonov",
+            "order": 0
+          }
+        ]
       },
       "rank": 151,
-      "score": "4",
+      "score": 4,
       "score_label": "4 ta masala",
       "is_local": true,
-      "result_url": "https://neerc.ifmo.ru/school/archive/2026-2027/ru-olymp-team-internet-2026-standings.html",
-      "notes": "Jarima vaqti 240 daqiqa.",
-      "order": 151
+      "result_url": "https://nerc.itmo.ru/school/archive/2026-2027/ru-olymp-team-internet-2026-standings.html",
+      "order": 151,
+      "penalty_seconds": 14400,
+      "problem_results": "+ . -6 . . . . . +1 +2 + ."
     },
     {
       "key": "U1A:team:namps",
       "team": {
         "name": "NamPS",
         "country_code": "UZB",
-        "school": "Namangan Prezident maktabi"
+        "school": "Namangan Prezident maktabi",
+        "roster": "Azizbek Valijonov, Akbarjon Abdumalikov, Abubakir Sirojiddinov",
+        "members": [
+          {
+            "participant": "azizbek-valijonov",
+            "order": 0
+          },
+          {
+            "participant": "akbarjon-abdumalikov",
+            "order": 1
+          },
+          {
+            "participant": "abubakir-sirojiddinov",
+            "order": 2
+          }
+        ]
       },
       "rank": 174,
-      "score": "4",
+      "score": 4,
       "score_label": "4 ta masala",
       "is_local": true,
-      "result_url": "https://neerc.ifmo.ru/school/archive/2026-2027/ru-olymp-team-internet-2026-standings.html",
-      "notes": "Jarima vaqti 443 daqiqa.",
-      "order": 174
+      "result_url": "https://nerc.itmo.ru/school/archive/2026-2027/ru-olymp-team-internet-2026-standings.html",
+      "order": 174,
+      "penalty_seconds": 26580,
+      "problem_results": "+ . . . -2 . . -2 + + +1 ."
     },
     {
       "key": "U1A:team:tapochki-squad",
       "team": {
         "name": "Тапочки squad",
         "country_code": "UZB",
-        "school": "Olmazor ixtisoslashtirilgan maktabi"
+        "school": "Olmazor ixtisoslashtirilgan maktabi",
+        "roster": "Fuzayl Abdukarimov, Shamsiddin Paxritdinov, Diyor Toyirjon"
       },
       "rank": 228,
-      "score": "3",
+      "score": 3,
       "score_label": "3 ta masala",
       "is_local": true,
-      "result_url": "https://neerc.ifmo.ru/school/archive/2026-2027/ru-olymp-team-internet-2026-standings.html",
-      "notes": "Jarima vaqti 285 daqiqa.",
-      "order": 228
+      "result_url": "https://nerc.itmo.ru/school/archive/2026-2027/ru-olymp-team-internet-2026-standings.html",
+      "order": 228,
+      "penalty_seconds": 17100,
+      "problem_results": "+ . . . . . . . +1 -2 + ."
     },
     {
       "key": "U1A:team:2-but-good",
       "team": {
         "name": "2 but good",
         "country_code": "UZB",
-        "school": "Olmazor ixtisoslashtirilgan maktabi"
+        "school": "Olmazor ixtisoslashtirilgan maktabi",
+        "roster": "Tojimirzayeva, Abdiraximov, Odam"
       },
       "rank": 249,
-      "score": "3",
+      "score": 3,
       "score_label": "3 ta masala",
       "is_local": true,
-      "result_url": "https://neerc.ifmo.ru/school/archive/2026-2027/ru-olymp-team-internet-2026-standings.html",
-      "notes": "Jarima vaqti 416 daqiqa.",
-      "order": 249
+      "result_url": "https://nerc.itmo.ru/school/archive/2026-2027/ru-olymp-team-internet-2026-standings.html",
+      "order": 249,
+      "penalty_seconds": 24960,
+      "problem_results": "+3 . . . . . . . +1 . + ."
     },
     {
       "key": "U1A:team:otim7a",
       "team": {
         "name": "OTIM7A",
         "country_code": "UZB",
-        "school": "Olmazor ixtisoslashtirilgan maktabi"
+        "school": "Olmazor ixtisoslashtirilgan maktabi",
+        "roster": "Izzatulloh Sultonmurodov, Jaloliddin Eshmuradov, Isfandiyor To‘xtapo‘latov"
       },
       "rank": 272,
-      "score": "2",
+      "score": 2,
       "score_label": "2 ta masala",
       "is_local": true,
-      "result_url": "https://neerc.ifmo.ru/school/archive/2026-2027/ru-olymp-team-internet-2026-standings.html",
-      "notes": "Jarima vaqti 52 daqiqa.",
-      "order": 272
+      "result_url": "https://nerc.itmo.ru/school/archive/2026-2027/ru-olymp-team-internet-2026-standings.html",
+      "order": 272,
+      "penalty_seconds": 3120,
+      "problem_results": "+ . . . . -2 . . +1 . . ."
     },
     {
       "key": "U1A:team:sweetie-boys",
       "team": {
         "name": "Sweetie boys",
         "country_code": "UZB",
-        "school": "Olmazor ixtisoslashtirilgan maktabi"
+        "school": "Olmazor ixtisoslashtirilgan maktabi",
+        "roster": "Akbar Abdumadjidov, Abdulaziz Toxirov, Kamron Erkinov"
       },
       "rank": 310,
-      "score": "2",
+      "score": 2,
       "score_label": "2 ta masala",
       "is_local": true,
-      "result_url": "https://neerc.ifmo.ru/school/archive/2026-2027/ru-olymp-team-internet-2026-standings.html",
-      "notes": "Jarima vaqti 243 daqiqa.",
-      "order": 310
+      "result_url": "https://nerc.itmo.ru/school/archive/2026-2027/ru-olymp-team-internet-2026-standings.html",
+      "order": 310,
+      "penalty_seconds": 14580,
+      "problem_results": "+1 . . . . . . . + -2 . ."
     },
     {
       "key": "U1A:team:olmazor-unnamed",
@@ -272,12 +377,14 @@
         "school": "Olmazor ixtisoslashtirilgan maktabi"
       },
       "rank": 330,
-      "score": "2",
+      "score": 2,
       "score_label": "2 ta masala",
       "is_local": true,
-      "result_url": "https://neerc.ifmo.ru/school/archive/2026-2027/ru-olymp-team-internet-2026-standings.html",
-      "notes": "Reytingda jamoa nomi «-» deb berilgan. Jarima vaqti 491 daqiqa.",
-      "order": 330
+      "result_url": "https://nerc.itmo.ru/school/archive/2026-2027/ru-olymp-team-internet-2026-standings.html",
+      "notes": "Jadvalda jamoa nomi «-» deb ko‘rsatilgan.",
+      "order": 330,
+      "penalty_seconds": 29460,
+      "problem_results": "+9 . . . . . . . +4 . . ."
     }
   ]
 }

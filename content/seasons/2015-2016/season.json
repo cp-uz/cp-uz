@@ -18,6 +18,17 @@
       "icon": "solar:diploma-linear",
       "order": 10,
       "is_visible": true
+    },
+    {
+      "code": "unofficial",
+      "title": "Muhim norasmiy musobaqalar",
+      "description": "Davlat saralash tizimiga kirmaydigan, ammo sport dasturlash rivoji uchun muhim musobaqalar.",
+      "kind": "unofficial",
+      "color": "purple",
+      "line_style": "dashed",
+      "icon": "solar:star-ring-linear",
+      "order": 60,
+      "is_visible": true
     }
   ],
   "edges": []

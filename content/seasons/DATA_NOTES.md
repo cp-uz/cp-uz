@@ -585,3 +585,26 @@ hisoblanmaydi. Asosiy manbalar [IOI natijalari](https://stats.ioinformatics.org/
 - [IOI rasmiy arxividagi](https://stats.ioinformatics.org/results/UZB) ishtirok yillari
   terma jamoa saralashlaridan alohida olindi. 2026-yilda O‘zbekistonning qo‘shimcha
   jamoasi tarkibida qatnashganlarga xalqaro o‘rin berilmadi.
+
+## 2026-12-28 — VKOShP, saralashlar va MSITF
+
+- VKOShP uchun [NERC arxivi](https://neerc.ifmo.ru/school/russia-team/archive.html)
+  asosida 2014–2018, 2020 va 2022-yillardagi O‘zbekiston jamoalarining final
+  natijalari hamda 2022-yilgi internet saralashi kiritildi. 2017-yilgi III darajali
+  diplom uchun oltita masalani 668 yoki undan kam jarima daqiqasi bilan yechish
+  yetarli bo‘lgan. «Нейтрино-1» jamoasining jarimasi 650 daqiqa.
+- [2026-yilgi umumiy jadval](https://nerc.itmo.ru/school/archive/2026-2027/ru-olymp-team-russia-2026-standings.html)
+  va [NERC taqdirlash ro‘yxati](https://t.me/nercnews/3312) bo‘yicha 20-o‘rindagi
+  jamoa bronza medal olgan. [Vazirlik xabaridagi](https://gov.uz/oz/digital/news/view/264065)
+  oltin va kumush medallar alohida izoh sifatida berildi. 2022-yilda 77-o‘rinni
+  egallagan jamoa uchun ham [maktab bildirgan bronza](https://t.me/ictschooluz/7524)
+  shu tarzda qayd etildi. Umumiy medal hisobida faqat NERC medali sanaladi.
+- [IOI](https://sites.google.com/view/informsaralash) va
+  [EGOI](https://sites.google.com/view/egoii-saralashnatijalari) 2027 birinchi
+  saralashlari uchun keyingi bosqichga o‘tgan 25 nafardan ishtirokchi kiritildi.
+  To‘liq jadvallar tegishli musobaqaning manbalarida berilgan.
+- MSITF dasturlash natijalari norasmiy musobaqalarda saqlanadi.
+  [TATU 2025-yilgi xabarda](https://tuit.uz/en/post/tatu-talabalari-msitf-2025-da-rekord-natijalarni-qayd-etdi)
+  1- va 2-o‘rin sohiblarini ko‘rsatgan. [2024-yilgi xabarda](https://t.me/tuituz_official/20301)
+  2-o‘rin egasining ismi keltirilmagani sababli natija profilga bog‘lanmadi.
+  [ADU talabasining nominatsiyasi](https://t.me/adu_uz/34213) o‘rinsiz berildi.

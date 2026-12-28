@@ -77,6 +77,27 @@ class PeopleTests(TestCase):
         ).data
         self.assertEqual([row["event_slug"] for row in scope["season_results"]], ["ioi-2026"])
 
+    def test_school_team_keeps_its_result_without_replacing_the_university(self):
+        event = Event.objects.create(
+            season=self.school,
+            code="U1",
+            slug="vkoshp",
+            title="VKOShP",
+            type=Event.Type.UNOFFICIAL,
+            publication_status=PublicationStatus.PUBLISHED,
+            event_status=Event.Status.COMPLETED,
+            start_date="2026-12-12",
+        )
+        team = Team.objects.create(event=event, name="Bitaro", school="Al-Xorazmiy")
+        TeamMember.objects.create(team=team, participant=self.person)
+        ResultEntry.objects.create(event=event, team=team, rank=20, score=8, medal="bronze")
+        profile = self.client.get(self.url).data
+        self.assertEqual(profile["standing"]["university"], "TUIT")
+        row = next(r for r in profile["season_results"] if r["event_slug"] == "vkoshp")
+        self.assertEqual(row["team_name"], "Bitaro")
+        self.assertEqual(row["university"], "")
+        self.assertEqual(row["medal"], "bronze")
+
     def test_private_ratings_drafts_inactive_people_and_coaches(self):
         self.account.is_public = False
         self.account.save()

@@ -18,6 +18,8 @@ export type IndependentContest = {
   endDate?: string;
   location: string;
   source: string;
+  sourceLabel?: string;
+  additionalSource?: { url: string; label: string };
   standings?: string;
   team?: boolean;
   results: IndependentResult[];
@@ -243,6 +245,18 @@ export const independentContests: IndependentContest[] = [
     ],
   },
   {
+    id: 'msitf-2025',
+    name: 'MSITF 2025 · Dasturlash',
+    startDate: '2025-05-29',
+    endDate: '2025-06-01',
+    location: 'Toshkent · G‘alaba bog‘i · Mudofaa sohasida innovatsion texnologiyalar festivali',
+    source: 'https://tuit.uz/en/post/tatu-talabalari-msitf-2025-da-rekord-natijalarni-qayd-etdi',
+    results: [
+      { place: '1', name: 'Shohruh Rahmatillayev', people: ['shohruh-rahmatillayev'] },
+      { place: '2', name: 'Davlatbek Mirokilov', people: ['icpc-davlatbek-mirokilov'] },
+    ],
+  },
+  {
     id: 'revo-cup-2025',
     name: 'REVO CUP 2025',
     startDate: '2025-04-05',
@@ -408,6 +422,24 @@ export const independentContests: IndependentContest[] = [
         name: 'Og‘abek Yo‘ldoshov',
         division: 'Maxsus nominatsiyalar',
         detail: 'Al-Xorazmiy izdoshi',
+      },
+    ],
+  },
+  {
+    id: 'msitf-2024',
+    name: 'MSITF 2024 · Dasturlash',
+    startDate: '2024-05-02',
+    endDate: '2024-05-04',
+    location: 'Toshkent · G‘alaba bog‘i · Mudofaa sohasida innovatsion texnologiyalar festivali',
+    source: 'https://t.me/tuituz_official/20301',
+    sourceLabel: 'TATU xabari',
+    additionalSource: { url: 'https://t.me/adu_uz/34213', label: 'ADU xabari' },
+    results: [
+      { place: '2', name: 'TATU vakili', detail: 'Universitet xabarida ismi berilmagan' },
+      {
+        name: 'Xusanboy Sobirjonov',
+        nomination: 'Dasturlash bo‘yicha faol ishtirokchi',
+        detail: 'Andijon davlat universiteti',
       },
     ],
   },

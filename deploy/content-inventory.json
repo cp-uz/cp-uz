@@ -2,24 +2,24 @@
   "counts": {
     "articles": 163,
     "attachments": 52,
-    "edges": 58,
-    "events": 137,
+    "edges": 59,
+    "events": 145,
     "glossary_terms": 174,
     "links": 268,
-    "local_results": 2724,
+    "local_results": 2831,
     "practice_references": 885,
     "problems": 103,
-    "public_events": 137,
+    "public_events": 145,
     "public_problems": 103,
     "public_seasons": 37,
     "public_sets": 31,
     "published_articles": 163,
     "root_categories": 10,
-    "routes": 60,
+    "routes": 67,
     "seasons": 37,
     "sets": 31,
     "statement_pdfs": 103
   },
   "schema": "cpuz.release-inventory.v1",
-  "source_manifest_sha256": "89d7160ffb1ad23d1c1d6596c1b9db1ea054393748bfcdd77883a3347de91cf9"
+  "source_manifest_sha256": "77b84f6364a2e649d2676b04bed14e9edb36c33c970fbc73b2a731f205eea989"
 }
