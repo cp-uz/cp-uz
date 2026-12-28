@@ -54,6 +54,9 @@ function Division({ contest, division }: { contest: IndependentContest; division
   const hasSolved = rows.some((row) => row.solved);
   const hasPenalty = rows.some((row) => row.penalty);
   const hasPrize = rows.some((row) => row.prize);
+  const placeWidth = rows.some((row) => (row.place?.length ?? 0) > 4)
+    ? { xs: 80, sm: 96 }
+    : { xs: 48, sm: 64 };
   // The calendar can leave less room for the table on a tablet than on a phone in landscape.
   const wide = '@container (min-width: 600px)';
   const metric = {
@@ -102,7 +105,7 @@ function Division({ contest, division }: { contest: IndependentContest; division
             <Box
               component="th"
               scope="col"
-              sx={{ width: { xs: 48, sm: 64 }, whiteSpace: 'nowrap', textAlign: 'center' }}
+              sx={{ width: placeWidth, whiteSpace: 'nowrap', textAlign: 'center' }}
             >
               O‘rin
             </Box>
