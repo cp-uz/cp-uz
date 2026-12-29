@@ -300,7 +300,7 @@
         "school": "New Uzbekistan University",
         "roster": "Bobosher Musurmonov, Azamat Rustamov, Bilolbek Normuminov",
         "roster_slugs": [
-          null,
+          "bobosher-musurmonov",
           "azamat-rustamov",
           null
         ]

@@ -24,8 +24,14 @@ export function portraitStyle(url?: string) {
   if (url?.endsWith('/asadullo-ganiev-it-park.jpg')) {
     return { objectPosition: 'center', transform: 'scale(2.18) translate(6%, -1%)' };
   }
-  if (url?.endsWith('/ioi-2026-qoshimcha.png#ravshan')) {
-    return { objectPosition: 'right center', transform: 'scale(4.16) translate(-21.6%, 6%)' };
+  if (url?.endsWith('/behruz-azam-it-park.png')) {
+    return { transform: 'scale(1.91) translateY(22.4%)' };
+  }
+  if (url?.endsWith('/bobosher-musurmonov-newuu.jpg')) {
+    return { transform: 'scale(4.78) translate(-0.9%, 38.1%)' };
+  }
+  if (url?.endsWith('/ravshan-rahmiddinov.png')) {
+    return { objectPosition: 'center' };
   }
   if (url?.endsWith('/ioi-2026-natijalar.jpg#jahonali')) {
     return { objectPosition: 'left center', transform: 'scale(5.25) translate(29.6%, 3.7%)' };

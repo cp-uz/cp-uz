@@ -13,6 +13,46 @@ def load_event(year: int, slug: str) -> dict:
 
 
 class IcpcArchiveTests(unittest.TestCase):
+    def test_newuu_profiles_follow_each_contests_roster_order(self):
+        for year, slug, surname, regional, final, qualifier in (
+            (2022, "bobosher-musurmonov", "Musurmonov", 12, 210, None),
+            (2023, "bobosher-musurmonov", "Musurmonov", 5, 150, None),
+            (2024, "bobosher-musurmonov", "Musurmonov", 5, 177, 5),
+            (2025, "ismoilmirzo-inoyatov", "Inoyatov", 5, 116, None),
+            (2026, "ismoilmirzo-inoyatov", "Inoyatov", 7, 177, 4),
+        ):
+            stages = {
+                f"icpc-uzbekistan-{year}": regional,
+                f"icpc-northern-eurasia-finals-{year}": final,
+            }
+            if qualifier:
+                stages[f"icpc-uzbekistan-{year}-saralash"] = qualifier
+            for event, rank in stages.items():
+                with self.subTest(person=slug, event=event):
+                    (row,) = [
+                        r
+                        for r in load_event(year, event)["results"]
+                        if slug in r["team"].get("roster_slugs", [])
+                    ]
+                    team = row["team"]
+                    index = team["roster_slugs"].index(slug)
+                    self.assertIn(surname, team["roster"].split(",")[index])
+                    self.assertEqual(row["rank"], rank)
+
+    def test_moscow_quarterfinals_only_appear_on_azams_profile(self):
+        for year, rank in ((2020, 44), (2021, 78)):
+            season = SEASONS / f"talabalar-{year}-{year + 1}" / "season.json"
+            routes = json.loads(season.read_text("utf-8"))["routes"]
+            event = load_event(year, f"icpc-moscow-{year}")
+            route = event["route_memberships"][0]["route_code"]
+            self.assertFalse(next(r for r in routes if r["code"] == route)["is_visible"])
+            (row,) = event["results"]
+            team = row["team"]
+            index = team["roster_slugs"].index("behruz-azam")
+            self.assertIn("Azam", team["roster"].split(",")[index])
+            self.assertEqual(row["rank"], rank)
+            self.assertEqual(row["score"], row["problem_results"].count("+"))
+
     def test_qatar_and_acpc_are_only_linked_from_profiles(self):
         for year in (2024, 2026):
             with self.subTest(year=year):

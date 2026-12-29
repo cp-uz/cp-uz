@@ -853,7 +853,10 @@ test('archive links use selected profiles and each division keeps its own podium
     }
   }
   const robo = independentContests.find((c) => c.id === 'robo-coders-2019');
-  assert.equal(robo.results.length, 9);
+  assert.equal(robo.results.filter((result) => result.place).length, 9);
+  const youngest = independentResults('behruz-azam').find(({ contest }) => contest === robo);
+  assert.equal(youngest.result.nomination, 'Eng yosh dasturchi');
+  assert.equal(youngest.result.place, undefined);
   for (const division of ['16–20 yosh', '21–25 yosh', '26–30 yosh']) {
     assert.deepEqual(
       robo.results.filter((row) => row.division === division).map((row) => row.place),
@@ -916,6 +919,22 @@ test('archive links use selected profiles and each division keeps its own podium
     ).result.place,
     '1'
   );
+});
+
+test('new profiles keep personal prizes, team results and qualifying places separate', () => {
+  const bobosher = independentResults('bobosher-musurmonov');
+  const get = (id) => bobosher.find(({ contest }) => contest.id === id).result;
+  const kazan = get('kelajak-oyinlari-2024');
+  assert.equal(kazan.place, undefined);
+  assert.equal(kazan.prize, '4 500 AQSH dollari');
+  assert.equal(kazan.detail, '946 ball');
+  assert.equal(get('rtrm-cup-2024-students').name, 'B-Force');
+  assert.equal(get('it-marafon-2024-1').place, '12');
+  assert.equal(get('revo-cup-2026').nomination, 'Eng yaxshi yechim');
+  const ninja = independentResults('ismoilmirzo-inoyatov').find(
+    ({ contest }) => contest.id === 'ninja-it-contest-2024'
+  );
+  assert.equal(ninja.result.place, '6');
 });
 
 test('the archive includes tournament qualifiers and excludes regular platform rounds', () => {

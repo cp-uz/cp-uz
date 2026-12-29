@@ -6,6 +6,29 @@ Katalog `import_seasons` orqali idempotent import qilinadi. Mavsum biriktirilish
 sikliga qarab belgilanadi; shu sababli IOI 2027 sentabrda bo‘lsa ham 2026–2027 siklining
 yakuniy tuguni hisoblanadi.
 
+## 2026-yil 30-dekabrda qo‘shilgan profillar
+
+- Behruz Azamning [IOI arxividagi sahifasi](https://stats.ioinformatics.org/people/6722)
+  2018 va 2019-yillardagi ishtirokini hamda Codeforces’dagi `Solnechniy_kray`
+  hisobini bog‘laydi. [HSE diplomlar ro‘yxati](https://olymp.hse.ru/mmo/results-it)
+  bo‘yicha 2019-yil informatika, 11-sinf yakuniy ro‘yxatida 98 ball va II darajali
+  diplom qayd etilgan. [TATU](https://tuit.uz/post/robocoders19) «Eng yosh dasturchi»
+  nominatsiyasini alohida bergan. [HSE arxivi](https://cs.hse.ru/olymp/results_icpc)
+  Moskva chorak finalidagi ikkala jamoa tarkibini tasdiqlaydi. Ular faqat profil
+  orqali ochiladi. Portret [IT Park intervyusidan](https://www.it-park.uz/en/itpark/news/behruz-a-zam-companies-willing-to-collaborate-with-universities-and-invest-in-youth-are-needed-in-uzbekistan) olindi.
+- Ismoilmirzo Inoyatovning [maktabi](https://t.me/emaktabuz/6985) va
+  [respublika olimpiadasidagi o‘rni](https://talimxabarlari.uz/25307/) ikkala
+  kunning Yandex Contest jadvallari bilan tekshirildi. Asteroids tarkibida
+  2025 va 2026-yillarda qatnashgan. 2026-yil O‘zbekiston bosqichida ikkinchi,
+  saralash va Shimoliy Yevrosiyo finalida uchinchi a’zo sifatida yozilgan.
+  Portret [Ismoilmirzoning ochiq kanalidan](https://t.me/ismoilmirzo) olindi.
+- Bobosher Musurmonov Import magic va B-Force safidagi yettita ICPC natijasiga
+  bog‘landi. 2023-yil saralashida tarkib berilmagan. [NewUU xabari](https://newuu.uz/uz/news/our-university-student-has-been-honored-with-a-reward-of-4500-107)
+  Qozondagi 4 500 dollarlik mukofot va portret manbasi.
+  [O‘zA](https://uza.uz/oz/posts/ozbekistonlik-sportchi-kelajak-oyinlarida-2-orinni-egalladi_576060)
+  sport dasturlashida 946 ballni qayd etgan. Maqoladagi 2-o‘rin avtopoygaga tegishli.
+- Ravshan Rahmiddinovning avvalgi guruh suratini foydalanuvchi yuborgan portret almashtirdi.
+
 ## Talabalar va ICPC Uzbekistan
 
 2026-yil 27-dekabrda [ICPC Uzbekistan](https://uzicpc.uz/results/) va

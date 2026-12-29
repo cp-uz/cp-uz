@@ -1,0 +1,94 @@
+{
+  "code": "ICPC-MRC",
+  "slug": "icpc-moscow-2021",
+  "title": "ICPC 2021 — Moskva chorak finali",
+  "short_title": "Moskva chorak finali",
+  "summary": "Behruz Azam «Punk-turkism» jamoasi bilan 78-o‘rinni egalladi.",
+  "description": "HSE talabalari Behruz Azam, Lev Polyakov va Damir Petrov 15 ta masaladan 7 tasini yechib, III darajali diplom oldi.",
+  "type": "stage",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "day",
+  "start_date": "2021-12-19",
+  "date_label": "19-dekabr, 2021",
+  "timezone": "Europe/Moscow",
+  "location": "Moskva, Rossiya",
+  "organizer": "ICPC Moscow Regional Contest",
+  "is_featured": false,
+  "order": 15,
+  "route_memberships": [
+    {
+      "route_code": "icpc-moscow",
+      "order": 10,
+      "label": "Moskva chorak finali",
+      "node_style": "final"
+    }
+  ],
+  "resources": [
+    {
+      "type": "results",
+      "title": "Natijalar arxivi",
+      "url": "https://codeforces.com/gym/104848/standings",
+      "is_official": false,
+      "order": 10
+    },
+    {
+      "type": "results",
+      "title": "HSE jamoalari va diplomlar",
+      "url": "https://cs.hse.ru/olymp/results_icpc",
+      "is_official": true,
+      "order": 20
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "HSE jamoalari natijalari va diplomlari",
+      "url": "https://cs.hse.ru/olymp/results_icpc",
+      "publisher": "HSE University",
+      "accessed_on": "2026-12-30",
+      "is_primary": true
+    },
+    {
+      "type": "archive",
+      "title": "Masalalar bo‘yicha natijalar",
+      "url": "https://codeforces.com/gym/104848/standings",
+      "publisher": "Codeforces Gym",
+      "accessed_on": "2026-12-30",
+      "is_primary": false
+    },
+    {
+      "type": "official_page",
+      "title": "Moskva chorak finali sanasi",
+      "url": "https://icpc.global/regionals/finder/MRC-2022",
+      "publisher": "ICPC",
+      "accessed_on": "2026-12-30",
+      "is_primary": true
+    }
+  ],
+  "results": [
+    {
+      "key": "icpc-moscow-2021:team:punk-turkism",
+      "team": {
+        "name": "Punk-turkism",
+        "school": "HSE University",
+        "country_code": "RUS",
+        "roster": "Bekhruz Azam, Lev Polyakov, Damir Petrov",
+        "roster_slugs": [
+          "behruz-azam",
+          null,
+          null
+        ]
+      },
+      "rank": 78,
+      "score": 7,
+      "penalty_seconds": 43920,
+      "problem_results": "+ . . +2 -6 + + +2 . . . . + +1 .",
+      "award_title": "III darajali diplom",
+      "is_local": false,
+      "result_url": "https://codeforces.com/gym/104848/standings",
+      "order": 1
+    }
+  ]
+}

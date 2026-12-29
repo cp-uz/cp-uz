@@ -94,6 +94,7 @@ export const independentContests: IndependentContest[] = [
         name: 'Bobosher Musurmonov',
         nomination: 'Eng yaxshi yechim',
         detail: '8 ta masala · 481 daq. · 2 mln so‘m',
+        people: ['bobosher-musurmonov'],
       },
       { place: '8', name: 'Asilbek Axmatov', detail: '7 ta masala · 181 daq. · 2 mln so‘m' },
       {
@@ -316,6 +317,51 @@ export const independentContests: IndependentContest[] = [
     ],
   },
   {
+    id: 'it-marafon-2024-1',
+    name: 'IT Marafon 2024 · 1-bosqich',
+    startDate: '2024-09-15',
+    location: 'Onlayn · RoboContest umumiy jadvali',
+    source: 'https://robocontest.uz/contests/1699',
+    standings: 'https://robocontest.uz/contests/1699?tab=standings',
+    results: [
+      {
+        place: '1',
+        name: 'Jahonali Xaydaraliyev',
+        people: ['jahonali-xaydaraliyev'],
+        detail: '6 ta masala · 90 ball · 327 daq.',
+      },
+      {
+        place: '2',
+        name: 'Sardor Salimov',
+        people: ['sardor-salimov'],
+        detail: '6 ta masala · 90 ball · 343 daq.',
+      },
+      {
+        place: '3',
+        name: 'Nazarbek Baltabaev',
+        detail: '6 ta masala · 90 ball · 377 daq.',
+      },
+      {
+        place: '4',
+        name: 'Timur Kadirbergenov',
+        people: ['timur-kadirbergenov'],
+        detail: '6 ta masala · 90 ball · 479 daq.',
+      },
+      {
+        place: '10',
+        name: 'Maqsud Baxriddinov',
+        people: ['maqsud-baxriddinov'],
+        detail: '5 ta masala · 70 ball · 237 daq.',
+      },
+      {
+        place: '12',
+        name: 'Bobosher Musurmonov',
+        people: ['bobosher-musurmonov'],
+        detail: 'Mahalliy hisobda 11-o‘rin · 4 ta masala · 60 ball · 277 daq.',
+      },
+    ],
+  },
+  {
     id: 'kep-junior-2024',
     name: 'KEP Junior Algorithmics 2024',
     startDate: '2024-07-07',
@@ -523,6 +569,55 @@ export const independentContests: IndependentContest[] = [
     ],
   },
   {
+    id: 'rtrm-cup-2024-students',
+    name: 'RTRM Cup 2024 · Talabalar',
+    startDate: '2024-03-17',
+    location: 'Oflayn bosqich · 8 ta masala',
+    source: 'https://robocontest.uz/contests/1393',
+    standings: 'https://robocontest.uz/contests/1393?tab=standings',
+    team: true,
+    results: [
+      { place: '1', name: 'Awesome Team', detail: '6 ta masala · 444 daq.' },
+      { place: '2', name: 'AlgoExperts', detail: '5 ta masala · 455 daq.' },
+      {
+        place: '3',
+        name: 'Never Gonna Let You Down',
+        members: ['Dilshodbek Xo‘jayev', 'Dilyorbek Valijonov', 'Muhammadayubxon Erkinov'],
+        people: ['dilshodbek-xojayev', 'dilyorbek-valijonov', 'muhammadayubxon-erkinov'],
+        detail: '5 ta masala · 536 daq.',
+      },
+      {
+        place: '4',
+        name: 'Code Of Duty',
+        members: ['Quvonchbek Umurzoqov', 'Jamshid Qodirov', 'Davlatbek Mirokilov'],
+        people: ['icpc-davlatbek-mirokilov'],
+        detail: '5 ta masala · 558 daq.',
+      },
+      {
+        place: '5',
+        name: 'DP... What’s DP?',
+        members: ['Maqsud Baxriddinov', 'Shehroz Nurliyev', 'Azimjon Yusufov'],
+        people: ['maqsud-baxriddinov'],
+        detail: '4 ta masala · 271 daq.',
+      },
+      {
+        place: '6',
+        name: 'Tomorrow’s problem',
+        members: ['Nurbaxsh Avezmurodov', 'Azizbek Ma’rufjonov', 'Sadriddin Dusanov'],
+        people: ['icpc-azizbek-marufjonov'],
+        detail: '4 ta masala · 273 daq.',
+      },
+      { place: '7', name: 'SamCoding', detail: '4 ta masala · 358 daq.' },
+      {
+        place: '8',
+        name: 'B-Force',
+        members: ['Azamat Rustamov', 'Bobosher Musurmonov', 'Olimjon Olimov'],
+        people: ['azamat-rustamov', 'bobosher-musurmonov'],
+        detail: '4 ta masala · 397 daq.',
+      },
+    ],
+  },
+  {
     id: 'rtrm-cup-2024-saralash',
     name: 'RTRM Cup 2024 · Onlayn saralash',
     startDate: '2024-03-03',
@@ -575,6 +670,30 @@ export const independentContests: IndependentContest[] = [
     ],
   },
   {
+    id: 'kelajak-oyinlari-2024',
+    name: 'Kelajak o‘yinlari 2024 · Sport dasturlashi',
+    startDate: '2024-02-28',
+    endDate: '2024-02-29',
+    location: 'Qozon · 50 nafar ishtirokchi',
+    source:
+      'https://newuu.uz/uz/news/our-university-student-has-been-honored-with-a-reward-of-4500-107',
+    sourceLabel: 'Universitet xabari',
+    additionalSources: [
+      {
+        url: 'https://uza.uz/oz/posts/ozbekistonlik-sportchi-kelajak-oyinlarida-2-orinni-egalladi_576060',
+        label: 'O‘zA',
+      },
+    ],
+    results: [
+      {
+        name: 'Bobosher Musurmonov',
+        detail: '946 ball',
+        prize: '4 500 AQSH dollari',
+        people: ['bobosher-musurmonov'],
+      },
+    ],
+  },
+  {
     id: 'ninja-it-contest-2024',
     name: 'The Ninja IT Contest 2024',
     startDate: '2024-02-02',
@@ -615,6 +734,7 @@ export const independentContests: IndependentContest[] = [
         place: '6',
         name: 'Ismoilmirzo Inoyatov',
         detail: '3 ta masala · 150 ball',
+        people: ['ismoilmirzo-inoyatov'],
       },
       {
         place: '7',
@@ -1116,6 +1236,7 @@ export const independentContests: IndependentContest[] = [
     location: 'Toshkent · TATU · Respublika finali',
     source:
       'https://kun.uz/news/2019/02/25/robo-coders-2019-respublika-tanlovi-goliblari-aniqlandi',
+    additionalSources: [{ url: 'https://tuit.uz/post/robocoders19', label: 'TATU' }],
     results: [
       {
         place: '1',
@@ -1167,6 +1288,12 @@ export const independentContests: IndependentContest[] = [
         place: '3',
         name: 'Nodirbek Sa’dullayev',
         division: '26–30 yosh',
+      },
+      {
+        name: 'Behruz Azam',
+        division: 'Maxsus nominatsiyalar',
+        nomination: 'Eng yosh dasturchi',
+        people: ['behruz-azam'],
       },
     ],
   },

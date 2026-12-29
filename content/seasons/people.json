@@ -35,6 +35,7 @@
     "icpc-azizbek-marufjonov",
     "icpc-qudrat-ibadullayev",
     "icpc-islom-iskandarov",
+    "behruz-azam",
     "oysha-mirzatillayeva",
     "isamatdin-baybolov",
     "javohir-toshtemirov",
@@ -47,7 +48,9 @@
     "otabek-jurabekov",
     "icpc-evgeniy-pak",
     "maqsud-baxriddinov",
+    "ismoilmirzo-inoyatov",
     "azamat-rustamov",
+    "bobosher-musurmonov",
     "ravshan-rahmiddinov",
     "muhammadqodir-muhammadov",
     "malika-xojamuratova",
@@ -831,7 +834,7 @@
           "max_title": "Master"
         }
       ],
-      "photo_url": "/assets/seasons/participants/ioi-2026-qoshimcha.png#ravshan"
+      "photo_url": "/assets/seasons/participants/ravshan-rahmiddinov.png"
     },
     "rayxona-sanakulova": {
       "highlight": "APIO va EGOI 2026 · Ikkita kumush medal",
@@ -1154,6 +1157,67 @@
           "handle": "rustamovazamat",
           "max_rating": 2001,
           "max_title": "Master"
+        }
+      ]
+    },
+    "behruz-azam": {
+      "highlight": "IOI 2018 va 2019 ishtirokchisi • «Высшая проба» 2019 · II darajali diplom • ROBO CODERS 2019 · Eng yosh dasturchi",
+      "photo_url": "/assets/seasons/participants/behruz-azam-it-park.png",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "Solnechniy_kray",
+          "max_rating": 2165,
+          "max_title": "Master"
+        }
+      ]
+    },
+    "ismoilmirzo-inoyatov": {
+      "highlight": "Respublika informatika olimpiadasi 2025 · 3-o‘rin • ICPC Uzbekistan 2025 · 5-o‘rin • APIO 2025 ishtirokchisi",
+      "photo_url": "/assets/seasons/participants/ismoilmirzo-inoyatov.jpg",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "ismoilmirzouz",
+          "max_rating": 1820,
+          "max_title": "Expert"
+        },
+        {
+          "platform": "robocontest",
+          "handle": "ismoilmirzo",
+          "max_rating": 2029,
+          "max_title": "Master"
+        },
+        {
+          "platform": "kepuz",
+          "handle": "ismoilmirzouz",
+          "max_rating": 1517,
+          "max_title": "Liktor"
+        }
+      ]
+    },
+    "bobosher-musurmonov": {
+      "full_name": "Bobosher Musurmonov",
+      "highlight": "Kelajak o‘yinlari 2024 · Sport dasturlashi sovrindori • ICPC Uzbekistan · 2023 va 2024-yillarda 5-o‘rin • REVO CUP 2026 · Eng yaxshi yechim",
+      "photo_url": "/assets/seasons/participants/bobosher-musurmonov-newuu.jpg",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "bobnuu",
+          "max_rating": 1685,
+          "max_title": "Expert"
+        },
+        {
+          "platform": "robocontest",
+          "handle": "bobnuu",
+          "max_rating": 1692,
+          "max_title": "Specialist"
+        },
+        {
+          "platform": "kepuz",
+          "handle": "weedhoven",
+          "max_rating": 1443,
+          "max_title": "Liktor"
         }
       ]
     }

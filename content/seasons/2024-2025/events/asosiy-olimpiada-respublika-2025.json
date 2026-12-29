@@ -1,0 +1,111 @@
+{
+  "code": "RESP25",
+  "slug": "asosiy-olimpiada-respublika-2025",
+  "title": "Informatika va axborot texnologiyalari — respublika bosqichi 2025",
+  "short_title": "Respublika bosqichi 2025",
+  "summary": "Asilbek Sunnatov 967 ball bilan g‘olib bo‘ldi. Javohir Toshtemirov ikkinchi, Ismoilmirzo Inoyatov uchinchi o‘rinni oldi.",
+  "description": "Qashqadaryoda o‘tgan respublika bosqichida o‘quvchilar ikki kun davomida o‘ntadan masala ustida ishladi. Uchala sovrindor ham ikkinchi kuni barcha masalalarni to‘liq yechib, 500 balldan oldi. Jadvalda sovrinli uch o‘rin ko‘rsatilgan.",
+  "type": "stage",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "range",
+  "start_date": "2025-03-26",
+  "end_date": "2025-03-27",
+  "date_label": "26–27-mart, 2025",
+  "timezone": "Asia/Tashkent",
+  "location": "Qashqadaryo viloyati",
+  "mode": "onsite",
+  "platform": "Yandex Contest",
+  "is_featured": false,
+  "order": 115,
+  "route_memberships": [
+    {
+      "route_code": "main",
+      "order": 15,
+      "node_style": "final",
+      "label": "Respublika"
+    }
+  ],
+  "resources": [
+    {
+      "type": "scoreboard",
+      "title": "1-kun natijalari",
+      "url": "https://contest.yandex.ru/contest/76467/standings?lang=uz",
+      "is_official": true,
+      "order": 10
+    },
+    {
+      "type": "scoreboard",
+      "title": "2-kun natijalari",
+      "url": "https://contest.yandex.ru/contest/76527/standings?lang=ru",
+      "is_official": true,
+      "order": 20
+    },
+    {
+      "type": "results",
+      "title": "Respublika bosqichi sovrindorlari",
+      "url": "https://talimxabarlari.uz/25307/",
+      "is_official": false,
+      "order": 30
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "Informatika olimpiadasi, 1-kun",
+      "url": "https://contest.yandex.ru/contest/76467/standings?lang=uz",
+      "publisher": "Yandex Contest",
+      "accessed_on": "2026-12-30",
+      "is_primary": true
+    },
+    {
+      "type": "official_results",
+      "title": "Informatika olimpiadasi, 2-kun",
+      "url": "https://contest.yandex.ru/contest/76527/standings?lang=ru",
+      "publisher": "Yandex Contest",
+      "accessed_on": "2026-12-30",
+      "is_primary": true
+    },
+    {
+      "type": "press",
+      "title": "Respublika bosqichi g‘oliblari",
+      "url": "https://talimxabarlari.uz/25307/",
+      "publisher": "Ta’lim xabarlari",
+      "accessed_on": "2026-12-30",
+      "is_primary": false
+    }
+  ],
+  "results": [
+    {
+      "key": "RESP25:participant:asilbek-sunnatov",
+      "participant": "asilbek-sunnatov",
+      "rank": 1,
+      "score": 967,
+      "score_label": "1-kun · 467 ball, 2-kun · 500 ball",
+      "is_local": true,
+      "result_url": "https://talimxabarlari.uz/25307/",
+      "order": 1
+    },
+    {
+      "key": "RESP25:participant:javohir-toshtemirov",
+      "participant": "javohir-toshtemirov",
+      "rank": 2,
+      "score": 867,
+      "score_label": "1-kun · 367 ball, 2-kun · 500 ball",
+      "is_local": true,
+      "result_url": "https://talimxabarlari.uz/25307/",
+      "order": 2
+    },
+    {
+      "key": "RESP25:participant:ismoilmirzo-inoyatov",
+      "participant": "ismoilmirzo-inoyatov",
+      "rank": 3,
+      "score": 797,
+      "score_label": "1-kun · 297 ball, 2-kun · 500 ball",
+      "is_local": true,
+      "result_url": "https://talimxabarlari.uz/25307/",
+      "order": 3
+    }
+  ]
+}

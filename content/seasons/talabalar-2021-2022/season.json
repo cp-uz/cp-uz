@@ -18,6 +18,16 @@
       "color": "blue",
       "icon": "solar:cup-star-linear",
       "order": 10
+    },
+    {
+      "code": "icpc-moscow",
+      "is_visible": false,
+      "title": "Moskva chorak finali",
+      "description": "Behruz Azamning HSE jamoasi bilan Moskva chorak finalidagi natijasi.",
+      "kind": "official",
+      "color": "blue",
+      "icon": "solar:cup-star-linear",
+      "order": 20
     }
   ],
   "edges": [

@@ -1,0 +1,95 @@
+{
+  "code": "ICPC-MRC",
+  "slug": "icpc-moscow-2020",
+  "title": "ICPC 2020 — Moskva chorak finali",
+  "short_title": "Moskva chorak finali",
+  "summary": "Behruz Azam «Punk-Turkism» jamoasi bilan 44-o‘rinni egalladi.",
+  "description": "HSE talabalari Behruz Azam, Lev Polyakov va Damir Petrov 14 ta masaladan 8 tasini yechib, III darajali diplom oldi.",
+  "type": "stage",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "day",
+  "start_date": "2020-11-15",
+  "date_label": "15-noyabr, 2020",
+  "timezone": "Europe/Moscow",
+  "location": "Moskva, Rossiya",
+  "organizer": "ICPC Moscow Regional Contest",
+  "is_featured": false,
+  "order": 15,
+  "route_memberships": [
+    {
+      "route_code": "icpc-moscow",
+      "order": 10,
+      "label": "Moskva chorak finali",
+      "node_style": "final"
+    }
+  ],
+  "resources": [
+    {
+      "type": "results",
+      "title": "Yakuniy jadval",
+      "url": "https://official.contest.yandex.ru/mrc2020/contest/22492/standings/?lang=uz&p=1",
+      "is_official": true,
+      "order": 10
+    },
+    {
+      "type": "results",
+      "title": "HSE jamoalari va diplomlar",
+      "url": "https://cs.hse.ru/olymp/results_icpc",
+      "is_official": true,
+      "order": 20
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "HSE jamoalari natijalari va diplomlari",
+      "url": "https://cs.hse.ru/olymp/results_icpc",
+      "publisher": "HSE University",
+      "accessed_on": "2026-12-30",
+      "is_primary": true
+    },
+    {
+      "type": "official_results",
+      "title": "Masalalar bo‘yicha natijalar",
+      "url": "https://official.contest.yandex.ru/mrc2020/contest/22492/standings/?lang=uz&p=1",
+      "publisher": "Yandex Contest",
+      "accessed_on": "2026-12-30",
+      "is_primary": true
+    },
+    {
+      "type": "official_page",
+      "title": "Moskva chorak finali sanasi",
+      "url": "https://math.msu.ru/node/1465",
+      "publisher": "Moskva davlat universiteti",
+      "accessed_on": "2026-12-30",
+      "is_primary": true
+    }
+  ],
+  "results": [
+    {
+      "key": "icpc-moscow-2020:team:punk-turkism",
+      "team": {
+        "name": "Punk-Turkism",
+        "school": "HSE University",
+        "country_code": "RUS",
+        "roster": "Damir Petrov, Bekhruz Azam, Lev Polyakov",
+        "roster_slugs": [
+          null,
+          "behruz-azam",
+          null
+        ]
+      },
+      "rank": 44,
+      "score": 8,
+      "penalty_seconds": 76140,
+      "problem_results": "+1 + + +3 -11 +4 + +3 -3 . +8 . . .",
+      "award_title": "III darajali diplom",
+      "is_local": false,
+      "result_url": "https://official.contest.yandex.ru/mrc2020/contest/22492/standings/?lang=uz&p=1",
+      "order": 1
+    }
+  ],
+  "mode": "online"
+}
