@@ -1,0 +1,694 @@
+.cp-new-year {
+  container-type: inline-size;
+}
+.cp-new-year [hidden] {
+  display: none !important;
+}
+.cp-new-year * {
+  box-sizing: border-box;
+}
+.cp-new-year button {
+  font-family: inherit;
+  appearance: none;
+  transition:
+    transform 0.18s ease,
+    filter 0.18s ease;
+}
+.cp-new-year button:not(:disabled):hover {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+}
+.cp-new-year button:not(:disabled):active {
+  transform: translateY(1px);
+}
+.cp-new-year :is(h2, p) {
+  margin: 0;
+  font-family: inherit;
+  line-height: inherit;
+  color: inherit;
+}
+.cp-new-year .cp {
+  --redbox: light-dark(#bc353f, #b93741);
+  --redlid: light-dark(#f46050, #ff6557);
+  --cabin: light-dark(#935343, #925040);
+  --cabin-side: light-dark(#743c37, #70403e);
+  --cabin-shadow: light-dark(#452e42, #3a2c3a);
+  --snowcap: light-dark(#f9fcfe, #e8f3ff);
+  --snowshade: light-dark(#bfdcee, #93b9d6);
+  --far: light-dark(#7197bd, #36578b);
+  --night: light-dark(#164182, #0b1d49);
+  --dusk: light-dark(#82c5e1, #558fc7);
+  --pine: light-dark(#0a606a, #0e485a);
+  --stamp: light-dark(#bd4439, #ff9384);
+  --paper: light-dark(#fafdff, #0b1322);
+  --ink: light-dark(#112752, #ebf2ff);
+  --muted: light-dark(#445780, #b3c4e6);
+  --blue: light-dark(#2252bc, #80adff);
+  --line: light-dark(#dce7fa, #243552);
+  --on: light-dark(#f7fbff, #0c214f);
+  --ice: light-dark(#8eabdf, #536f99);
+  --mint: light-dark(#268584, #389891);
+  --fir: light-dark(#085951, #095149);
+  --glow: light-dark(#f6aa17, #ffcf56);
+  --wood: light-dark(#874f22, #bf8958);
+  --spark: light-dark(#fa8271, #ff887e);
+  --shine: light-dark(#fff8d2, #fff0bb);
+  --lit: light-dark(#08765e, #5ee4ac);
+  width: 100%;
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  font-size: 14px;
+  line-height: 1.5;
+  overflow: hidden;
+}
+.cp-new-year .cp-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 14px clamp(14px, 4cqw, 25px);
+  border-bottom: 1px solid var(--line);
+}
+.cp-new-year .cp-text,
+.cp-new-year .cp-switch,
+.cp-new-year .cp-picker {
+  appearance: auto;
+  border: 0;
+  background: transparent;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--blue);
+  font-size: 14px;
+  font-weight: 600;
+  min-height: 36px;
+  padding: 0;
+}
+.cp-new-year .cp-text {
+  appearance: none;
+}
+.cp-new-year .cp-result {
+  display: block;
+  margin-bottom: 7px;
+}
+.cp-new-year .cp-post-top {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: var(--muted);
+  font-weight: 500;
+  font-size: 14px;
+}
+.cp-new-year .cp-switch,
+.cp-new-year .cp-picker {
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  min-width: 40px;
+  justify-content: center;
+  background: var(--paper);
+  padding: 0 9px;
+  font:
+    600 13px Consolas,
+    monospace;
+}
+.cp-new-year .cp-box {
+  position: absolute;
+  width: 58px;
+  bottom: 1%;
+  left: calc(50% - 29px);
+  border: 0;
+  padding: 0;
+  background: transparent;
+  animation: ny27-arrive 0.7s both ease-out;
+}
+.cp-new-year .cp-box svg {
+  width: 100%;
+  display: block;
+  animation: ny27-wiggle 3s 0.8s infinite ease-in-out;
+  transform-origin: 50% 100%;
+}
+@keyframes ny27-arrive {
+  from {
+    opacity: 0;
+    transform: translateY(-38px) scale(0.6);
+  }
+  70% {
+    opacity: 1;
+    transform: translateY(-4px) scale(1.09);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes ny27-wiggle {
+  0%,
+  18%,
+  100% {
+    transform: rotate(0);
+  }
+  5% {
+    transform: rotate(-7deg);
+  }
+  13% {
+    transform: rotate(7deg);
+  }
+}
+.cp-new-year .cp-post {
+  background: repeating-linear-gradient(
+    135deg,
+    var(--blue) 0 10px,
+    var(--paper) 10px 17px,
+    var(--stamp) 17px 27px,
+    var(--paper) 27px 34px
+  );
+  padding: 5px;
+}
+.cp-new-year .cp-letter {
+  background: var(--paper);
+  text-align: center;
+}
+.cp-new-year .cp-panorama {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+.cp-new-year .cp-town {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.cp-new-year .cp-stamp {
+  position: absolute;
+  top: 8%;
+  right: 4%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: clamp(55px, 12cqw, 82px);
+  aspect-ratio: 1;
+  line-height: 1;
+  transform: rotate(12deg);
+  color: var(--shine);
+  outline: 1px dashed currentColor;
+  outline-offset: -6px;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--night) 43%, transparent);
+}
+.cp-new-year .cp-stamp span {
+  letter-spacing: 0.07em;
+  font:
+    600 clamp(8px, 1.4cqw, 10px) Consolas,
+    monospace;
+}
+.cp-new-year .cp-stamp b {
+  font:
+    700 clamp(17px, 4cqw, 28px)/1.02 Consolas,
+    monospace;
+}
+.cp-new-year .cp-postcopy {
+  padding: clamp(18px, 3.5cqw, 28px) clamp(14px, 4cqw, 33px);
+  min-height: 168px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.cp-new-year .cp-post-index {
+  color: var(--stamp);
+  font:
+    600 12px/1.4 Consolas,
+    monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.cp-new-year .cp-post[data-effect='open'] .cp-post-index {
+  color: var(--lit);
+}
+.cp-new-year .cp-postcopy h2 {
+  font-size: clamp(21px, 4.2cqw, 29px);
+  font-weight: 640;
+  line-height: 1.14;
+  letter-spacing: -0.036em;
+  margin: 8px 0 10px;
+  max-width: 550px;
+  text-wrap: balance;
+}
+.cp-new-year .cp-postcopy p {
+  color: var(--muted);
+  line-height: 1.48;
+  font-size: clamp(14px, 2.4cqw, 16px);
+  text-wrap: balance;
+  max-width: 475px;
+}
+.cp-new-year .cp-postfoot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 16px;
+  background: var(--paper);
+  border-top: 1px dashed var(--ice);
+  padding: 15px clamp(12px, 4cqw, 27px);
+}
+.cp-new-year .cp-postfoot .cp-picker {
+  color: var(--ink);
+  min-height: 39px;
+  font-size: 15px;
+}
+.cp-new-year .cp-postfoot .cp-button {
+  margin-left: auto;
+}
+.cp-new-year .cp-flying {
+  transform: translate(300px, 151px);
+}
+.cp-new-year :is(.cp-more-boxes, .cp-clock, .cp-celebrate) {
+  display: none;
+}
+.cp-new-year [data-effect='wrong'] .cp-flying {
+  transform: translate(185px, 61px);
+}
+.cp-new-year [data-effect='half'] .cp-flying {
+  transform: translate(300px, 163px) rotate(25deg);
+}
+.cp-new-year [data-effect='fly'] .cp-flying {
+  transform: translate(417px, 53px);
+}
+.cp-new-year [data-effect='return'] .cp-flying {
+  transform: translate(138px, 70px) rotate(-15deg);
+}
+.cp-new-year [data-effect='fall'] .cp-flying {
+  transform: translate(290px, 177px) rotate(38deg);
+}
+.cp-new-year [data-effect='fade'] .cp-flying {
+  opacity: 0.35;
+  transform: translate(450px, 42px);
+}
+.cp-new-year [data-effect='stack'] .cp-more-boxes,
+.cp-new-year [data-effect='time'] .cp-clock,
+.cp-new-year [data-effect='open'] .cp-celebrate {
+  display: block;
+}
+.cp-new-year [data-effect='parts'] .cp-lid {
+  transform: translate(35px, 14px) rotate(43deg);
+}
+.cp-new-year [data-effect='open'] .cp-lid {
+  transform: translate(-50px, 13px) rotate(-32deg);
+}
+.cp-new-year .cp-post.reveal [data-postsnow] circle {
+  animation: ny27-cp-snow 3.8s infinite linear;
+}
+.cp-new-year .cp-post.reveal .cp-stamp {
+  animation: ny27-postmark 0.48s 0.52s cubic-bezier(0.19, 0.78, 0.41, 1) backwards;
+}
+.cp-new-year .cp-post.reveal .cp-postcopy {
+  animation: ny27-lettering 0.32s ease-out;
+}
+.cp-new-year .cp-post.reveal .cp-flying {
+  animation: ny27-drop 0.86s ease-in-out both;
+}
+.cp-new-year .cp-post.reveal[data-effect='spin'] .cp-flying {
+  animation-name: ny27-tumble;
+}
+.cp-new-year .cp-post.reveal[data-effect='time'] .cp-flying {
+  animation-duration: 1.6s;
+}
+.cp-new-year .cp-post.reveal[data-effect='return'] .cp-flying {
+  animation-name: ny27-bounce;
+}
+.cp-new-year .cp-post.reveal[data-effect='lock'] .cp-flying {
+  animation-name: ny27-locked;
+}
+.cp-new-year .cp-post.reveal[data-effect='time'] .cp-clock path {
+  transform-origin: 300px 80px;
+  animation: ny27-hand 1.6s ease-out;
+}
+.cp-new-year .cp-post.reveal[data-effect='stack'] .cp-more-boxes use {
+  animation: ny27-stack 0.33s backwards ease-out;
+}
+.cp-new-year .cp-post.reveal:is([data-effect='open'], [data-effect='parts']) .cp-lid {
+  animation: ny27-unbox 0.54s 0.75s ease-out backwards;
+}
+.cp-new-year .cp-post.reveal[data-effect='open'] .cp-celebrate {
+  animation: ny27-spark 0.65s 0.86s ease-out backwards;
+  transform-origin: 300px 138px;
+}
+@keyframes ny27-locked {
+  0% {
+    transform: translate(300px, 24px);
+  }
+  47%,
+  74% {
+    transform: translate(300px, 151px) rotate(12deg);
+  }
+  60%,
+  85% {
+    transform: translate(300px, 151px) rotate(-12deg);
+  }
+}
+@keyframes ny27-hand {
+  to {
+    transform: rotate(720deg);
+  }
+}
+@keyframes ny27-unbox {
+  from {
+    transform: none;
+  }
+  60% {
+    transform: translate(-17px, -45px) rotate(-19deg);
+  }
+}
+@keyframes ny27-stack {
+  from {
+    translate: 0 -100px;
+    opacity: 0;
+  }
+  to {
+    translate: 0 0;
+    opacity: 1;
+  }
+}
+@keyframes ny27-drop {
+  0% {
+    transform: translate(300px, -28px) rotate(-14deg);
+  }
+  45% {
+    transform: translate(290px, 22px) rotate(12deg);
+  }
+}
+@keyframes ny27-lettering {
+  from {
+    transform: translateY(6px);
+    opacity: 0.2;
+  }
+}
+@keyframes ny27-postmark {
+  0% {
+    transform: scale(1.8) rotate(-8deg);
+    opacity: 0;
+  }
+  70% {
+    transform: scale(0.86) rotate(12deg);
+    opacity: 1;
+  }
+}
+@keyframes ny27-tumble {
+  from {
+    transform: translate(465px, -23px) rotate(720deg);
+  }
+}
+@keyframes ny27-bounce {
+  0% {
+    transform: translate(120px, -18px);
+  }
+  50% {
+    transform: translate(290px, 147px) rotate(8deg);
+  }
+}
+@keyframes ny27-spark {
+  0% {
+    opacity: 0;
+    transform: scale(0);
+  }
+  68% {
+    opacity: 1;
+    transform: scale(1.22);
+  }
+}
+@container (max-width:430px) {
+  .cp-new-year .cp-postfoot .cp-button {
+    width: 100%;
+  }
+  .cp-new-year .cp-post-top {
+    gap: 7px;
+    font-size: 12px;
+  }
+  .cp-new-year .cp-town {
+    width: 128%;
+    max-width: none;
+    margin-inline: -14%;
+  }
+  .cp-new-year .cp-stamp {
+    right: 3%;
+    top: 6%;
+  }
+  .cp-new-year .cp-box {
+    width: 42px;
+    left: calc(50% - 21px);
+  }
+  .cp-new-year .cp-postfoot .cp-picker {
+    font-size: 16px;
+  }
+}
+.cp-new-year .cp-brand {
+  font:
+    bold 23px/1.2 Consolas,
+    monospace;
+  letter-spacing: -0.086em;
+}
+.cp-new-year .cp-brand span {
+  color: var(--blue);
+}
+.cp-new-year .cp-result {
+  color: var(--blue);
+  font:
+    600 13px Consolas,
+    monospace;
+}
+.cp-new-year .cp-area {
+  text-align: center;
+  padding-top: clamp(18px, 4cqw, 28px);
+  background: radial-gradient(
+      color-mix(in srgb, var(--blue) 15%, transparent) 0.65px,
+      transparent 0.8px
+    )
+    50% 50%/14px 14px;
+}
+.cp-new-year .cp-area h2 {
+  font-size: clamp(22px, 4.7cqw, 32px);
+  letter-spacing: -0.04em;
+  line-height: 1.16;
+  font-weight: 650;
+  text-wrap: balance;
+  padding: 0 12px;
+}
+.cp-new-year .cp .cp-intro {
+  padding: 0 15px;
+  color: var(--muted);
+  text-wrap: balance;
+  font-size: clamp(13px, 2.3cqw, 15px);
+  margin: 9px auto 6px;
+  min-height: 3em;
+  max-width: 485px;
+}
+.cp-new-year .cp-map {
+  width: 100%;
+  height: auto;
+  display: block;
+  overflow: visible;
+}
+.cp-new-year .cp-sky {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(
+    0deg,
+    color-mix(in srgb, var(--ice) 11%, transparent),
+    transparent 85%
+  );
+}
+.cp-new-year .cp-resultrow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: 15px clamp(13px, 4cqw, 26px);
+  border-top: 1px solid var(--line);
+  background: var(--paper);
+  gap: 13px;
+}
+.cp-new-year .cp-sum {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  font:
+    14px/1.4 Consolas,
+    monospace;
+  color: var(--muted);
+}
+.cp-new-year .cp-sum b {
+  color: var(--ink);
+  font:
+    600 24px/1.1 Consolas,
+    monospace;
+  letter-spacing: -0.05em;
+}
+.cp-new-year .cp-button {
+  border: 0;
+  color: var(--on);
+  background: var(--blue);
+  padding: 0 18px;
+  border-radius: 8px;
+  min-height: 43px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  font-weight: 600;
+  font-size: 14px;
+}
+.cp-new-year .cp-button :first-child {
+  font-size: 11px;
+}
+.cp-new-year .cp-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  clip-path: inset(50%);
+  overflow: hidden;
+  white-space: nowrap;
+}
+.cp-new-year .cp .cp-wire {
+  stroke: var(--ice);
+  stroke-width: 1.5;
+  stroke-dasharray: 4 4;
+  opacity: 0.75;
+}
+.cp-new-year .cp .cp-wire.chosen {
+  stroke: var(--blue);
+  stroke-width: 2.5;
+  stroke-dasharray: none;
+  opacity: 1;
+}
+.cp-new-year .cp .cp-wire.drop {
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+.cp-new-year .cp .cp-star {
+  fill: var(--paper);
+  stroke: var(--blue);
+  stroke-width: 1.9;
+}
+.cp-new-year .cp .cp-star.awake {
+  fill: var(--glow);
+  stroke: var(--paper);
+}
+.cp-new-year .cp .cp-night,
+.cp-new-year .cp [data-flurry] {
+  opacity: 0;
+}
+.cp-new-year .cp.grown .cp-night,
+.cp-new-year .cp.grown [data-flurry] {
+  opacity: 1;
+  transition: opacity 0.4s;
+}
+.cp-new-year .cp.grown .cp-star {
+  fill: var(--bulb);
+  stroke: var(--shine);
+  stroke-width: 1.7;
+}
+.cp-new-year .cp.grown .cp-wire.chosen {
+  stroke: var(--shine);
+  stroke-width: 2.5;
+}
+.cp-new-year .cp.grown .cp-sum b {
+  color: var(--lit);
+}
+.cp-new-year .cp.grown [data-flurry] circle {
+  animation: ny27-cp-snow 3.6s infinite linear;
+}
+@keyframes ny27-cp-snow {
+  0% {
+    transform: translateY(-17px);
+    opacity: 0;
+  }
+  23%,
+  77% {
+    opacity: 0.86;
+  }
+  100% {
+    transform: translate(7px, 38px);
+    opacity: 0;
+  }
+}
+@container (max-width:430px) {
+  .cp-new-year .cp-resultrow {
+    justify-content: center;
+  }
+  .cp-new-year .cp-button {
+    width: 100%;
+  }
+  .cp-new-year .cp-sum {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .cp-new-year .cp-sky {
+    height: 66cqw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .cp-new-year .cp-map {
+    flex: none;
+    transform: scale(1.1);
+    transition: transform 0.42s ease;
+  }
+  .cp-new-year .cp.grown .cp-map {
+    transform: scale(1.4);
+  }
+  .cp-new-year .cp-star {
+    stroke-width: 3.4px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cp-new-year * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+.cp-new-year {
+  min-width: 0;
+  width: 100%;
+  margin-inline: auto;
+  max-width: 660px;
+}
+.cp-new-year button,
+.cp-new-year select {
+  cursor: pointer;
+}
+.cp-new-year button:focus-visible,
+.cp-new-year select:focus-visible,
+.cp-new-year a:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 3px;
+}
+.cp-new-year button:disabled {
+  cursor: wait;
+}
+.cp-new-year .cp-lesson {
+  display: none;
+  color: var(--blue);
+  padding: 0 16px 16px;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.cp-new-year .grown .cp-lesson {
+  display: inline-block;
+}
+@container (max-width:360px) {
+  .cp-new-year .cp-header {
+    padding-inline: 10px;
+  }
+  .cp-new-year .cp-brand {
+    font-size: 19px;
+  }
+  .cp-new-year .cp-post-top {
+    gap: 5px;
+  }
+}
