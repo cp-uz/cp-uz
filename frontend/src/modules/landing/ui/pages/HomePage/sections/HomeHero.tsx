@@ -1,9 +1,9 @@
 import type { FormEvent } from 'react';
 import type { LearningStats } from 'modules/learning/domain';
 
+import { useState } from 'react';
 import { UiIcon } from 'shared/ui/UiIcon';
 import { appRoutes } from 'shared/config';
-import { lazy, useState, Suspense } from 'react';
 import { useNavigate, Link as RouterLink } from 'react-router';
 
 import Box from '@mui/material/Box';
@@ -17,8 +17,6 @@ import Typography from '@mui/material/Typography';
 import InputAdornment from '@mui/material/InputAdornment';
 
 import { HeroIllustration } from './HeroIllustration';
-
-const NewYear = lazy(() => import('./new-year/NewYear'));
 
 const metricItems = [
   { key: 'articleCount' as const, label: 'maqola' },
@@ -36,9 +34,6 @@ export function HomeHero({
   statsError: Error | null;
 }) {
   const navigate = useNavigate();
-  const [now] = useState(Date.now);
-  const holiday =
-    now >= Date.parse('2026-12-30T00:00:00+05:00') && now < Date.parse('2027-01-08T00:00:00+05:00');
   const [query, setQuery] = useState('');
   const submit = (event: FormEvent) => {
     event.preventDefault();
@@ -48,15 +43,10 @@ export function HomeHero({
     <Container maxWidth="xl" sx={{ py: { xs: 6, md: 9 } }}>
       <Box
         sx={{
-          gap: { xs: holiday ? 4 : 0, md: 6, lg: 8 },
+          gap: { md: 6, lg: 8 },
           display: 'grid',
           alignItems: 'center',
-          gridTemplateColumns: {
-            xs: 'minmax(0, 1fr)',
-            md: holiday
-              ? 'minmax(0, 1.05fr) minmax(355px, .95fr)'
-              : 'minmax(0, 1.45fr) minmax(300px, 0.55fr)',
-          },
+          gridTemplateColumns: { xs: '1fr', md: 'minmax(0, 1.45fr) minmax(300px, 0.55fr)' },
         }}
       >
         <Box sx={{ maxWidth: 760 }}>
@@ -146,13 +136,7 @@ export function HomeHero({
           </Stack>
         </Box>
 
-        {holiday ? (
-          <Suspense fallback={<HeroIllustration />}>
-            <NewYear />
-          </Suspense>
-        ) : (
-          <HeroIllustration />
-        )}
+        <HeroIllustration />
       </Box>
     </Container>
   );

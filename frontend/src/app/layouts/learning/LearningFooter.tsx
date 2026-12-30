@@ -1,6 +1,7 @@
 import { apiUrl } from 'shared/api/http';
 import { UiIcon } from 'shared/ui/UiIcon';
 import { BrandLogo } from 'shared/ui/BrandLogo';
+import { lazy, Suspense, useState } from 'react';
 import { useLocation, Link as RouterLink } from 'react-router';
 
 import Box from '@mui/material/Box';
@@ -13,8 +14,14 @@ import Typography from '@mui/material/Typography';
 
 import { footerItems, isNavItemSelected } from './navigation-items';
 
+const NewYear = lazy(() => import('modules/landing/pages/new-year'));
+
 export function LearningFooter() {
-  const { pathname } = useLocation();
+  const [now] = useState(Date.now);
+  const holiday =
+    now >= Date.parse('2026-12-30T00:00:00+05:00') && now < Date.parse('2027-01-08T00:00:00+05:00');
+  const { pathname, search } = useLocation();
+  const printing = new URLSearchParams(search).get('pdf-export') === '1';
   return (
     <Box component="footer" sx={{ mt: 'auto', bgcolor: 'background.default' }}>
       <Divider />
@@ -32,6 +39,11 @@ export function LearningFooter() {
             <Typography variant="body2" sx={{ mt: 2, maxWidth: 360, color: 'text.secondary' }}>
               Sport dasturlashni o‘zbek tilida tizimli o‘rganish uchun ochiq kutubxona.
             </Typography>
+            {holiday && !printing && (
+              <Suspense fallback={null}>
+                <NewYear />
+              </Suspense>
+            )}
           </Box>
           <Stack spacing={1.25}>
             <Typography component="h2" variant="subtitle2" sx={{ color: 'text.primary' }}>
