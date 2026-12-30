@@ -2,6 +2,7 @@ import './post-office.css';
 
 import { appRoutes } from 'shared/config';
 import { useState, useEffect } from 'react';
+import { BrandLogoImage } from 'shared/ui/BrandLogo';
 
 import Link from '@mui/material/Link';
 import Dialog from '@mui/material/Dialog';
@@ -16,10 +17,9 @@ const order = [16, 0, 1, 2, 16, 3, 4, 5, 16, 6, 7, 8, 16, 9, 10, 11, 16, 12, 13,
 
 export default function NewYear() {
   const [open, setOpen] = useState(false);
-  const [english, setEnglish] = useState(false);
   const [tree, setTree] = useState(false);
   const [index, setIndex] = useState(0);
-  const [code, title, text, enTitle, enText] = wishes[order[index]];
+  const [code, title, text] = wishes[order[index]];
 
   useEffect(() => {
     if (shownThisVisit) return undefined;
@@ -64,22 +64,13 @@ export default function NewYear() {
         open={open}
         maxWidth={false}
         onClose={close}
-        slotProps={{ paper: { lang: english ? 'en' : 'uz' } }}
+        slotProps={{ paper: { lang: 'uz' } }}
       >
         <div className="cp-journey">
           {tree ? <Pine /> : <WinterRail />}
           <div className="cp-rail-top">
-            <strong>
-              cp<span>.</span>uz
-            </strong>
-            <button
-              type="button"
-              onClick={() => setEnglish(!english)}
-              aria-label={english ? 'O‘zbekcha' : 'English'}
-            >
-              {english ? 'UZ' : 'EN'}
-            </button>
-            <button type="button" onClick={close} aria-label={english ? 'Close' : 'Yopish'}>
+            <BrandLogoImage alt="cp.uz" />
+            <button type="button" onClick={close} aria-label="Yopish">
               <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true">
                 <path d="M3 3l12 12M3 15L15 3" stroke="currentColor" strokeWidth="1.8" />
               </svg>
@@ -87,61 +78,25 @@ export default function NewYear() {
           </div>
         </div>
         <div className="cp-letter">
-          {tree ? (
-            <span className="cp-code">Kruskal · DSU</span>
-          ) : (
-            <label className="cp-code">
-              {english ? 'Verdict' : 'Verdikt'}
-              <select
-                value={order[index]}
-                aria-label={english ? 'Verdict' : 'Verdikt'}
-                onChange={(event) => setIndex(order.indexOf(Number(event.target.value)))}
-              >
-                {wishes.map(([verdict], id) => (
-                  <option value={id} key={verdict}>
-                    {verdict}
-                  </option>
-                ))}
-              </select>
-            </label>
-          )}
           <div className="cp-wish" key={tree ? 'pine' : code} aria-live="polite">
-            <h2 id="cp-holiday-title">
-              {tree
-                ? english
-                  ? 'A tree of 21 stars'
-                  : '21 yulduzdan bir archa'
-                : english
-                  ? enTitle
-                  : title}
-            </h2>
+            <h2 id="cp-holiday-title">{tree ? '21 yulduzdan bir archa' : title}</h2>
             <p id="cp-holiday-copy">
               {tree
-                ? english
-                  ? 'Kruskal connects the stars with 20 edges. Their minimum total weight is exactly 2027.'
-                  : 'Kruskal algoritmi yulduzlarni 20 ta qirra bilan bog‘laydi. Eng kichik jami vazn esa roppa-rosa 2027!'
-                : english
-                  ? enText
-                  : text}
+                ? 'Kruskal algoritmi yulduzlarni 20 ta qirra bilan bog‘laydi. Eng kichik jami vazn esa roppa-rosa 2027!'
+                : text}
             </p>
           </div>
           <div className="cp-actions">
             <button type="button" className="cp-tree-switch" onClick={() => setTree(!tree)}>
-              {tree
-                ? english
-                  ? '← Greetings'
-                  : '← Tabriklar'
-                : english
-                  ? 'Kruskal’s tree'
-                  : 'Kruskal archasi'}
+              {tree ? '← Tabriklar' : 'Kruskal archasi'}
             </button>
             {tree ? (
               <a href={appRoutes.algorithm('graph', 'mst_kruskal_with_dsu')}>
-                {english ? 'Explore Kruskal' : 'Algoritmni o‘rganish'} →
+                Algoritmni o‘rganish →
               </a>
             ) : (
               <button type="button" onClick={() => setIndex((index + 1) % order.length)}>
-                {english ? 'Next wish' : 'Keyingi tabrik'} <span aria-hidden="true">→</span>
+                Keyingi tabrik <span aria-hidden="true">→</span>
               </button>
             )}
           </div>

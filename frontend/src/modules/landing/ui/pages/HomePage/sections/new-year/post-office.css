@@ -28,19 +28,11 @@
 }
 .cp-rail-top {
   position: absolute;
-  inset: 8px 12px auto 20px;
+  inset: 12px 12px auto 16px;
   display: flex;
   align-items: center;
   color: white;
-  gap: 3px;
-}
-.cp-rail-top strong {
-  font-size: 20px;
-  letter-spacing: -0.04em;
-  margin-right: auto;
-}
-.cp-rail-top strong span {
-  color: #85b7ff;
+  justify-content: space-between;
 }
 .cp-holiday button {
   background: none;
@@ -53,8 +45,6 @@
 .cp-holiday .cp-rail-top button {
   width: 38px;
   height: 38px;
-  font-size: 13px;
-  font-weight: 600;
   border-radius: 50%;
   display: grid;
   place-items: center;
@@ -65,39 +55,13 @@
 .cp-letter {
   padding: 22px clamp(20px, 5vw, 36px) 20px;
 }
-.cp-code {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  font:
-    600 12px/1.25 ui-monospace,
-    monospace;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  min-height: 32px;
-}
-.cp-code select {
-  font: inherit;
-  font-size: 14px;
-  letter-spacing: 0;
-  color: var(--cp-ink, #2555ba);
-  background: transparent;
-  padding: 6px;
-  cursor: pointer;
-  border: 1px solid #7892bd66;
-  border-radius: 6px;
-}
-.cp-code select option {
-  color: CanvasText;
-  background: Canvas;
-}
 .cp-wish h2 {
   font-size: clamp(22px, 5vw, 30px);
   letter-spacing: -0.035em;
   line-height: 1.18;
   font-weight: 700;
   text-wrap: balance;
-  margin: 10px 0 12px;
+  margin: 0 0 12px;
 }
 .cp-wish p {
   line-height: 1.55;
@@ -153,10 +117,7 @@
     font-size: 13px;
   }
   .cp-rail-top {
-    inset: 2px 6px auto 14px;
-  }
-  .cp-rail-top strong {
-    font-size: 16px;
+    inset: 6px 6px auto 10px;
   }
   .cp-letter {
     padding: 15px 18px 10px;
