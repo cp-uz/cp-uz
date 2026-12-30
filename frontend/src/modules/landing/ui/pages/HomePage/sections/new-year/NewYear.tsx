@@ -10,62 +10,38 @@ import Pine from './Pine';
 import WinterRail from './WinterRail';
 import { wishes } from './post-office';
 
-const seenKey = 'cpuz:new-year:2027:seen';
-let seenHere = false;
+// Keep the dismissal across client-side routes, but never across page loads or tabs.
+let shownThisVisit = false;
 const order = [16, 0, 1, 2, 16, 3, 4, 5, 16, 6, 7, 8, 16, 9, 10, 11, 16, 12, 13, 14, 16, 15];
 
-function seen() {
-  if (seenHere) return true;
-  try {
-    return localStorage.getItem(seenKey) === '1';
-  } catch {
-    return false;
-  }
-}
-
-function markSeen() {
-  seenHere = true;
-  try {
-    localStorage.setItem(seenKey, '1');
-  } catch {
-    // Still show the greeting only once while navigating in this tab.
-  }
-}
-
 export default function NewYear() {
-  const [mode, setMode] = useState<'closed' | 'auto' | 'manual'>('closed');
+  const [open, setOpen] = useState(false);
   const [english, setEnglish] = useState(false);
   const [tree, setTree] = useState(false);
   const [index, setIndex] = useState(0);
   const [code, title, text, enTitle, enText] = wishes[order[index]];
 
   useEffect(() => {
-    if (seen()) return undefined;
+    if (shownThisVisit) return undefined;
     const delay = document.documentElement.dataset.loaderExperience === 'fact' ? 2100 : 350;
     const show = () => {
-      if (document.visibilityState === 'visible' && !seen()) setMode('auto');
+      if (document.visibilityState !== 'visible') return;
+      document.removeEventListener('visibilitychange', show);
+      if (shownThisVisit) return;
+      shownThisVisit = true;
+      setOpen(true);
     };
     const id = window.setTimeout(() => {
-      show();
       document.addEventListener('visibilitychange', show);
+      show();
     }, delay);
-    const sync = (event: StorageEvent) => {
-      if (event.key === seenKey && event.newValue === '1') {
-        setMode((current) => (current === 'auto' ? 'closed' : current));
-      }
-    };
-    window.addEventListener('storage', sync);
     return () => {
       window.clearTimeout(id);
       document.removeEventListener('visibilitychange', show);
-      window.removeEventListener('storage', sync);
     };
   }, []);
 
-  const close = () => {
-    markSeen();
-    setMode('closed');
-  };
+  const close = () => setOpen(false);
   return (
     <>
       <Link
@@ -74,7 +50,8 @@ export default function NewYear() {
         onClick={() => {
           setTree(false);
           setIndex(0);
-          setMode('manual');
+          shownThisVisit = true;
+          setOpen(true);
         }}
         sx={{ mt: 1.5, fontSize: '0.875rem', fontWeight: 600 }}
       >
@@ -84,10 +61,10 @@ export default function NewYear() {
         className="cp-holiday"
         aria-labelledby="cp-holiday-title"
         aria-describedby="cp-holiday-copy"
-        open={mode !== 'closed'}
+        open={open}
         maxWidth={false}
         onClose={close}
-        slotProps={{ transition: { onEntered: markSeen }, paper: { lang: english ? 'en' : 'uz' } }}
+        slotProps={{ paper: { lang: english ? 'en' : 'uz' } }}
       >
         <div className="cp-journey">
           {tree ? <Pine /> : <WinterRail />}
