@@ -2,5 +2,21 @@
   "full_name": "Husayn Hasanov",
   "slug": "icpc-husayn-hasanov-tuit",
   "country_code": "UZB",
-  "school": "Namangan davlat universiteti qoshidagi 2-akademik litsey"
+  "school": "Namangan davlat universiteti qoshidagi 2-akademik litsey",
+  "platform_accounts": [
+    {
+      "platform": "kepuz",
+      "handle": "Husayn_Hasanov",
+      "url": "https://kep.uz/users/Husayn_Hasanov",
+      "is_verified": true,
+      "order": 2
+    },
+    {
+      "platform": "robocontest",
+      "handle": "husayn_hasanov",
+      "url": "https://robocontest.uz/profile/husayn_hasanov",
+      "is_verified": true,
+      "order": 3
+    }
+  ]
 }

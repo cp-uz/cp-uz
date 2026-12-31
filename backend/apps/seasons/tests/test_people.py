@@ -186,6 +186,32 @@ class PeopleTests(TestCase):
             with self.assertRaisesRegex(ValueError, "hidden_from_ranking"):
                 sync()
 
+    def test_profile_without_contest_history_preserves_a_later_synced_peak(self):
+        link = {"platform": "robocontest", "handle": "tester"}
+        entry = {"highlight": "ICPC", "accounts": [link]}
+        slug = self.person.slug
+        catalog = {"as_of": "2026-12-27", "order": [slug], "people": {slug: entry}}
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            path = root / "people.json"
+            path.write_text(json.dumps(catalog), encoding="utf-8")
+            import_people(root, {})
+            account = self.person.platform_accounts.get(platform="robocontest")
+            self.assertEqual(account.url, "https://robocontest.uz/profile/tester")
+            self.assertIsNone(account.max_rating)
+            self.assertIsNone(account.rating_date)
+            account.max_rating = 2041
+            account.max_rating_title = "Master"
+            account.rating_date = "2026-12-30"
+            account.save()
+            import_people(root, {})
+            account.refresh_from_db()
+            self.assertEqual((account.max_rating, account.max_rating_title), (2041, "Master"))
+            link["max_title"] = "Master"
+            path.write_text(json.dumps(catalog), encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "max_rating"):
+                import_people(root, {})
+
     def test_roster_links_are_positional_repeatable_and_removable(self):
         with TemporaryDirectory() as tmp:
             root = Path(tmp)

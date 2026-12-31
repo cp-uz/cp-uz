@@ -211,8 +211,10 @@ Jamoaning `roster_slugs` maydoni `roster` dagi ismlar bilan bir xil tartibda yoz
 Ishonchli ma’lumot topilmagan o‘ringa `null` qo‘yiladi. Faqat familiyasi bir xil bo‘lgan
 odamlar avtomatik bog‘lanmaydi. Musobaqada qatnashgan har bir kishi katalogga kiritilmaydi.
 
-`accounts` ichida ochiq profilning platformasi, taxallusi, eng yuqori reytingi va shu
-paytdagi unvoni saqlanadi. `as_of` boshlang‘ich ma’lumot olingan kunni bildiradi.
+`accounts` ichida ochiq profilning platformasi va taxallusi saqlanadi. Reyting tarixi
+bo‘lsa, eng yuqori reyting va o‘sha paytdagi unvonni `max_rating` va `max_title`
+maydonlarida birga yozing. Reyting tarixi bo‘lmasa, bu maydonlarni kiritmang.
+`as_of` boshlang‘ich ma’lumot olingan kunni bildiradi.
 `python manage.py import_seasons` yangi rekordni eski nusxa bilan almashtirmaydi.
 `python manage.py sync_platform_ratings` faqat yangilanishi kerak bo‘lgan ochiq profillarni
 tekshiradi. `--force` bugun tekshirilgan profillarni ham qayta tekshiradi.

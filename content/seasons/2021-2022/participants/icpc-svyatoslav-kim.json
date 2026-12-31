@@ -2,5 +2,14 @@
   "full_name": "Svyatoslav Kim",
   "slug": "icpc-svyatoslav-kim",
   "country_code": "UZB",
-  "school": "Toshkentdagi xalqaro Vestminster universiteti akademik litseyi"
+  "school": "Toshkentdagi xalqaro Vestminster universiteti akademik litseyi",
+  "platform_accounts": [
+    {
+      "platform": "robocontest",
+      "handle": "thatsramen",
+      "url": "https://robocontest.uz/profile/thatsramen",
+      "is_verified": true,
+      "order": 3
+    }
+  ]
 }

@@ -9,6 +9,20 @@
       "handle": "AzulSafiro",
       "url": "https://codeforces.com/profile/AzulSafiro",
       "is_verified": true
+    },
+    {
+      "platform": "kepuz",
+      "handle": "rayxona021",
+      "url": "https://kep.uz/users/rayxona021",
+      "is_verified": true,
+      "order": 2
+    },
+    {
+      "platform": "robocontest",
+      "handle": "azulsafiro",
+      "url": "https://robocontest.uz/profile/azulsafiro",
+      "is_verified": true,
+      "order": 3
     }
   ],
   "aliases": [

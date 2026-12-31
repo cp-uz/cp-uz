@@ -58,7 +58,57 @@
       "accessed_on": "2026-09-01",
       "is_primary": true,
       "notes": "Informatika bosqichi 28-noyabrda bo‘lganini tasdiqlovchi postlar oynasi."
+    },
+    {
+      "type": "official_results",
+      "title": "Toshkent shahri · 9- va 10-sinf sovrindorlari",
+      "url": "https://t.me/ictschooluz/16438",
+      "publisher": "Muhammad al-Xorazmiy nomidagi ixtisoslashtirilgan maktab",
+      "accessed_on": "2027-01-01",
+      "is_primary": true,
+      "notes": "Maktab 2025–2026-o‘quv yilidagi III bosqich sovrindorlarini 2026-yil martida e’lon qilgan."
     }
   ],
-  "results": []
+  "results": [
+    {
+      "key": "3:participant:muhammadqodir-muhammadov",
+      "participant": "muhammadqodir-muhammadov",
+      "rank": 2,
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://t.me/ictschooluz/16438",
+      "order": 10,
+      "category": "Toshkent shahri · 10-sinf"
+    },
+    {
+      "key": "3:participant:ozodbek-xaydaraliyev",
+      "participant": "ozodbek-xaydaraliyev",
+      "rank": 3,
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://t.me/ictschooluz/16438",
+      "order": 20,
+      "category": "Toshkent shahri · 10-sinf"
+    },
+    {
+      "key": "3:participant:jahonali-xaydaraliyev",
+      "participant": "jahonali-xaydaraliyev",
+      "rank": 1,
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://t.me/ictschooluz/16438",
+      "order": 30,
+      "category": "Toshkent shahri · 9-sinf"
+    },
+    {
+      "key": "3:participant:isamatdin-baybolov",
+      "participant": "isamatdin-baybolov",
+      "rank": 3,
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://t.me/ictschooluz/16438",
+      "order": 40,
+      "category": "Toshkent shahri · 9-sinf"
+    }
+  ]
 }

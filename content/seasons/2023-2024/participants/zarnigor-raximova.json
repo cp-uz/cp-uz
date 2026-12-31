@@ -2,5 +2,14 @@
   "full_name": "Zarnigor Raximova",
   "slug": "zarnigor-raximova",
   "country_code": "UZB",
-  "school": "Kogon tumanidagi 12-maktab"
+  "school": "Kogon tumanidagi 12-maktab",
+  "platform_accounts": [
+    {
+      "platform": "robocontest",
+      "handle": "rakhim_ova",
+      "url": "https://robocontest.uz/profile/rakhim_ova",
+      "is_verified": true,
+      "order": 3
+    }
+  ]
 }

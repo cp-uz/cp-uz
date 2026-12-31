@@ -87,6 +87,9 @@ def platform_peak(platform: str, handle: str) -> Peak:
         row = json.loads(fetch(f"https://kep.uz/api/contests-rating/{name}/"))
         if row["username"].casefold() != handle.casefold():
             raise ValueError("KEP handle mismatch")
+        # KEP also returns the starting rating for users who have never competed.
+        if row.get("contestantsCount") == 0:
+            raise ValueError("No KEP contest history")
         return Peak(row["maxRating"], row["maxRatingTitle"])
     if platform == "robocontest":
         return robocontest_peak(fetch(f"https://robocontest.uz/profile/{name}"), handle)

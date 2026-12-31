@@ -11,10 +11,18 @@
       "is_verified": true
     },
     {
+      "platform": "kepuz",
+      "handle": "rythm_of_knight",
+      "url": "https://kep.uz/users/rythm_of_knight",
+      "is_verified": true,
+      "order": 2
+    },
+    {
       "platform": "robocontest",
-      "handle": "user2130_278",
-      "url": "https://robocontest.uz/profile/user2130_278",
-      "is_verified": true
+      "handle": "rythm_of_knight",
+      "url": "https://robocontest.uz/profile/rythm_of_knight",
+      "is_verified": true,
+      "order": 3
     }
   ],
   "school": "Navoiy shahridagi Prezident maktabi, 11-sinf",

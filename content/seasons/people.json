@@ -49,9 +49,11 @@
     "icpc-evgeniy-pak",
     "maqsud-baxriddinov",
     "ismoilmirzo-inoyatov",
+    "ozodbek-xaydaraliyev",
     "azamat-rustamov",
     "bobosher-musurmonov",
     "ravshan-rahmiddinov",
+    "shahriyor-bakhtiyorov",
     "muhammadqodir-muhammadov",
     "malika-xojamuratova",
     "zarnigor-raximova",
@@ -80,6 +82,12 @@
           "handle": "The_Samurai",
           "max_rating": 2752,
           "max_title": "Malik"
+        },
+        {
+          "platform": "robocontest",
+          "handle": "the_samurai",
+          "max_rating": 2728,
+          "max_title": "International Grandmaster"
         }
       ]
     },
@@ -128,6 +136,18 @@
           "handle": "dxz05",
           "max_rating": 2006,
           "max_title": "1 Dan"
+        },
+        {
+          "platform": "kepuz",
+          "handle": "dxz05",
+          "max_rating": 1946,
+          "max_title": "Master"
+        },
+        {
+          "platform": "robocontest",
+          "handle": "dxz05",
+          "max_rating": 2553,
+          "max_title": "Grandmaster"
         }
       ]
     },
@@ -205,6 +225,12 @@
           "handle": "Husantoy",
           "max_rating": 1817,
           "max_title": "Master"
+        },
+        {
+          "platform": "robocontest",
+          "handle": "mr_husanboy",
+          "max_rating": 2438,
+          "max_title": "Grandmaster"
         }
       ]
     },
@@ -224,6 +250,10 @@
           "handle": "Capitan",
           "max_rating": 1577,
           "max_title": "3 Kyu"
+        },
+        {
+          "platform": "robocontest",
+          "handle": "capitan"
         }
       ]
     },
@@ -250,6 +280,10 @@
           "handle": "solvemproblr",
           "max_rating": 2179,
           "max_title": "Master"
+        },
+        {
+          "platform": "robocontest",
+          "handle": "asadullo"
         }
       ]
     },
@@ -344,6 +378,18 @@
           "handle": "Abu_Muhammad",
           "max_rating": 2073,
           "max_title": "Candidate Master"
+        },
+        {
+          "platform": "kepuz",
+          "handle": "Husayn_Hasanov",
+          "max_rating": 2024,
+          "max_title": "Magistr"
+        },
+        {
+          "platform": "robocontest",
+          "handle": "husayn_hasanov",
+          "max_rating": 2289,
+          "max_title": "International Master"
         }
       ]
     },
@@ -363,6 +409,10 @@
           "handle": "the_art_of_war",
           "max_rating": 1934,
           "max_title": "1 Kyu"
+        },
+        {
+          "platform": "robocontest",
+          "handle": "the_art_of_war"
         }
       ]
     },
@@ -395,6 +445,16 @@
           "handle": "JKadirov",
           "max_rating": 1825,
           "max_title": "Expert"
+        },
+        {
+          "platform": "kepuz",
+          "handle": "jamshidxon99",
+          "max_rating": 1448,
+          "max_title": "Liktor"
+        },
+        {
+          "platform": "robocontest",
+          "handle": "math_coder"
         }
       ]
     },
@@ -408,6 +468,12 @@
           "handle": "MuRoD",
           "max_rating": 1932,
           "max_title": "Candidate Master"
+        },
+        {
+          "platform": "kepuz",
+          "handle": "murdavron",
+          "max_rating": 1614,
+          "max_title": "Legat"
         }
       ]
     },
@@ -422,6 +488,18 @@
           "handle": "Odminbey",
           "max_rating": 2157,
           "max_title": "Master"
+        },
+        {
+          "platform": "kepuz",
+          "handle": "admin",
+          "max_rating": 1869,
+          "max_title": "Master"
+        },
+        {
+          "platform": "robocontest",
+          "handle": "archon",
+          "max_rating": 2492,
+          "max_title": "Grandmaster"
         }
       ]
     },
@@ -435,6 +513,10 @@
           "handle": "Qudrat_Ibadullayev",
           "max_rating": 1872,
           "max_title": "Expert"
+        },
+        {
+          "platform": "robocontest",
+          "handle": "iqqudrat"
         }
       ]
     },
@@ -447,6 +529,10 @@
           "handle": "Rawael",
           "max_rating": 2171,
           "max_title": "Master"
+        },
+        {
+          "platform": "robocontest",
+          "handle": "arshrapov"
         }
       ],
       "photo_url": "/assets/seasons/participants/icpc-rafael-ashrapov.jpg"
@@ -480,6 +566,10 @@
           "handle": "ШахзодТошпулатов",
           "max_rating": 1557,
           "max_title": "Liktor"
+        },
+        {
+          "platform": "robocontest",
+          "handle": "tsht"
         }
       ]
     },
@@ -555,6 +645,10 @@
           "handle": "thatsramen",
           "max_rating": 1360,
           "max_title": "Ritor"
+        },
+        {
+          "platform": "robocontest",
+          "handle": "thatsramen"
         }
       ]
     },
@@ -603,6 +697,10 @@
           "handle": "AI_2512",
           "max_rating": 1200,
           "max_title": "Ritor"
+        },
+        {
+          "platform": "robocontest",
+          "handle": "ai_2512"
         }
       ]
     },
@@ -673,6 +771,12 @@
           "handle": "alfraganus",
           "max_rating": 1793,
           "max_title": "Legat"
+        },
+        {
+          "platform": "robocontest",
+          "handle": "alfraganus_use",
+          "max_rating": 2321,
+          "max_title": "International Master"
         }
       ],
       "photo_url": "/assets/seasons/participants/javohir-toshtemirov.jpg"
@@ -721,6 +825,10 @@
           "handle": "khome",
           "max_rating": 1343,
           "max_title": "Ritor"
+        },
+        {
+          "platform": "robocontest",
+          "handle": "malika_7"
         }
       ]
     },
@@ -742,9 +850,9 @@
         },
         {
           "platform": "robocontest",
-          "handle": "mardonbekhazratov",
-          "max_rating": 1863,
-          "max_title": "Candidate Master"
+          "handle": "mardon__h",
+          "max_rating": 2298,
+          "max_title": "International Master"
         }
       ]
     },
@@ -756,6 +864,12 @@
           "handle": "Erkinoff_Mohammed",
           "max_rating": 1927,
           "max_title": "Candidate Master"
+        },
+        {
+          "platform": "kepuz",
+          "handle": "MuhammadayubErkinoff",
+          "max_rating": 1430,
+          "max_title": "Liktor"
         },
         {
           "platform": "robocontest",
@@ -780,6 +894,12 @@
           "handle": "OtabekJurabekov",
           "max_rating": 1789,
           "max_title": "Legat"
+        },
+        {
+          "platform": "robocontest",
+          "handle": "captain_",
+          "max_rating": 1949,
+          "max_title": "Candidate Master"
         }
       ]
     },
@@ -850,6 +970,16 @@
           "handle": "AzulSafiro",
           "max_rating": 3,
           "max_title": "18 Kyu"
+        },
+        {
+          "platform": "kepuz",
+          "handle": "rayxona021",
+          "max_rating": 1415,
+          "max_title": "Liktor"
+        },
+        {
+          "platform": "robocontest",
+          "handle": "azulsafiro"
         }
       ],
       "photo_url": ""
@@ -862,6 +992,72 @@
           "handle": "0gur4ik",
           "max_rating": 2127,
           "max_title": "Master"
+        },
+        {
+          "platform": "kepuz",
+          "handle": "rythm_of_knight",
+          "max_rating": 1677,
+          "max_title": "Legat"
+        },
+        {
+          "platform": "robocontest",
+          "handle": "rythm_of_knight",
+          "max_rating": 2529,
+          "max_title": "Grandmaster"
+        }
+      ]
+    },
+    "ozodbek-xaydaraliyev": {
+      "highlight": "KhIMIO 2025 · Kumush medal • InfO(1)Cup 2025 · Bronza medal",
+      "photo_url": "/assets/seasons/participants/ozodbek-xaydaraliyev.png",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "khos",
+          "max_rating": 1714,
+          "max_title": "Expert"
+        },
+        {
+          "platform": "kepuz",
+          "handle": "khos",
+          "max_rating": 1457,
+          "max_title": "Liktor"
+        },
+        {
+          "platform": "robocontest",
+          "handle": "_unknown_2010",
+          "max_rating": 2023,
+          "max_title": "Master"
+        }
+      ]
+    },
+    "shahriyor-bakhtiyorov": {
+      "highlight": "KhIMIO 2026 · Kumush medal",
+      "photo_url": "/assets/seasons/participants/shahriyor-baxtiyorov.png",
+      "accounts": [
+        {
+          "platform": "codeforces",
+          "handle": "Shahaprog",
+          "max_rating": 1818,
+          "max_title": "Expert"
+        },
+        {
+          "platform": "atcoder",
+          "handle": "Shahaprog",
+          "max_rating": 239,
+          "max_title": "10 Kyu"
+        },
+        {
+          "platform": "kepuz",
+          "handle": "shahaprog",
+          "max_rating": 1469,
+          "max_title": "Liktor"
+        },
+        {
+          "platform": "robocontest",
+          "handle": "shahaprog",
+          "max_rating": 1894,
+          "max_title": "Candidate Master"
         }
       ]
     },
@@ -1009,6 +1205,12 @@
           "handle": "ulugbek",
           "max_rating": 1727,
           "max_title": "Legat"
+        },
+        {
+          "platform": "robocontest",
+          "handle": "proverse",
+          "max_rating": 2194,
+          "max_title": "Master"
         }
       ]
     },
@@ -1032,6 +1234,12 @@
           "handle": "rakhimova",
           "max_rating": 1553,
           "max_title": "Liktor"
+        },
+        {
+          "platform": "robocontest",
+          "handle": "rakhim_ova",
+          "max_rating": 1974,
+          "max_title": "Candidate Master"
         }
       ],
       "photo_url": ""
@@ -1153,6 +1361,12 @@
           "max_title": "Expert"
         },
         {
+          "platform": "kepuz",
+          "handle": "dr.warrior",
+          "max_rating": 1271,
+          "max_title": "Ritor"
+        },
+        {
           "platform": "robocontest",
           "handle": "rustamovazamat",
           "max_rating": 2001,
@@ -1198,7 +1412,7 @@
     },
     "bobosher-musurmonov": {
       "full_name": "Bobosher Musurmonov",
-      "highlight": "Kelajak o‘yinlari 2024 · Sport dasturlashi sovrindori • ICPC Uzbekistan · 2023 va 2024-yillarda 5-o‘rin • REVO CUP 2026 · Eng yaxshi yechim",
+      "highlight": "Kelajak o‘yinlari 2024 · Sport dasturlashi sovrindori • ICPC Uzbekistan · 2023 va 2024-yillarda 5-o‘rin",
       "photo_url": "/assets/seasons/participants/bobosher-musurmonov-newuu.jpg",
       "accounts": [
         {

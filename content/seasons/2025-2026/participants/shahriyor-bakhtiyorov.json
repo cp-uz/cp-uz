@@ -1,18 +1,18 @@
 {
-  "full_name": "Shahriyor Bakhtiyorov",
+  "full_name": "Shahriyor Baxtiyorov",
   "slug": "shahriyor-bakhtiyorov",
   "country_code": "UZB",
   "platform_accounts": [
     {
       "platform": "kepuz",
       "handle": "shahaprog",
-      "url": "https://kep.uz/users/user/shahaprog",
+      "url": "https://kep.uz/users/shahaprog",
       "is_verified": true
     },
     {
       "platform": "robocontest",
-      "handle": "nps_student",
-      "url": "https://robocontest.uz/profile/nps_student",
+      "handle": "shahaprog",
+      "url": "https://robocontest.uz/profile/shahaprog",
       "is_verified": true
     }
   ]

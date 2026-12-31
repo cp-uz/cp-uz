@@ -1,0 +1,92 @@
+{
+  "code": "IMA23",
+  "slug": "agentlik-olimpiadasi-2023",
+  "title": "Agentlik olimpiadasi 2023 — Informatika",
+  "short_title": "Agentlik olimpiadasi",
+  "summary": "Ozodbek Xaydaraliyev 7-sinflar, Asilbek Sunnatov 9-sinflar o‘rtasida g‘olib bo‘ldi.",
+  "description": "Agentlik bosqichida o‘quvchilar o‘z sinfi doirasida bellashdi. Jadvalda Muhammad al-Xorazmiy maktabining 7- va 9-sinf sovrindorlari berilgan.",
+  "type": "stage",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "range",
+  "start_date": "2023-05-12",
+  "end_date": "2023-05-13",
+  "date_label": "12–13-may, 2023",
+  "timezone": "Asia/Tashkent",
+  "location": "O‘zbekiston",
+  "mode": "onsite",
+  "organizer": "Ixtisoslashtirilgan ta’lim muassasalari agentligi",
+  "eligibility": "Agentlik maktablaridan hududiy bosqich orqali saralangan o‘quvchilar.",
+  "is_featured": false,
+  "order": 120,
+  "route_memberships": [
+    {
+      "route_code": "agentlik",
+      "order": 10,
+      "node_style": "final",
+      "label": "Final"
+    }
+  ],
+  "resources": [
+    {
+      "type": "results",
+      "title": "Informatika bo‘yicha respublika bosqichi sovrindorlari",
+      "url": "https://t.me/ictschooluz/9677",
+      "is_official": true,
+      "order": 10
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "Informatika bo‘yicha respublika bosqichi sovrindorlari",
+      "url": "https://t.me/ictschooluz/9677",
+      "publisher": "Muhammad al-Xorazmiy nomidagi ixtisoslashtirilgan maktab",
+      "accessed_on": "2027-01-01",
+      "is_primary": true,
+      "notes": "Maktab 7- va 9-sinf g‘oliblari hamda sovrindorlarini e’lon qilgan."
+    },
+    {
+      "type": "official_announcement",
+      "title": "Agentlik bosqichi sanalari",
+      "url": "https://t.me/piimauz/10142",
+      "publisher": "Ixtisoslashtirilgan ta’lim muassasalari agentligi",
+      "accessed_on": "2027-01-01",
+      "is_primary": true,
+      "notes": "Olimpiada 12–13-may kunlari o‘tkazilgan."
+    }
+  ],
+  "results": [
+    {
+      "key": "IMA23:participant:ozodbek-xaydaraliyev",
+      "participant": "ozodbek-xaydaraliyev",
+      "rank": 1,
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://t.me/ictschooluz/9677",
+      "order": 10,
+      "category": "7-sinf"
+    },
+    {
+      "key": "IMA23:participant:asilbek-sunnatov",
+      "participant": "asilbek-sunnatov",
+      "rank": 1,
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://t.me/ictschooluz/9677",
+      "order": 20,
+      "category": "9-sinf"
+    },
+    {
+      "key": "IMA23:participant:yaxyobek-abdunazarov",
+      "participant": "yaxyobek-abdunazarov",
+      "rank": 3,
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://t.me/ictschooluz/9677",
+      "order": 30,
+      "category": "9-sinf"
+    }
+  ]
+}

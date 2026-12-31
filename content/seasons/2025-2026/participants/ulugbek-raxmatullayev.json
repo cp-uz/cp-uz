@@ -23,6 +23,13 @@
       "handle": "ulugbek",
       "url": "https://kep.uz/users/user/ulugbek",
       "is_verified": true
+    },
+    {
+      "platform": "robocontest",
+      "handle": "proverse",
+      "url": "https://robocontest.uz/profile/proverse",
+      "is_verified": true,
+      "order": 3
     }
   ],
   "aliases": [

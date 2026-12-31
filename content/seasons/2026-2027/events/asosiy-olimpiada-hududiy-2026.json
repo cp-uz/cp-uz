@@ -4,7 +4,7 @@
   "title": "Asosiy olimpiada — hududiy bosqich",
   "short_title": "Hududiy bosqich",
   "summary": "2 303 nafar o‘quvchi ishtirok etdi. Navoiy va Namangan viloyatlaridan ikki o‘quvchi 500 ball to‘pladi.",
-  "description": "11-sinflar 24-noyabr, 10-sinflar 25-noyabr, 9-sinflar 27-noyabrda to‘rt soatlik sinovda qatnashdi. Respublika bo‘yicha o‘rtacha natija 45,6 ball bo‘ldi. Quyida Toshkent shahri sovrindorlari va maksimal ball olgan Sardor Salimov hamda Jahongirshoh Avazxonovning natijalari berilgan.",
+  "description": "11-sinflar 24-noyabr, 10-sinflar 25-noyabr, 9-sinflar 27-noyabrda to‘rt soatlik sinovda qatnashdi. Respublika bo‘yicha o‘rtacha natija 45,6 ball bo‘ldi. Jadvalda Toshkent shahri, Navoiy va Namangan viloyatlaridan ayrim sovrindorlarning natijalari berilgan.",
   "type": "stage",
   "publication_status": "published",
   "event_status": "completed",
@@ -150,6 +150,15 @@
       "accessed_on": "2026-12-28",
       "is_primary": true,
       "notes": "Sardor Salimov 500 balldan 500 ball oldi."
+    },
+    {
+      "type": "official_results",
+      "title": "Navoiy · 9- va 10-sinf sovrindorlari",
+      "url": "https://t.me/psnavoi/1738",
+      "publisher": "Navoiy shahridagi Prezident maktabi",
+      "accessed_on": "2027-01-01",
+      "is_primary": true,
+      "notes": "9-sinflar orasida Temurbek Ubaydullayev birinchi, Shahriyor Baxtiyorov ikkinchi bo‘lgan. 10-sinflar g‘olibi Rayxona Sanakulova. Maktab ballarni e’lon qilmagan."
     }
   ],
   "results": [
@@ -272,6 +281,36 @@
       "result_url": "https://t.me/navoiy_viloyat_mmtb/84376",
       "order": 100,
       "category": "Navoiy viloyati · 11-sinf"
+    },
+    {
+      "key": "3:participant:rayxona-sanakulova",
+      "participant": "rayxona-sanakulova",
+      "rank": 1,
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://t.me/psnavoi/1738",
+      "order": 110,
+      "category": "Navoiy viloyati · 10-sinf"
+    },
+    {
+      "key": "3:participant:temurbek-ubaydullayev",
+      "participant": "temurbek-ubaydullayev",
+      "rank": 1,
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://t.me/psnavoi/1738",
+      "order": 120,
+      "category": "Navoiy viloyati · 9-sinf"
+    },
+    {
+      "key": "3:participant:shahriyor-bakhtiyorov",
+      "participant": "shahriyor-bakhtiyorov",
+      "rank": 2,
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://t.me/psnavoi/1738",
+      "order": 130,
+      "category": "Navoiy viloyati · 9-sinf"
     }
   ]
 }

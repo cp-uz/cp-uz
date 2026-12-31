@@ -30,6 +30,9 @@ export function portraitStyle(url?: string) {
   if (url?.endsWith('/bobosher-musurmonov-newuu.jpg')) {
     return { transform: 'scale(4.78) translate(-0.9%, 38.1%)' };
   }
+  if (url?.endsWith('/ozodbek-xaydaraliyev.png')) {
+    return { objectPosition: 'center top', transform: 'scale(2.4) translate(-2.5%, -3.5%)' };
+  }
   if (url?.endsWith('/ravshan-rahmiddinov.png')) {
     return { objectPosition: 'center' };
   }

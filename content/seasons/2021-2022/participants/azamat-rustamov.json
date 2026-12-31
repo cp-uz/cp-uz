@@ -2,5 +2,14 @@
   "full_name": "Azamat Rustamov",
   "slug": "azamat-rustamov",
   "country_code": "UZB",
-  "school": "Mirzo Ulug‘bek nomidagi ixtisoslashtirilgan davlat maktabi"
+  "school": "Mirzo Ulug‘bek nomidagi ixtisoslashtirilgan davlat maktabi",
+  "platform_accounts": [
+    {
+      "platform": "kepuz",
+      "handle": "dr.warrior",
+      "url": "https://kep.uz/users/dr.warrior",
+      "is_verified": true,
+      "order": 2
+    }
+  ]
 }

@@ -553,12 +553,59 @@ hisoblanmaydi. Asosiy manbalar [IOI natijalari](https://stats.ioinformatics.org/
   har biriga berilgan summa alohida e’lon qilinmagan.
 - [KEP reytingi](https://kep.uz/contests/rating) sahifasidagi unvon belgilari
   `frontend/public/assets/platforms/kep` ichida asl SVG formatida saqlanadi.
-  Asilbek Sunnatovning [AtCoder](https://atcoder.jp/users/The_Samurai) va
-  [RoboContest](https://robocontest.uz/profile/asilbek_sunnatov) profillari bog‘langan.
+  Asilbek Sunnatovning [RoboContest](https://robocontest.uz/profile/the_samurai)
+  profilida [AtCoder](https://atcoder.jp/users/The_Samurai) taxallusi ham ko‘rsatilgan.
 - Maktab va talabalik yillarini birga ko‘rsatish uchun [2023-yilgi terma jamoa tayyorgarligi](https://yoshlarovozi.uz/oz/news/xalqaro-informatika-olimpiadasida-qatnashadigan-terma-jamoa-azolarini-tayyorlash-jarayoniga-ilk-bor-xalqaro-trener-jalb-etildi),
   [Navoiy MMTB](https://navoiy.uzedu.uz/uz/news/243), [2024-yilgi respublika bosqichi](https://contest.yandex.ru/contest/61125/standings/?lang=en&p=my),
   [IOI 2025 saralashi](https://contest.yandex.com/contest/72031/standings/?lang=uz&p=1) va
   [Muhammad al-Xorazmiy maktabi](https://al-khwarizmischool.uz/olympics) ro‘yxatlari tekshirildi.
+
+### KEP va RoboContest profillari
+
+RoboContest rekordi ochiq profildagi reyting tarixidan, KEP rekordi esa
+`/api/contests-rating/{handle}/` javobidagi `maxRating` va `maxRatingTitle` dan olindi.
+Musobaqa tarixi bo‘lmasa, faqat profil havolasi beriladi.
+
+- [Dilshodbek](https://robocontest.uz/profile/dxz05),
+  [Husayn](https://robocontest.uz/profile/husayn_hasanov) va
+  [Sardor](https://robocontest.uz/profile/rythm_of_knight) uchun RoboContest va KEP
+  profillaridagi Codeforces taxalluslari solishtirildi. KEP’dagi
+  [dxz05](https://kep.uz/users/dxz05), [Husayn_Hasanov](https://kep.uz/users/Husayn_Hasanov),
+  [rythm_of_knight](https://kep.uz/users/rythm_of_knight),
+  [MuhammadayubErkinoff](https://kep.uz/users/MuhammadayubErkinoff) va
+  [admin](https://kep.uz/users/admin) akkauntlari shu yo‘l bilan tasdiqlandi.
+  [Azamat](https://kep.uz/users/dr.warrior) va [Murodjon](https://kep.uz/users/murdavron)
+  taxalluslarini loyiha egasi tasdiqladi.
+- [Jamshidxon Qodirov](https://robocontest.uz/profile/math_coder) uchun
+  [RTRM Cup jadvalidagi](https://robocontest.uz/contests/1393?tab=standings) Code Of Duty
+  tarkibi ICPC Uzbekistan 2023 bilan mos. [KEP taxallusi](https://kep.uz/users/jamshidxon99)
+  [Codeforces tarixida](https://codeforces.com/api/user.info?handles=jamshidxon99&checkHistoricHandles=true)
+  JKadirov profiliga olib boradi.
+- Rayxona Sanakulovaning [rayxona021](https://kep.uz/users/rayxona021) taxallusi
+  [REVO CUP 2026 jadvali](https://kep.uz/contests/507/standings) va
+  [tashkilotchi natijalari](https://revolution.uz/blog/revo-cup-2026-a-competitive-stage-for-top-programmers)
+  orqali aniqlandi. U 7 ta masalani 237 daqiqa jarima bilan yechib, 10-o‘rinni oldi.
+- [Mardon](https://robocontest.uz/profile/mardon__h),
+  [Ulug‘bek Raxmatullayev](https://robocontest.uz/profile/proverse),
+  [Husanboy](https://robocontest.uz/profile/mr_husanboy),
+  [Javohir](https://robocontest.uz/profile/alfraganus_use) va
+  [Zarnigor](https://robocontest.uz/profile/rakhim_ova) profillaridagi Codeforces
+  havolalari tekshirildi. Mardonning oldingi akkaunti arxivda yopiq saqlanadi.
+- Qolgan profillarda ism, taxallus, ta’lim muassasasi yoki hudud ma’lumotlari
+  solishtirildi. Jumladan, [Shaxzod](https://robocontest.uz/profile/tsht),
+  [Rafael](https://robocontest.uz/profile/arshrapov) va
+  [Akmal](https://robocontest.uz/profile/capitan) MDU Toshkent filialini,
+  [Asadullo](https://robocontest.uz/profile/asadullo) TATUni,
+  [Otabek](https://robocontest.uz/profile/captain_) PDP University’ni,
+  [Malika](https://robocontest.uz/profile/malika_7) Nukusdagi 1-maktabni va
+  [Rayxona](https://robocontest.uz/profile/azulsafiro) Navoiydagi Prezident maktabini
+  ko‘rsatgan.
+- [Ildar](https://robocontest.uz/profile/the_art_of_war),
+  [Svyatoslav](https://robocontest.uz/profile/thatsramen) va
+  [Izzat](https://robocontest.uz/profile/ai_2512) uchun ism va avvaldan ma’lum taxallus,
+  [Nazarbek](https://robocontest.uz/profile/archon) va
+  [Qudrat](https://robocontest.uz/profile/iqqudrat) uchun ism-familiya va Xorazm
+  viloyati ma’lumoti mos keldi.
 
 ### Insonlar ro‘yxatiga qo‘shilgan profillar
 

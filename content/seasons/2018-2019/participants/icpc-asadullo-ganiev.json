@@ -1,5 +1,14 @@
 {
   "full_name": "Asadullo Ganiev",
   "slug": "icpc-asadullo-ganiev",
-  "country_code": "UZB"
+  "country_code": "UZB",
+  "platform_accounts": [
+    {
+      "platform": "robocontest",
+      "handle": "asadullo",
+      "url": "https://robocontest.uz/profile/asadullo",
+      "is_verified": true,
+      "order": 3
+    }
+  ]
 }

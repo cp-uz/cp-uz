@@ -65,6 +65,17 @@
       "is_visible": true
     },
     {
+      "code": "agentlik",
+      "title": "Agentlik olimpiadasi",
+      "description": "Ixtisoslashtirilgan ta’lim muassasalari agentligi maktablari o‘rtasidagi informatika olimpiadasi.",
+      "kind": "official",
+      "color": "teal",
+      "line_style": "solid",
+      "icon": "solar:diploma-linear",
+      "order": 55,
+      "is_visible": true
+    },
+    {
       "code": "unofficial",
       "title": "Muhim norasmiy musobaqalar",
       "description": "Davlat saralash tizimiga kirmaydigan, ammo sport dasturlash rivoji uchun muhim musobaqalar.",

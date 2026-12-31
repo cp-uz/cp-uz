@@ -2,5 +2,14 @@
   "full_name": "Husanboy Mansuraliyev",
   "slug": "husanboy-mansuraliyev",
   "country_code": "UZB",
-  "school": "Namangan shahridagi Prezident maktabi"
+  "school": "Namangan shahridagi Prezident maktabi",
+  "platform_accounts": [
+    {
+      "platform": "robocontest",
+      "handle": "mr_husanboy",
+      "url": "https://robocontest.uz/profile/mr_husanboy",
+      "is_verified": true,
+      "order": 3
+    }
+  ]
 }

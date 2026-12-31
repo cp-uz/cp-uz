@@ -1,0 +1,193 @@
+{
+  "code": "TST1",
+  "slug": "ioi-2025-saralash-1",
+  "title": "IOI 2025 saralashi — I bosqich",
+  "short_title": "IOI 2025 saralash I",
+  "summary": "30-noyabr kuni o‘quvchilar to‘rt soatda yettita masala ustida ishladi.",
+  "description": "Bu yerda ayrim ishtirokchilarning Yandex Contest jadvalidagi ballari berilgan. Sinovdan so‘ng tizim mashq uchun ham ochilgan. Shu sababli o‘quvchilarning yakuniy o‘rinlari ko‘rsatilmagan.",
+  "type": "selection",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "day",
+  "start_date": "2024-11-30",
+  "date_label": "30-noyabr, 2024",
+  "timezone": "Asia/Tashkent",
+  "location": "O‘zbekiston",
+  "platform": "Yandex Contest",
+  "organizer": "Fan olimpiadalari markazi",
+  "is_featured": false,
+  "order": 10,
+  "route_memberships": [
+    {
+      "route_code": "main",
+      "order": 5,
+      "node_style": "default",
+      "label": "I"
+    }
+  ],
+  "resources": [
+    {
+      "type": "results",
+      "title": "Fan olimpiadalari markazi e’lon qilgan natijalar",
+      "url": "https://t.me/olympcenteruz/5329",
+      "is_official": true,
+      "order": 10
+    },
+    {
+      "type": "scoreboard",
+      "title": "Yandex Contest jadvali",
+      "url": "https://contest.yandex.ru/contest/72031/standings/",
+      "is_official": true,
+      "order": 20
+    },
+    {
+      "type": "tasks",
+      "title": "O‘zbekcha va ruscha masalalar",
+      "url": "https://t.me/robocontest/1407",
+      "is_official": false,
+      "order": 30
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "Informatikadan birinchi saralash natijalari",
+      "url": "https://t.me/olympcenteruz/5329",
+      "publisher": "Fan olimpiadalari markazi",
+      "accessed_on": "2027-01-01",
+      "is_primary": true,
+      "notes": "Markaz 30-noyabrda o‘tgan saralash yakunlarini 10-dekabrda e’lon qilgan."
+    },
+    {
+      "type": "archive",
+      "title": "IOI 2025 Team Selection Contest",
+      "url": "https://contest.yandex.ru/contest/72031/standings/",
+      "publisher": "Yandex Contest",
+      "accessed_on": "2027-01-01",
+      "is_primary": true,
+      "notes": "Jadvalning 1- va 3-sahifalaridagi ismi va maktabi ko‘rsatilgan o‘quvchilarning ballari."
+    },
+    {
+      "type": "official_announcement",
+      "title": "Saralash jadvaliga havola",
+      "url": "https://t.me/robocontest/1403",
+      "publisher": "RoboContest",
+      "accessed_on": "2027-01-01",
+      "is_primary": false,
+      "notes": "Birinchi bosqichdagi Yandex Contest jadvaliga havola berilgan."
+    }
+  ],
+  "results": [
+    {
+      "key": "TST1:participant:timur-kadirbergenov",
+      "participant": "timur-kadirbergenov",
+      "score": 66,
+      "score_label": "66 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/72031/standings/",
+      "order": 10
+    },
+    {
+      "key": "TST1:participant:asilbek-sunnatov",
+      "participant": "asilbek-sunnatov",
+      "score": 64,
+      "score_label": "64 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/72031/standings/",
+      "order": 20
+    },
+    {
+      "key": "TST1:participant:sardor-salimov",
+      "participant": "sardor-salimov",
+      "score": 64,
+      "score_label": "64 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/72031/standings/",
+      "order": 30
+    },
+    {
+      "key": "TST1:participant:ulugbek-raxmatullayev",
+      "participant": "ulugbek-raxmatullayev",
+      "score": 59,
+      "score_label": "59 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/72031/standings/",
+      "order": 40
+    },
+    {
+      "key": "TST1:participant:javohir-toshtemirov",
+      "participant": "javohir-toshtemirov",
+      "score": 57,
+      "score_label": "57 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/72031/standings/",
+      "order": 50
+    },
+    {
+      "key": "TST1:participant:jahonali-xaydaraliyev",
+      "participant": "jahonali-xaydaraliyev",
+      "score": 54,
+      "score_label": "54 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/72031/standings/",
+      "order": 60
+    },
+    {
+      "key": "TST1:participant:ozodbek-xaydaraliyev",
+      "participant": "ozodbek-xaydaraliyev",
+      "score": 47,
+      "score_label": "47 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/72031/standings/",
+      "order": 70
+    },
+    {
+      "key": "TST1:participant:isamatdin-baybolov",
+      "participant": "isamatdin-baybolov",
+      "score": 36,
+      "score_label": "36 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/72031/standings/",
+      "order": 80
+    },
+    {
+      "key": "TST1:participant:ismoilmirzo-inoyatov",
+      "participant": "ismoilmirzo-inoyatov",
+      "score": 35,
+      "score_label": "35 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/72031/standings/",
+      "order": 90
+    },
+    {
+      "key": "TST1:participant:izzat-akbarov",
+      "participant": "izzat-akbarov",
+      "score": 35,
+      "score_label": "35 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/72031/standings/",
+      "order": 100
+    },
+    {
+      "key": "TST1:participant:shahriyor-bakhtiyorov",
+      "participant": "shahriyor-bakhtiyorov",
+      "score": 7,
+      "score_label": "7 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://contest.yandex.ru/contest/72031/standings/?p=3",
+      "order": 110
+    }
+  ]
+}

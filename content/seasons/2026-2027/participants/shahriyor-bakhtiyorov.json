@@ -1,21 +1,36 @@
 {
-  "full_name": "Shahriyor Bakhtiyorov",
+  "full_name": "Shahriyor Baxtiyorov",
   "slug": "shahriyor-bakhtiyorov",
+  "aliases": [
+    "Shahriyor Bakhtiyorov"
+  ],
   "country_code": "UZB",
   "platform_accounts": [
     {
+      "platform": "codeforces",
+      "handle": "Shahaprog",
+      "url": "https://codeforces.com/profile/Shahaprog",
+      "is_verified": true
+    },
+    {
+      "platform": "atcoder",
+      "handle": "Shahaprog",
+      "url": "https://atcoder.jp/users/Shahaprog",
+      "is_verified": true
+    },
+    {
       "platform": "kepuz",
       "handle": "shahaprog",
-      "url": "https://kep.uz/users/user/shahaprog",
+      "url": "https://kep.uz/users/shahaprog",
       "is_verified": true
     },
     {
       "platform": "robocontest",
-      "handle": "nps_student",
-      "url": "https://robocontest.uz/profile/nps_student",
+      "handle": "shahaprog",
+      "url": "https://robocontest.uz/profile/shahaprog",
       "is_verified": true
     }
   ],
   "region": "Navoiy viloyati",
-  "school": "Navoiy shahridagi Prezident maktabi"
+  "school": "Navoiy shahridagi Prezident maktabi, 9-sinf"
 }

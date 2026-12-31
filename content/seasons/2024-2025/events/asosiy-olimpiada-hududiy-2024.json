@@ -1,0 +1,122 @@
+{
+  "code": "HUD24",
+  "slug": "asosiy-olimpiada-hududiy-2024",
+  "title": "Asosiy olimpiada — hududiy bosqich",
+  "short_title": "Hududiy bosqich",
+  "summary": "Toshkent shahrida 9-sinf o‘quvchilari orasida Ozodbek Xaydaraliyev ikkinchi, Muhammadqodir Muhammadov uchinchi o‘rinni egalladi.",
+  "description": "Jadvalda Muhammad al-Xorazmiy maktabi e’lon qilgan 9- va 11-sinf sovrindorlari berilgan. Informatika sinovlari 25-noyabrda 10-sinflar, 26-noyabrda 11-sinflar va 27-noyabrda 9-sinflar uchun o‘tkazilgan.",
+  "type": "stage",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "range",
+  "start_date": "2024-11-25",
+  "end_date": "2024-11-27",
+  "date_label": "25–27-noyabr, 2024",
+  "timezone": "Asia/Tashkent",
+  "location": "O‘zbekiston hududlari",
+  "mode": "onsite",
+  "organizer": "Fan olimpiadalari markazi",
+  "eligibility": "Asosiy olimpiadaning hududiy bosqichiga yo‘llanma olgan 9–11-sinf o‘quvchilari.",
+  "is_featured": false,
+  "order": 5,
+  "route_memberships": [
+    {
+      "route_code": "main",
+      "order": 3,
+      "node_style": "default",
+      "label": "Hududiy"
+    }
+  ],
+  "grade_min": 9,
+  "grade_max": 11,
+  "resources": [
+    {
+      "type": "results",
+      "title": "Toshkent shahri bosqichi sovrindorlari",
+      "url": "https://t.me/ictschooluz/13919",
+      "is_official": true,
+      "order": 10
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "Toshkent shahri bosqichi sovrindorlari",
+      "url": "https://t.me/ictschooluz/13919",
+      "publisher": "Muhammad al-Xorazmiy nomidagi ixtisoslashtirilgan maktab",
+      "accessed_on": "2027-01-01",
+      "is_primary": true,
+      "notes": "Maktabning 9- va 11-sinf o‘quvchilari orasida informatika sovrindorlari."
+    },
+    {
+      "type": "organizer",
+      "title": "10-sinf uchun hududiy bosqich topshiriqlari",
+      "url": "https://t.me/olympcenteruz/5210",
+      "publisher": "Fan olimpiadalari markazi",
+      "accessed_on": "2027-01-01",
+      "is_primary": true,
+      "notes": "Informatika sinovi 25-noyabrda o‘tkazilgan."
+    },
+    {
+      "type": "organizer",
+      "title": "11-sinf uchun hududiy bosqich topshiriqlari",
+      "url": "https://t.me/olympcenteruz/5230",
+      "publisher": "Fan olimpiadalari markazi",
+      "accessed_on": "2027-01-01",
+      "is_primary": true,
+      "notes": "Informatika sinovi 26-noyabrda o‘tkazilgan."
+    },
+    {
+      "type": "organizer",
+      "title": "9-sinf uchun hududiy bosqich topshiriqlari",
+      "url": "https://t.me/olympcenteruz/5243",
+      "publisher": "Fan olimpiadalari markazi",
+      "accessed_on": "2027-01-01",
+      "is_primary": true,
+      "notes": "Informatika sinovi 27-noyabrda o‘tkazilgan."
+    }
+  ],
+  "results": [
+    {
+      "key": "HUD24:participant:asilbek-sunnatov",
+      "participant": "asilbek-sunnatov",
+      "rank": 1,
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://t.me/ictschooluz/13919",
+      "order": 10,
+      "category": "Toshkent shahri · 11-sinf"
+    },
+    {
+      "key": "HUD24:participant:izzat-akbarov",
+      "participant": "izzat-akbarov",
+      "rank": 2,
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://t.me/ictschooluz/13919",
+      "order": 20,
+      "category": "Toshkent shahri · 11-sinf"
+    },
+    {
+      "key": "HUD24:participant:ozodbek-xaydaraliyev",
+      "participant": "ozodbek-xaydaraliyev",
+      "rank": 2,
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://t.me/ictschooluz/13919",
+      "order": 30,
+      "category": "Toshkent shahri · 9-sinf"
+    },
+    {
+      "key": "HUD24:participant:muhammadqodir-muhammadov",
+      "participant": "muhammadqodir-muhammadov",
+      "rank": 3,
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://t.me/ictschooluz/13919",
+      "order": 40,
+      "category": "Toshkent shahri · 9-sinf"
+    }
+  ]
+}

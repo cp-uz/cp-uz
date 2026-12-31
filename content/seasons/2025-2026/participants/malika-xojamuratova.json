@@ -9,6 +9,13 @@
       "handle": "khome",
       "url": "https://kep.uz/users/user/khome",
       "is_verified": true
+    },
+    {
+      "platform": "robocontest",
+      "handle": "malika_7",
+      "url": "https://robocontest.uz/profile/malika_7",
+      "is_verified": true,
+      "order": 3
     }
   ],
   "aliases": [

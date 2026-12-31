@@ -1,0 +1,251 @@
+{
+  "code": "STEM25",
+  "slug": "stem-olimpiadasi-2025",
+  "title": "STEM olimpiadasi 2025 — Informatika",
+  "short_title": "STEM olimpiadasi",
+  "summary": "Agentlik bosqichida 9-sinflar orasida Sardor Salimov, Jahongirshoh Avazxonov va Ozodbek Xaydaraliyev kuchli uchlikka kirdi.",
+  "description": "Jadvalda informatika bo‘yicha 7–11-sinflarning har biridan uch nafardan sovrindor ko‘rsatilgan. Teng ball to‘plagan ishtirokchilarning o‘rinlari Agentlikning rasmiy jadvali bo‘yicha berilgan.",
+  "type": "stage",
+  "publication_status": "published",
+  "event_status": "completed",
+  "verification_status": "verified",
+  "date_precision": "range",
+  "start_date": "2025-05-16",
+  "end_date": "2025-05-17",
+  "date_label": "16–17-may, 2025",
+  "timezone": "Asia/Tashkent",
+  "location": "O‘zbekiston",
+  "mode": "onsite",
+  "organizer": "Ixtisoslashtirilgan ta’lim muassasalari agentligi",
+  "eligibility": "Agentlik tizimidagi maktablarning hududiy bosqichdan o‘tgan o‘quvchilari.",
+  "is_featured": false,
+  "order": 140,
+  "route_memberships": [
+    {
+      "route_code": "agentlik",
+      "order": 10,
+      "node_style": "final",
+      "label": "Final"
+    }
+  ],
+  "resources": [
+    {
+      "type": "results",
+      "title": "STEM olimpiadasi natijalari",
+      "url": "https://gov.uz/oz/ima/news/view/56491",
+      "is_official": true,
+      "order": 10
+    }
+  ],
+  "sources": [
+    {
+      "type": "official_results",
+      "title": "STEM olimpiadasi natijalari",
+      "url": "https://gov.uz/oz/ima/news/view/56491",
+      "publisher": "Ixtisoslashtirilgan ta’lim muassasalari agentligi",
+      "accessed_on": "2027-01-01",
+      "is_primary": true,
+      "notes": "Rasmiy jadvalning 31–45-satrlarida 7–11-sinflar bo‘yicha natijalar berilgan."
+    },
+    {
+      "type": "organizer",
+      "title": "Agentlik bosqichining birinchi kuni",
+      "url": "https://t.me/piimauz/24137",
+      "publisher": "Ixtisoslashtirilgan ta’lim muassasalari agentligi",
+      "accessed_on": "2027-01-01",
+      "is_primary": true,
+      "notes": "Birinchi kun va fanlar ro‘yxati."
+    },
+    {
+      "type": "organizer",
+      "title": "Agentlik bosqichining ikkinchi kuni",
+      "url": "https://t.me/piimauz/24166",
+      "publisher": "Ixtisoslashtirilgan ta’lim muassasalari agentligi",
+      "accessed_on": "2027-01-01",
+      "is_primary": true,
+      "notes": "Olimpiadaning ikkinchi kuni."
+    }
+  ],
+  "results": [
+    {
+      "key": "STEM25:participant:shahruz-erkinov",
+      "participant": "shahruz-erkinov",
+      "rank": 1,
+      "score": 250,
+      "score_label": "250 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://gov.uz/oz/ima/news/view/56491",
+      "order": 10,
+      "category": "7-sinf"
+    },
+    {
+      "key": "STEM25:participant:humoyun-abduraufov",
+      "participant": "humoyun-abduraufov",
+      "rank": 2,
+      "score": 250,
+      "score_label": "250 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://gov.uz/oz/ima/news/view/56491",
+      "order": 20,
+      "category": "7-sinf"
+    },
+    {
+      "key": "STEM25:participant:temurbek-ubaydullayev",
+      "participant": "temurbek-ubaydullayev",
+      "rank": 3,
+      "score": 250,
+      "score_label": "250 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://gov.uz/oz/ima/news/view/56491",
+      "order": 30,
+      "category": "7-sinf"
+    },
+    {
+      "key": "STEM25:participant:jahonali-xaydaraliyev",
+      "participant": "jahonali-xaydaraliyev",
+      "rank": 1,
+      "score": 250,
+      "score_label": "250 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://gov.uz/oz/ima/news/view/56491",
+      "order": 40,
+      "category": "8-sinf"
+    },
+    {
+      "key": "STEM25:participant:isamatdin-baybolov",
+      "participant": "isamatdin-baybolov",
+      "rank": 2,
+      "score": 200,
+      "score_label": "200 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://gov.uz/oz/ima/news/view/56491",
+      "order": 50,
+      "category": "8-sinf"
+    },
+    {
+      "key": "STEM25:participant:oysha-mirzatillayeva",
+      "participant": "oysha-mirzatillayeva",
+      "rank": 3,
+      "score": 200,
+      "score_label": "200 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://gov.uz/oz/ima/news/view/56491",
+      "order": 60,
+      "category": "8-sinf"
+    },
+    {
+      "key": "STEM25:participant:sardor-salimov",
+      "participant": "sardor-salimov",
+      "rank": 1,
+      "score": 250,
+      "score_label": "250 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://gov.uz/oz/ima/news/view/56491",
+      "order": 70,
+      "category": "9-sinf"
+    },
+    {
+      "key": "STEM25:participant:jahongirshoh-avazxonov",
+      "participant": "jahongirshoh-avazxonov",
+      "rank": 2,
+      "score": 200,
+      "score_label": "200 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://gov.uz/oz/ima/news/view/56491",
+      "order": 80,
+      "category": "9-sinf"
+    },
+    {
+      "key": "STEM25:participant:ozodbek-xaydaraliyev",
+      "participant": "ozodbek-xaydaraliyev",
+      "rank": 3,
+      "score": 150,
+      "score_label": "150 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://gov.uz/oz/ima/news/view/56491",
+      "order": 90,
+      "category": "9-sinf"
+    },
+    {
+      "key": "STEM25:participant:timur-kadirbergenov",
+      "participant": "timur-kadirbergenov",
+      "rank": 1,
+      "score": 250,
+      "score_label": "250 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://gov.uz/oz/ima/news/view/56491",
+      "order": 100,
+      "category": "10-sinf"
+    },
+    {
+      "key": "STEM25:participant:ulugbek-raxmatullayev",
+      "participant": "ulugbek-raxmatullayev",
+      "rank": 2,
+      "score": 200,
+      "score_label": "200 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://gov.uz/oz/ima/news/view/56491",
+      "order": 110,
+      "category": "10-sinf"
+    },
+    {
+      "key": "STEM25:participant:eldor-anvarov",
+      "participant": "eldor-anvarov",
+      "rank": 3,
+      "score": 150,
+      "score_label": "150 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://gov.uz/oz/ima/news/view/56491",
+      "order": 120,
+      "category": "10-sinf"
+    },
+    {
+      "key": "STEM25:participant:asilbek-sunnatov",
+      "participant": "asilbek-sunnatov",
+      "rank": 1,
+      "score": 150,
+      "score_label": "150 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://gov.uz/oz/ima/news/view/56491",
+      "order": 130,
+      "category": "11-sinf"
+    },
+    {
+      "key": "STEM25:participant:javohir-toshtemirov",
+      "participant": "javohir-toshtemirov",
+      "rank": 2,
+      "score": 150,
+      "score_label": "150 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://gov.uz/oz/ima/news/view/56491",
+      "order": 140,
+      "category": "11-sinf"
+    },
+    {
+      "key": "STEM25:participant:mirzosharif-habibov",
+      "participant": "mirzosharif-habibov",
+      "rank": 3,
+      "score": 100,
+      "score_label": "100 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://gov.uz/oz/ima/news/view/56491",
+      "order": 150,
+      "category": "11-sinf"
+    }
+  ]
+}

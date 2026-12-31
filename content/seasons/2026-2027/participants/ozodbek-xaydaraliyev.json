@@ -1,7 +1,32 @@
 {
   "full_name": "Ozodbek Xaydaraliyev",
   "slug": "ozodbek-xaydaraliyev",
+  "aliases": [
+    "Ozodbek Haydaraliyev",
+    "Ozodbek Khaydaraliev",
+    "Ozodbek Khaydaraliyev"
+  ],
   "country_code": "UZB",
+  "platform_accounts": [
+    {
+      "platform": "codeforces",
+      "handle": "khos",
+      "url": "https://codeforces.com/profile/khos",
+      "is_verified": true
+    },
+    {
+      "platform": "kepuz",
+      "handle": "khos",
+      "url": "https://kep.uz/users/khos",
+      "is_verified": true
+    },
+    {
+      "platform": "robocontest",
+      "handle": "_unknown_2010",
+      "url": "https://robocontest.uz/profile/_unknown_2010",
+      "is_verified": true
+    }
+  ],
   "region": "Toshkent shahri",
   "school": "Muhammad al-Xorazmiy nomidagi ixtisoslashtirilgan maktab, 11-sinf"
 }

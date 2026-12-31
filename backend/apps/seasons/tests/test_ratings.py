@@ -43,6 +43,15 @@ class RatingSourceTests(SimpleTestCase):
         with self.assertRaises(ValueError):
             platform_peak("kepuz", "Another")
 
+    @patch("apps.seasons.ratings.fetch")
+    def test_kep_starting_rating_requires_contest_history(self, fetch):
+        row = {"username": "One", "maxRating": 1200, "maxRatingTitle": "Ritor"}
+        fetch.return_value = json.dumps({**row, "contestantsCount": 0})
+        with self.assertRaisesRegex(ValueError, "No KEP contest history"):
+            platform_peak("kepuz", "One")
+        fetch.return_value = json.dumps({**row, "contestantsCount": 1})
+        self.assertEqual(platform_peak("kepuz", "One"), Peak(1200, "Ritor"))
+
     def test_robo_history_uses_the_peak_and_rejects_empty_histories(self):
         props = {
             "profile": {"username": "one"},

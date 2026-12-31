@@ -30,7 +30,7 @@ def import_people(root: Path, rosters: dict[Team, list[str | None]]) -> None:
         raise ValueError("Tartibda har bir profil aniq bir marta bo‘lishi kerak.")
     selected = {}
     handles = set()
-    rated_accounts = set()
+    catalog_accounts = set()
     for position, slug in enumerate(order, start=1):
         data = profiles[slug]
         validate_slug(slug)
@@ -67,13 +67,21 @@ def import_people(root: Path, rosters: dict[Team, list[str | None]]) -> None:
             ):
                 raise ValueError(f"Noto‘g‘ri yoki takroriy taxallus: {platform} @{handle}")
             handles.add(key)
-            peak = Peak(entry["max_rating"], entry["max_title"])
+            # A public profile can exist before its first rated contest.
+            peak = None
+            if "max_rating" in entry or "max_title" in entry:
+                if "max_rating" not in entry or "max_title" not in entry:
+                    raise ValueError(f"{slug}: max_rating va max_title birga berilishi kerak.")
+                peak = Peak(entry["max_rating"], entry["max_title"])
             account, _ = ParticipantPlatformAccount.objects.get_or_create(
                 participant=person,
                 platform=platform,
                 handle=handle,
                 defaults={"url": PROFILE_URLS[platform] + quote(handle, safe="")},
             )
+            catalog_accounts.add(account.pk)
+            if peak is None:
+                continue
             # Content deployments must not undo a daily sync, privacy or verification edits.
             if (
                 account.max_rating is None
@@ -91,13 +99,12 @@ def import_people(root: Path, rosters: dict[Team, list[str | None]]) -> None:
                 account.max_rating_title = peak.title
                 account.rating_date = max(as_of, account.rating_date or as_of)
                 account.save(update_fields=("max_rating", "max_rating_title", "rating_date"))
-            rated_accounts.add(account.pk)
     # Only the curated Codeforces snapshot determines which handles feature on cards.
     ParticipantPlatformAccount.objects.filter(
         participant__in_directory=True,
         platform=ParticipantPlatformAccount.Platform.CODEFORCES,
         rating_date__isnull=False,
-    ).exclude(pk__in=rated_accounts).update(
+    ).exclude(pk__in=catalog_accounts).update(
         rating=None, max_rating=None, max_rating_title="", rating_date=None
     )
     Participant.objects.filter(in_directory=True).exclude(slug__in=selected).update(

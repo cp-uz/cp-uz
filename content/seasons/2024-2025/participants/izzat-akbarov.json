@@ -1,5 +1,14 @@
 {
   "full_name": "Izzat Akbarov",
   "slug": "izzat-akbarov",
-  "country_code": "UZB"
+  "country_code": "UZB",
+  "platform_accounts": [
+    {
+      "platform": "robocontest",
+      "handle": "ai_2512",
+      "url": "https://robocontest.uz/profile/ai_2512",
+      "is_verified": true,
+      "order": 3
+    }
+  ]
 }

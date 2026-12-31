@@ -4,7 +4,7 @@
   "title": "IOI 2027 saralashi — I bosqich",
   "short_title": "IOI saralash I",
   "summary": "258 nafar o‘quvchidan 25 nafari II bosqichga o‘tdi. To‘rt ishtirokchi 700 ball to‘pladi.",
-  "description": "1-dekabr kuni o‘quvchilar besh soatda yettita masala ustida ishladi. Jahonali Xaydaraliyev, Humoyun Abduraupov, Jahongirshoh Avazxonov va Sardor Salimov barcha masalalarni to‘liq yechdi. Keyingi bosqichga o‘tganlar orasida eng past natija 437 ball bo‘ldi. Quyida II bosqichga o‘tganlar rasmiy jadval tartibida berilgan.",
+  "description": "1-dekabr kuni o‘quvchilar besh soatda yettita masala ustida ishladi. Jahonali Xaydaraliyev, Humoyun Abduraupov, Jahongirshoh Avazxonov va Sardor Salimov barcha masalalarni to‘liq yechdi. Dastlabki 25 o‘rinni olganlar II bosqichga o‘tdi. O‘tish chegarasi 437 ball bo‘ldi.",
   "type": "selection",
   "publication_status": "published",
   "event_status": "completed",
@@ -490,6 +490,17 @@
       "result_url": "https://sites.google.com/view/informsaralash",
       "order": 250,
       "award_title": "IOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "4:participant:ozodbek-xaydaraliyev",
+      "participant": "ozodbek-xaydaraliyev",
+      "rank": 27,
+      "score": 424,
+      "score_label": "424 ball",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://robocontest.uz/olympiads/4261/public-results",
+      "order": 270
     }
   ]
 }

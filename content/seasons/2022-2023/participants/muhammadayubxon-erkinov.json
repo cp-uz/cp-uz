@@ -2,5 +2,14 @@
   "full_name": "Muhammadayubxon Erkinov",
   "slug": "muhammadayubxon-erkinov",
   "country_code": "UZB",
-  "school": "Farg‘ona shahridagi Prezident maktabi"
+  "school": "Farg‘ona shahridagi Prezident maktabi",
+  "platform_accounts": [
+    {
+      "platform": "kepuz",
+      "handle": "MuhammadayubErkinoff",
+      "url": "https://kep.uz/users/MuhammadayubErkinoff",
+      "is_verified": true,
+      "order": 2
+    }
+  ]
 }

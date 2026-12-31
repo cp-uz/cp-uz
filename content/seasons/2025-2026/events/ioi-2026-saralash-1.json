@@ -4,7 +4,7 @@
   "title": "IOI 2026 saralashi — I bosqich",
   "short_title": "IOI saralash I",
   "summary": "Nufuzli va mintaqaviy xalqaro olimpiadalar uchun informatika bo‘yicha dastlabki saralash.",
-  "description": "Fan olimpiadalari markazi informatika va axborot texnologiyalari yo‘nalishida xalqaro olimpiadalarga saralashning I bosqichini 29–30-noyabr reja-grafigi asosida o‘tkazdi. Yakuniy natijalar 2025-yil 16-dekabrda e’lon qilindi; keyingi IOI bosqichida eng yuqori natijali 100 nafar qatnashdi.",
+  "description": "Fan olimpiadalari markazi informatika bo‘yicha birinchi saralashni 29–30-noyabr kunlari o‘tkazdi. 16-dekabrda e’lon qilingan ro‘yxatdan 100 nafar o‘quvchi joy oldi. Quyida ulardan ayrimlari ko‘rsatilgan. Rasmiy qaydnomada ballar va o‘rinlar berilmagan.",
   "type": "selection",
   "publication_status": "published",
   "event_status": "completed",
@@ -64,7 +64,170 @@
       "accessed_on": "2026-09-01",
       "is_primary": true,
       "notes": "Natijalar 16-dekabrda e’lon qilingan."
+    },
+    {
+      "type": "official_results",
+      "title": "Informatika bo‘yicha II bosqichga o‘tgan o‘quvchilar",
+      "url": "https://sites.google.com/view/informatikas1/",
+      "publisher": "Fan olimpiadalari markazi",
+      "accessed_on": "2027-01-01",
+      "is_primary": true,
+      "notes": "16-dekabrdagi qaydnomada 100 nafar o‘quvchi berilgan. Tartib raqamlari o‘rin sifatida olinmadi."
     }
   ],
-  "results": []
+  "results": [
+    {
+      "key": "4:participant:jahongirshoh-avazxonov",
+      "participant": "jahongirshoh-avazxonov",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/informatikas1/",
+      "order": 10,
+      "award_title": "IOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "4:participant:timur-kadirbergenov",
+      "participant": "timur-kadirbergenov",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/informatikas1/",
+      "order": 20,
+      "award_title": "IOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "4:participant:jahonali-xaydaraliyev",
+      "participant": "jahonali-xaydaraliyev",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/informatikas1/",
+      "order": 30,
+      "award_title": "IOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "4:participant:ulugbek-raxmatullayev",
+      "participant": "ulugbek-raxmatullayev",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/informatikas1/",
+      "order": 40,
+      "award_title": "IOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "4:participant:humoyun-abduraufov",
+      "participant": "humoyun-abduraufov",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/informatikas1/",
+      "order": 50,
+      "award_title": "IOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "4:participant:sardor-salimov",
+      "participant": "sardor-salimov",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/informatikas1/",
+      "order": 60,
+      "award_title": "IOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "4:participant:isamatdin-baybolov",
+      "participant": "isamatdin-baybolov",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/informatikas1/",
+      "order": 70,
+      "award_title": "IOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "4:participant:oysha-mirzatillayeva",
+      "participant": "oysha-mirzatillayeva",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/informatikas1/",
+      "order": 80,
+      "award_title": "IOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "4:participant:ozodbek-xaydaraliyev",
+      "participant": "ozodbek-xaydaraliyev",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/informatikas1/",
+      "order": 100,
+      "award_title": "IOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "4:participant:malika-xojamuratova",
+      "participant": "malika-xojamuratova",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/informatikas1/",
+      "order": 150,
+      "award_title": "IOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "4:participant:temurbek-ubaydullayev",
+      "participant": "temurbek-ubaydullayev",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/informatikas1/",
+      "order": 170,
+      "award_title": "IOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "4:participant:shahruz-erkinov",
+      "participant": "shahruz-erkinov",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/informatikas1/",
+      "order": 200,
+      "award_title": "IOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "4:participant:muhammadqodir-muhammadov",
+      "participant": "muhammadqodir-muhammadov",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/informatikas1/",
+      "order": 220,
+      "award_title": "IOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "4:participant:rayxona-sanakulova",
+      "participant": "rayxona-sanakulova",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/informatikas1/",
+      "order": 270,
+      "award_title": "IOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "4:participant:ulugbek-kamalov",
+      "participant": "ulugbek-kamalov",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/informatikas1/",
+      "order": 280,
+      "award_title": "IOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "4:participant:behruzbek-rahimboev",
+      "participant": "behruzbek-rahimboev",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/informatikas1/",
+      "order": 360,
+      "award_title": "IOI saralashining II bosqichiga o‘tgan"
+    },
+    {
+      "key": "4:participant:ravshan-rahmiddinov",
+      "participant": "ravshan-rahmiddinov",
+      "medal": "none",
+      "is_local": true,
+      "result_url": "https://sites.google.com/view/informatikas1/",
+      "order": 530,
+      "award_title": "IOI saralashining II bosqichiga o‘tgan"
+    }
+  ]
 }

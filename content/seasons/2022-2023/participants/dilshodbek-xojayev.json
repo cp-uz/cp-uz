@@ -2,5 +2,21 @@
   "full_name": "Dilshodbek Xo‘jayev",
   "slug": "dilshodbek-xojayev",
   "country_code": "UZB",
-  "school": "Olmazor tumanidagi ixtisoslashtirilgan maktab"
+  "school": "Olmazor tumanidagi ixtisoslashtirilgan maktab",
+  "platform_accounts": [
+    {
+      "platform": "kepuz",
+      "handle": "dxz05",
+      "url": "https://kep.uz/users/dxz05",
+      "is_verified": true,
+      "order": 2
+    },
+    {
+      "platform": "robocontest",
+      "handle": "dxz05",
+      "url": "https://robocontest.uz/profile/dxz05",
+      "is_verified": true,
+      "order": 3
+    }
+  ]
 }

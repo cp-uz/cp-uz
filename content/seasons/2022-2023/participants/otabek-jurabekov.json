@@ -2,5 +2,14 @@
   "full_name": "Otabek Jurabekov",
   "slug": "otabek-jurabekov",
   "country_code": "UZB",
-  "school": "Profi School"
+  "school": "Profi School",
+  "platform_accounts": [
+    {
+      "platform": "robocontest",
+      "handle": "captain_",
+      "url": "https://robocontest.uz/profile/captain_",
+      "is_verified": true,
+      "order": 3
+    }
+  ]
 }

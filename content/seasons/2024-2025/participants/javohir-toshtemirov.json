@@ -2,5 +2,14 @@
   "full_name": "Javohir Toshtemirov",
   "slug": "javohir-toshtemirov",
   "country_code": "UZB",
-  "school": "Mirzo Ulug‘bek nomidagi ixtisoslashtirilgan maktab"
+  "school": "Mirzo Ulug‘bek nomidagi ixtisoslashtirilgan maktab",
+  "platform_accounts": [
+    {
+      "platform": "robocontest",
+      "handle": "alfraganus_use",
+      "url": "https://robocontest.uz/profile/alfraganus_use",
+      "is_verified": true,
+      "order": 3
+    }
+  ]
 }

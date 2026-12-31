@@ -2,5 +2,21 @@
   "full_name": "Mardon Hazratov",
   "slug": "mardon-hazratov",
   "country_code": "UZB",
-  "school": "Navoiy shahridagi 1-son ixtisoslashtirilgan maktab-internati"
+  "school": "Navoiy shahridagi 1-son ixtisoslashtirilgan maktab-internati",
+  "platform_accounts": [
+    {
+      "platform": "robocontest",
+      "handle": "mardon__h",
+      "url": "https://robocontest.uz/profile/mardon__h",
+      "is_verified": true,
+      "order": 3
+    },
+    {
+      "platform": "robocontest",
+      "handle": "mardonbekhazratov",
+      "url": "https://robocontest.uz/profile/mardonbekhazratov",
+      "is_public": false,
+      "order": 10
+    }
+  ]
 }
